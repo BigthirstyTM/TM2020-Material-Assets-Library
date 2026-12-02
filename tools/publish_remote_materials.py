@@ -48,7 +48,7 @@ def blender(name,args,factory=False):
  cmd=[str(a.blender.resolve()),'-b','-t','2','--online-mode']+(['--factory-startup'] if factory else [])+list(map(str,args))
  with (out/(name+'.log')).open('w') as log:subprocess.run(cmd,cwd=profile,env=env,check=True,stdout=log,stderr=subprocess.STDOUT,timeout=1200,creationflags=subprocess.BELOW_NORMAL_PRIORITY_CLASS)
 try:
- save();files={p.name:p for p in (out/'assets').iterdir() if p.is_file()};assert len(files)==plan['file_count']+2,len(files)
+ save();files={p.name:p for p in (out/'assets').iterdir() if p.is_file()};assert len(files)==plan['file_count']+2+plan.get('supplemental_file_count',0),len(files)
  build=json.loads((Path(plan['source_export'])/'build-report.json').read_text());assert sha(Path(build['source']))==plan['source_sha256']
  local=json.loads((out/'local-verification.json').read_text());assert local['materials']==len(plan['materials']) and local['native_drop_url_verified']
  digests={name:sha(path) for name,path in files.items()}
@@ -133,6 +133,18 @@ try:
    payload=next(x for x in plan['assets'] if x['path']==row['path']);data=get(assets[payload['name']]['browser_download_url']);assert hashlib.sha256(data).hexdigest()==row['sha256'];dest=out/'public-verification-profile'/Path(row['path']).name;dest.write_bytes(data);worlds.append(dict(name=row['name'],path=str(dest),id=row['id']))
   (out/'selected-public-worlds.json').write_text(json.dumps(worlds));blender('public-world-append',['--python-exit-code','1','--python',out/'verify_downloaded_worlds.py'],factory=True)
  assert sha(Path(build['source']))==plan['source_sha256']
+ retired=[]
+ if plan.get('retire_superseded_private_assets'):
+  # Once the new public listing and actual downloads pass, withdraw old
+  # binaries that still contain the superseded machine-specific metadata.
+  # Never delete a file referenced by the current verified release plan.
+  current_assets=remote_assets(release_id)
+  for name in sorted(set(current_assets)-set(files)):
+   assert re.fullmatch(r'(?:bundle-[0-9]{4}\.[0-9a-f]{16}\.blend|trackmania_2020_materials_library-[0-9]+\.[0-9]+\.[0-9]+\.zip)',name),name
+   allowed();gh('api','--method','DELETE',f"repos/{repo}/releases/assets/{current_assets[name]['id']}")
+   retired.append(name)
+  assert set(remote_assets(release_id))==set(files)
+  (out/'retired-private-assets.json').write_text(json.dumps(dict(files=retired,current_files_preserved=sorted(files)),indent=2))
  proof=dict(phase='complete',revision=plan['source_revision'],release_url=release()['html_url'],pages_url=plan['pages_url'],library_url=plan['library_url'],extension_url=assets[plan['extension_name']]['browser_download_url'],repository_url=plan['repository_url'],drag_url=plan['drag_url'],materials=len(plan['materials']),worlds=len(plan.get('worlds',[])),asset_count=plan.get('asset_count',len(plan['materials'])),preview_only=0,materiallib_included=False,all_server_assets_verified=digests,site_files=site_hashes,isolated_repository_install_verified=True,native_listing_verified=True,native_listing_asset_count=plan.get('asset_count',len(plan['materials'])),selected_public_worlds_appended=2 if plan.get('worlds') else 0,selected_public_materials_appended=len(selected),interactive_drag_drop_tested=False,completed_utc=datetime.datetime.now(datetime.timezone.utc).isoformat())
  (out/'public-verification.json').write_text(json.dumps(proof,indent=2));(out/'completion.json').write_text(json.dumps(proof,indent=2));save(phase='complete');print('FULL_REMOTE_MATERIALS_EXTENSION_PUBLICLY_VERIFIED',flush=True)
 except Exception as error:save(phase='failed',error=repr(error));raise

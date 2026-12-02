@@ -1,3 +1,5 @@
+The library hygiene update is verified locally; remote and offline publication is pending. It fixes actual Trackmania2020 export properties, removes machine-specific metadata and the six rejected Warp MaterialLib aliases, and adds viewport HDRI installation. See [details](LIBRARY-HYGIENE.md).
+
 # Trackmania 2020 - Materials Library
 
 Asset library extension for **Blender 5.3 and newer**.

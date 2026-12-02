@@ -3,6 +3,8 @@ import hashlib,json
 import bpy
 from apply_shader_fidelity import identity
 from build_remote_pilot import trees,value
+from library_hygiene import register_export_properties
+register_export_properties()
 
 def rna(item,seen=None):
  seen=set() if seen is None else seen

@@ -4,6 +4,7 @@ from pathlib import Path
 import bpy
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from apply_concrete_shaders import pixels,png
+from library_hygiene import sanitize_current_data
 
 p=argparse.ArgumentParser();p.add_argument('--staging',type=Path,required=True);p.add_argument('--source',type=Path,required=True);p.add_argument('--previews',type=Path,required=True)
 a=p.parse_args(sys.argv[sys.argv.index('--')+1:]);stage=a.staging.resolve();source=a.source.resolve();previews=a.previews.resolve();previews.mkdir(exist_ok=True,parents=True)
@@ -49,6 +50,7 @@ for edition in ['materials-only','complete']:
                 with resolved.open('rb') as f:two=hashlib.file_digest(f,'sha256').hexdigest()
                 assert one==two,(resolved,candidate)
             im.filepath='//../'+relative.as_posix();image_paths.append(relative.as_posix())
+        sanitize_current_data()
         bpy.context.preferences.filepaths.save_version=0;bpy.ops.wm.save_as_mainfile(filepath=str(path),compress=True,relative_remap=False)
         bpy.ops.wm.open_mainfile(filepath=str(path),load_ui=False)
         for im in bpy.data.images:

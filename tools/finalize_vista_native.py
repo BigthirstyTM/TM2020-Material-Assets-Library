@@ -3,7 +3,7 @@ import bpy,addon_utils,json,sys,shutil,datetime,os,importlib
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from apply_shader_fidelity import identity,graph,sha
-base=Path.cwd();root=Path(r'C:/Users/micph/Documents/Trackmania/Items/_BlenderAssets');out=base/'build/vista-native';stage=out/'stage';source=root/'Trackmania2020_assets.blend';staged=stage/source.name
+base=Path.cwd();root=Path.home()/'Documents/Trackmania/Items/_BlenderAssets';out=base/'build/vista-native';stage=out/'stage';source=root/'Trackmania2020_assets.blend';staged=stage/source.name
 report=json.loads((stage/'build-report.json').read_text());baseline=json.loads((stage/'baseline.json').read_text());promoted={r['name']:r for r in report['promoted']};fixed=set(report['projection_fixed'])
 assert sha(source)==report['source_sha256'];assert sha(staged)==report['staged_sha256']
 addon_utils.enable('blendermania-addon',default_set=False)

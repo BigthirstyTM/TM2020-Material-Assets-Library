@@ -69,3 +69,7 @@ Existing materials already appended into a project retain their previous data. A
 ## Uninstall
 
 Remove **TM2020 Material Assets Library** from Blender's Asset Libraries preferences. Restore your previous Material Lib path in Blendermania, or use the timestamped settings backup. Delete the installed library folder and optional download cache when no project depends on their texture files.
+
+## Viewport HDRIs
+
+Blender configuration also installs the 20 original EXRs as Studio Lights for Material Preview. They are named TM2020 followed by the environment and mood. World assets remain available for scene lighting and rendering. If you skip configuration, install the EXRs from Textures/_Native/Moods manually using Preferences > Lights > HDRIs > Install. See [portable metadata and HDRI details](LIBRARY-HYGIENE.md).

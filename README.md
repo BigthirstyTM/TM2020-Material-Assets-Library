@@ -1,3 +1,5 @@
+The library hygiene update is verified locally; remote and offline publication is pending. It fixes actual Trackmania2020 export properties, removes machine-specific metadata and the six rejected Warp MaterialLib aliases, and adds viewport HDRI installation. See [details](docs/LIBRARY-HYGIENE.md).
+
 # TM2020 Material Assets Library
 
 A material asset library for **Trackmania 2020**, designed for the **Blendermania V2 export workflow**. Browse materials in Blender's Asset Browser, apply them to your mesh, and export using their native game material links.

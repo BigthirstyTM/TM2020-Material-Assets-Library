@@ -29,6 +29,10 @@ def main():
     name = 'TM2020 Material Assets Library'
     existing = next((x for x in bpy.context.preferences.filepaths.asset_libraries if x.name == name), None)
     if not a.dry_run:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from install_hdri import install
+        lights = install(root)
+        print('TM2020_HDRIS_INSTALLED', len(lights), flush=True)
         if existing:
             existing.path = str(root)
         else:

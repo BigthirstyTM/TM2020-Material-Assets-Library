@@ -6,6 +6,8 @@ import sys
 from pathlib import Path
 
 import bpy
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from library_hygiene import clean_properties, normalize_material, clean_packed_paths
 
 
 def args():
@@ -41,11 +43,19 @@ def main():
     for collection in (bpy.data.materials, bpy.data.worlds, bpy.data.node_groups, bpy.data.images):
         for block in collection:
             relocate_properties(block)
+            clean_properties(block)
+    for material in bpy.data.materials:
+        normalize_material(material)
+    for tree in list(bpy.data.node_groups) + [m.node_tree for m in bpy.data.materials if m.node_tree] + [w.node_tree for w in bpy.data.worlds if w.node_tree]:
+        clean_properties(tree)
+        for node in tree.nodes:
+            clean_properties(node)
     by_name = {m.name: m for m in bpy.data.materials if m.asset_data}
     assert set(by_name) == {m['name'] for m in inventory}
     preview = {r['name'] for r in inventory if r.get('preview_only', not r['effective']['link'])}
     source_images = {}
     for image in bpy.data.images:
+        clean_packed_paths(image)
         if image.source != 'FILE' or not image.filepath or image.packed_file:
             continue
         path = Path(bpy.path.abspath(image.filepath)).resolve()

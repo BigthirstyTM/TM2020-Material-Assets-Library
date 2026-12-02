@@ -3,6 +3,8 @@ import argparse
 from pathlib import Path
 import sys
 import bpy
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from library_hygiene import sanitize_current_data
 
 p = argparse.ArgumentParser()
 p.add_argument('--staging', type=Path, required=True)
@@ -36,5 +38,6 @@ for edition in ('materials-only', 'complete'):
             image.filepath = '//../' + relative.as_posix()
     output = root / 'Examples'
     output.mkdir(exist_ok=True)
+    sanitize_current_data()
     bpy.ops.wm.save_as_mainfile(filepath=str(output / 'Material-Usage.blend'), compress=True, relative_remap=False)
     print('EXAMPLE_WRITTEN', edition, flush=True)

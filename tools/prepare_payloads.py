@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 import shutil
 import subprocess
+from library_hygiene import filter_materiallib
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -32,7 +33,8 @@ def main():
                     os.link(source, dest)
                 except OSError:
                     shutil.copy2(source, dest)
-        shutil.copy2(a.source / 'MaterialLib.txt', out / 'MaterialLib.txt')
+        materiallib, _ = filter_materiallib((a.source / 'MaterialLib.txt').read_text(encoding='utf-8-sig'))
+        (out / 'MaterialLib.txt').write_text(materiallib, encoding='utf-8')
         report = out / 'verification.json'
         subprocess.run([str(a.blender), '--background', '--factory-startup', '--threads', '2', '--python-exit-code', '1',
                         '--python', str(ROOT / 'tools/verify_library.py'), '--',
@@ -44,13 +46,14 @@ def main():
                 (out / rel).unlink()
         docs = out / 'docs'
         docs.mkdir(exist_ok=True)
-        for name in ('INSTALLATION.md', 'USAGE.md', 'BADGES.md', 'ASSET-TYPES.md', 'NATIVE-INPUTS.md', 'CREDITS.md', 'MAINTAINING.md', 'WATER-ANIMATION.md', 'SURFACE-PREVIEWS.md', 'SURFACE-SOURCES.md', 'SHADER-FIDELITY-PREVIEWS.md', 'SHADER-FIDELITY-REVIEW.md', 'DECO-ICE-PREVIEWS.md', 'CONCRETE-SHADER-CORRECTIONS.md', 'UPDATED-MATERIALS.md', 'MISSING-GAME-MATERIALS.md', 'PROJECTED-SURFACES.md', 'SOURCE-RESOLUTION.md', 'SHADER-RECONCILIATION.md', 'CATALOG-CLARITY.md', 'THUMBNAIL-STYLES.md', 'DYNA-MATERIALS.md', 'SHADER-FOLLOWUP.md', 'SHADER-FOLLOWUP-MATERIALS.md', 'TERRAIN-UV-LAYERS.md', 'VISTA-CANDIDATES.md', 'VISTA-MATERIAL-COVERAGE.md', 'VISTA-CATALOGS.md', 'VISTA-LOGO-MASKS.md', 'COLORPICKER-MATERIALS.md'):
+        for name in ('INSTALLATION.md', 'USAGE.md', 'BADGES.md', 'ASSET-TYPES.md', 'NATIVE-INPUTS.md', 'CREDITS.md', 'MAINTAINING.md', 'WATER-ANIMATION.md', 'SURFACE-PREVIEWS.md', 'SURFACE-SOURCES.md', 'SHADER-FIDELITY-PREVIEWS.md', 'SHADER-FIDELITY-REVIEW.md', 'DECO-ICE-PREVIEWS.md', 'CONCRETE-SHADER-CORRECTIONS.md', 'UPDATED-MATERIALS.md', 'MISSING-GAME-MATERIALS.md', 'PROJECTED-SURFACES.md', 'SOURCE-RESOLUTION.md', 'SHADER-RECONCILIATION.md', 'CATALOG-CLARITY.md', 'THUMBNAIL-STYLES.md', 'DYNA-MATERIALS.md', 'SHADER-FOLLOWUP.md', 'SHADER-FOLLOWUP-MATERIALS.md', 'TERRAIN-UV-LAYERS.md', 'VISTA-CANDIDATES.md', 'VISTA-MATERIAL-COVERAGE.md', 'VISTA-CATALOGS.md', 'VISTA-LOGO-MASKS.md', 'COLORPICKER-MATERIALS.md', 'LIBRARY-HYGIENE.md'):
             shutil.copy2(ROOT / 'docs' / name, docs / name)
         if (ROOT / 'docs/images').is_dir():
             shutil.copytree(ROOT / 'docs/images', docs / 'images', dirs_exist_ok=True)
         shutil.copy2(ROOT / 'README.md', out / 'README.md')
         shutil.copy2(ROOT / 'LICENSE-CODE', out / 'LICENSE-CODE')
         shutil.copy2(ROOT / 'installer/configure_blender.py', out / 'configure_blender.py')
+        shutil.copy2(ROOT / 'installer/install_hdri.py', out / 'install_hdri.py')
         rows = json.loads((out / 'materials.json').read_text(encoding='utf-8'))
         cat = out / 'Catalogue'
         (cat / 'previews').mkdir(parents=True, exist_ok=True)

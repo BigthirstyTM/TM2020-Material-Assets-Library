@@ -4,6 +4,7 @@ from pathlib import Path
 REPO=Path(__file__).resolve().parents[1];REV='2026.11.24-thumbnail-styles-2'
 p=argparse.ArgumentParser()
 p.add_argument('--revision',default=REV,help='Expected installed content revision; recorded in both full editions.')
+p.add_argument('--test-root',type=Path,help='Optional short root for isolated installer checks on Windows.')
 for key in ['workspace','installation','staging','output','state','previous','blender']:p.add_argument('--'+key,type=Path,required=True)
 a=p.parse_args();REV=a.revision;BASE=a.workspace.resolve();OUT=a.state.resolve();STAGE=a.staging.resolve();DIST=a.output.resolve();OUT.mkdir(exist_ok=True,parents=True)
 receipt=json.loads(a.installation.read_text());assert receipt['revision']==REV
@@ -39,12 +40,13 @@ try:
   root=STAGE/edition;rows=json.loads((root/'materials.json').read_text());ids={r['id'] for r in rows}
   assert all(sha(root/'Catalogue/previews'/(r['id']+'.png'))==r['sha256'] for r in expected_previews['materials'] if r['id'] in ids)
   metadata=json.loads((root/'library.json').read_text());assert metadata['content_revision']==REV
+ step('public-privacy-scan',[sys.executable,REPO/'tools/check_private_bytes.py',STAGE/'materials-only',STAGE/'complete'])
  step('package-zips',[sys.executable,REPO/'tools/package_releases.py','--staging',STAGE,'--output',DIST,'--previous',a.previous])
  for edition in ['materials-only','complete']:
   # Keep relocated test paths below Windows MAX_PATH. The normal user install
   # is shorter than this workspace; a deeply nested test root can fail even
   # when all extracted bytes and the production destination are valid.
-  dest=OUT/'installed'/edition
+  dest=(a.test_root or OUT/'installed')/edition
   step(edition+'-installer',['powershell.exe','-NoProfile','-ExecutionPolicy','Bypass','-File',DIST/edition/'Install-Library.ps1','-Edition',edition,'-PackageDirectory',DIST/edition,'-Destination',dest,'-SkipConfiguration'])
   step(edition+'-installer-verification',blend('verify_library.py','--library',dest/'Trackmania2020_assets.blend','--report',OUT/(edition+'-installer-verification.json')))
   metadata=json.loads((dest/'library.json').read_text());assert metadata['content_revision']==REV

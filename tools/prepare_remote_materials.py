@@ -1,9 +1,10 @@
 """Prepare production remote indexes and a native asset-library extension repository."""
-import argparse,hashlib,html,json,os,shutil,subprocess,urllib.parse
+import argparse,hashlib,html,json,os,shutil,subprocess,urllib.parse,zipfile
 from PIL import Image
 from pathlib import Path
 from native_link_validation import validate
 from vista_catalogs import validate_listing_catalogs
+from library_hygiene import filter_materiallib
 
 p=argparse.ArgumentParser()
 for k in ['export','output']:p.add_argument('--'+k,type=Path,required=True)
@@ -22,8 +23,18 @@ native_proof=validate(Path(__file__).resolve().parents[1]/'data/source-materials
 write(out/'native-link-verification.json',native_proof)
 materiallib=Path(build['source']).parent/'MaterialLib.txt'
 (site/'downloads').mkdir(exist_ok=True)
-shutil.copy2(materiallib,site/'downloads/MaterialLib.txt')
-(site/'downloads/MaterialLib-SHA256.txt').write_text(sha(materiallib)+'  MaterialLib.txt\n',encoding='utf-8')
+filtered,_=filter_materiallib(materiallib.read_text(encoding='utf-8-sig'))
+(site/'downloads/MaterialLib.txt').write_text(filtered,encoding='utf-8')
+(site/'downloads/MaterialLib-SHA256.txt').write_text(sha(site/'downloads/MaterialLib.txt')+'  MaterialLib.txt\n',encoding='utf-8')
+hdri_name='TM2020-Viewport-HDRIs-'+version+'.zip'
+hdri_sources=sorted((Path(build['source']).parent/'Textures/_Native/Moods').glob('*/*.exr'))
+assert len(hdri_sources)==20
+with zipfile.ZipFile(assets/hdri_name,'w',compression=zipfile.ZIP_STORED) as archive:
+ for path in hdri_sources:
+  archive.write(path,'HDRIs/TM2020_'+path.parent.name+'_'+path.name)
+ archive.write(Path(__file__).resolve().parents[1]/'installer/install_hdri.py','install_hdri.py')
+ archive.writestr('INSTALLATION.txt','Extract this ZIP to a permanent folder. In Blender Preferences > Lights > HDRIs, click Install, open HDRIs and select all 20 EXR files. They appear as TM2020 environment lights in Material Preview. Enable Scene World instead to use a World asset for rendering. The optional install_hdri.py performs the same copy when run with Blender Python.\n')
+hdri_url='https://github.com/'+repo+'/releases/download/'+tag+'/'+hdri_name
 worlds=build.get('worlds',[]);asset_count=material_count+len(worlds);materials_by_name={r['name']:r for r in build['materials']+worlds};rows={r['path']:r for r in build.get('bundles',build['materials'])};index=json.loads((host/'_v1/asset-index.json').read_text());all_assets=[];payloads=[];pages=[];seen=set()
 for entry in index['pages']:
  page=json.loads((host/entry['url']).read_text())
@@ -135,6 +146,7 @@ shutil.copy2(Path(__file__).resolve().parents[1]/'docs/images/remote-library-soc
 <section class="panel"><h2>Install in Blender</h2><ol><li>Open Blender <strong>5.3 or newer</strong> and enable <strong>Online Access</strong> in Preferences → System.</li><li>Drag the green install button from this page into Blender. If prompted, confirm adding the extension repository and installing the library. Blender may ask you to drag the button again after adding the repository.</li><li>Under Preferences → Asset Libraries, enable <strong>{name}</strong> if needed. Select it in an Asset Browser.</li></ol><p>No PowerShell, local server or full-library download is required.</p></section>
 <section><h2>Download and refresh</h2><p>Apply an asset to download its small material bundle and shared packed textures. A bundle may contain several related materials, reducing duplicate downloads. For the whole collection, clear the Asset Browser's search and catalog filters, select all assets and choose <strong>Download Assets</strong>. All material files currently total approximately <strong>{total/1e9:.2f} GB</strong>; Blender's local cache also needs space.</p><p>Use <strong>Refresh Remote Listing</strong> to discover updates, then download changed assets. Only changed bundles need downloading again; unchanged bundles remain reusable. Materials already appended to an open project keep their current version until you replace them.</p></section>
 <details><summary>Manual installation and repository URL</summary><p><a href="{base}extensions/{zip_name}">Download the extension ZIP</a>, then use Preferences → Get Extensions → Install from Disk.</p><p>To browse this extension from Get Extensions, add our repository:</p><p><code id="repo">{base}extensions/index.json</code> <button type="button" onclick="navigator.clipboard.writeText(document.getElementById('repo').textContent).then(()=>this.textContent='Copied')">Copy URL</button></p></details>
+<section id="viewport-hdris"><h2>Viewport HDRIs</h2><p>The 20 World assets work as scene environments. To also use the original EXRs in Blender's Material Preview lighting menu, <a href="{hdri_url}">download the viewport HDRI pack</a> (671 MB), extract it, then open <strong>Preferences &gt; Lights &gt; HDRIs &gt; Install</strong>. Select all 20 EXRs in the HDRIs folder. Their names start with TM2020. The offline installer installs these Studio Lights automatically; the remote asset-library drag button registers the library only.</p></section>
 <section id="materiallib"><h2>Blendermania export setup</h2><p>The asset-library extension registers the remote library. Blendermania needs a separate MaterialLib file for export.</p><p><a class="button" href="downloads/MaterialLib.txt" download="MaterialLib.txt">Download MaterialLib.txt</a> ? <a href="downloads/MaterialLib-SHA256.txt">SHA-256 checksum</a></p><ol><li>Save the file in a permanent folder, for example <code>Documents/Trackmania/Blendermania/MaterialLib.txt</code>.</li><li>In Blendermania, open <strong>Settings ? Material Lib</strong> and select this file.</li><li>Save the Blendermania settings. Select the updated file again if you later move it.</li></ol><p>The file can be stored anywhere; the selected path is what matters. Dragging the asset-library extension into Blender does not configure Blendermania or install the add-on.</p></section>
 <section id="refresh"><h2>Updating downloaded assets</h2><p><strong>Refresh Remote Listing</strong> updates the online catalog. It does not automatically replace previously downloaded bundles. A warning triangle can mean that a cached bundle differs from the current listing, including for unchanged materials sharing that bundle.</p><p>In the Asset Browser, select an affected material, then use <strong>right-click ? Download Assets</strong> to download the current bundle. Refresh the Asset Browser afterward. Materials removed from the listing can remain visible from the old downloaded bundle until it is replaced. Existing scene copies and exported items are not rewritten.</p></section>
 <section><h2>Materials Only</h2><p>This extension contains the {material_count} native-linked material assets. The 20 HDRI World assets are included in their own catalog. Complete-only / Preview only entries are excluded. Install Blendermania separately and configure the MaterialLib download above for export.</p><p><a href="https://github.com/{repo}/blob/main/docs/BADGES.md">Thumbnail badge legend</a> · <a href="https://github.com/{repo}/releases/tag/v1.0.0-materials-only">Offline Materials Only ZIPs</a></p></section>
@@ -152,5 +164,5 @@ Download **{zip_name}** to install manually through Preferences → Get Extensio
 The complete collection is approximately {total/1e9:.2f} GB when every material file is downloaded. The collection uses shared-texture bundles; selecting one material downloads its containing bundle. Bundles include their required packed textures. Refresh Remote Listing retrieves updates; updating a few materials requires only the affected bundles, rather than the entire library. Existing scene materials are not automatically replaced.
 
 ''',encoding='utf-8')
-write(out/'plan.json',dict(repo=repo,tag=tag,title=name+' — Asset Library Extension for Blender 5.3',pages_branch='remote-library',pages_url=base,library_url=remote_url,extension_id=extension_id,extension_name=zip_name,library_name=name,version=version,source_revision=build['revision'],source_sha256=build['source_sha256'],file_count=len(rows),asset_count=asset_count,worlds=[r['name'] for r in worlds],materials=[r['name'] for r in build['materials']],assets=payloads,total_bytes=total,drag_url=drag_url,repository_url=base+'extensions/index.json',source_export=str(root)))
+write(out/'plan.json',dict(repo=repo,tag=tag,title=name+' — Asset Library Extension for Blender 5.3',pages_branch='remote-library',pages_url=base,library_url=remote_url,extension_id=extension_id,extension_name=zip_name,library_name=name,version=version,source_revision=build['revision'],source_sha256=build['source_sha256'],file_count=len(rows),supplemental_file_count=1,hdri_download=hdri_name,retire_superseded_private_assets=(version=='1.0.8'),asset_count=asset_count,worlds=[r['name'] for r in worlds],materials=[r['name'] for r in build['materials']],assets=payloads,total_bytes=total,drag_url=drag_url,repository_url=base+'extensions/index.json',source_export=str(root)))
 print('FULL_REMOTE_SITE_PREPARED',len(payloads),total,flush=True)
