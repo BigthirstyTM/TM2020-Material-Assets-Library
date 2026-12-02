@@ -51,7 +51,7 @@ for edition in ['materials-only','complete']:
                 assert one==two,(resolved,candidate)
             im.filepath='//../'+relative.as_posix();image_paths.append(relative.as_posix())
         sanitize_current_data()
-        bpy.context.preferences.filepaths.save_version=0;bpy.ops.wm.save_as_mainfile(filepath=str(path),compress=True,relative_remap=False)
+        bpy.data.libraries.write(str(path),set(bpy.data.scenes),compress=True,path_remap='NONE',fake_user=True)
         bpy.ops.wm.open_mainfile(filepath=str(path),load_ui=False)
         for im in bpy.data.images:
             if im.source=='FILE' and im.filepath and not im.packed_file:

@@ -73,6 +73,8 @@ def sanitize_current_data():
     for image in bpy.data.images:
         if image.packed_file:image.filepath=clean(image.filepath)
         clean_packed_paths(image)
+    for scene in bpy.data.scenes:
+        scene.render.filepath='//renders/'
 
 def normalize_material(material):
     register_export_properties()

@@ -39,5 +39,7 @@ for edition in ('materials-only', 'complete'):
     output = root / 'Examples'
     output.mkdir(exist_ok=True)
     sanitize_current_data()
-    bpy.ops.wm.save_as_mainfile(filepath=str(output / 'Material-Usage.blend'), compress=True, relative_remap=False)
+    # Scene plus dependencies, without the creator's workspace/file-browser UI.
+    bpy.data.libraries.write(str(output / 'Material-Usage.blend'),set(bpy.data.scenes),
+                             compress=True,path_remap='NONE',fake_user=True)
     print('EXAMPLE_WRITTEN', edition, flush=True)
