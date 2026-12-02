@@ -46,7 +46,7 @@ The [installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Li
 
 - Materials Library **1.0.8**, revision **2026.12.02-library-hygiene-1**.
 - [Studio Lights **1.0.0**](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/studio-lights/): installs the 20 viewport HDRIs; [details](docs/STUDIO-LIGHTS.md).
-- [Materials Toolbox **0.1.0**](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/): Foliage Preview with bundled vegetation sprites; [details](docs/MATERIALS-TOOLBOX.md).
+- [Materials Toolbox **0.2.1**](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/): Foliage Preview with bundled vegetation sprites and shared Blendermania material animation controls; [details](docs/MATERIALS-TOOLBOX.md).
 
 All three public installations passed isolated native verification. The optional tools keep the existing Materials Library extension and its settings unchanged. Offline editions remain at **2026.11.27-colorpicker-red-brush-1**; their hygiene update is deferred.
 
@@ -73,7 +73,7 @@ The combined `2026.11.23-native-surfaces-1` refresh includes the DecoHill UV ove
 
 It also includes the preceding 32-material Deco/PlatformIce update and another 183 corrected previews: remaining RoadDirt/ice layers, Custom Hue colour and macrodetail, native top/side texture families, GrassFence cutout, Warp screen normals and RoughMetal/specular connections. Matching thumbnails retain the existing feature badges. See [Native surface corrections](docs/CONCRETE-SHADER-CORRECTIONS.md) and [Deco and ice previews](docs/DECO-ICE-PREVIEWS.md). Check `release.json` or the installed `library.json` for the package's content revision.
 
-Native-linked means an export link is available. It is not a blanket guarantee of in-game visibility, identical appearance, physics or crash-free behaviour. Preview only assets are reference assets with unconfirmed, conditional or unsupported export behaviour and are kept under **Trackmania2020 Ã¢â€ â€™ 08 Preview only**. This includes vegetation previews that are not currently exportable through this library.
+Native-linked means an export link is available. It is not a blanket guarantee of in-game visibility, identical appearance, physics or crash-free behaviour. Preview only assets are reference assets with unconfirmed, conditional or unsupported export behaviour and are kept under **Trackmania2020 ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ 08 Preview only**. This includes vegetation previews that are not currently exportable through this library.
 
 ## Install on Windows
 

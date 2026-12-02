@@ -149,10 +149,15 @@ class MTB_PT_animation(bpy.types.Panel):
         if not available(scene):
             layout.label(text='Enable the latest Blendermania preview', icon='INFO')
             return
+        count = sum(len(json.loads(tree[BACKUP])) for tree in connected_trees())
+        layout.label(text=f'Connected clocks in this file: {count}', icon='LINKED' if count else 'INFO')
+        if not count:
+            layout.label(text='1. Apply materials, then connect below')
         layout.operator(MTB_OT_animation_connect.bl_idname)
         layout.operator(MTB_OT_animation_disconnect.bl_idname)
         layout.prop(scene, 'tm_preview_uv_anims', text='UV / Material Animations')
         layout.prop(scene, 'tm_preview_use_timeline')
+        layout.label(text='Same clock and switches as Blendermania')
         if scene.tm_preview_use_timeline:
             layout.label(text='Space: play / pause timeline')
         else:
