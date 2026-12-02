@@ -1,4 +1,4 @@
-The library hygiene update is verified locally; remote and offline publication is pending. It fixes actual Trackmania2020 export properties, removes machine-specific metadata and the six rejected Warp MaterialLib aliases, and adds viewport HDRI installation. See [details](LIBRARY-HYGIENE.md).
+Remote extension **1.0.8** publishes the independently verified library hygiene update. Offline editions retain their previous release; their hygiene update is deferred. It fixes actual Trackmania2020 export properties, removes machine-specific metadata and the six rejected Warp MaterialLib aliases, and adds viewport HDRI installation. See [details](LIBRARY-HYGIENE.md).
 
 # Trackmania 2020 - Materials Library
 
@@ -29,7 +29,7 @@ is small; the material files are hosted separately and downloaded when used.
 This is our GitHub-hosted extension repository. Adding it makes the extension
 available through Get Extensions; it is not a listing on Blender's official directory.
 
-For manual installation, download `trackmania_2020_materials_library-1.0.7.zip`
+For manual installation, download `trackmania_2020_materials_library-1.0.8.zip`
 and use Preferences Ã¢â€ â€™ Get Extensions Ã¢â€ â€™ Install from Disk. You can also add the
 repository URL above through Get Extensions and install the library from its list.
 
@@ -70,7 +70,7 @@ Refreshing or downloading a library asset does not replace a material already
 appended into an open project. Replace or append the newer material when wanted.
 
 To download everything, clear search and catalog filters, select all assets and
-choose **Download Assets**. The compact collection totals **4,238,434,233 bytes (4.24 GB)** in **102
+choose **Download Assets**. The compact collection totals **4,237,072,821 bytes (4.24 GB)** in **102
 shared-texture material bundles and 20 HDRI World files**, compared with 2.96 GB for the two offline Materials Only ZIPs.
 Some texture-heavy bundles are larger than others (up to about 636 MB). The rejected per-material
 layout required 10.37 GB because textures were repeated across many separate files.
@@ -166,4 +166,4 @@ Published revision `2026.11.27-colorpicker-badges-1` adds brush badges to86 mate
 
 ## Clearer red paintbrush: extension 1.0.7
 
-Remote extension **1.0.7** and both offline editions publish the red paintbrush redesign after independent installation and public-file verification. The same 86 native colorpicker materials now use a red background and a larger brush, distinct from the purple parallax marker. Shader graphs and all other thumbnail regions are unchanged. Refresh Remote Listing, then Download Assets for changed cached bundles. Existing scene materials are not rewritten.
+Remote extension **1.0.8** and both offline editions publish the red paintbrush redesign after independent installation and public-file verification. The same 86 native colorpicker materials now use a red background and a larger brush, distinct from the purple parallax marker. Shader graphs and all other thumbnail regions are unchanged. Refresh Remote Listing, then Download Assets for changed cached bundles. Existing scene materials are not rewritten.
