@@ -50,7 +50,12 @@ def main():
             shutil.copy2(ROOT / 'docs' / name, docs / name)
         if (ROOT / 'docs/images').is_dir():
             shutil.copytree(ROOT / 'docs/images', docs / 'images', dirs_exist_ok=True)
-        shutil.copy2(ROOT / 'README.md', out / 'README.md')
+        readme=(ROOT / 'README.md').read_text(encoding='utf-8')
+        if a.content_revision=='2026.12.02-library-hygiene-1':
+            readme=readme.replace('Both offline editions are being updated.',
+                                  'This offline edition includes the same update.')
+            readme=readme.replace('2026.11.27-colorpicker-red-brush-1',a.content_revision)
+        (out / 'README.md').write_text(readme,encoding='utf-8')
         shutil.copy2(ROOT / 'LICENSE-CODE', out / 'LICENSE-CODE')
         shutil.copy2(ROOT / 'installer/configure_blender.py', out / 'configure_blender.py')
         shutil.copy2(ROOT / 'installer/install_hdri.py', out / 'install_hdri.py')
