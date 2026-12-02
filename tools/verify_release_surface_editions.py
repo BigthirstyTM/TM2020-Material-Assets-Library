@@ -5,13 +5,14 @@ import bpy,addon_utils
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from apply_shader_fidelity import identity,graph
 from concrete_shader_adapters import REVISION
+from library_hygiene import register_export_properties
 p=argparse.ArgumentParser()
 for key in ['staging','source','inputs']:p.add_argument('--'+key,type=Path,required=True)
 a=p.parse_args(sys.argv[sys.argv.index('--')+1:]);stage=a.staging.resolve();source=a.source.resolve();inputs=json.loads(a.inputs.read_text())
 inventory=json.loads((Path(__file__).resolve().parents[1]/'data/source-materials.json').read_text())['materials'];expected={r['name']:r for r in inventory}
 quarantined={'TM_16x9ScreenOff_asset','TM_Ad16x9Screen_asset','TM_PodiumScreen16x9_asset','TM_WarpScreen16x9B_asset','TM_WarpScreen16x9C_asset'}
 assert all(expected[name]['preview_only'] and not expected[name]['effective']['link'] for name in quarantined)
-addon_utils.enable('blendermania-addon',default_set=False)
+register_export_properties()
 for handler in list(bpy.app.handlers.load_post):
     if handler.__module__.startswith('blendermania-addon'):bpy.app.handlers.load_post.remove(handler)
 bpy.ops.wm.open_mainfile(filepath=str(source/'Trackmania2020_assets.blend'),load_ui=False)
