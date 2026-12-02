@@ -29,7 +29,7 @@ filtered,_=filter_materiallib(materiallib.read_text(encoding='utf-8-sig'))
 hdri_name='TM2020-Viewport-HDRIs-'+version+'.zip'
 hdri_sources=sorted((Path(build['source']).parent/'Textures/_Native/Moods').glob('*/*.exr'))
 assert len(hdri_sources)==20
-with zipfile.ZipFile(assets/hdri_name,'w',compression=zipfile.ZIP_STORED) as archive:
+with zipfile.ZipFile(assets/hdri_name,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=6) as archive:
  for path in hdri_sources:
   archive.write(path,'HDRIs/TM2020_'+path.parent.name+'_'+path.name)
  archive.write(Path(__file__).resolve().parents[1]/'installer/install_hdri.py','install_hdri.py')
