@@ -1,4 +1,4 @@
-# Material Settings — development version 0.3.0
+# Material Settings — development version 0.3.1
 
 Open **3D Viewport > N > Materials Toolbox > Material Settings**. Enable
 Blendermania for export controls. This development build adds authoring tools;
@@ -29,12 +29,25 @@ Red slots all target `#F9F9F9`. The panel displays the actual target RGB. Select
 Green cannot promise green for every brush material. The table's fourth byte is
 not used as Blender opacity.
 
-**Material color — native TargetColor** offers a free color picker only for
-the 16 native link families explicitly supported by Blendermania. Press **Apply
-Export Material Color**. It sets the existing `cus_color` node and `useColor`;
-the actual exporter serializes Color and the converter writes TargetColor.
-Disable Use Color in Blendermania to remove that material override. Copy a shared
-material first if only one object's material should change.
+**Material color — native TargetColor** offers a live color picker for the
+16 native link families explicitly supported by Blendermania, including
+`CustomIce`. Select a mesh and its material slot, then choose **Color** in the
+Toolbox. The surface updates immediately; there is no Apply step. Editing enables
+**Export color override** and writes the material's existing `cus_color`,
+`surfaceColor` and viewport color. Blendermania reads that same `cus_color` node
+for standalone item export; the converter writes the native TargetColor.
+The Toolbox connects the modern PyPxz Hue preview's existing target input to
+this node; older assets had retained the editable color only on an obsolete
+shader branch. Existing masks, texture projection, normal and roughness wiring
+are retained. CustomGlass keeps its distinct complementary-transmittance rule.
+
+The picker belongs to the material rather than the scene: switching material
+slots shows each material's own value. Changes made to the source color node by
+Blendermania also appear in the Toolbox. Export color override can be disabled
+without losing the chosen Blender preview color. Copy a shared material first
+if only one object's material should change. Color edits persist through saving,
+reopening and disabling the Toolbox. Linked read-only materials must first be
+made local/appended.
 
 ### Fixed brush color per standalone material: not supported yet
 
@@ -87,3 +100,13 @@ a placed item's native Green color, independently read back with GBX.NET. A
 standalone item conversion independently showed the TargetColor mismatch above.
 These are file/export checks, not game rendering verification. Existing library
 files, asset IDs, icons and library registration are not rebuilt by these tools.
+
+Version 0.3.1 additionally tests direct live property edits for all 16 supported
+asset materials, separate values per material, bidirectional node reading and
+linear/display RGB conversion (display `#0099EE`). A real item export uses the
+exporter's generated material configurations. Green and blue CustomIce renders
+check the connected surface, and save/reopen/disable checks retain the color.
+Independent GBX.NET inspection confirmed CustomIce's display `#0099EE` exports
+as the same linear RGB used by the Blender color node, alongside a separate red
+CustomConcrete material. Matching parameter values do not imply identical
+lighting or pixel rendering between Blender and Trackmania.

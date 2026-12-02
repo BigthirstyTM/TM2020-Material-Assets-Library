@@ -92,6 +92,8 @@ def preview_palette(material, choice, variant='classic'):
 def supports_target_color(material):
     if material is None or material.library:
         return False
+    if getattr(material, 'gameType', '').lower() != 'trackmania2020':
+        return False
     try:
         constants = addon_module('utils.Constants')
         link = getattr(material, 'link', '').lower()
@@ -105,15 +107,64 @@ def supports_target_color(material):
     return False
 
 
+def connect_target_preview(material, color_node):
+    """Connect modern source-preview adapters to the existing export color.
+
+    Older library graphs retain cus_color on an obsolete surface branch. Wire
+    only the known native target inputs; never substitute a full-surface tint.
+    Group instances keep their own inputs, so shared group data is not edited.
+    """
+    tree = material.node_tree
+    def wire(source, destination):
+        if not any(link.from_socket == source for link in destination.links):
+            tree.links.new(source, destination)
+    for node in tree.nodes:
+        if node.type == 'GROUP' and node.name.startswith('Deco native layer controls'):
+            target = node.inputs.get('Hue target (native default)')
+            if target and any(s.is_linked for s in node.outputs):
+                wire(color_node.outputs[0], target)
+    glass = tree.nodes.get('Glass Clarity and Refraction Preview')
+    if glass and glass.type == 'GROUP' and glass.inputs.get('Transmission tint'):
+        # The source GlassBasic preview uses complementary transmittance,
+        # unlike PyPxz Hue's direct target color. Retain that native convention.
+        inverse = tree.nodes.get('MTB TargetColor complementary transmittance')
+        if inverse is None:
+            inverse = tree.nodes.new('ShaderNodeVectorMath')
+            inverse.name = 'MTB TargetColor complementary transmittance'
+            inverse.label = 'Native glass transmittance: 1 - TargetColor'
+            inverse.location = (glass.location.x-220, glass.location.y+220)
+        inverse.operation = 'SUBTRACT'
+        inverse.inputs[0].default_value = (1,1,1)
+        wire(color_node.outputs[0], inverse.inputs[1])
+        wire(inverse.outputs[0], glass.inputs['Transmission tint'])
+        principled = tree.nodes.get('Principled BSDF')
+        if principled:
+            wire(inverse.outputs[0], principled.inputs['Base Color'])
+
+
 def apply_target_color(material, color):
     if not supports_target_color(material):
         raise ValueError('This linked material does not support the exporter TargetColor route')
     node = material.node_tree.nodes.get('cus_color') if material.node_tree else None
     if node is None:
         raise ValueError('The native export color node is missing; no fallback shader is inserted')
+    connect_target_preview(material, node)
+    # One material owns the value: both the live shader and Blendermania's
+    # exporter read this existing node. Never keep an independent scene tint.
+    rgba = tuple(color[:3]) + (1.,)
     material.useColor = True
-    material.diffuse_color = color
-    node.outputs[0].default_value = color
+    material.surfaceColor = rgba[:3]
+    material.diffuse_color = rgba
+    node.outputs[0].default_value = rgba
+
+
+def get_target_color(material):
+    node = material.node_tree.nodes.get('cus_color') if material.node_tree else None
+    return tuple(node.outputs[0].default_value[:3]) if node else tuple(material.diffuse_color[:3])
+
+
+def set_target_color(material, color):
+    apply_target_color(material, color)
 
 
 def map_items(objects):
@@ -266,8 +317,14 @@ class MTB_PT_material_settings(bpy.types.Panel):
             box.label(text='Preview does not set standalone item color')
         if supports_target_color(material):
             box = layout.box(); box.label(text='Material color - native TargetColor')
-            box.prop(scene, 'mtb_export_color', text='Color')
-            box.operator(MTB_OT_target_color.bl_idname)
+            node = material.node_tree.nodes.get('cus_color') if material.node_tree else None
+            if node:
+                box.prop(material, 'mtb_target_color', text='Color')
+                box.prop(material, 'useColor', text='Export color override')
+                box.label(text='Live material color / Blendermania export')
+                box.label(text='Choosing a color enables its export')
+            else:
+                box.label(text='Native color node is missing', icon='ERROR')
         box = layout.box(); box.label(text='UV coordinates - exported mesh')
         box.prop(scene, 'mtb_uv_scale'); box.operator(MTB_OT_scale_uv.bl_idname)
         box.label(text='Active material faces / BaseMaterial UVs')
@@ -381,6 +438,9 @@ CLASSES = (MTB_OT_palette_preview, MTB_OT_map_palette, MTB_OT_target_color, MTB_
 
 def register():
     for cls in CLASSES: bpy.utils.register_class(cls)
+    bpy.types.Material.mtb_target_color = bpy.props.FloatVectorProperty(
+        name='Color', description='Live native material color, also exported by Blendermania; editing enables Use Color',
+        subtype='COLOR', size=3, min=0, max=1, get=get_target_color, set=set_target_color)
     bpy.types.Scene.mtb_palette_choice = bpy.props.EnumProperty(name='Editor color', items=PALETTE_ITEMS, default='Green')
     bpy.types.Scene.mtb_palette_variant = bpy.props.EnumProperty(name='Preview palette', items=[(x, x.title(), '') for x in ('classic', 'colorblind', 'stunt')], default='classic')
     bpy.types.Scene.mtb_export_color = bpy.props.FloatVectorProperty(name='Export color', subtype='COLOR', size=4, default=(0., 1., 0., 1.), min=0, max=1)
@@ -392,4 +452,5 @@ def unregister():
         if not material.library and BACKUP in material: restore_preview(material)
     for name in ('mtb_palette_choice', 'mtb_palette_variant', 'mtb_export_color', 'mtb_uv_scale'):
         delattr(bpy.types.Scene, name)
+    del bpy.types.Material.mtb_target_color
     for cls in reversed(CLASSES): bpy.utils.unregister_class(cls)
