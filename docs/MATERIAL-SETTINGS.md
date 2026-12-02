@@ -1,4 +1,4 @@
-# Material Settings — development version 0.3.1
+# Material Settings — development version 0.3.2
 
 Open **3D Viewport > N > Materials Toolbox > Material Settings**. Enable
 Blendermania for export controls. This development build adds authoring tools;
@@ -46,8 +46,17 @@ slots shows each material's own value. Changes made to the source color node by
 Blendermania also appear in the Toolbox. Export color override can be disabled
 without losing the chosen Blender preview color. Copy a shared material first
 if only one object's material should change. Color edits persist through saving,
-reopening and disabling the Toolbox. Linked read-only materials must first be
-made local/appended.
+reopening and disabling the Toolbox.
+
+For a library-linked material, both the live color picker and **Preview Material
+Palette** automatically create a local material copy and assign it to the active
+object's slot before editing. **Make Local Material Copy** also performs this
+step explicitly. Native asset ID, material link, export settings and textures
+are retained. An object-linked slot isolates the assignment, including when
+other objects share the same mesh. The source library is never modified.
+Further edits reuse that local copy. Objects that are themselves linked and
+read-only must be made editable first. Shared materials that are already local
+retain Blender's ordinary shared editing behavior.
 
 ### Fixed brush color per standalone material: not supported yet
 

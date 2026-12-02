@@ -8,11 +8,13 @@ Use the [Materials Toolbox installation page](https://bigthirstytm.github.io/TM2
 for the installation button, instructions and four actual Blender examples.
 Version **0.2.1** is published. The public download, native installation, restart and sprite generation passed verification.
 
-Development version **0.3.1** adds [Material Settings](MATERIAL-SETTINGS.md):
+Development version **0.3.2** adds [Material Settings](MATERIAL-SETTINGS.md):
 native placed-item palettes, supported export colors, masked palette previews,
 mesh UV scaling, custom UV animation controls and Tree Model leaf controls.
 The native material color picker updates the selected material immediately and
 uses the same color as Blendermania's standalone exporter (including CustomIce).
+Library-linked materials are automatically copied into the selected object's
+active material slot before a color edit, preserving native export identity.
 Fixed brush color per standalone material still requires converter support;
 the preview must not be mistaken for that export feature.
 

@@ -90,7 +90,7 @@ def preview_palette(material, choice, variant='classic'):
 
 
 def supports_target_color(material):
-    if material is None or material.library:
+    if material is None:
         return False
     if getattr(material, 'gameType', '').lower() != 'trackmania2020':
         return False
@@ -143,6 +143,8 @@ def connect_target_preview(material, color_node):
 
 
 def apply_target_color(material, color):
+    if material is None or material.library:
+        raise ValueError('Use a local material copy')
     if not supports_target_color(material):
         raise ValueError('This linked material does not support the exporter TargetColor route')
     node = material.node_tree.nodes.get('cus_color') if material.node_tree else None
@@ -165,6 +167,74 @@ def get_target_color(material):
 
 def set_target_color(material, color):
     apply_target_color(material, color)
+
+
+def local_active_material(obj):
+    """Fork only the active object's slot, leaving the library and shared mesh alone."""
+    if obj is None or obj.type != 'MESH' or obj.library or not obj.is_editable:
+        raise ValueError('Select an editable local mesh object')
+    source = obj.active_material
+    if source is None:
+        raise ValueError('Select a material slot first')
+    if not source.library:
+        return source
+    local = source.copy()
+    slot = obj.material_slots[obj.active_material_index]
+    previous_link = slot.link
+    try:
+        # DATA slots can belong to other objects too. An OBJECT slot isolates
+        # the assignment without copying/changing the entire shared mesh.
+        slot.link = 'OBJECT'
+        slot.material = local
+    except Exception:
+        slot.link = previous_link
+        if previous_link == 'OBJECT':
+            slot.material = source
+        bpy.data.materials.remove(local)
+        raise
+    return local
+
+
+def get_active_target_color(obj):
+    material = obj.active_material if obj and obj.type == 'MESH' else None
+    return get_target_color(material) if material else (1., 1., 1.)
+
+
+def set_active_target_color(obj, color):
+    if not supports_target_color(obj.active_material):
+        raise ValueError('This material does not support native TargetColor export')
+    apply_target_color(local_active_material(obj), color)
+
+
+def preview_active_palette(obj, choice, variant='classic'):
+    source = obj.active_material if obj and obj.type == 'MESH' else None
+    if source is None:
+        raise ValueError('Select a mesh material first')
+    if choice == 'Default' and BACKUP not in source:
+        return
+    if choice != 'Default':
+        row = record(source)
+        if not row or not source.node_tree:
+            raise ValueError('No audited native color table for this material')
+        palette_rgb(row, choice, variant)
+        if not any((n := source.node_tree.nodes.get(name)) and n.type == 'RGB'
+                   and n.outputs[0].is_linked for name in row['preview_controls']):
+            raise ValueError('No verified connected palette-preview adapter; the material is left unchanged')
+    preview_palette(local_active_material(obj), choice, variant)
+
+
+class MTB_OT_local_material(bpy.types.Operator):
+    bl_idname = 'tm_materials_toolbox.local_material'
+    bl_label = 'Make Local Material Copy'
+    bl_description = 'Apply an editable material copy to this object slot, retaining its native export identity'
+    bl_options = {'REGISTER', 'UNDO'}
+
+    def execute(self, context):
+        try:
+            local_active_material(context.object)
+        except (ValueError, RuntimeError) as error:
+            self.report({'ERROR'}, str(error)); return {'CANCELLED'}
+        return {'FINISHED'}
 
 
 def map_items(objects):
@@ -204,8 +274,8 @@ class MTB_OT_palette_preview(bpy.types.Operator):
 
     def execute(self, context):
         try:
-            preview_palette(context.object.active_material if context.object else None,
-                            context.scene.mtb_palette_choice, context.scene.mtb_palette_variant)
+            preview_active_palette(context.object, context.scene.mtb_palette_choice,
+                                   context.scene.mtb_palette_variant)
         except ValueError as error:
             self.report({'ERROR'}, str(error)); return {'CANCELLED'}
         return {'FINISHED'}
@@ -234,8 +304,7 @@ class MTB_OT_target_color(bpy.types.Operator):
 
     def execute(self, context):
         try:
-            apply_target_color(context.object.active_material if context.object else None,
-                               context.scene.mtb_export_color)
+            set_active_target_color(context.object, context.scene.mtb_export_color)
         except ValueError as error:
             self.report({'ERROR'}, str(error)); return {'CANCELLED'}
         return {'FINISHED'}
@@ -296,6 +365,10 @@ class MTB_PT_material_settings(bpy.types.Panel):
         if material is None:
             layout.label(text='Select a mesh material for more tools'); return
         layout.label(text=material.name, icon='MATERIAL')
+        if material.library:
+            layout.label(text='Library-linked material', icon='LINKED')
+            layout.label(text='Color edits create a local copy for this slot')
+            layout.operator(MTB_OT_local_material.bl_idname)
         row = record(material)
         if row:
             box = layout.box(); box.label(text='Brush palette - Blender preview')
@@ -319,8 +392,9 @@ class MTB_PT_material_settings(bpy.types.Panel):
             box = layout.box(); box.label(text='Material color - native TargetColor')
             node = material.node_tree.nodes.get('cus_color') if material.node_tree else None
             if node:
-                box.prop(material, 'mtb_target_color', text='Color')
-                box.prop(material, 'useColor', text='Export color override')
+                box.prop(context.object, 'mtb_active_target_color', text='Color')
+                if not material.library:
+                    box.prop(material, 'useColor', text='Export color override')
                 box.label(text='Live material color / Blendermania export')
                 box.label(text='Choosing a color enables its export')
             else:
@@ -432,7 +506,7 @@ class MTB_PT_tree_settings(bpy.types.Panel):
         layout.label(text='Uses Blendermania VegetTrees export fields')
 
 
-CLASSES = (MTB_OT_palette_preview, MTB_OT_map_palette, MTB_OT_target_color, MTB_OT_scale_uv, MTB_OT_uv_animation,
+CLASSES = (MTB_OT_local_material, MTB_OT_palette_preview, MTB_OT_map_palette, MTB_OT_target_color, MTB_OT_scale_uv, MTB_OT_uv_animation,
            MTB_PT_material_settings, MTB_OT_leaf_position, MTB_PT_tree_settings)
 
 
@@ -441,6 +515,9 @@ def register():
     bpy.types.Material.mtb_target_color = bpy.props.FloatVectorProperty(
         name='Color', description='Live native material color, also exported by Blendermania; editing enables Use Color',
         subtype='COLOR', size=3, min=0, max=1, get=get_target_color, set=set_target_color)
+    bpy.types.Object.mtb_active_target_color = bpy.props.FloatVectorProperty(
+        name='Color', description='Live color of the active material; linked materials are copied into this object slot',
+        subtype='COLOR', size=3, min=0, max=1, get=get_active_target_color, set=set_active_target_color)
     bpy.types.Scene.mtb_palette_choice = bpy.props.EnumProperty(name='Editor color', items=PALETTE_ITEMS, default='Green')
     bpy.types.Scene.mtb_palette_variant = bpy.props.EnumProperty(name='Preview palette', items=[(x, x.title(), '') for x in ('classic', 'colorblind', 'stunt')], default='classic')
     bpy.types.Scene.mtb_export_color = bpy.props.FloatVectorProperty(name='Export color', subtype='COLOR', size=4, default=(0., 1., 0., 1.), min=0, max=1)
@@ -453,4 +530,5 @@ def unregister():
     for name in ('mtb_palette_choice', 'mtb_palette_variant', 'mtb_export_color', 'mtb_uv_scale'):
         delattr(bpy.types.Scene, name)
     del bpy.types.Material.mtb_target_color
+    del bpy.types.Object.mtb_active_target_color
     for cls in reversed(CLASSES): bpy.utils.unregister_class(cls)
