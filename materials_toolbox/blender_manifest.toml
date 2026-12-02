@@ -1,0 +1,10 @@
+schema_version = "1.0.0"
+id = "materials_toolbox"
+version = "0.1.0"
+name = "Materials Toolbox"
+tagline = "Preview Trackmania foliage and access material tools"
+maintainer = "BigthirstyTM"
+type = "add-on"
+blender_version_min = "5.3.0"
+license = ["SPDX:GPL-3.0-or-later", "SPDX:LicenseRef-TM2020-Game-Assets"]
+tags = ["Material", "3D View"]

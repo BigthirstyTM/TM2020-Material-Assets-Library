@@ -1,6 +1,6 @@
 # Optional Studio Lights extension for Blender 5.3
 
-Publication is pending; the package has passed isolated installation and restart tests.
+Version **1.0.0** is published and independently checked through the public repository: native installation, fresh restart, all 20 EXR decodes and repair passed. The existing Materials Library settings remain unchanged.
 
 The Studio Lights extension is separate from the Materials Library extension.
 Existing users can keep their current material extension and settings.

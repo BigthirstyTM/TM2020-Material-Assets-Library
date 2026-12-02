@@ -1,0 +1,36 @@
+# Materials Toolbox
+
+Materials Toolbox is a separate optional Blender 5.3 extension for tools used
+with the material library. Its first tool is Foliage Preview. More tools can
+be added without changing the Materials Library extension.
+
+Use the [Materials Toolbox installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/)
+for the installation button, instructions and four actual Blender examples.
+Version **0.1.0** is published. The public download, native installation, restart and sprite generation passed verification.
+
+After installation, enable Materials Toolbox, press N in the 3D Viewport,
+and open **Materials Toolbox > Foliage Preview**. Enable **Automatic foliage
+preview**. Apply a supported terrain material and use Material Preview or
+Rendered. **Refresh Foliage Preview** rebuilds the generated sprites.
+
+Five original texture atlases and native placement records for 37 material
+records are included. A local game installation is not needed for this tool.
+Matching materials are identified by their native link or supported asset name.
+UV routes require suitable BaseMaterial or active UV coordinates.
+
+The generated vegetation uses crossed sprite cards and approximates the game;
+wind and exact game rendering are not reproduced. Large objects have a preview
+limit. Generated objects are kept in an `_ignore_` collection and marked for
+exclusion where Blendermania provides its ignore properties. They are preview
+helpers, not game-export vegetation. Disabling the add-on removes them.
+
+The tool does not change library registration, material graphs, native export
+links, or the scene World. Its feature module has its own register/unregister
+entry points so it can later be integrated into Blendermania.
+
+Headless Blender 5.3 tests cover native ZIP install and restart, decoding all
+five atlases, actual sprite generation, repeated refresh without duplicates,
+toggle cleanup, disable cleanup and preservation of the host object and World.
+No interactive drag-and-drop or game exporter test is claimed.
+
+Build from source with `python tools/build_materials_toolbox.py --output dist/toolbox`.

@@ -1,0 +1,20 @@
+"""Independent material tools, with individually registered feature modules."""
+from . import foliage
+
+TOOLS = (foliage,)
+_registered = []
+
+
+def register():
+    try:
+        for tool in TOOLS:
+            tool.register()
+            _registered.append(tool)
+    except Exception:
+        unregister()
+        raise
+
+
+def unregister():
+    while _registered:
+        _registered.pop().unregister()

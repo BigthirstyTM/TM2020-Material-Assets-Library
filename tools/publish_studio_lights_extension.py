@@ -33,10 +33,14 @@ try:
         time.sleep(10)
     assert json.loads(receipt.read_text())['phase']=='complete'
     save('uploading-extension')
-    records=api('repos/'+plan['repo']+'/releases?per_page=100');release=next((r for r in records if r['tag_name']==plan['tag']),None)
+    records=api('repos/'+plan['repo']+'/releases?per_page=100&fresh='+str(time.time_ns()));release=next((r for r in records if r['tag_name']==plan['tag']),None)
     if release is None:
         command('release','create',plan['tag'],'--repo',plan['repo'],'--target','main','--draft','--latest=false','--title','Trackmania 2020 - Studio Lights | Blender 5.3 Extension','--notes-file',out/'release-notes.md')
-        release=next(r for r in api('repos/'+plan['repo']+'/releases?per_page=100') if r['tag_name']==plan['tag'])
+        for attempt in range(6):
+            release=next((r for r in api('repos/'+plan['repo']+'/releases?per_page=100&fresh='+str(time.time_ns())) if r['tag_name']==plan['tag']),None)
+            if release:break
+            time.sleep(2)
+        assert release,'New draft not visible yet; resume without creating another'
     assets=api(f"repos/{plan['repo']}/releases/{release['id']}/assets?per_page=100")
     assert all(r['name']==archive.name for r in assets),'Unrelated assets on Studio Lights release'
     found=next((r for r in assets if r['name']==archive.name),None)
@@ -62,7 +66,9 @@ try:
     assert (checkout/'extensions/index.json').read_bytes()==material_repository
     index.write_text(changed,encoding='utf-8');shutil.copytree(out/'site/studio-lights',checkout/'studio-lights',dirs_exist_ok=True)
     check(index);check(checkout/'studio-lights/index.json');check(checkout/'studio-lights/preview.png')
-    git('add','--','index.html','studio-lights')
+    from install_site_layout import organize
+    organize(checkout)
+    git('add','--','index.html','studio-lights','materials-toolbox')
     if git('diff','--cached','--name-only').strip():git('commit','-m','Add optional Studio Lights extension drag and drop installation')
     git('push','origin','remote-library')
     save('waiting-for-pages')
@@ -81,6 +87,6 @@ try:
     with (out/'public-verification.log').open('w',encoding='utf-8') as log:
         subprocess.run([sys.executable,str(source/'tools/verify_studio_lights_extension.py'),'--public','--state',str(public),'--blender',str(a.blender),'--hdris',str(a.hdris),'--material-extension',str(a.material_extension)],check=True,stdout=log,stderr=subprocess.STDOUT)
     assert json.loads((public/'local-verification.json').read_text())['phase']=='complete'
-    proof=dict(phase='complete',extension_sha256=plan['sha256'],extension_bytes=plan['bytes'],release_url=release['html_url'],pages_url=plan['pages_url'],repository_url=plan['repository_url'],drag_url=plan['drag_url'],public_native_install_repair_restart_verified=True,materials_extension_button_and_repository_unchanged=True,preview_public_bytes_verified=True,interactive_drag_drop_tested=False,completed_utc=datetime.datetime.now(datetime.timezone.utc).isoformat())
+    proof=dict(phase='complete',extension_sha256=plan['sha256'],extension_bytes=plan['bytes'],release_url='https://github.com/'+plan['repo']+'/releases/tag/'+plan['tag'],pages_url=plan['pages_url'],repository_url=plan['repository_url'],drag_url=plan['drag_url'],public_native_install_repair_restart_verified=True,materials_extension_button_and_repository_unchanged=True,preview_public_bytes_verified=True,interactive_drag_drop_tested=False,completed_utc=datetime.datetime.now(datetime.timezone.utc).isoformat())
     (out/'completion.json').write_text(json.dumps(proof,indent=2),encoding='utf-8');save('complete');print('STUDIO_LIGHTS_EXTENSION_PUBLICLY_VERIFIED',flush=True)
 except Exception as error:save('failed',error=repr(error));raise

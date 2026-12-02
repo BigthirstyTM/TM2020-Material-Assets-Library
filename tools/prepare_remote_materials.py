@@ -153,6 +153,14 @@ shutil.copy2(Path(__file__).resolve().parents[1]/'docs/images/remote-library-soc
 <section><h2>Materials Only</h2><p>This extension contains the {material_count} native-linked material assets. The 20 HDRI World assets are included in their own catalog. Complete-only / Preview only entries are excluded. Install Blendermania separately and configure the MaterialLib download above for export.</p><p><a href="https://github.com/{repo}/blob/main/docs/BADGES.md">Thumbnail badge legend</a> · <a href="https://github.com/{repo}/releases/tag/v1.0.0-materials-only">Offline Materials Only ZIPs</a></p></section>
 <footer>Trackmania resources remain the property of Ubisoft/Nadeo and their respective owners. Native links and Blender previews do not guarantee identical in-game appearance or runtime behaviour. This independent project is not affiliated with Ubisoft/Nadeo.</footer></main>
 <script>document.querySelectorAll('a[draggable="true"]').forEach(function(button){{button.addEventListener('dragstart',function(e){{const u=this.href;e.dataTransfer.setData('text/uri-list',u);e.dataTransfer.setData('text/plain',u);e.dataTransfer.effectAllowed='copy';}});}});</script></body></html>''',encoding='utf-8')
+# Preserve the shared installation hub and standalone tool pages on updates.
+from install_site_layout import organize
+templates=Path(__file__).resolve().parents[1]/'site_templates'
+index_path=site/'index.html'
+index_path.write_text(index_path.read_text(encoding='utf-8').replace('<footer>',(templates/'materials-toolbox-section.html').read_text(encoding='utf-8')+'\n<footer>',1),encoding='utf-8')
+for folder in ('studio-lights','materials-toolbox'):
+ shutil.copytree(templates/folder,site/folder,dirs_exist_ok=True)
+organize(site)
 (site/'.nojekyll').write_text('');(site/'.gitattributes').write_text('* -text\n')
 (out/'release-notes.md').write_text(f'''# {name}
 

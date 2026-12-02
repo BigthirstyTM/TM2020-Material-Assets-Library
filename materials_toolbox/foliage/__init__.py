@@ -1,0 +1,253 @@
+"""Native sprite and terrain-overlay previews for Trackmania materials."""
+
+import json
+import math
+from pathlib import Path
+
+import bpy
+from bpy.app.handlers import persistent
+from mathutils import Vector
+
+DATA = Path(__file__).parent / 'data'
+TAG = 'tm_foliage_preview'
+COLLECTION = '_ignore_Trackmania Foliage Preview'
+MAX_SPRITES = 12000
+MAX_CANDIDATES = 160000
+_source = None
+_effects = None
+_prepared = {}
+_signatures = {}
+_dirty = set()
+_busy = False
+_scene = None
+
+
+def effect_sources():
+    global _effects
+    if _effects is None:
+        _effects = json.loads((DATA / 'native-effects.json').read_text(encoding='utf8'))
+    return _effects
+
+
+def material_routes(material):
+    if material is None:
+        return []
+    effects = effect_sources()
+    link = getattr(material, 'link', '')
+    return effects['links'].get(link) or effects['assets'].get(material.name.split('.')[0], [])
+
+
+def supported(material):
+    return bool(material_routes(material))
+
+
+def slots(obj):
+    return {i for i, s in enumerate(obj.material_slots) if supported(s.material)}
+
+
+def collection(scene):
+    for c in scene.collection.children:
+        if c.get(TAG):
+            return c
+    c = bpy.data.collections.new(COLLECTION)
+    c[TAG] = True
+    if hasattr(c, 'tm_collection_ignore'):
+        c.tm_collection_ignore = True
+    scene.collection.children.link(c)
+    return c
+
+
+def sprite_material(kind):
+    path = DATA / effect_sources()['atlases'][kind]['file']
+    name = '_ignore_TM foliage atlas ' + path.stem
+    mat = bpy.data.materials.get(name)
+    if mat and mat.get(TAG):
+        for node in mat.node_tree.nodes:
+            if node.type == 'TEX_IMAGE':
+                # Saved demo files may point to a staging directory or another machine.
+                node.image = bpy.data.images.load(str(path), check_existing=True)
+                shader = next((n for n in mat.node_tree.nodes if n.type == 'BSDF_PRINCIPLED'), None)
+                if shader:
+                    mat.node_tree.links.new(node.outputs['Alpha'], shader.inputs['Alpha'])
+        return mat
+    mat = bpy.data.materials.new(name)
+    mat[TAG] = True
+    mat.use_nodes = True
+    mat.diffuse_color = (0.25, 0.3, 0.1, 1)
+    mat.surface_render_method = 'DITHERED'
+    nodes = mat.node_tree.nodes
+    nodes.clear()
+    tex = nodes.new('ShaderNodeTexImage')
+    tex.image = bpy.data.images.load(str(path), check_existing=True)
+    tex.extension = 'CLIP'
+    tex.interpolation = 'Linear'
+    tex.image.colorspace_settings.name = 'sRGB'
+    bsdf = nodes.new('ShaderNodeBsdfPrincipled')
+    bsdf.inputs['Roughness'].default_value = 0.85
+    output = nodes.new('ShaderNodeOutputMaterial')
+    mat.node_tree.links.new(tex.outputs['Color'], bsdf.inputs['Base Color'])
+    # The files supply opacity, but no native sprite cutoff was recovered.
+    mat.node_tree.links.new(tex.outputs['Alpha'], bsdf.inputs['Alpha'])
+    mat.node_tree.links.new(bsdf.outputs['BSDF'], output.inputs['Surface'])
+    return mat
+
+
+def remove_preview(obj):
+    mesh = obj.data
+    bpy.data.objects.remove(obj, do_unlink=True)
+    if mesh and mesh.users == 0:
+        bpy.data.meshes.remove(mesh)
+
+
+def preview_objects(scene):
+    return [o for o in scene.objects if o.get(TAG)]
+
+
+def signature(obj):
+    return (obj.data.as_pointer(), len(obj.data.vertices), len(obj.data.polygons),
+            tuple(v for row in obj.matrix_world for v in row),
+            obj.hide_get(), obj.hide_render,
+            tuple((s.material.as_pointer(), getattr(s.material, 'link', ''), s.material.name)
+                  if s.material else None for s in obj.material_slots))
+
+
+def build(obj, scene, depsgraph):
+    from .surfaces import build as build_surfaces
+    return build_surfaces(obj, scene, depsgraph, effect_sources(), material_routes,
+                          sprite_material, MAX_SPRITES, MAX_CANDIDATES)
+
+
+def refresh(scene, force=False):
+    global _busy, _scene
+    if _busy:
+        return
+    _busy = True
+    try:
+        if _scene != scene.as_pointer():
+            _signatures.clear()
+            _scene = scene.as_pointer()
+        enabled = scene.tm_foliage_enabled
+        hosts = {o.name: o for o in scene.objects
+                 if o.type == 'MESH' and not o.get(TAG) and slots(o)} if enabled else {}
+        previews = {o.get('tm_foliage_host'): o for o in preview_objects(scene)}
+        for host, preview in list(previews.items()):
+            if host not in hosts:
+                remove_preview(preview)
+                _signatures.pop(host, None)
+        depsgraph = bpy.context.evaluated_depsgraph_get()
+        for name, obj in hosts.items():
+            sig = signature(obj)
+            preview = previews.get(name)
+            if not force and name not in _dirty and sig == _signatures.get(name) and preview:
+                continue
+            built = build(obj, scene, depsgraph)
+            if preview:
+                remove_preview(preview)
+            if built:
+                mesh, count, clipped = built
+                preview = bpy.data.objects.new('_ignore_Foliage ' + name, mesh)
+                preview[TAG] = True
+                preview['tm_foliage_host'] = name
+                preview['tm_foliage_count'] = count
+                preview['tm_foliage_capped'] = clipped
+                preview['tm_foliage_quality'] = 'Native placements and atlas; approximate crossed-sprite projection'
+                collection(scene).objects.link(preview)
+                if hasattr(preview, 'tm_ignore'):
+                    preview.tm_ignore = True
+                preview.hide_select = True
+                preview.hide_render = obj.hide_render
+                preview.hide_set(obj.hide_get())
+            _signatures[name] = sig
+        _dirty.clear()
+    finally:
+        _busy = False
+
+
+@persistent
+def changed(scene, depsgraph):
+    if _busy:
+        return
+    for update in depsgraph.updates:
+        ident = update.id
+        if isinstance(ident, bpy.types.Object) and not ident.get(TAG) and ident.type == 'MESH':
+            if update.is_updated_geometry:
+                _dirty.add(ident.name)
+        elif isinstance(ident, bpy.types.Mesh) and not ident.name.startswith('_ignore_TM foliage'):
+            for obj in scene.objects:
+                if obj.type == 'MESH' and obj.data == ident and not obj.get(TAG):
+                    _dirty.add(obj.name)
+
+
+@persistent
+def loaded(_):
+    _signatures.clear()
+    _dirty.clear()
+
+
+def tick():
+    try:
+        if not bpy.app.is_job_running('RENDER') and bpy.context.mode == 'OBJECT':
+            refresh(bpy.context.scene)
+    except Exception as exc:
+        print('Trackmania foliage preview:', exc)
+    return 0.75
+
+
+class TM_OT_foliage_refresh(bpy.types.Operator):
+    bl_idname = 'tm_materials_toolbox.foliage_refresh'
+    bl_label = 'Refresh Foliage Preview'
+    bl_options = {'REGISTER', 'UNDO'}
+
+    def execute(self, context):
+        refresh(context.scene, force=True)
+        return {'FINISHED'}
+
+
+class TM_PT_foliage(bpy.types.Panel):
+    bl_label = 'Foliage Preview'
+    bl_idname = 'TM_PT_foliage'
+    bl_space_type = 'VIEW_3D'
+    bl_region_type = 'UI'
+    bl_category = 'Materials Toolbox'
+
+    def draw(self, context):
+        layout = self.layout
+        layout.prop(context.scene, 'tm_foliage_enabled', text='Automatic foliage preview')
+        layout.operator('tm_materials_toolbox.foliage_refresh')
+        layout.label(text=f"Native materials: {len(effect_sources()['material_records'])}")
+        layout.label(text='Native atlas sprites; approximate projection')
+        previews = preview_objects(context.scene)
+        layout.label(text=f"Sprites: {sum(o.get('tm_foliage_count', 0) for o in previews)}")
+        if any(o.get('tm_foliage_capped') for o in previews):
+            layout.label(text='Preview limit reached on a large surface', icon='INFO')
+
+
+CLASSES = (TM_OT_foliage_refresh, TM_PT_foliage)
+
+
+def register():
+    if hasattr(bpy.types.Scene, 'tm_foliage_enabled'):
+        raise RuntimeError('Disable Trackmania Foliage Preview before enabling Materials Toolbox; both provide the same foliage preview.')
+    for cls in CLASSES:
+        bpy.utils.register_class(cls)
+    bpy.types.Scene.tm_foliage_enabled = bpy.props.BoolProperty(name='Automatic foliage preview', default=True)
+    bpy.app.handlers.depsgraph_update_post.append(changed)
+    bpy.app.handlers.load_post.append(loaded)
+    if not bpy.app.background:
+        bpy.app.timers.register(tick, first_interval=1, persistent=True)
+
+
+def unregister():
+    if bpy.app.timers.is_registered(tick):
+        bpy.app.timers.unregister(tick)
+    for handler, func in ((bpy.app.handlers.depsgraph_update_post, changed),
+                          (bpy.app.handlers.load_post, loaded)):
+        if func in handler:
+            handler.remove(func)
+    for scene in bpy.data.scenes:
+        for obj in preview_objects(scene):
+            remove_preview(obj)
+    for cls in reversed(CLASSES):
+        bpy.utils.unregister_class(cls)
+    del bpy.types.Scene.tm_foliage_enabled
+    _signatures.clear()

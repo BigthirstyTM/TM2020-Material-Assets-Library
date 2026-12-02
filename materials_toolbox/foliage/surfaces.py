@@ -1,0 +1,166 @@
+"""Project native placement records onto matching mesh materials and UV layers."""
+import math
+import bpy
+from mathutils import Vector
+from mathutils.bvhtree import BVHTree
+from mathutils.geometry import barycentric_transform
+
+_prepared = {}
+
+
+def placements(data, key):
+    if key not in _prepared:
+        s = data['datasets'][key]
+        rows = []
+        for group in s['sets']:
+            for batch in group:
+                for r in batch:
+                    model = data['models'][s['models'][int(r['U01'])]]
+                    atlas = data['atlases'].get(model['atlas'])
+                    if model['mode'] != 'sprite' or not atlas:
+                        continue
+                    entry = next((a for a in atlas['entries'] if a['U01'] == r['U02']), None)
+                    if entry is None:
+                        raise ValueError('Missing native atlas entry: ' + r['U02'])
+                    rows.append((r, model, entry))
+        _prepared[key] = rows
+    return _prepared[key]
+
+
+def surface(obj, depsgraph, indices, projection):
+    evaluated = obj.evaluated_get(depsgraph)
+    mesh = evaluated.to_mesh()
+    try:
+        mesh.calc_loop_triangles()
+        vertices = [evaluated.matrix_world @ v.co for v in mesh.vertices]
+        uv = mesh.uv_layers.get('BaseMaterial') or mesh.uv_layers.active
+        triangles, positions, world_triangles, normals = [], [], [], []
+        for triangle in mesh.loop_triangles:
+            if triangle.material_index not in indices:
+                continue
+            world = tuple(vertices[i] for i in triangle.vertices)
+            normal = (world[1] - world[0]).cross(world[2] - world[0])
+            if normal.length < 1e-10:
+                continue
+            normal.normalize()
+            if projection == 'UV':
+                if uv is None:
+                    continue
+                points = tuple(Vector((*uv.data[i].uv, 0)) for i in triangle.loops)
+                if (points[1] - points[0]).cross(points[2] - points[0]).length < 1e-10:
+                    continue
+            else:
+                points = world
+            offset = len(positions)
+            positions.extend(points)
+            triangles.append((offset, offset + 1, offset + 2))
+            world_triangles.append(world)
+            normals.append(normal)
+        if not triangles:
+            return None
+        lo = Vector(tuple(min(p[a] for p in positions) for a in range(3)))
+        hi = Vector(tuple(max(p[a] for p in positions) for a in range(3)))
+        tree = BVHTree.FromPolygons(positions, triangles, all_triangles=True)
+        return tree, lo, hi, positions, triangles, world_triangles, normals
+    finally:
+        evaluated.to_mesh_clear()
+
+
+def hits(surface_data, x, y, projection):
+    tree, lo, hi, positions, triangles, world_triangles, normals = surface_data
+    if projection == 'UV':
+        # Reused UV islands can correspond to multiple physical faces.
+        seen = set()
+        for point, _, index, _ in tree.find_nearest_range(Vector((x, y, 0)), 1e-4):
+            tri = triangles[index]
+            target = barycentric_transform(point, *(positions[i] for i in tri), *world_triangles[index])
+            identity = tuple(round(v, 5) for v in (*target, *normals[index]))
+            if identity not in seen:
+                seen.add(identity)
+                yield target, normals[index]
+    else:
+        origin = Vector((x, y, hi.z + 1))
+        # Include stacked floors. Lower matching faces must not disappear behind the top one.
+        for _ in range(32):
+            point, normal, index, _ = tree.ray_cast(origin, Vector((0, 0, -1)), hi.z - lo.z + 2)
+            if point is None:
+                break
+            yield point, normal
+            origin = point - Vector((0, 0, 0.0005))
+
+
+def build(obj, scene, depsgraph, data, routes_for, material_for, max_sprites, max_candidates):
+    routes = {}
+    for index, slot in enumerate(obj.material_slots):
+        for route in routes_for(slot.material):
+            routes.setdefault((route['dataset'], route['projection']), set()).add(index)
+    verts, faces, uv_faces, face_materials = [], [], [], []
+    materials = []
+    count = candidates = 0
+    capped = False
+    route_counts = {}
+    for (key, projection), indices in routes.items():
+        s = data['datasets'][key]
+        geo = surface(obj, depsgraph, indices, projection)
+        if geo is None:
+            continue
+        _, lo, hi, *_ = geo
+        physical_tile = 1.0 / abs(s['scale'][0])
+        tiles = (physical_tile, 1.0 / abs(s['scale'][1]))
+        route_count = 0
+        for tx in range(math.floor(lo.x / tiles[0]), math.ceil(hi.x / tiles[0])):
+            if capped:
+                break
+            for ty in range(math.floor(lo.y / tiles[1]), math.ceil(hi.y / tiles[1])):
+                if capped:
+                    break
+                for r, model, a in placements(data, key):
+                    candidates += 1
+                    if candidates > max_candidates or count >= max_sprites:
+                        capped = True
+                        break
+                    x, y = (tx + (float(r['U07']) % 1.0)) * tiles[0], (ty + (float(r['U08']) % 1.0)) * tiles[1]
+                    if not (lo.x - 1e-6 <= x <= hi.x + 1e-6 and lo.y - 1e-6 <= y <= hi.y + 1e-6):
+                        continue
+                    for point, normal in hits(geo, x, y, projection):
+                        if normal.z < model['MaxAngleN3dCos']:
+                            continue
+                        if count >= max_sprites:
+                            capped = True
+                            break
+                        kind = model['atlas']
+                        if kind not in materials:
+                            materials.append(kind)
+                        mat_index = materials.index(kind)
+                        width = 2 * float(r['U03']) * physical_tile
+                        height = 2 * float(r['U04']) * physical_tile
+                        u, v = int(a['U05']) / int(a['U03']), int(a['U06']) / int(a['U04'])
+                        du, dv = int(a['U07']) / int(a['U03']), int(a['U08']) / int(a['U04'])
+                        width *= du / dv
+                        coords = [(u, v), (u + du, v), (u + du, v + dv), (u, v + dv)]
+                        yaw = math.atan2(float(r['U11']), float(r['U09']))
+                        for angle in (yaw, yaw + math.pi / 2):
+                            side = Vector((math.cos(angle), math.sin(angle), 0)) * width / 2
+                            base = point + normal * 0.005
+                            top = Vector((0, 0, height))
+                            start = len(verts)
+                            verts.extend([base - side, base + side, base + side + top, base - side + top])
+                            faces.append((start, start + 1, start + 2, start + 3))
+                            uv_faces.append(coords)
+                            face_materials.append(mat_index)
+                        count += 1
+                        route_count += 1
+        route_counts[key + ':' + projection] = route_count
+    result = bpy.data.meshes.new('_ignore_TM foliage mesh')
+    result.from_pydata(verts, [], faces)
+    for kind in materials:
+        result.materials.append(material_for(kind))
+    uv = result.uv_layers.new(name='UVMap')
+    for poly, coords, index in zip(result.polygons, uv_faces, face_materials):
+        poly.material_index = index
+        for loop, coord in zip(poly.loop_indices, coords):
+            uv.data[loop].uv = coord
+    result['tm_foliage_route_counts'] = str(route_counts)
+    result.update()
+    return result, count, capped
+
