@@ -8,6 +8,12 @@ Use the [Materials Toolbox installation page](https://bigthirstytm.github.io/TM2
 for the installation button, instructions and four actual Blender examples.
 Version **0.2.1** is published. The public download, native installation, restart and sprite generation passed verification.
 
+Development version **0.3.0** adds [Material Settings](MATERIAL-SETTINGS.md):
+native placed-item palettes, supported export colors, masked palette previews,
+mesh UV scaling, custom UV animation controls and Tree Model leaf controls.
+Fixed brush color per standalone material still requires converter support;
+the preview must not be mistaken for that export feature.
+
 After installation, enable Materials Toolbox, press N in the 3D Viewport,
 and open **Materials Toolbox > Foliage Preview**. Enable **Automatic foliage
 preview**. Apply a supported terrain material and use Material Preview or

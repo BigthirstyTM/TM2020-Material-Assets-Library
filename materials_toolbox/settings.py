@@ -1,0 +1,395 @@
+"""Native authoring controls with explicit export scope; no exporter monkeypatch."""
+import importlib
+import json
+from pathlib import Path
+import sys
+
+import bpy
+
+PALETTE_ITEMS = [(x, x, '') for x in ('Default', 'White', 'Green', 'Blue', 'Red', 'Black')]
+BACKUP = '_mtb_palette_preview_backup'
+_palettes = None
+
+
+def palettes():
+    global _palettes
+    if _palettes is None:
+        rows = json.loads((Path(__file__).parent / 'data/color-palettes.json').read_text(encoding='utf-8'))['materials']
+        _palettes = {r['id']: r for r in rows}
+    return _palettes
+
+
+def record(material):
+    if material is None:
+        return None
+    found = palettes().get(material.get('tm_asset_id'))
+    if found:
+        return found
+    # A renamed/copied asset normally retains its ID; accept the exact asset name
+    # only for old assets that did not yet carry an ID.
+    if 'tm_asset_id' not in material:
+        return next((r for r in palettes().values() if r['name'] == material.name), None)
+    return None
+
+
+def addon_module(suffix):
+    for name in list(sys.modules):
+        if name.endswith('.utils.ItemConfigBuilder'):
+            return importlib.import_module(name.rsplit('.utils.', 1)[0] + '.' + suffix)
+    raise RuntimeError('Enable Blendermania first')
+
+
+def linear(value):
+    return value / 12.92 if value <= .04045 else ((value + .055) / 1.055) ** 2.4
+
+
+def palette_rgb(row, choice, variant='classic'):
+    if choice == 'Default':
+        raise ValueError('Default restores the original preview')
+    index = [x[0] for x in PALETTE_ITEMS].index(choice) - 1
+    colors = {t[variant][index][:7].lower() for t in row['tables']}
+    if len(colors) != 1:
+        raise ValueError('This slot has multiple native target-table colors; target binding is not resolved')
+    color = colors.pop().lstrip('#')
+    return tuple(linear(int(color[i:i+2], 16) / 255) for i in (0, 2, 4)) + (1.,)
+
+
+def restore_preview(material):
+    if BACKUP not in material:
+        return
+    for name, value in json.loads(material[BACKUP]).items():
+        node = material.node_tree.nodes.get(name)
+        if node:
+            node.outputs[0].default_value = value
+    del material[BACKUP]
+
+
+def preview_palette(material, choice, variant='classic'):
+    if material is None or material.library or not material.node_tree:
+        raise ValueError('Use a local material copy')
+    if choice == 'Default':
+        restore_preview(material)
+        return
+    row = record(material)
+    if not row:
+        raise ValueError('No audited native color table for this material')
+    color = palette_rgb(row, choice, variant)
+    nodes = material.node_tree.nodes
+    targets = [nodes.get(name) for name in row['preview_controls']]
+    targets = [n for n in targets if n and n.type == 'RGB' and n.outputs[0].is_linked]
+    if not targets:
+        raise ValueError('No verified connected palette-preview adapter; the material is left unchanged')
+    controls = targets + ([nodes['use_hue_color']] if 'use_hue_color' in nodes else [])
+    if BACKUP not in material:
+        material[BACKUP] = json.dumps({n.name: list(n.outputs[0].default_value) if n.type == 'RGB'
+                                      else n.outputs[0].default_value for n in controls})
+    for node in targets:
+        node.outputs[0].default_value = color
+    if 'use_hue_color' in nodes:
+        nodes['use_hue_color'].outputs[0].default_value = 1
+
+
+def supports_target_color(material):
+    if material is None or material.library:
+        return False
+    try:
+        constants = addon_module('utils.Constants')
+        link = getattr(material, 'link', '').lower()
+        for full in constants.LINKED_MATERIALS_WITH_TARGET_COLOR_LINKFULL:
+            parts = full.split('\\')
+            alias = '_'.join(parts[3:]) if parts[2] == 'modifier' else parts[-1]
+            if link in (full, alias, 'stadium_' + alias):
+                return True
+    except RuntimeError:
+        pass
+    return False
+
+
+def apply_target_color(material, color):
+    if not supports_target_color(material):
+        raise ValueError('This linked material does not support the exporter TargetColor route')
+    node = material.node_tree.nodes.get('cus_color') if material.node_tree else None
+    if node is None:
+        raise ValueError('The native export color node is missing; no fallback shader is inserted')
+    material.useColor = True
+    material.diffuse_color = color
+    node.outputs[0].default_value = color
+
+
+def map_items(objects):
+    try:
+        kind = addon_module('utils.Constants').MAP_OBJECT_ITEM
+    except (RuntimeError, AttributeError):
+        return []
+    return [o for o in objects if getattr(o, 'tm_map_object_kind', None) == kind
+            and getattr(o, 'tm_map_object_path', '').strip() and o.library is None]
+
+
+def scale_uv(obj, factor):
+    if obj is None or obj.type != 'MESH' or obj.mode != 'OBJECT' or obj.library or obj.data.library:
+        raise ValueError('Select an editable mesh in Object Mode')
+    if factor <= 0:
+        raise ValueError('UV scale must be greater than zero')
+    uv = obj.data.uv_layers.get('BaseMaterial')
+    if uv is None:
+        raise ValueError('Create the exported BaseMaterial UV map first')
+    faces = [p for p in obj.data.polygons if p.material_index == obj.active_material_index]
+    if not faces:
+        raise ValueError('No faces use the active material slot')
+    if obj.data.users > 1:
+        obj.data = obj.data.copy()
+        uv = obj.data.uv_layers['BaseMaterial']
+    for face in faces:
+        for index in face.loop_indices:
+            uv.data[index].uv = tuple(.5 + (x - .5) * factor for x in uv.data[index].uv)
+    obj.data.update()
+
+
+class MTB_OT_palette_preview(bpy.types.Operator):
+    bl_idname = 'tm_materials_toolbox.palette_preview'
+    bl_label = 'Preview Material Palette'
+    bl_description = 'Change the existing masked Blender preview only; does not set an exported item color'
+    bl_options = {'REGISTER', 'UNDO'}
+
+    def execute(self, context):
+        try:
+            preview_palette(context.object.active_material if context.object else None,
+                            context.scene.mtb_palette_choice, context.scene.mtb_palette_variant)
+        except ValueError as error:
+            self.report({'ERROR'}, str(error)); return {'CANCELLED'}
+        return {'FINISHED'}
+
+
+class MTB_OT_map_palette(bpy.types.Operator):
+    bl_idname = 'tm_materials_toolbox.map_palette'
+    bl_label = 'Set Selected Map Item Colors'
+    bl_description = 'Set the native editor color on selected placed map items; exports through Blendermania map placement, not standalone item export'
+    bl_options = {'REGISTER', 'UNDO'}
+
+    def execute(self, context):
+        objects = map_items(context.selected_objects)
+        if not objects:
+            self.report({'ERROR'}, 'Select placed map items with a game item path'); return {'CANCELLED'}
+        for obj in objects:
+            obj.tm_map_object_difficultycolor = context.scene.mtb_palette_choice
+        self.report({'INFO'}, f'Set {len(objects)} placed-item colors; use Blendermania map placement export')
+        return {'FINISHED'}
+
+
+class MTB_OT_target_color(bpy.types.Operator):
+    bl_idname = 'tm_materials_toolbox.target_color'
+    bl_label = 'Apply Export Material Color'
+    bl_options = {'REGISTER', 'UNDO'}
+
+    def execute(self, context):
+        try:
+            apply_target_color(context.object.active_material if context.object else None,
+                               context.scene.mtb_export_color)
+        except ValueError as error:
+            self.report({'ERROR'}, str(error)); return {'CANCELLED'}
+        return {'FINISHED'}
+
+
+class MTB_OT_scale_uv(bpy.types.Operator):
+    bl_idname = 'tm_materials_toolbox.scale_uv'
+    bl_label = 'Scale Exported UVs'
+    bl_description = 'Scale BaseMaterial UVs on faces using the active material slot; world-projected shader textures are unaffected'
+    bl_options = {'REGISTER', 'UNDO'}
+
+    def execute(self, context):
+        try:
+            scale_uv(context.object, context.scene.mtb_uv_scale)
+        except ValueError as error:
+            self.report({'ERROR'}, str(error)); return {'CANCELLED'}
+        return {'FINISHED'}
+
+
+class MTB_OT_uv_animation(bpy.types.Operator):
+    bl_idname = 'tm_materials_toolbox.uv_animation'
+    bl_label = 'Edit Export UV Animations'
+    bl_options = {'REGISTER', 'UNDO'}
+    remove: bpy.props.BoolProperty(default=False)
+
+    def execute(self, context):
+        material = context.object.active_material if context.object else None
+        props = getattr(material, 'tm_asset_properties', None)
+        if not props or not props.is_asset or props.asset_type != 'CUSTOMMATERIAL' or material.library:
+            self.report({'ERROR'}, 'Select an editable Blendermania custom material'); return {'CANCELLED'}
+        cm = props.custom_material
+        if cm.model not in addon_module('properties.AssetProperties').UV_ANIM_MODELS:
+            self.report({'ERROR'}, 'This shader model does not export UV animations'); return {'CANCELLED'}
+        if self.remove:
+            if cm.uv_anims: cm.uv_anims.remove(len(cm.uv_anims)-1)
+        elif len(cm.uv_anims) < 2:
+            cm.uv_anims.add()
+        else:
+            self.report({'ERROR'}, 'The exporter supports at most two UV animations'); return {'CANCELLED'}
+        return {'FINISHED'}
+
+
+class MTB_PT_material_settings(bpy.types.Panel):
+    bl_label = 'Material Settings'
+    bl_idname = 'MTB_PT_material_settings'
+    bl_space_type = 'VIEW_3D'
+    bl_region_type = 'UI'
+    bl_category = 'Materials Toolbox'
+
+    def draw(self, context):
+        layout, scene = self.layout, context.scene
+        material = context.object.active_material if context.object and context.object.type == 'MESH' else None
+        box = layout.box(); box.label(text='Editor Color - placed map items', icon='BRUSH_DATA')
+        box.prop(scene, 'mtb_palette_choice')
+        row = box.row(); row.enabled = bool(map_items(context.selected_objects)); row.operator(MTB_OT_map_palette.bl_idname)
+        box.label(text='Export: map placement, whole item')
+        box.label(text='Standalone item export has no palette index')
+        if material is None:
+            layout.label(text='Select a mesh material for more tools'); return
+        layout.label(text=material.name, icon='MATERIAL')
+        row = record(material)
+        if row:
+            box = layout.box(); box.label(text='Brush palette - Blender preview')
+            box.prop(scene, 'mtb_palette_variant')
+            box.label(text='Tables: ' + ', '.join(dict.fromkeys(t['name'] for t in row['tables'])))
+            if scene.mtb_palette_choice != 'Default':
+                try:
+                    rgb = palette_rgb(row, scene.mtb_palette_choice, scene.mtb_palette_variant)
+                    srgb = [round((12.92*v if v <= .0031308 else 1.055*v**(1/2.4)-.055)*255) for v in rgb[:3]]
+                    box.label(text='Native slot color: #' + ''.join(f'{v:02X}' for v in srgb))
+                    box.label(text='Slot names do not guarantee that hue')
+                except ValueError:
+                    box.label(text='This slot has different target colors', icon='INFO')
+            if row['preview_controls']:
+                box.operator(MTB_OT_palette_preview.bl_idname)
+                box.label(text='Default restores the original preview')
+            else:
+                box.label(text='Masked preview not yet implemented', icon='INFO')
+            box.label(text='Preview does not set standalone item color')
+        if supports_target_color(material):
+            box = layout.box(); box.label(text='Material color - native TargetColor')
+            box.prop(scene, 'mtb_export_color', text='Color')
+            box.operator(MTB_OT_target_color.bl_idname)
+        box = layout.box(); box.label(text='UV coordinates - exported mesh')
+        box.prop(scene, 'mtb_uv_scale'); box.operator(MTB_OT_scale_uv.bl_idname)
+        box.label(text='Active material faces / BaseMaterial UVs')
+        box.label(text='World-projected texture scale is unchanged')
+        props = getattr(material, 'tm_asset_properties', None)
+        custom = bool(props and props.is_asset and props.asset_type == 'CUSTOMMATERIAL')
+        if hasattr(material, 'usePhysicsId') and not custom:
+            box = layout.box(); box.label(text='Native material overrides - export')
+            box.prop(material, 'usePhysicsId')
+            if material.usePhysicsId: box.prop(material, 'physicsId')
+            box.prop(material, 'useGameplayId')
+            if material.useGameplayId: box.prop(material, 'gameplayId')
+        if custom:
+            cm = props.custom_material
+            box = layout.box(); box.label(text='Custom material surface - export')
+            box.prop(cm, 'surface_material'); box.prop(cm, 'gameplay_effect')
+            if cm.model in addon_module('properties.AssetProperties').SELFILLUM_SCALE_MODELS:
+                box.prop(cm, 'selfillum_scale')
+            box = layout.box(); box.label(text='Custom texture animation - export')
+            try:
+                supported = cm.model in addon_module('properties.AssetProperties').UV_ANIM_MODELS
+            except RuntimeError:
+                supported = False
+            if supported:
+                box.prop(cm, 'use_tiling')
+                if cm.use_tiling:
+                    box.prop(cm, 'tiling_u'); box.prop(cm, 'tiling_v')
+                for index, anim in enumerate(list(cm.uv_anims)[:2]):
+                    box.label(text=f'Animation {index+1}')
+                    for field in ('layer', 'anim_type', 'period', 'input_val'):
+                        box.prop(anim, field)
+                    for field in (('speed_u', 'speed_v') if anim.anim_type == 'TransLinear' else ('frame_count', 'frames_x', 'frames_y')):
+                        box.prop(anim, field)
+                if len(cm.uv_anims) > 2:
+                    box.label(text='Only the first two animations export', icon='INFO')
+                row = box.row(align=True)
+                row.operator(MTB_OT_uv_animation.bl_idname, text='Add Animation', icon='ADD')
+                row.operator(MTB_OT_uv_animation.bl_idname, text='Remove Last', icon='REMOVE').remove = True
+            else:
+                box.label(text='This custom shader model does not export UV animation')
+        else:
+            box = layout.box(); box.label(text='Linked shader projection / speed')
+            box.label(text='Native shader constants have no override')
+            box.label(text='in the current Blendermania item config')
+        box = layout.box(); box.label(text='Native terrain vegetation')
+        box.label(text='Density / placement belongs to the game shader')
+        box.label(text='Foliage Preview does not export those settings')
+
+
+def tree_model(context):
+    active = context.collection
+    if active and getattr(active, 'tm_tree_model_group', False) and not active.library:
+        return active
+    candidates = [c for c in context.object.users_collection
+                  if getattr(c, 'tm_tree_model_group', False) and not c.library] if context.object else []
+    return candidates[0] if len(candidates) == 1 else None
+
+
+class MTB_OT_leaf_position(bpy.types.Operator):
+    bl_idname = 'tm_materials_toolbox.leaf_position'
+    bl_label = 'Edit Leaf Emission Positions'
+    bl_options = {'REGISTER', 'UNDO'}
+    remove: bpy.props.BoolProperty(default=False)
+
+    def execute(self, context):
+        collection = tree_model(context)
+        if collection is None:
+            self.report({'ERROR'}, 'Select one editable Blendermania Tree Model collection'); return {'CANCELLED'}
+        tree = collection.tm_veget_tree
+        if self.remove:
+            if tree.propagation_emission_positions:
+                tree.propagation_emission_positions.remove(len(tree.propagation_emission_positions) - 1)
+        else:
+            tree.propagation_emission_positions.add()
+        return {'FINISHED'}
+
+
+class MTB_PT_tree_settings(bpy.types.Panel):
+    bl_label = 'Tree Leaf Settings (Export)'
+    bl_idname = 'MTB_PT_tree_settings'
+    bl_space_type = 'VIEW_3D'
+    bl_region_type = 'UI'
+    bl_category = 'Materials Toolbox'
+
+    def draw(self, context):
+        layout = self.layout
+        collection = tree_model(context)
+        if collection is None:
+            layout.label(text='Select a Blendermania Tree Model')
+            layout.label(text='For tree leaves, not terrain grass density')
+            return
+        tree = collection.tm_veget_tree
+        layout.label(text=collection.name, icon='OUTLINER_COLLECTION')
+        for name in ('propagation_max_random_scale_reduction_per_instance', 'enable_random_rotation_y', 'enable_propagation'):
+            layout.prop(tree, name)
+        if tree.enable_propagation:
+            for name in ('propagation_leaf_per_second', 'propagation_leaf_size', 'propagation_emission_spawn_radius', 'propagation_cone_half_angle_degree'):
+                layout.prop(tree, name)
+            layout.label(text='Emission positions relative to tree model')
+            for pos in tree.propagation_emission_positions:
+                layout.prop(pos, 'value', text='Position')
+            row = layout.row(align=True)
+            row.operator(MTB_OT_leaf_position.bl_idname, text='Add Position', icon='ADD')
+            row.operator(MTB_OT_leaf_position.bl_idname, text='Remove Last', icon='REMOVE').remove = True
+        layout.label(text='Uses Blendermania VegetTrees export fields')
+
+
+CLASSES = (MTB_OT_palette_preview, MTB_OT_map_palette, MTB_OT_target_color, MTB_OT_scale_uv, MTB_OT_uv_animation,
+           MTB_PT_material_settings, MTB_OT_leaf_position, MTB_PT_tree_settings)
+
+
+def register():
+    for cls in CLASSES: bpy.utils.register_class(cls)
+    bpy.types.Scene.mtb_palette_choice = bpy.props.EnumProperty(name='Editor color', items=PALETTE_ITEMS, default='Green')
+    bpy.types.Scene.mtb_palette_variant = bpy.props.EnumProperty(name='Preview palette', items=[(x, x.title(), '') for x in ('classic', 'colorblind', 'stunt')], default='classic')
+    bpy.types.Scene.mtb_export_color = bpy.props.FloatVectorProperty(name='Export color', subtype='COLOR', size=4, default=(0., 1., 0., 1.), min=0, max=1)
+    bpy.types.Scene.mtb_uv_scale = bpy.props.FloatProperty(name='UV repeat multiplier', default=1, min=.001, soft_max=10)
+
+
+def unregister():
+    for material in bpy.data.materials:
+        if not material.library and BACKUP in material: restore_preview(material)
+    for name in ('mtb_palette_choice', 'mtb_palette_variant', 'mtb_export_color', 'mtb_uv_scale'):
+        delattr(bpy.types.Scene, name)
+    for cls in reversed(CLASSES): bpy.utils.unregister_class(cls)

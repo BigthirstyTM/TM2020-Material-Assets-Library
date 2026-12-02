@@ -1,0 +1,2908 @@
+{
+  "materials": [
+    {
+      "id": "mat-f80692dda15be286f321f21d",
+      "name": "TM_Canopy_asset",
+      "native_source": "Stadium/Media/Material/Canopy.Material.Gbx",
+      "tables": [
+        {
+          "name": "Canopy",
+          "classic": [
+            "#e1e1e100",
+            "#4fa46400",
+            "#3e82b900",
+            "#ca3a2600",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        },
+        {
+          "name": "TrackWall",
+          "classic": [
+            "#e1e1e100",
+            "#4fa46400",
+            "#3e82b900",
+            "#ca3a2600",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-13ec559f653961c9c9d83204",
+      "name": "TM_CanopyGlass_asset",
+      "native_source": "Stadium/Media/Material/CanopyGlass.Material.Gbx",
+      "tables": [
+        {
+          "name": "Canopy",
+          "classic": [
+            "#e1e1e100",
+            "#4fa46400",
+            "#3e82b900",
+            "#ca3a2600",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-f246ec6e6373af2c0fc3f8e8",
+      "name": "TM_CanopyStructure_asset",
+      "native_source": "Stadium/Media/Material/CanopyStructure.Material.Gbx",
+      "tables": [
+        {
+          "name": "CanopyStructure",
+          "classic": [
+            "#e1e1e100",
+            "#4fa46400",
+            "#3e82b900",
+            "#ca3a2600",
+            "#66520000"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        },
+        {
+          "name": "TrackWall",
+          "classic": [
+            "#e1e1e100",
+            "#4fa46400",
+            "#3e82b900",
+            "#ca3a2600",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-1f834d577749dcb3fd70c5f9",
+      "name": "TM_CustomModColorize2_asset",
+      "native_source": "Stadium/Media/Material_BlockCustom/CustomModColorize2.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportObstacles",
+          "classic": [
+            "#f7f7f700",
+            "#34985700",
+            "#3a85cf00",
+            "#c5181800",
+            "#22222200"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-355c7b7f93201f1fb9ede58b",
+      "name": "TM_CustomModColorize_asset",
+      "native_source": "Stadium/Media/Material_BlockCustom/CustomModColorize.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportObstacles",
+          "classic": [
+            "#f7f7f700",
+            "#34985700",
+            "#3a85cf00",
+            "#c5181800",
+            "#22222200"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-5ed4f3bda82bdb619ba9516c",
+      "name": "TM_DecalCurbs_asset",
+      "native_source": "Stadium/Media/Material/DecalCurbs.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportDecals",
+          "classic": [
+            "#00000000",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#eeeeee00"
+          ],
+          "colorblind": [
+            "#00000000",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#eeeeee00"
+          ],
+          "stunt": [
+            "#00000000",
+            "#00000000",
+            "#00000000",
+            "#00000000",
+            "#00000000"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-39ec243219134e35c6cad7e1",
+      "name": "TM_DecalMarksItems_asset",
+      "native_source": "Stadium/Media/Material/DecalMarksItems.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportDecals",
+          "classic": [
+            "#00000000",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#eeeeee00"
+          ],
+          "colorblind": [
+            "#00000000",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#eeeeee00"
+          ],
+          "stunt": [
+            "#00000000",
+            "#00000000",
+            "#00000000",
+            "#00000000",
+            "#00000000"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-ed67eb7804d3091f4ad0ffd8",
+      "name": "TM_DecalMarksStart_asset",
+      "native_source": "Stadium/Media/Material/DecalMarksStart.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-5c90746ab119706aeff65982",
+      "name": "TM_DecalPaint2Sponsor4x1A_asset",
+      "native_source": "Stadium/Media/Material/DecalPaint2Sponsor4x1A.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportDecals2",
+          "classic": [
+            "#81818100",
+            "#43be6f00",
+            "#5394d500",
+            "#d2333300",
+            "#dcbd6100"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-7b99c226c083e29a9144b289",
+      "name": "TM_DecalPaint2Sponsor4x1B_asset",
+      "native_source": "Stadium/Media/Material/DecalPaint2Sponsor4x1B.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportDecals2",
+          "classic": [
+            "#81818100",
+            "#43be6f00",
+            "#5394d500",
+            "#d2333300",
+            "#dcbd6100"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-eb8679002450450bbe2cf4c8",
+      "name": "TM_DecalPaint2Sponsor4x1C_asset",
+      "native_source": "Stadium/Media/Material/DecalPaint2Sponsor4x1C.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportDecals2",
+          "classic": [
+            "#81818100",
+            "#43be6f00",
+            "#5394d500",
+            "#d2333300",
+            "#dcbd6100"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-b467bd90101c38b3058fcfc8",
+      "name": "TM_DecalPaint2Sponsor4x1D_asset",
+      "native_source": "Stadium/Media/Material/DecalPaint2Sponsor4x1D.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportDecals2",
+          "classic": [
+            "#81818100",
+            "#43be6f00",
+            "#5394d500",
+            "#d2333300",
+            "#dcbd6100"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-bc91e8c3e2da3abfb6c78f4f",
+      "name": "TM_DecalPaintLogo8x1Colorize_asset",
+      "native_source": "Stadium/Media/Material/DecalPaintLogo8x1Colorize.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportDecals",
+          "classic": [
+            "#00000000",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#eeeeee00"
+          ],
+          "colorblind": [
+            "#00000000",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#eeeeee00"
+          ],
+          "stunt": [
+            "#00000000",
+            "#00000000",
+            "#00000000",
+            "#00000000",
+            "#00000000"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-3b709308ac89b67a1bdff6f4",
+      "name": "TM_DecalPaintSponsor4x1A_asset",
+      "native_source": "Stadium/Media/Material/DecalPaintSponsor4x1A.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportDecals",
+          "classic": [
+            "#00000000",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#eeeeee00"
+          ],
+          "colorblind": [
+            "#00000000",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#eeeeee00"
+          ],
+          "stunt": [
+            "#00000000",
+            "#00000000",
+            "#00000000",
+            "#00000000",
+            "#00000000"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-ec1330b7ea8305dcf8f33cc5",
+      "name": "TM_DecalPaintSponsor4x1B_asset",
+      "native_source": "Stadium/Media/Material/DecalPaintSponsor4x1B.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportDecals",
+          "classic": [
+            "#00000000",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#eeeeee00"
+          ],
+          "colorblind": [
+            "#00000000",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#eeeeee00"
+          ],
+          "stunt": [
+            "#00000000",
+            "#00000000",
+            "#00000000",
+            "#00000000",
+            "#00000000"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-5fa28f1194557811283ec523",
+      "name": "TM_DecalPaintSponsor4x1C_asset",
+      "native_source": "Stadium/Media/Material/DecalPaintSponsor4x1C.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportDecals",
+          "classic": [
+            "#00000000",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#eeeeee00"
+          ],
+          "colorblind": [
+            "#00000000",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#eeeeee00"
+          ],
+          "stunt": [
+            "#00000000",
+            "#00000000",
+            "#00000000",
+            "#00000000",
+            "#00000000"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-303ae6441c3b17bcbf6e057c",
+      "name": "TM_DecalPaintSponsor4x1D_asset",
+      "native_source": "Stadium/Media/Material/DecalPaintSponsor4x1D.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportDecals",
+          "classic": [
+            "#00000000",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#eeeeee00"
+          ],
+          "colorblind": [
+            "#00000000",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#eeeeee00"
+          ],
+          "stunt": [
+            "#00000000",
+            "#00000000",
+            "#00000000",
+            "#00000000",
+            "#00000000"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-fbf787cddcfedd59eba3114d",
+      "name": "TM_DecalPlatform_asset",
+      "native_source": "Stadium/Media/Material/DecalPlatform.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-31eec87ac017955c8f4f2517",
+      "name": "TM_DecoCliffBase_asset",
+      "native_source": "Stadium/Media/Material/DecoCliffBase.Material.Gbx",
+      "tables": [
+        {
+          "name": "TrackWall",
+          "classic": [
+            "#e1e1e100",
+            "#4fa46400",
+            "#3e82b900",
+            "#ca3a2600",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-55fedc82717a9538e4954c66",
+      "name": "TM_ItemFlagNoAnim_asset",
+      "native_source": "Stadium/Media/Material/ItemFlagNoAnim.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportObstacles",
+          "classic": [
+            "#f7f7f700",
+            "#34985700",
+            "#3a85cf00",
+            "#c5181800",
+            "#22222200"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-6e4991abefd40b229d6f368a",
+      "name": "TM_ItemInflatableFloor_asset",
+      "native_source": "Stadium/Media/Material/ItemInflatableFloor.Material.Gbx",
+      "tables": [
+        {
+          "name": "Fun",
+          "classic": [
+            "#e0d7cd00",
+            "#4ace8000",
+            "#3198bf00",
+            "#db464600",
+            "#24242400"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-3628e92aace330fd4cce5a44",
+      "name": "TM_ItemInflatableMat_asset",
+      "native_source": "Stadium/Media/Material/ItemInflatableMat.Material.Gbx",
+      "tables": [
+        {
+          "name": "Fun",
+          "classic": [
+            "#e0d7cd00",
+            "#4ace8000",
+            "#3198bf00",
+            "#db464600",
+            "#24242400"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-2268b51765328df438c380ce",
+      "name": "TM_ItemInflatableTube_asset",
+      "native_source": "Stadium/Media/Material/ItemInflatableTube.Material.Gbx",
+      "tables": [
+        {
+          "name": "Fun",
+          "classic": [
+            "#e0d7cd00",
+            "#4ace8000",
+            "#3198bf00",
+            "#db464600",
+            "#24242400"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-7f9a4e98376951e102f5f62b",
+      "name": "TM_ItemPillar2_asset",
+      "native_source": "Stadium/Media/Material/ItemPillar2.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportObstacles",
+          "classic": [
+            "#f7f7f700",
+            "#34985700",
+            "#3a85cf00",
+            "#c5181800",
+            "#22222200"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-a155e9d89492b7e0bed0a778",
+      "name": "TM_ItemPillar_asset",
+      "native_source": "Stadium/Media/Material/ItemPillar.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportObstacles",
+          "classic": [
+            "#f7f7f700",
+            "#34985700",
+            "#3a85cf00",
+            "#c5181800",
+            "#22222200"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-e6d0e9c7aa6057743d0909a6",
+      "name": "TM_ItemRamp_asset",
+      "native_source": "Stadium/Media/Material/ItemRamp.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportObstacles",
+          "classic": [
+            "#f7f7f700",
+            "#34985700",
+            "#3a85cf00",
+            "#c5181800",
+            "#22222200"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-b458a2d79c7cdfc883ce3942",
+      "name": "TM_ItemSupportTube_asset",
+      "native_source": "Stadium/Media/Material/ItemSupportTube.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportObstacles",
+          "classic": [
+            "#f7f7f700",
+            "#34985700",
+            "#3a85cf00",
+            "#c5181800",
+            "#22222200"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-5069c4770b34c64e577ceb4b",
+      "name": "TM_ItemTrackBarrier2_asset",
+      "native_source": "Stadium/Media/Material/ItemTrackBarrier2.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportObstacles",
+          "classic": [
+            "#f7f7f700",
+            "#34985700",
+            "#3a85cf00",
+            "#c5181800",
+            "#22222200"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-a318e5102322347410d2b7ee",
+      "name": "TM_ItemTrackBarrier_asset",
+      "native_source": "Stadium/Media/Material/ItemTrackBarrier.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportObstacles",
+          "classic": [
+            "#f7f7f700",
+            "#34985700",
+            "#3a85cf00",
+            "#c5181800",
+            "#22222200"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-bbf538c62726518daaac7e39",
+      "name": "TM_ItemTrackBarrierB_asset",
+      "native_source": "Stadium/Media/Material/ItemTrackBarrierB.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportObstacles",
+          "classic": [
+            "#f7f7f700",
+            "#34985700",
+            "#3a85cf00",
+            "#c5181800",
+            "#22222200"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-7f9bc8454f99c85e78ca9148",
+      "name": "TM_ItemTrackBarrierC_asset",
+      "native_source": "Stadium/Media/Material/ItemTrackBarrierC.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportObstacles",
+          "classic": [
+            "#f7f7f700",
+            "#34985700",
+            "#3a85cf00",
+            "#c5181800",
+            "#22222200"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-e0fa62c7d6176cec720a1588",
+      "name": "TM_OpenTechBorders_asset",
+      "native_source": "Stadium/Media/Material/OpenTechBorders.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-6feafb92373a2179480304bb",
+      "name": "TM_PlatformDirt_DecalPlatform_asset",
+      "native_source": "Stadium/Media/Modifier/PlatformDirt/DecalPlatform.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-a86ba89c1ac0d0920a20dc1e",
+      "name": "TM_PlatformDirt_DecoCliffBase_asset",
+      "native_source": "Stadium/Media/Modifier/PlatformDirt/DecoCliffBase.Material.Gbx",
+      "tables": [
+        {
+          "name": "TrackWall",
+          "classic": [
+            "#e1e1e100",
+            "#4fa46400",
+            "#3e82b900",
+            "#ca3a2600",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-a753600ca7d4602230f10c74",
+      "name": "TM_PlatformDirt_OpenTechBorders_asset",
+      "native_source": "Stadium/Media/Modifier/PlatformDirt/OpenTechBorders.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-c728388b92410da63d7de962",
+      "name": "TM_PlatformGrass_DecalPlatform_asset",
+      "native_source": "Stadium/Media/Modifier/PlatformGrass/DecalPlatform.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-99ecef63aa2a99b8cee29e82",
+      "name": "TM_PlatformGrass_OpenTechBorders_asset",
+      "native_source": "Stadium/Media/Modifier/PlatformGrass/OpenTechBorders.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-c2e5d6a296a715ccce7a4e16",
+      "name": "TM_PlatformIce_DecalPlatform_asset",
+      "native_source": "Stadium/Media/Modifier/PlatformIce/DecalPlatform.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-18131a236d5cc9959e893b08",
+      "name": "TM_PlatformIce_DecoCliffBase_asset",
+      "native_source": "Stadium/Media/Modifier/PlatformIce/DecoCliffBase.Material.Gbx",
+      "tables": [
+        {
+          "name": "TrackWall",
+          "classic": [
+            "#e1e1e100",
+            "#4fa46400",
+            "#3e82b900",
+            "#ca3a2600",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-8c4307da51ce2590903f6607",
+      "name": "TM_PlatformIce_OpenTechBorders_asset",
+      "native_source": "Stadium/Media/Modifier/PlatformIce/OpenTechBorders.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-9b0c075ce4b92e22e4deaba3",
+      "name": "TM_PlatformPlastic_DecalPlatform_asset",
+      "native_source": "Stadium/Media/Modifier/PlatformPlastic/DecalPlatform.Material.Gbx",
+      "tables": [
+        {
+          "name": "Fun",
+          "classic": [
+            "#e0d7cd00",
+            "#4ace8000",
+            "#3198bf00",
+            "#db464600",
+            "#24242400"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-5a6dd2c2ae3a076a47899fb5",
+      "name": "TM_PlatformPlastic_PlatformTech_asset",
+      "native_source": "Stadium/Media/Modifier/PlatformPlastic/PlatformTech.Material.Gbx",
+      "tables": [
+        {
+          "name": "Fun",
+          "classic": [
+            "#e0d7cd00",
+            "#4ace8000",
+            "#3198bf00",
+            "#db464600",
+            "#24242400"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-59f6e210dfccbe4742f107b1",
+      "name": "TM_RoadBump_asset",
+      "native_source": "Stadium/Media/Material/RoadBump.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-e3c336f1c1d17e24d34831d4",
+      "name": "TM_RoadDirt_asset",
+      "native_source": "Stadium/Media/Material/RoadDirt.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-e982e263af99d9cc212b18bb",
+      "name": "TM_RoadDirtFullColorize_asset",
+      "native_source": "Stadium/Media/Material/RoadDirtFullColorize.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-65414f0ae32fe5d13300666d",
+      "name": "TM_RoadIce_asset",
+      "native_source": "Stadium/Media/Material/RoadIce.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-cf098b92d7579ce248d23739",
+      "name": "TM_RoadTech_asset",
+      "native_source": "Stadium/Media/Material/RoadTech.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-0b2bd0b880379079d2a42a56",
+      "name": "TM_Stadium_StructureInWorld_asset",
+      "native_source": "BlueBay/Media/Modifier/StadiumOnTerrain/StructureInWorld.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-731b7cef5edf784147af1047",
+      "name": "TM_Stadium_StructureTruss_asset",
+      "native_source": "Stadium/Media/Material/StructureTruss.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-f286b5e723cab306768e836d",
+      "name": "TM_Stadium_TechnicsStepLow_asset",
+      "native_source": "Stadium/Media/Material/TechnicsStepLow.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportObstacles",
+          "classic": [
+            "#f7f7f700",
+            "#34985700",
+            "#3a85cf00",
+            "#c5181800",
+            "#22222200"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-cce048f3d8733e2b137820e4",
+      "name": "TM_Stadium_ThemeDesertBarrier_asset",
+      "native_source": "Stadium/Media/Material/ThemeDesertBarrier.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-3138ca7ffe45af8435f89f59",
+      "name": "TM_Stadium_TrackBordersInWorld_asset",
+      "native_source": "BlueBay/Media/Modifier/StadiumOnTerrain/TrackBordersInWorld.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportIllum",
+          "classic": [
+            "#e2e0d300",
+            "#69e48e00",
+            "#55a9e800",
+            "#e4554900",
+            "#e9cca000"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "TrackBorders default colour-table target",
+        "TrackBorders default SI colour-table target"
+      ]
+    },
+    {
+      "id": "mat-5eb6cd82c26f300c77ba23a1",
+      "name": "TM_Stadium_TrackWallClipsInWorld_asset",
+      "native_source": "BlueBay/Media/Modifier/StadiumOnTerrain/TrackWallClipsInWorld.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-fb06ee90c06b58836fc1daee",
+      "name": "TM_Structure_asset",
+      "native_source": "Stadium/Media/Material/Structure.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-a12aaf4fc80e5ec5bff80665",
+      "name": "TM_Technics_asset",
+      "native_source": "Stadium/Media/Material/Technics.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportObstacles",
+          "classic": [
+            "#f7f7f700",
+            "#34985700",
+            "#3a85cf00",
+            "#c5181800",
+            "#22222200"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-9f58d0945a284f266d990cfd",
+      "name": "TM_TechnicsStep_asset",
+      "native_source": "Stadium/Media/Material/TechnicsStep.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportObstacles",
+          "classic": [
+            "#f7f7f700",
+            "#34985700",
+            "#3a85cf00",
+            "#c5181800",
+            "#22222200"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-fa39462bb4c97b817edcd5d3",
+      "name": "TM_TechnicsTrimsColorize_asset",
+      "native_source": "Stadium/Media/Material/TechnicsTrimsColorize.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportObstacles",
+          "classic": [
+            "#f7f7f700",
+            "#34985700",
+            "#3a85cf00",
+            "#c5181800",
+            "#22222200"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-2126fa3dfb2dfc53d18e205a",
+      "name": "TM_ThemeRallyCastleRoof_asset",
+      "native_source": "Stadium/Media/Material/ThemeRallyCastleRoof.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-85a9577c0c2efe5e978c495b",
+      "name": "TM_ThemeSnowRoadBorder_asset",
+      "native_source": "Stadium/Media/Material/ThemeSnowRoadBorder.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-d133ac414357036a768f9d59",
+      "name": "TM_ThemeSnowTempleDetails_asset",
+      "native_source": "Stadium/Media/Material/ThemeSnowTempleDetails.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-1d75ef32d497afda2509040c",
+      "name": "TM_ThemeSnowTempleFloor_asset",
+      "native_source": "Stadium/Media/Material/ThemeSnowTempleFloor.Material.Gbx",
+      "tables": [
+        {
+          "name": "TrackWall",
+          "classic": [
+            "#e1e1e100",
+            "#4fa46400",
+            "#3e82b900",
+            "#ca3a2600",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-a0a0d2bfd41f7717c6d9d781",
+      "name": "TM_TrackBorders_asset",
+      "native_source": "Stadium/Media/Material/TrackBorders.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportIllum",
+          "classic": [
+            "#e2e0d300",
+            "#69e48e00",
+            "#55a9e800",
+            "#e4554900",
+            "#e9cca000"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-d0a7e51841d7e88660997420",
+      "name": "TM_TrackBordersOff_asset",
+      "native_source": "Stadium/Media/Material/TrackBordersOff.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-86c63b2928b5bc26fc46f99d",
+      "name": "TM_TrackWall_asset",
+      "native_source": "Stadium/Media/Material/TrackWall.Material.Gbx",
+      "tables": [
+        {
+          "name": "TrackWall",
+          "classic": [
+            "#e1e1e100",
+            "#4fa46400",
+            "#3e82b900",
+            "#ca3a2600",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-d9c96536b6cff8535c720bad",
+      "name": "TM_TrackWallClips_asset",
+      "native_source": "Stadium/Media/Material/TrackWallClips.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": [
+        "hue_color"
+      ]
+    },
+    {
+      "id": "mat-e601d594453f2d29345da07e",
+      "name": "TM_BlueBay_DecalPaint2Sponsor4x1D_asset",
+      "native_source": "BlueBay/Media/Modifier/StadiumOnTerrain/DecalPaint2Sponsor4x1D.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportDecals2",
+          "classic": [
+            "#81818100",
+            "#43be6f00",
+            "#5394d500",
+            "#d2333300",
+            "#dcbd6100"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-529bf115b6d666f74c0ec048",
+      "name": "TM_BlueBay_DecalPaintSponsor4x1D_asset",
+      "native_source": "BlueBay/Media/Modifier/StadiumOnTerrain/DecalPaintSponsor4x1D.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportDecals",
+          "classic": [
+            "#00000000",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#eeeeee00"
+          ],
+          "colorblind": [
+            "#00000000",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#eeeeee00"
+          ],
+          "stunt": [
+            "#00000000",
+            "#00000000",
+            "#00000000",
+            "#00000000",
+            "#00000000"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-fb6c90d52ac6498490fcea83",
+      "name": "TM_BlueBay_TrackBordersOffInWorld_asset",
+      "native_source": "BlueBay/Media/Modifier/StadiumOnTerrain/TrackBordersOffInWorld.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-d8e8e292ff8677c349de3603",
+      "name": "TM_GreenCoast_DecalPaint2Sponsor4x1D_asset",
+      "native_source": "GreenCoast/Media/Modifier/StadiumOnTerrain/DecalPaint2Sponsor4x1D.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportDecals2",
+          "classic": [
+            "#81818100",
+            "#43be6f00",
+            "#5394d500",
+            "#d2333300",
+            "#dcbd6100"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-20d91f08aeb562ce5161715e",
+      "name": "TM_GreenCoast_DecalPaintSponsor4x1D_asset",
+      "native_source": "GreenCoast/Media/Modifier/StadiumOnTerrain/DecalPaintSponsor4x1D.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportDecals",
+          "classic": [
+            "#00000000",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#eeeeee00"
+          ],
+          "colorblind": [
+            "#00000000",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#eeeeee00"
+          ],
+          "stunt": [
+            "#00000000",
+            "#00000000",
+            "#00000000",
+            "#00000000",
+            "#00000000"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-31dffd742a8276d12285cd7e",
+      "name": "TM_GreenCoast_StructureInWorld_asset",
+      "native_source": "GreenCoast/Media/Modifier/StadiumOnTerrain/StructureInWorld.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-e301b5140079b000c6044a9b",
+      "name": "TM_GreenCoast_TrackBordersInWorld_asset",
+      "native_source": "GreenCoast/Media/Modifier/StadiumOnTerrain/TrackBordersInWorld.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportIllum",
+          "classic": [
+            "#e2e0d300",
+            "#69e48e00",
+            "#55a9e800",
+            "#e4554900",
+            "#e9cca000"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-a4f4b1c1ebef8ae8f5461ce0",
+      "name": "TM_GreenCoast_TrackBordersOffInWorld_asset",
+      "native_source": "GreenCoast/Media/Modifier/StadiumOnTerrain/TrackBordersOffInWorld.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-8aa139015ce62ee4cfa84d11",
+      "name": "TM_GreenCoast_TrackWallClipsInWorld_asset",
+      "native_source": "GreenCoast/Media/Modifier/StadiumOnTerrain/TrackWallClipsInWorld.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-83a500d40a97f0e850a7910e",
+      "name": "TM_RedIsland_DecalPaint2Sponsor4x1D_asset",
+      "native_source": "RedIsland/Media/Modifier/StadiumOnTerrain/DecalPaint2Sponsor4x1D.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportDecals2",
+          "classic": [
+            "#81818100",
+            "#43be6f00",
+            "#5394d500",
+            "#d2333300",
+            "#dcbd6100"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-f15e7b09783eea03fddad97b",
+      "name": "TM_RedIsland_DecalPaintSponsor4x1D_asset",
+      "native_source": "RedIsland/Media/Modifier/StadiumOnTerrain/DecalPaintSponsor4x1D.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportDecals",
+          "classic": [
+            "#00000000",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#eeeeee00"
+          ],
+          "colorblind": [
+            "#00000000",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#eeeeee00"
+          ],
+          "stunt": [
+            "#00000000",
+            "#00000000",
+            "#00000000",
+            "#00000000",
+            "#00000000"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-87a90623cd0e2e5efc2e52d1",
+      "name": "TM_RedIsland_StructureInWorld_asset",
+      "native_source": "RedIsland/Media/Modifier/StadiumOnTerrain/StructureInWorld.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-4bc119ae249d8bbe40ed5361",
+      "name": "TM_RedIsland_TrackBordersInWorld_asset",
+      "native_source": "RedIsland/Media/Modifier/StadiumOnTerrain/TrackBordersInWorld.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportIllum",
+          "classic": [
+            "#e2e0d300",
+            "#69e48e00",
+            "#55a9e800",
+            "#e4554900",
+            "#e9cca000"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-74ce475dd3a34b88f279a928",
+      "name": "TM_RedIsland_TrackBordersOffInWorld_asset",
+      "native_source": "RedIsland/Media/Modifier/StadiumOnTerrain/TrackBordersOffInWorld.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-dcf4ff08ab752b253343fb05",
+      "name": "TM_RedIsland_TrackWallClipsInWorld_asset",
+      "native_source": "RedIsland/Media/Modifier/StadiumOnTerrain/TrackWallClipsInWorld.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-46551617907b29e04cea8873",
+      "name": "TM_WhiteShore_DecalPaint2Sponsor4x1D_asset",
+      "native_source": "WhiteShore/Media/Modifier/StadiumOnTerrain/DecalPaint2Sponsor4x1D.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportDecals2",
+          "classic": [
+            "#81818100",
+            "#43be6f00",
+            "#5394d500",
+            "#d2333300",
+            "#dcbd6100"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-64aea0028dc164311d8a5577",
+      "name": "TM_WhiteShore_DecalPaintSponsor4x1D_asset",
+      "native_source": "WhiteShore/Media/Modifier/StadiumOnTerrain/DecalPaintSponsor4x1D.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportDecals",
+          "classic": [
+            "#00000000",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#eeeeee00"
+          ],
+          "colorblind": [
+            "#00000000",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#f9f9f900",
+            "#eeeeee00"
+          ],
+          "stunt": [
+            "#00000000",
+            "#00000000",
+            "#00000000",
+            "#00000000",
+            "#00000000"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-91b4e28e128acfad819f3a7b",
+      "name": "TM_WhiteShore_StructureInWorld_asset",
+      "native_source": "WhiteShore/Media/Modifier/StadiumOnTerrain/StructureInWorld.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-7377fccaf14e380bf3e32593",
+      "name": "TM_WhiteShore_TrackBordersInWorld_asset",
+      "native_source": "WhiteShore/Media/Modifier/StadiumOnTerrain/TrackBordersInWorld.Material.Gbx",
+      "tables": [
+        {
+          "name": "SportIllum",
+          "classic": [
+            "#e2e0d300",
+            "#69e48e00",
+            "#55a9e800",
+            "#e4554900",
+            "#e9cca000"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-b488f3aae2b47b76dc662b41",
+      "name": "TM_WhiteShore_TrackBordersOffInWorld_asset",
+      "native_source": "WhiteShore/Media/Modifier/StadiumOnTerrain/TrackBordersOffInWorld.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    },
+    {
+      "id": "mat-9a71e30a48004a8a75574280",
+      "name": "TM_WhiteShore_TrackWallClipsInWorld_asset",
+      "native_source": "WhiteShore/Media/Modifier/StadiumOnTerrain/TrackWallClipsInWorld.Material.Gbx",
+      "tables": [
+        {
+          "name": "Sport",
+          "classic": [
+            "#e1e1e100",
+            "#43725600",
+            "#37608800",
+            "#8f291b00",
+            "#25252500"
+          ],
+          "colorblind": [
+            "#ffffff",
+            "#9cd91900",
+            "#446ec900",
+            "#cf6f0000",
+            "#25252500"
+          ],
+          "stunt": [
+            "#6df1dd00",
+            "#cef16d00",
+            "#f1a66d00",
+            "#f48dea00",
+            "#6da2f100"
+          ]
+        }
+      ],
+      "preview_controls": []
+    }
+  ],
+  "criterion": "Explicit native ColorTable binding; values are source sRGB palette entries, not arbitrary material RGB export support."
+}

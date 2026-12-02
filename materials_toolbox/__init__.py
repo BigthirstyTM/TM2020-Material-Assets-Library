@@ -1,7 +1,7 @@
 """Independent material tools, with individually registered feature modules."""
-from . import foliage, animation
+from . import foliage, animation, settings
 
-TOOLS = (foliage, animation)
+TOOLS = (foliage, animation, settings)
 _registered = []
 
 
