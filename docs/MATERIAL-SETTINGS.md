@@ -1,4 +1,4 @@
-# Material Settings — development version 0.3.4
+# Material Settings — development version 0.3.5
 
 Open **3D Viewport > N > Materials Toolbox > Material Settings**. Enable
 Blendermania for export controls. This development build adds authoring tools;
@@ -18,26 +18,29 @@ palette slots. Default removes the palette override; White selects slot zero.
 materials. All 13 native map palette names (Classic, Stunt, Red, Orange, Yellow,
 Lime, Green, Cyan, Blue, Purple, Pink, White, Black) and their colorblind variants
 are included. The five numbered swatches choose a slot directly. Preview is
-available on 51 materials with existing connected color adapters; 35 are left
-unchanged because a masked adapter is missing. The tool modifies those adapters,
-preserving the existing mask wiring, and inserts no full-surface tint. This is
-not a new validation of the masks against the game. Default restores the original
-preview, also after saving/reopening. Disabling the add-on restores previews.
-If multiple native tables disagree for a slot, the operation is refused.
+connected for all 86 materials. Version 0.3.5 audits their actual active shader
+paths, including modern projected groups, legacy colour chains, ice internal
+layers, self-illumination and Vista sponsor decals. The native mask-alpha /
+chroma-grey reconstruction replaces the old HSV chain. Palette colour is
+applied inside the appropriate layer; diffuse/decal opacity, logo red-channel
+coverage, projection, roughness and normals keep their existing roles.
 
-Version 0.3.4 repairs the legacy Block_TDSN_COut preview used by RoadTech,
-RoadBump and materials with that same exact native shader and adapter layout.
-The old green-channel-driven Hue/Saturation/Value chain is bypassed in favor
-of the compiled shader's alpha-selected chroma/grey formula. The existing
-diffuse and mask texture samplers, UVs, normal and roughness wiring are retained.
-This repair is applied when choosing a palette color on a local material copy;
-reselect a swatch after updating to repair an existing scene material.
-Other shader families are not assumed to share this operation.
+Every material was rendered on a UV plane and angled cube using Classic slots
+2/3 and Stunt slot 2. All three opacity passes match exactly. 85 materials
+respond to those palettes. **CanopyGlass has zero native mask alpha** and does
+not visibly recolour; the tool does not invent an unmasked tint. Identical
+native table entries can also make two slots look the same. One conflicting
+Canopy table slot remains refused rather than guessed.
 
-Five numeric render checks cover disabled preview and mask alpha 0, .25, .5,
-and 1. Real RoadTech/RoadBump texture renders cover Green and Blue; the RoadTech
-unmasked center is checked for neutral color and invariance across these slots.
-This fixes the preview, not the outstanding standalone palette export support.
+Default restores all affected node-output and group-input values, including
+after saving/reopening or disabling the add-on. Existing previews from older
+development versions retain their original restore values. After updating,
+restart Blender and select a swatch again to repair an existing scene copy.
+
+See the [all-86 audit](BRUSH-MASK-AUDIT.md) and
+[rendered examples](images/brush-mask-examples.png). Synthetic render checks
+also exercise mask alpha 0, .25, .5 and 1. This is source-based Blender preview
+verification, not a new game test or standalone brush-colour export support.
 
 The source material tables explicitly define Classic/Stunt; SportDecals also
 defines all other palettes. For missing named palettes the preview uses the

@@ -22,7 +22,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import addon_utils
 addon_utils.enable('blendermania-addon', default_set=False)
 builder = importlib.import_module('blendermania-addon.utils.ItemConfigBuilder')
-from materials_toolbox import settings as tool
+from materials_toolbox import settings as tool,masks
 tool.register()
 
 rows = list(tool.palettes().values())
@@ -56,10 +56,10 @@ for row in rows:
             try:
                 tool.preview_palette(m, choice, variant)
                 previewed.add(row['id'])
-                for name in row['preview_controls']:
-                    node = m.node_tree.nodes.get(name)
-                    if node and node.outputs[0].is_linked:
-                        assert max(abs(a-b) for a,b in zip(node.outputs[0].default_value, expected)) < 1e-6
+                for socket,kind in masks.controls(m):
+                    expected_value=expected[:3] if kind=='color3' else expected if kind=='color' else (1.,)
+                    actual=tuple(socket.default_value) if kind.startswith('color') else (socket.default_value,)
+                    assert max(abs(a-b) for a,b in zip(actual,expected_value)) < 1e-6
                 tool.preview_palette(m, 'Default')
             except ValueError:
                 unavailable.add(row['id'])
@@ -71,6 +71,8 @@ for row in rows:
         raise AssertionError('Brush color must not silently export TargetColor')
     except ValueError:
         pass
+
+assert len(previewed)==86 and not unavailable,(len(previewed),unavailable)
 
 # Real exporter, native Custom material color, explicit disable behavior.
 custom = next(m for m in dst.materials if m and m.name == 'TM_CustomConcrete_asset')

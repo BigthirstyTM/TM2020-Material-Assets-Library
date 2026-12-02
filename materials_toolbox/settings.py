@@ -79,10 +79,17 @@ def palette_icon(color):
 def restore_preview(material):
     if BACKUP not in material:
         return
-    for name, value in json.loads(material[BACKUP]).items():
-        node = material.node_tree.nodes.get(name)
-        if node:
-            node.outputs[0].default_value = value
+    for key, value in json.loads(material[BACKUP]).items():
+        # Read old development backups as well as persistent socket addresses.
+        if key.startswith('socket:'):
+            name, direction, index = json.loads(key[7:])
+            node = material.node_tree.nodes.get(name)
+            if node:
+                sockets = node.inputs if direction == 'in' else node.outputs
+                sockets[index].default_value = value
+        else:
+            node = material.node_tree.nodes.get(key)
+            if node: node.outputs[0].default_value = value
     del material[BACKUP]
 
 
@@ -96,21 +103,22 @@ def preview_palette(material, choice, variant='classic'):
     if not row:
         raise ValueError('No audited native color table for this material')
     color = palette_rgb(row, choice, variant)
-    nodes = material.node_tree.nodes
-    targets = [nodes.get(name) for name in row['preview_controls']]
-    targets = [n for n in targets if n and n.type == 'RGB' and n.outputs[0].is_linked]
-    if not targets:
-        raise ValueError('No verified connected palette-preview adapter; the material is left unchanged')
     from . import masks
-    masks.repair(material)
-    controls = targets + ([nodes['use_hue_color']] if 'use_hue_color' in nodes else [])
-    if BACKUP not in material:
-        material[BACKUP] = json.dumps({n.name: list(n.outputs[0].default_value) if n.type == 'RGB'
-                                      else n.outputs[0].default_value for n in controls})
-    for node in targets:
-        node.outputs[0].default_value = color
-    if 'use_hue_color' in nodes:
-        nodes['use_hue_color'].outputs[0].default_value = 1
+    controls = masks.prepare(material)
+    if not controls:
+        raise ValueError('No verified connected palette-preview adapter; the material is left unchanged')
+    backup = json.loads(material.get(BACKUP, '{}'))
+    for socket,kind in controls:
+        node=socket.node;direction='out' if socket.is_output else 'in'
+        sockets=node.outputs if socket.is_output else node.inputs
+        index=next(i for i,sock in enumerate(sockets) if sock==socket)
+        key='socket:'+json.dumps([node.name,direction,index])
+        # Preserve the original value when upgrading an older saved preview.
+        if key not in backup:
+            value=backup.get(node.name,socket.default_value) if socket.is_output else socket.default_value
+            backup[key]=list(value) if kind.startswith('color') else value
+        socket.default_value = color[:3] if kind=='color3' else color if kind=='color' else 1.
+    material[BACKUP]=json.dumps(backup)
 
 
 def supports_target_color(material):
@@ -241,9 +249,6 @@ def preview_active_palette(obj, choice, variant='classic'):
         if not row or not source.node_tree:
             raise ValueError('No audited native color table for this material')
         palette_rgb(row, choice, variant)
-        if not any((n := source.node_tree.nodes.get(name)) and n.type == 'RGB'
-                   and n.outputs[0].is_linked for name in row['preview_controls']):
-            raise ValueError('No verified connected palette-preview adapter; the material is left unchanged')
     preview_palette(local_active_material(obj), choice, variant)
 
 
@@ -439,7 +444,7 @@ class MTB_PT_material_settings(bpy.types.Panel):
                     box.label(text='Slot names do not guarantee that hue')
                 except ValueError:
                     box.label(text='This slot has different target colors', icon='INFO')
-            if row['preview_controls']:
+            if row:
                 box.operator(MTB_OT_palette_preview.bl_idname)
                 box.label(text='Default restores the original preview')
             else:
