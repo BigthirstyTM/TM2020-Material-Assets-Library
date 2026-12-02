@@ -40,7 +40,7 @@ for row in rows:
     m = materials[row['id']]
     original = node_values(m)
     export = (m.useColor, m.link, m.gameType)
-    for variant in ('classic', 'colorblind', 'stunt'):
+    for variant in [v[0] for v in tool.VARIANT_ITEMS]:
         for choice in ('White', 'Green', 'Blue', 'Red', 'Black'):
             try:
                 expected = tool.palette_rgb(row, choice, variant)
@@ -171,12 +171,20 @@ tool.unregister()
 assert node_values(sample) == sample_before
 tool.register()
 tool.unregister()
+tool.register()
+assert tool.palette_icon((0,1,0,1)) >= 0  # GPU icon IDs can be zero in background mode.
+assert tool.palette_icon((0,1,0,1)) == tool.palette_icon((0,1,0,1))
+assert len(tool._swatches)==1
+assert tuple(next(iter(tool._swatches.values())).icon_size)==(16,16)
+assert list(next(iter(tool._swatches.values())).icon_pixels_float)[:4]==[0,1,0,1]
+tool.unregister()
 import materials_toolbox
 materials_toolbox.register()
 assert hasattr(bpy.types.Scene, 'tm_foliage_enabled')
 assert hasattr(bpy.types.Scene, 'mtb_palette_choice')
 materials_toolbox.unregister()
 receipt = dict(passed=True, palette_materials=86, preview_adapters_tested=len(previewed),
+               native_palettes=13, variants_including_colorblind=26, runtime_swatch_icons=True,
                unavailable_adapters=len(unavailable), ambiguous_table_slots=conflicts,
                target_color_export=True, brush_target_color_refused=True,
                map_property=True, active_faces_uv_shared_mesh_lightmap=True,

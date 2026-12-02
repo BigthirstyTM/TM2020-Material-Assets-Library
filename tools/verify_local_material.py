@@ -60,6 +60,14 @@ assert host.active_material==local_road and len(bpy.data.materials)==count
 scene.mtb_palette_choice='Default'
 assert bpy.ops.tm_materials_toolbox.palette_preview()=={'FINISHED'}
 assert values(local_road)==original[road.name]
+host.tm_map_object_kind='Item'
+host.tm_map_object_path='PaletteTest.Item.Gbx'
+scene.mtb_palette_variant='green'
+assert bpy.ops.tm_materials_toolbox.palette_slot(choice='Blue')=={'FINISHED'}
+assert host.tm_map_object_difficultycolor=='Blue'
+assert scene.mtb_palette_choice=='Blue'
+assert host.active_material==local_road
+tool.preview_active_palette(host,'Default')
 
 # The actual UI's object-bound picker can localize a linked native material.
 host.active_material_index=0
@@ -105,5 +113,6 @@ receipt=dict(passed=True,actual_linked_RoadBump=True,actual_linked_CustomIce=Tru
              shared_mesh_other_objects_unchanged=True,active_slot_only=True,
              no_duplicate_copies=True,native_identity_preserved=True,
              export_config_color=True,explicit_local_operator=True,save_reopen=True)
+receipt['swatch_sets_active_map_item_slot']=True
 (args.output/'verification.json').write_text(json.dumps(receipt,indent=2))
 print('LOCAL_MATERIAL_SLOT_TEST_PASSED',json.dumps(receipt))

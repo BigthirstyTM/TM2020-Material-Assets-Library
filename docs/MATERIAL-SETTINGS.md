@@ -1,4 +1,4 @@
-# Material Settings — development version 0.3.2
+# Material Settings — development version 0.3.3
 
 Open **3D Viewport > N > Materials Toolbox > Material Settings**. Enable
 Blendermania for export controls. This development build adds authoring tools;
@@ -15,13 +15,42 @@ item export, and it cannot give two materials on the same item independent
 palette slots. Default removes the palette override; White selects slot zero.
 
 **Brush palette — Blender preview** uses audited palettes for all 86 brush-badge
-materials. Classic, colorblind and stunt tables are included. Preview is
+materials. All 13 native map palette names (Classic, Stunt, Red, Orange, Yellow,
+Lime, Green, Cyan, Blue, Purple, Pink, White, Black) and their colorblind variants
+are included. The five numbered swatches choose a slot directly. Preview is
 available on 51 materials with existing connected color adapters; 35 are left
 unchanged because a masked adapter is missing. The tool modifies those adapters,
 preserving the existing mask wiring, and inserts no full-surface tint. This is
 not a new validation of the masks against the game. Default restores the original
 preview, also after saving/reopening. Disabling the add-on restores previews.
 If multiple native tables disagree for a slot, the operation is refused.
+
+The source material tables explicitly define Classic/Stunt; SportDecals also
+defines all other palettes. For missing named palettes the preview uses the
+corresponding row of the native Default.ColorTable. The UI identifies this
+fallback. Its runtime selection for each missing table entry still needs game
+validation; colors are sourced from native data, not sampled from screenshots.
+
+Clicking a swatch also sets the native item color on the active object when it
+is a placed map-item object. For other meshes it changes the masked preview
+only. Choose the matching palette in the target map's editor. The Toolbox does
+not yet write the map-wide palette selection from this dropdown.
+
+### Map palette versus material and item color
+
+The native map stores its palette in CGameCtnChallenge chunk `0x0304306C`.
+A placed anchored item separately stores its color slot. The palette is shared
+across the map, and the item slot applies to the placed item as a whole.
+These are not independent per-material palette settings in a standalone Item.
+Do not interpret choosing Red/slot 2 on one material and Blue/slot 4 on another
+as two native map palettes that standalone export can preserve.
+
+A separate file-level test created a map copy with native Green palette, ran
+Blendermania's actual map-placement converter with a Green-slot item, then
+independently read both palette and item color back with GBX.NET. Both survived.
+This confirms the existing map-export route retains the palette already in the
+target map. It does not add automatic map-palette writing to the Toolbox, solve
+standalone material overrides or establish runtime mask/fallback correctness.
 
 Slot names describe editor choices, not arbitrary RGB colors. For example,
 `DecalPaintSponsor4x1D` uses the SportDecals palette: its classic Green, Blue and
