@@ -19,10 +19,16 @@ def install(root):
         name = source.name if source.parent.name == 'HDRIs' else 'TM2020_' + source.parent.name + '_' + source.name
         target = destination / name
         digest = hashlib.sha256(source.read_bytes()).hexdigest()
-        if not target.exists() or hashlib.sha256(target.read_bytes()).hexdigest() != digest:
+        changed = not target.exists() or hashlib.sha256(target.read_bytes()).hexdigest() != digest
+        if changed:
             temporary = target.with_suffix('.tmp')
             temporary.write_bytes(source.read_bytes())
             temporary.replace(target)
+            # Refresh an already loaded Studio Light when an extension update
+            # replaces its EXR. This removes only the in-memory light entry.
+            for light in list(bpy.context.preferences.studio_lights):
+                if light.type == 'WORLD' and Path(light.path) == target:
+                    bpy.context.preferences.studio_lights.remove(light)
         if not any(Path(light.path) == target for light in bpy.context.preferences.studio_lights if light.type == 'WORLD'):
             bpy.context.preferences.studio_lights.load(str(target), 'WORLD')
         result.append(dict(name=name, sha256=digest, bytes=source.stat().st_size))

@@ -39,6 +39,11 @@ an arbitrary installer on drag and drop. Consequently its small extension ZIP
 does not install Studio Lights or configure Blendermania. The separate
 MaterialLib download remains available on the installation page.
 
+An optional, separate [Studio Lights add-on extension](STUDIO-LIGHTS.md) can
+install the HDRIs automatically through its own drag-and-drop button. The
+Materials Library extension and existing users' library settings remain
+unchanged. The Studio Lights extension handles updates to its own EXRs.
+
 Restart Blender after an external HDRI installation if an already open
 session has not refreshed its lighting menu. Material Preview uses the chosen
 Studio Light when Scene World is disabled; rendered scenes use their World.

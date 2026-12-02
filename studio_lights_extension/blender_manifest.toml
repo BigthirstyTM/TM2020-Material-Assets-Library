@@ -1,0 +1,14 @@
+schema_version = "1.0.0"
+id = "trackmania_2020_studio_lights"
+version = "1.0.0"
+name = "Trackmania 2020 - Studio Lights"
+tagline = "Install 20 original Trackmania viewport HDRIs"
+maintainer = "BigthirstyTM"
+type = "add-on"
+blender_version_min = "5.3.0"
+license = ["SPDX:MIT", "SPDX:LicenseRef-TM2020-Game-Assets"]
+website = "https://bigthirstytm.github.io/TM2020-Material-Assets-Library/"
+tags = ["Lighting"]
+
+[permissions]
+files = "Install and update the 20 TM2020 Studio Light EXRs"
