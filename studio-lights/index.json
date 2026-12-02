@@ -1,0 +1,31 @@
+{
+  "version": "v1",
+  "blocklist": [],
+  "assetlib_auth_method": "PER_LIBRARY",
+  "data": [
+    {
+      "schema_version": "1.0.0",
+      "id": "trackmania_2020_studio_lights",
+      "name": "Trackmania 2020 - Studio Lights",
+      "tagline": "Install 20 original Trackmania viewport HDRIs",
+      "version": "1.0.0",
+      "type": "add-on",
+      "maintainer": "BigthirstyTM",
+      "license": [
+        "SPDX:MIT",
+        "SPDX:LicenseRef-TM2020-Game-Assets"
+      ],
+      "blender_version_min": "5.3.0",
+      "website": "https://bigthirstytm.github.io/TM2020-Material-Assets-Library/",
+      "permissions": {
+        "files": "Install and update the 20 TM2020 Studio Light EXRs"
+      },
+      "tags": [
+        "Lighting"
+      ],
+      "archive_url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/studio-lights-extension-v1.0.0/trackmania_2020_studio_lights-1.0.0.zip",
+      "archive_size": 382420552,
+      "archive_hash": "sha256:f8e52079e8b29fdc47ceddb1728b77ae0f3f94240c89f9d4ddd25964f56fbfd5"
+    }
+  ]
+}
