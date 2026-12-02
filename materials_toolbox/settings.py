@@ -101,6 +101,8 @@ def preview_palette(material, choice, variant='classic'):
     targets = [n for n in targets if n and n.type == 'RGB' and n.outputs[0].is_linked]
     if not targets:
         raise ValueError('No verified connected palette-preview adapter; the material is left unchanged')
+    from . import masks
+    masks.repair(material)
     controls = targets + ([nodes['use_hue_color']] if 'use_hue_color' in nodes else [])
     if BACKUP not in material:
         material[BACKUP] = json.dumps({n.name: list(n.outputs[0].default_value) if n.type == 'RGB'

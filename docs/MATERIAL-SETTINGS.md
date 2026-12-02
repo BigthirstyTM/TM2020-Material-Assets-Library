@@ -1,4 +1,4 @@
-# Material Settings — development version 0.3.3
+# Material Settings — development version 0.3.4
 
 Open **3D Viewport > N > Materials Toolbox > Material Settings**. Enable
 Blendermania for export controls. This development build adds authoring tools;
@@ -24,6 +24,20 @@ preserving the existing mask wiring, and inserts no full-surface tint. This is
 not a new validation of the masks against the game. Default restores the original
 preview, also after saving/reopening. Disabling the add-on restores previews.
 If multiple native tables disagree for a slot, the operation is refused.
+
+Version 0.3.4 repairs the legacy Block_TDSN_COut preview used by RoadTech,
+RoadBump and materials with that same exact native shader and adapter layout.
+The old green-channel-driven Hue/Saturation/Value chain is bypassed in favor
+of the compiled shader's alpha-selected chroma/grey formula. The existing
+diffuse and mask texture samplers, UVs, normal and roughness wiring are retained.
+This repair is applied when choosing a palette color on a local material copy;
+reselect a swatch after updating to repair an existing scene material.
+Other shader families are not assumed to share this operation.
+
+Five numeric render checks cover disabled preview and mask alpha 0, .25, .5,
+and 1. Real RoadTech/RoadBump texture renders cover Green and Blue; the RoadTech
+unmasked center is checked for neutral color and invariance across these slots.
+This fixes the preview, not the outstanding standalone palette export support.
 
 The source material tables explicitly define Classic/Stunt; SportDecals also
 defines all other palettes. For missing named palettes the preview uses the
