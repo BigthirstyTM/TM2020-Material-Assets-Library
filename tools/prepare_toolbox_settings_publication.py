@@ -1,4 +1,4 @@
-﻿"""Prepare a separate Toolbox settings release from the current published site."""
+"""Prepare a separate Toolbox settings release from the current published site."""
 import argparse,hashlib,json,re,shutil,tomllib
 from pathlib import Path
 p=argparse.ArgumentParser();p.add_argument('--workspace',type=Path,required=True);p.add_argument('--state',type=Path,required=True)
@@ -18,13 +18,13 @@ section=re.sub(r'materials_toolbox-\d+\.\d+\.\d+\.zip',archive.name,section)
 section=re.sub(r'Version \d+\.\d+\.\d+','Version '+version,section)
 section=section.replace('Materials Toolbox: foliage and animation previews','Materials Toolbox: foliage, animation and material settings')
 settings='''<div id="material-settings"><h3>Material Settings: palettes and masked colour previews</h3>
-<p>Select your mesh and open <strong>N &gt; Materials Toolbox &gt; Material Settings</strong>. Brush-badge materials offer 13 native palette names, their colourblind variants and five numbered colour slots. Click a swatch for an immediate masked Blender preview. Library-linked materials are automatically copied into the active object slot so the library and other objects using the linked material remain intact.</p>
+<p>Select your mesh and open <strong>N &gt; Materials Toolbox &gt; Material Settings</strong>. Brush-badge materials offer 13 native palette names, their colourblind variants and five colour slots per palette. Click a swatch for an immediate masked Blender preview. Library-linked materials are automatically copied into the active object slot so the library and other objects using the linked material remain intact.</p>
 <figure style="margin:20px 0"><a href="materials-toolbox/brush-mask-examples.png"><img loading="lazy" src="materials-toolbox/brush-mask-preview.png" alt="Actual Blender render comparisons of RoadIce, TrackWall and DecalPlatform with Classic and Stunt colour slots and separate opacity" style="display:block;width:100%;height:auto;border-radius:8px"></a><figcaption>Actual Blender renders: UV plane and angled cube, Classic slots 2/3, Stunt slot 2, and opacity. Ice internal layers, projected colours and decal coverage keep their separate roles. Open the image for more examples.</figcaption></figure>
-<ol><li>Apply a brush-badge asset and select its material slot.</li><li>Choose a native palette and click one of its five numbered swatches. Some slots intentionally have the same colour.</li><li>Choose <strong>Default</strong> to restore the original preview. After updating, restart Blender and click a swatch again to correct an existing scene copy.</li></ol>
+<ol><li>Apply a brush-badge asset and select its material slot.</li><li>Choose a palette in the three-column Color Palettes grid and click one of its five colour swatches. Use Expand for a larger popup, or enable Colorblind for the alternate palettes. The cards use native default-table swatches, matching the game overview; the active material still resolves its slot through its own table and mask. Some slots intentionally have the same colour.</li><li>Choose <strong>Default</strong> to restore the original preview. After updating, restart Blender and click a swatch again to correct an existing scene copy.</li></ol>
 <p>All 86 brush materials were checked in Blender on a UV plane and angled cube. 85 respond to the tested palettes; <strong>CanopyGlass has zero native mask alpha</strong> and does not visibly recolour. One ambiguous Canopy table slot is refused. Where a named palette is missing from the material table, the UI identifies a native Default-table fallback; its runtime selection still needs game validation.</p>
 <details><summary>Which changes are exported?</summary><p><strong>Brush palette swatches are Blender previews, not a fixed per-material colour override in standalone Item export.</strong> For placed map items, a swatch also sets the native whole-item colour slot; select the matching map-wide palette in the game editor. For native Custom/TargetColor materials supported by Blendermania, the live material colour picker writes the same colour property used by its exporter.</p><p>Other controls include active-material face UV scaling, supported custom-material UV animation settings, Tree Model leaf emission and native physics/gameplay overrides. UV scaling edits mesh coordinates; it does not rescale native world projection. Terrain sprite density and native game-driven animation speed are not standalone shader overrides. Foliage Preview remains an approximate Blender visualization.</p></details>
 <p><a href="https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/blob/main/docs/MATERIAL-SETTINGS.md">Material Settings guide and export limits</a> · <a href="https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/blob/main/docs/BRUSH-MASK-AUDIT.md">All 86 material checks</a></p></div>'''
-assert 'id="material-settings"' not in section
+section=re.sub(r'<div id="material-settings">.*?(?=<details><summary>Install from Disk)', '', section, flags=re.S)
 section=section.replace('<details><summary>Install from Disk',settings+'\n<details><summary>Install from Disk',1)
 assert 'id="material-settings"' in section
 (out/'section.html').write_text(section,encoding='utf-8')
@@ -38,9 +38,9 @@ import sys
 sys.path.insert(0,str(root/'.tools/page-tools'))
 from PIL import Image
 image=Image.open(site/'brush-mask-examples.png');image.crop((0,0,image.width,110+3*158)).save(site/'brush-mask-preview.png')
-notes='''Materials Toolbox 0.3.5 adds Material Settings and corrects masked palette previews across all 86 brush-badge materials.
+notes=f'''Materials Toolbox {version} adds the game-style Color Palettes grid to Material Settings, retaining the audited masked previews for all 86 brush-badge materials.
 
-- Native palette selector: 13 names, colourblind variants and five slot swatches.
+- Game-style native palette overview: 13 named cards in three columns, five clickable swatches each, colourblind variants, a larger Expand popup and one-click Restore Original Preview. Map-item export slots and masked material previews are labelled separately.
 - Correct active colour controls for projected groups; native mask-alpha/chroma reconstruction replaces legacy HSV mixing. RoadIce internal layers, TrackWall and decals keep their separate roles. Eight Vista sponsor adapters now include their source colour masks.
 - Automatically create an editable material copy in the active object slot when editing a library-linked material. Restore previews with Default, including after save/reopen.
 - Supported native Custom/TargetColor materials have a live colour picker sharing Blendermania's export colour property. Mesh UV, supported custom UV animation, Tree Model leaf and native physics/gameplay controls are also included.

@@ -6,7 +6,7 @@ import sys
 
 import bpy
 
-PALETTE_ITEMS = [(x, x, '') for x in ('Default', 'White', 'Green', 'Blue', 'Red', 'Black')]
+PALETTE_ITEMS = [('Default', 'Default (no override)', '')] + [(key, 'Slot '+str(i+1), 'Native whole-item colour slot') for i,key in enumerate(('White','Green','Blue','Red','Black'))]
 BACKUP = '_mtb_palette_preview_backup'
 _palettes = None
 _swatches = None
@@ -74,6 +74,59 @@ def palette_icon(color):
         icon.icon_size = (16,16)
         icon.icon_pixels_float = list(color)*256
     return _swatches[key].icon_id
+
+
+def editor_palette_rows(colorblind=False):
+    """Game palette overview uses Default table, not the active shader table.
+
+    A swatch selects a native slot; the material can resolve that slot to a
+    different RGB. Never replace a shader-specific table with display colours.
+    """
+    data=json.loads((Path(__file__).parent/'data/editor-palettes.json').read_text(encoding='utf-8'))
+    mode='colorblind' if colorblind else 'normal'
+    for name in NATIVE_PALETTES:
+        colors=[]
+        for value in data['palettes'][name][mode]:
+            value=value.lstrip('#')
+            colors.append(tuple(linear(int(value[i:i+2],16)/255) for i in (0,2,4))+(1.,))
+        variant='colorblind' if name=='Classic' and colorblind else name.lower()+('_colorblind' if colorblind else '')
+        yield name,variant,colors
+
+
+def draw_palette_grid(layout, context, columns=3):
+    scene=context.scene
+    grid=layout.grid_flow(row_major=True,columns=columns,even_columns=True,even_rows=True,align=True)
+    material=context.object.active_material if context.object and context.object.type=='MESH' else None
+    material_row=record(material)
+    for name,variant,colors in editor_palette_rows(scene.mtb_palette_colorblind):
+        cell=grid.box();cell.label(text=name)
+        swatches=cell.row(align=True)
+        for choice,color in zip(('White','Green','Blue','Red','Black'),colors):
+            valid=True
+            if material_row:
+                try:palette_rgb(material_row,choice,variant)
+                except ValueError:valid=False
+            button=swatches.row(align=True);button.enabled=valid
+            op=button.operator(MTB_OT_palette_slot.bl_idname,text='',icon_value=palette_icon(color),
+                depress=scene.mtb_palette_variant==variant and scene.mtb_palette_choice==choice)
+            op.choice=choice;op.variant=variant
+
+
+class MTB_OT_palette_grid(bpy.types.Operator):
+    bl_idname='tm_materials_toolbox.palette_grid'
+    bl_label='Color Palettes'
+    bl_description='Open the native palette overview with five colour slots per palette'
+
+    def invoke(self,context,event):
+        return context.window_manager.invoke_popup(self,width=500)
+
+    def draw(self,context):
+        self.layout.prop(context.scene,'mtb_palette_colorblind',text='Colorblind palettes')
+        draw_palette_grid(self.layout,context)
+        self.layout.label(text='Swatches select slots; material masks determine the result')
+
+    def execute(self,context):
+        return {'FINISHED'}
 
 
 def restore_preview(material):
@@ -297,14 +350,16 @@ def scale_uv(obj, factor):
 
 class MTB_OT_palette_preview(bpy.types.Operator):
     bl_idname = 'tm_materials_toolbox.palette_preview'
-    bl_label = 'Preview Material Palette'
+    bl_label = 'Restore Original Material Preview'
     bl_description = 'Change the existing masked Blender preview only; does not set an exported item color'
     bl_options = {'REGISTER', 'UNDO'}
+    restore: bpy.props.BoolProperty(default=False, options={'SKIP_SAVE'})
 
     def execute(self, context):
         try:
-            preview_active_palette(context.object, context.scene.mtb_palette_choice,
+            preview_active_palette(context.object, 'Default' if self.restore else context.scene.mtb_palette_choice,
                                    context.scene.mtb_palette_variant)
+            if self.restore: context.scene.mtb_palette_choice='Default'
         except ValueError as error:
             self.report({'ERROR'}, str(error)); return {'CANCELLED'}
         return {'FINISHED'}
@@ -316,12 +371,16 @@ class MTB_OT_palette_slot(bpy.types.Operator):
     bl_description = 'Preview this native slot; for a placed map item also set its exported item color index. The target map must use the matching palette'
     bl_options = {'REGISTER', 'UNDO'}
     choice: bpy.props.EnumProperty(items=PALETTE_ITEMS)
+    variant: bpy.props.StringProperty(default='', options={'SKIP_SAVE'})
 
     def execute(self, context):
         try:
-            preview_active_palette(context.object, self.choice, context.scene.mtb_palette_variant)
+            variant=self.variant or context.scene.mtb_palette_variant
+            if variant not in {v[0] for v in VARIANT_ITEMS}:raise ValueError('Unknown native palette')
+            preview_active_palette(context.object, self.choice, variant)
         except ValueError as error:
             self.report({'ERROR'}, str(error)); return {'CANCELLED'}
+        context.scene.mtb_palette_variant = variant
         context.scene.mtb_palette_choice = self.choice
         if context.object in map_items([context.object]):
             context.object.tm_map_object_difficultycolor = self.choice
@@ -404,11 +463,11 @@ class MTB_PT_material_settings(bpy.types.Panel):
     def draw(self, context):
         layout, scene = self.layout, context.scene
         material = context.object.active_material if context.object and context.object.type == 'MESH' else None
-        box = layout.box(); box.label(text='Editor Color - placed map items', icon='BRUSH_DATA')
+        box = layout.box(); box.label(text='Map item colour - export slot', icon='OUTLINER_OB_MESH')
         box.prop(scene, 'mtb_palette_choice')
         row = box.row(); row.enabled = bool(map_items(context.selected_objects)); row.operator(MTB_OT_map_palette.bl_idname)
-        box.label(text='Export: map placement, whole item')
-        box.label(text='Standalone item export has no palette index')
+        box.label(text='Applies to the whole placed map item')
+        box.label(text='Export via Blendermania map placement')
         if material is None:
             layout.label(text='Select a mesh material for more tools'); return
         layout.label(text=material.name, icon='MATERIAL')
@@ -418,38 +477,23 @@ class MTB_PT_material_settings(bpy.types.Panel):
             layout.operator(MTB_OT_local_material.bl_idname)
         row = record(material)
         if row:
-            box = layout.box(); box.label(text='Brush palette - Blender preview')
-            box.prop(scene, 'mtb_palette_variant')
-            swatches = box.row(align=True)
-            for index, choice in enumerate(('White','Green','Blue','Red','Black')):
-                cell = swatches.column(align=True)
-                try:
-                    color = palette_rgb(row, choice, scene.mtb_palette_variant)
-                    op = cell.operator(MTB_OT_palette_slot.bl_idname, text=str(index+1),
-                                       icon_value=palette_icon(color), depress=scene.mtb_palette_choice==choice)
-                    op.choice = choice
-                except ValueError:
-                    cell.label(text=str(index+1)+' ?')
-            box.label(text='Slots 1–5 / material-specific target colors')
-            box.label(text='Export palette belongs to the target map')
-            if any(t.get('palette_sources', {}).get(scene.mtb_palette_variant)=='default_table_fallback'
-                   for t in row['tables']):
-                box.label(text='Default-table fallback preview', icon='INFO')
-            box.label(text='Tables: ' + ', '.join(dict.fromkeys(t['name'] for t in row['tables'])))
-            if scene.mtb_palette_choice != 'Default':
-                try:
-                    rgb = palette_rgb(row, scene.mtb_palette_choice, scene.mtb_palette_variant)
-                    srgb = [round((12.92*v if v <= .0031308 else 1.055*v**(1/2.4)-.055)*255) for v in rgb[:3]]
-                    box.label(text='Native slot color: #' + ''.join(f'{v:02X}' for v in srgb))
-                    box.label(text='Slot names do not guarantee that hue')
-                except ValueError:
-                    box.label(text='This slot has different target colors', icon='INFO')
-            if row:
-                box.operator(MTB_OT_palette_preview.bl_idname)
-                box.label(text='Default restores the original preview')
-            else:
-                box.label(text='Masked preview not yet implemented', icon='INFO')
-            box.label(text='Preview does not set standalone item color')
+            box = layout.box(); box.label(text='Color Palettes - material preview', icon='BRUSH_DATA')
+            header=box.row(align=True)
+            header.prop(scene,'mtb_palette_colorblind',text='Colorblind')
+            header.operator(MTB_OT_palette_grid.bl_idname,text='Expand',icon='FULLSCREEN_ENTER')
+            draw_palette_grid(box,context)
+            box.label(text='Click a colour to preview its masked slot')
+            current=dict((v[0],v[1]) for v in VARIANT_ITEMS)[scene.mtb_palette_variant]
+            box.label(text='Selected: '+current+' / '+next(v[1] for v in PALETTE_ITEMS if v[0]==scene.mtb_palette_choice))
+            op=box.operator(MTB_OT_palette_preview.bl_idname,text='Restore Original Preview',icon='LOOP_BACK');op.restore=True
+            if context.object in map_items([context.object]):
+                box.label(text="Also sets this placed item export slot",icon="INFO")
+            box.label(text='Standalone brush colour export unsupported')
+            details=box.column()
+            details.label(text='Game swatches show the default palette')
+            details.label(text='Material tables and masks can change RGB')
+            if any(t.get('palette_sources',{}).get(scene.mtb_palette_variant)=='default_table_fallback' for t in row['tables']):
+                details.label(text='Default-table fallback preview',icon='INFO')
         if supports_target_color(material):
             box = layout.box(); box.label(text='Material color - native TargetColor')
             node = material.node_tree.nodes.get('cus_color') if material.node_tree else None
@@ -568,7 +612,7 @@ class MTB_PT_tree_settings(bpy.types.Panel):
         layout.label(text='Uses Blendermania VegetTrees export fields')
 
 
-CLASSES = (MTB_OT_local_material, MTB_OT_palette_preview, MTB_OT_palette_slot, MTB_OT_map_palette, MTB_OT_target_color, MTB_OT_scale_uv, MTB_OT_uv_animation,
+CLASSES = (MTB_OT_palette_grid, MTB_OT_local_material, MTB_OT_palette_preview, MTB_OT_palette_slot, MTB_OT_map_palette, MTB_OT_target_color, MTB_OT_scale_uv, MTB_OT_uv_animation,
            MTB_PT_material_settings, MTB_OT_leaf_position, MTB_PT_tree_settings)
 
 
@@ -581,6 +625,7 @@ def register():
         name='Color', description='Live color of the active material; linked materials are copied into this object slot',
         subtype='COLOR', size=3, min=0, max=1, get=get_active_target_color, set=set_active_target_color)
     bpy.types.Scene.mtb_palette_choice = bpy.props.EnumProperty(name='Editor color', items=PALETTE_ITEMS, default='Green')
+    bpy.types.Scene.mtb_palette_colorblind = bpy.props.BoolProperty(name='Colorblind palettes',default=False)
     bpy.types.Scene.mtb_palette_variant = bpy.props.EnumProperty(name='Native palette', items=VARIANT_ITEMS, default='classic')
     bpy.types.Scene.mtb_export_color = bpy.props.FloatVectorProperty(name='Export color', subtype='COLOR', size=4, default=(0., 1., 0., 1.), min=0, max=1)
     bpy.types.Scene.mtb_uv_scale = bpy.props.FloatProperty(name='UV repeat multiplier', default=1, min=.001, soft_max=10)
@@ -594,7 +639,7 @@ def unregister():
         _swatches = None
     for material in bpy.data.materials:
         if not material.library and BACKUP in material: restore_preview(material)
-    for name in ('mtb_palette_choice', 'mtb_palette_variant', 'mtb_export_color', 'mtb_uv_scale'):
+    for name in ('mtb_palette_colorblind', 'mtb_palette_choice', 'mtb_palette_variant', 'mtb_export_color', 'mtb_uv_scale'):
         delattr(bpy.types.Scene, name)
     del bpy.types.Material.mtb_target_color
     del bpy.types.Object.mtb_active_target_color

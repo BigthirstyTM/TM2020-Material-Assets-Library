@@ -1,4 +1,4 @@
-﻿"""Independently verify a published Toolbox release and its installed bytes."""
+"""Independently verify a published Toolbox release and its installed bytes."""
 import argparse,hashlib,json,os,re,subprocess,sys,time,urllib.request,zipfile
 from pathlib import Path
 p=argparse.ArgumentParser();p.add_argument('--workspace',type=Path,required=True);p.add_argument('--state',type=Path,required=True);p.add_argument('--blender',required=True);p.add_argument('--dependencies',type=Path,required=True)
@@ -17,9 +17,10 @@ for name in paths:
  data=fetch(name);assert data==(checkout/name).read_bytes(),name
  public[name]=hashlib.sha256(data).hexdigest()
 repo=json.loads(fetch('materials-toolbox/index.json'));entry=repo['data'][0]
-assert entry['version']=='0.3.5' and entry['archive_hash']=='sha256:'+plan['sha256'] and entry['archive_url']==plan['archive_url']
+version=plan['tag'].removeprefix('materials-toolbox-v')
+assert entry['version']==version and entry['archive_hash']=='sha256:'+plan['sha256'] and entry['archive_url']==plan['archive_url']
 page=fetch('materials-toolbox/index.html').decode('utf-8')
-for text in ['id="material-settings"','Version 0.3.5','not a fixed per-material colour override','id="material-animation-preview"','id="foliage-examples"']:
+for text in ['id="material-settings"','Version '+version,'not a fixed per-material colour override','id="material-animation-preview"','id="foliage-examples"']:
  assert text in page,text
 profile=out/('public-native-test-'+plan['tag']);installed=profile/'repository/materials_toolbox'
 with zipfile.ZipFile(root/plan['archive']) as z:
@@ -38,5 +39,5 @@ assert 'ModuleNotFoundError' not in log and 'Traceback' not in log
 master=Path.home()/'Documents/Trackmania/Items/_BlenderAssets/Trackmania2020_assets.blend'
 master_sha=hashlib.sha256(master.read_bytes()).hexdigest();assert master_sha=='7a7544948fbe45b8c66492e1416484e9d9e018ce66c54baaaabfdce74ad85b65'
 for path in ['build/library-hygiene/offline/PAUSED-BY-USER.json','build/library-hygiene/offline/publication/PAUSED-BY-USER.json']:assert (root/path).is_file()
-receipt=dict(passed=True,version='0.3.5',release_sha256=plan['sha256'],release_bytes=plan['bytes'],public_files=public,installed_zip_files_exact=count,native_public_restart=True,all_86_public_mask_controls=True,foliage_and_animation_passed=True,master_sha256=master_sha,offline_deferred=True,game_tested=False)
+receipt=dict(passed=True,version=version,release_sha256=plan['sha256'],release_bytes=plan['bytes'],public_files=public,installed_zip_files_exact=count,native_public_restart=True,all_86_public_mask_controls=True,foliage_and_animation_passed=True,master_sha256=master_sha,offline_deferred=True,game_tested=False)
 (out/'independent-final-verification.json').write_text(json.dumps(receipt,indent=2),encoding='utf-8');print(json.dumps(receipt))
