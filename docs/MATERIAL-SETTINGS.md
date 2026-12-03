@@ -1,18 +1,12 @@
-# Material Settings - version 0.4.6
+# Material Settings - version 0.4.7
 
 Open **3D Viewport > N > Materials Toolbox > Material Settings**. Enable
-Blendermania for export controls. Version 0.4.6 is published on the
+Blendermania for export controls. Version 0.4.7 is published on the
 [installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/).
 
-## Color: three different operations
+## Color controls
 
-**Editor Color — placed map items** sets Blendermania's native
-`tm_map_object_difficultycolor` on selected map-item objects that have an item
-path. Choose Default or Slot 1?5 and press **Set Selected
-Map Item Colors**. Use Blendermania's map-placement export. This is the native
-editor palette index of the whole placed item. It is not stored by standalone
-item export, and it cannot give two materials on the same item independent
-palette slots. Default removes the palette override; White selects slot zero.
+Map-item colour selection belongs to Blendermania map placement and is omitted from this material panel. The material palette remains a masked Blender preview; it does not create a standalone item colour override.
 
 **Brush palette — Blender preview** uses audited palettes for all 86 brush-badge
 materials. All 13 native map palette names (Classic, Stunt, Red, Orange, Yellow,
@@ -132,22 +126,19 @@ working standalone export. The actual game was not launched for these checks.
 
 ## Other controls
 
+The Toolbox omits the native material override block, linked shader projection/speed notice, native terrain vegetation notice, and Tree Leaf Settings panel. Existing Blendermania settings and saved values are preserved.
+
 | Setting | Toolbox control | What export currently supports |
 | --- | --- | --- |
 | Terrain grass/sprite amount and location | Existing Foliage Preview | Preview geometry only; native linked terrain shader density/placement has no current item-config override. |
-| Falling tree leaves | Tree Leaf Settings (Export) | Native Tree Model leaf count per second, size, emission positions/radius/cone; also tree size variation and random rotation. Requires a correctly configured Tree Model and leaf textures in Blendermania. This is separate from terrain grass. |
 | Brush overlay | Editor palette and masked preview above | Native whole-item palette through map placement. Fixed standalone per-material brush override remains unsupported. |
 | Custom linked color | Material color | TargetColor for supported links, including the Custom material families. |
 | Texture repetition on a UV-mapped mesh | Live UV repeat multiplier / Restore Original UVs | Edits BaseMaterial UVs on faces using the active material slot. Preserves LightMap and other objects sharing the original mesh. The live multiplier is absolute relative to saved originals; Restore Original UVs works after reopening a saved project. |
-| World-projected texture scale | Informational limitation | Mesh UV edits do not change native world projection; no generic linked-shader scale override in the current converter config. |
+| World-projected texture scale | No export control | Mesh UV edits do not change native world projection; no generic linked-shader scale override in the current converter config. |
 | Custom texture animation | Custom texture animation (Export) | Up to two supported custom shader animation layers: period, input source, scroll speed or flipbook grid/count. Add/remove animations in the Toolbox. Gameplay-driven input is not necessarily elapsed time. |
 | Native linked animation speed | Material Animation Preview | Shared clock and simulation are Blender previews; native shader/gameplay speed has no current generic export override. |
-| Surface physics / gameplay | Native material overrides or Custom material surface | Existing Blendermania physics and gameplay fields; actual behavior depends on the native material/game. |
+| Custom surface physics / gameplay | Custom material surface | Existing Blendermania physics and gameplay fields; actual behavior depends on the native material/game. |
 | Custom texture addressing / emission | Custom material controls | Wrap/clamp addressing and self-illumination scale where supported. Addressing is not texture repetition scale. |
-
-Leaf positions are relative to the Tree Model. The panel writes Blendermania's
-existing fields, not a separate preset that export could overlook. It does not
-create the tree's required textures or other assets.
 
 Animation controls apply only to Blendermania **CUSTOMMATERIAL** assets whose
 shader model supports UV animation. Changing a native linked preview clock does
@@ -159,8 +150,8 @@ Headless Blender 5.3 with Blendermania 4.4.12 checked all 86 palette records,
 three palettes and five slots; 51 apply/restore routes, 35 refusals, and one
 ambiguous table/slot refusal. Export configuration checks cover supported
 TargetColor, rejection of the brush TargetColor shortcut, active-face UV edits,
-shared-mesh isolation, LightMap preservation, two custom UV animations, and
-native Tree Model leaf emission. Save/reopen/restoration is checked.
+shared-mesh isolation, LightMap preservation and two custom UV animations.
+Save/reopen/restoration is checked.
 
 An actual Blendermania map-placement conversion on an isolated map copy wrote
 a placed item's native Green color, independently read back with GBX.NET. A
@@ -179,7 +170,7 @@ CustomConcrete material. Matching parameter values do not imply identical
 lighting or pixel rendering between Blender and Trackmania.
 
 
-## Live UV repeat and restore (0.4.6)
+## Live UV repeat and restore (0.4.7)
 
 Changing UV repeat multiplier immediately edits BaseMaterial UVs on faces using
 the active slot of every selected editable mesh. Values are absolute relative

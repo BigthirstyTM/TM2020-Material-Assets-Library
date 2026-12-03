@@ -6,11 +6,11 @@ be added without changing the Materials Library extension.
 
 Use the [Materials Toolbox installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/)
 for the installation button, instructions and four actual Blender examples.
-Version **0.4.6** is published. The public download, native installation, restart and sprite generation passed verification.
+Version **0.4.7** is published. The public download, native installation, restart and sprite generation passed verification.
 
-Version **0.4.6** includes [Material Settings](MATERIAL-SETTINGS.md):
+Version **0.4.7** includes [Material Settings](MATERIAL-SETTINGS.md):
 native placed-item palettes, supported export colors, masked palette previews,
-mesh UV scaling, custom UV animation controls and Tree Model leaf controls.
+live mesh UV scaling and supported custom material controls.
 The native material color picker updates the selected material immediately and
 uses the same color as Blendermania's standalone exporter (including CustomIce).
 Library-linked materials are automatically copied into the selected object's
@@ -116,8 +116,11 @@ If 0.4.0?0.4.4 is stuck on Checking for updates, install the 0.4.5 ZIP once
 through Preferences > Get Extensions > Install from Disk. If the fixed files
 were already installed on disk, one Blender restart loads the repair.
 
-Version 0.4.6 adds live absolute UV repetition on selected meshes and Restore
+Version 0.4.6 added live absolute UV repetition on selected meshes and Restore
 Original UVs, preserving LightMap and unselected shared mesh users. Original
 UVs are retained in saved projects. World projection remains unaffected. See
 the [brush-colour export research](BRUSH-COLOR-EXPORT-RESEARCH.md) for the
 converter limitation and GBX named-constant feasibility test.
+
+
+Version 0.4.7 simplifies Material Settings by removing the separate map-item colour export section, native material override block, linked shader projection/speed notice, native terrain vegetation notice and Tree Leaf Settings panel. Existing Blendermania data and settings are retained.

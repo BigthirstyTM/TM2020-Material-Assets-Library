@@ -598,11 +598,6 @@ class MTB_PT_material_settings(bpy.types.Panel):
     def draw(self, context):
         layout, scene = self.layout, context.scene
         material = context.object.active_material if context.object and context.object.type == 'MESH' else None
-        box = layout.box(); box.label(text='Map item colour - export slot', icon='OUTLINER_OB_MESH')
-        box.prop(scene, 'mtb_palette_choice')
-        row = box.row(); row.enabled = bool(map_items(context.selected_objects)); row.operator(MTB_OT_map_palette.bl_idname)
-        box.label(text='Applies to the whole placed map item')
-        box.label(text='Export via Blendermania map placement')
         if material is None:
             layout.label(text='Select a mesh material for more tools'); return
         layout.label(text=material.name, icon='MATERIAL')
@@ -647,12 +642,6 @@ class MTB_PT_material_settings(bpy.types.Panel):
         box.label(text='World-projected texture scale is unchanged')
         props = getattr(material, 'tm_asset_properties', None)
         custom = bool(props and props.is_asset and props.asset_type == 'CUSTOMMATERIAL')
-        if hasattr(material, 'usePhysicsId') and not custom:
-            box = layout.box(); box.label(text='Native material overrides - export')
-            box.prop(material, 'usePhysicsId')
-            if material.usePhysicsId: box.prop(material, 'physicsId')
-            box.prop(material, 'useGameplayId')
-            if material.useGameplayId: box.prop(material, 'gameplayId')
         if custom:
             cm = props.custom_material
             box = layout.box(); box.label(text='Custom material surface - export')
@@ -681,76 +670,10 @@ class MTB_PT_material_settings(bpy.types.Panel):
                 row.operator(MTB_OT_uv_animation.bl_idname, text='Remove Last', icon='REMOVE').remove = True
             else:
                 box.label(text='This custom shader model does not export UV animation')
-        else:
-            box = layout.box(); box.label(text='Linked shader projection / speed')
-            box.label(text='Native shader constants have no override')
-            box.label(text='in the current Blendermania item config')
-        box = layout.box(); box.label(text='Native terrain vegetation')
-        box.label(text='Density / placement belongs to the game shader')
-        box.label(text='Foliage Preview does not export those settings')
-
-
-def tree_model(context):
-    active = context.collection
-    if active and getattr(active, 'tm_tree_model_group', False) and not active.library:
-        return active
-    candidates = [c for c in context.object.users_collection
-                  if getattr(c, 'tm_tree_model_group', False) and not c.library] if context.object else []
-    return candidates[0] if len(candidates) == 1 else None
-
-
-class MTB_OT_leaf_position(bpy.types.Operator):
-    bl_idname = 'tm_materials_toolbox.leaf_position'
-    bl_label = 'Edit Leaf Emission Positions'
-    bl_options = {'REGISTER', 'UNDO'}
-    remove: bpy.props.BoolProperty(default=False)
-
-    def execute(self, context):
-        collection = tree_model(context)
-        if collection is None:
-            self.report({'ERROR'}, 'Select one editable Blendermania Tree Model collection'); return {'CANCELLED'}
-        tree = collection.tm_veget_tree
-        if self.remove:
-            if tree.propagation_emission_positions:
-                tree.propagation_emission_positions.remove(len(tree.propagation_emission_positions) - 1)
-        else:
-            tree.propagation_emission_positions.add()
-        return {'FINISHED'}
-
-
-class MTB_PT_tree_settings(bpy.types.Panel):
-    bl_label = 'Tree Leaf Settings (Export)'
-    bl_idname = 'MTB_PT_tree_settings'
-    bl_space_type = 'VIEW_3D'
-    bl_region_type = 'UI'
-    bl_category = 'Materials Toolbox'
-    bl_order = 40
-
-    def draw(self, context):
-        layout = self.layout
-        collection = tree_model(context)
-        if collection is None:
-            layout.label(text='Select a Blendermania Tree Model')
-            layout.label(text='For tree leaves, not terrain grass density')
-            return
-        tree = collection.tm_veget_tree
-        layout.label(text=collection.name, icon='OUTLINER_COLLECTION')
-        for name in ('propagation_max_random_scale_reduction_per_instance', 'enable_random_rotation_y', 'enable_propagation'):
-            layout.prop(tree, name)
-        if tree.enable_propagation:
-            for name in ('propagation_leaf_per_second', 'propagation_leaf_size', 'propagation_emission_spawn_radius', 'propagation_cone_half_angle_degree'):
-                layout.prop(tree, name)
-            layout.label(text='Emission positions relative to tree model')
-            for pos in tree.propagation_emission_positions:
-                layout.prop(pos, 'value', text='Position')
-            row = layout.row(align=True)
-            row.operator(MTB_OT_leaf_position.bl_idname, text='Add Position', icon='ADD')
-            row.operator(MTB_OT_leaf_position.bl_idname, text='Remove Last', icon='REMOVE').remove = True
-        layout.label(text='Uses Blendermania VegetTrees export fields')
 
 
 CLASSES = (MTB_OT_palette_grid, MTB_PT_palette_window, MTB_OT_local_material, MTB_OT_palette_preview, MTB_OT_palette_slot, MTB_OT_map_palette, MTB_OT_target_color, MTB_OT_scale_uv, MTB_OT_uv_animation,
-           MTB_PT_material_settings, MTB_OT_leaf_position, MTB_PT_tree_settings)
+           MTB_PT_material_settings)
 
 
 def register():

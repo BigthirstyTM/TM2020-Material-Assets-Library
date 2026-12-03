@@ -31,7 +31,7 @@ A converter integration needs typed named constants, verified per-material
 bindings for each layer, correct linear/sRGB encoding and explicit treatment
 of native color-table selection. Then actual exported items need game checks
 for these shader families. Simply changing Color or renaming TargetColor for
-all materials is insufficient. No game was launched for this investigation.
+all materials is insufficient. The original format investigation did not launch the game. A subsequent runtime experiment loaded two maps and visibly exercised CustomIce color constants, but its first fixture lacked tangent/binormal streams for several native shaders. Brush-color overrides remain unproven. See [current export capabilities and test limits](MATERIAL-EXPORT-CAPABILITIES.md).
 
 The evidence uses installed converter SHA256
 `ba0ee18dfe4178806e586a829e0721ec930191a235a0e4e41c2fc38919c12ddc`,
