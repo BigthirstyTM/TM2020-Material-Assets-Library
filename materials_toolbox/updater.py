@@ -309,7 +309,7 @@ class MTB_OT_install_update(bpy.types.Operator):
 class MTB_PT_updates(bpy.types.Panel):
     bl_label='Materials Toolbox Updates'
     bl_idname='MTB_PT_updates'
-    bl_space_type='VIEW_3D';bl_region_type='UI';bl_category='Materials Toolbox';bl_order=-200
+    bl_space_type='VIEW_3D';bl_region_type='UI';bl_category='Materials Toolbox';bl_order=0
     def draw(self,context):
         layout=self.layout;layout.label(text='Installed: '+installed_version())
         if STATE['phase']=='ready':layout.operator(MTB_OT_install_update.bl_idname,text='Update to '+STATE['entry']['version'],icon='IMPORT')

@@ -589,6 +589,7 @@ class MTB_PT_material_settings(bpy.types.Panel):
     bl_space_type = 'VIEW_3D'
     bl_region_type = 'UI'
     bl_category = 'Materials Toolbox'
+    bl_order = 30
 
     def draw(self, context):
         layout, scene = self.layout, context.scene
@@ -718,6 +719,7 @@ class MTB_PT_tree_settings(bpy.types.Panel):
     bl_space_type = 'VIEW_3D'
     bl_region_type = 'UI'
     bl_category = 'Materials Toolbox'
+    bl_order = 40
 
     def draw(self, context):
         layout = self.layout
