@@ -459,23 +459,23 @@ def map_items(objects):
 
 
 def scale_uv(obj, factor):
-    if obj is None or obj.type != 'MESH' or obj.mode != 'OBJECT' or obj.library or obj.data.library:
-        raise ValueError('Select an editable mesh in Object Mode')
-    if factor <= 0:
-        raise ValueError('UV scale must be greater than zero')
-    uv = obj.data.uv_layers.get('BaseMaterial')
-    if uv is None:
-        raise ValueError('Create the exported BaseMaterial UV map first')
-    faces = [p for p in obj.data.polygons if p.material_index == obj.active_material_index]
-    if not faces:
-        raise ValueError('No faces use the active material slot')
-    if obj.data.users > 1:
-        obj.data = obj.data.copy()
-        uv = obj.data.uv_layers['BaseMaterial']
-    for face in faces:
-        for index in face.loop_indices:
-            uv.data[index].uv = tuple(.5 + (x - .5) * factor for x in uv.data[index].uv)
-    obj.data.update()
+    from . import uv
+    return uv.edit(obj,factor)
+
+
+def get_uv_scale(scene):
+    from . import uv
+    return uv.factor(bpy.context.object)
+
+
+def set_uv_scale(scene,value):
+    applied=0;errors=[]
+    for obj in selected_meshes(bpy.context):
+        try:scale_uv(obj,value);applied+=1
+        except ValueError as error:errors.append(obj.name+': '+str(error))
+    scene['mtb_uv_status']='; '.join(errors) if errors else ''
+    for window in bpy.context.window_manager.windows:
+        for area in window.screen.areas:area.tag_redraw()
 
 
 class MTB_OT_palette_preview(bpy.types.Operator):
@@ -548,15 +548,19 @@ class MTB_OT_target_color(bpy.types.Operator):
 
 class MTB_OT_scale_uv(bpy.types.Operator):
     bl_idname = 'tm_materials_toolbox.scale_uv'
-    bl_label = 'Scale Exported UVs'
-    bl_description = 'Scale BaseMaterial UVs on faces using the active material slot; world-projected shader textures are unaffected'
+    bl_label = 'Restore Original UVs'
+    bl_description = 'Restore original BaseMaterial UVs on active material faces of selected meshes; LightMap is preserved'
     bl_options = {'REGISTER', 'UNDO'}
 
     def execute(self, context):
-        try:
-            scale_uv(context.object, context.scene.mtb_uv_scale)
-        except ValueError as error:
-            self.report({'ERROR'}, str(error)); return {'CANCELLED'}
+        from . import uv
+        errors=[];restored=0
+        for obj in selected_meshes(context):
+            try:restored+=int(uv.edit(obj,None))
+            except ValueError as error:errors.append(obj.name+': '+str(error))
+        context.scene['mtb_uv_status']='; '.join(errors)
+        if not restored and errors:
+            self.report({'WARNING'},errors[0]);return {'CANCELLED'}
         return {'FINISHED'}
 
 
@@ -638,7 +642,8 @@ class MTB_PT_material_settings(bpy.types.Panel):
                 box.label(text='Native color node is missing', icon='ERROR')
         box = layout.box(); box.label(text='UV coordinates - exported mesh')
         box.prop(scene, 'mtb_uv_scale'); box.operator(MTB_OT_scale_uv.bl_idname)
-        box.label(text='Active material faces / BaseMaterial UVs')
+        box.label(text='Live / selected meshes / active material faces')
+        if scene.get('mtb_uv_status'):box.label(text=scene['mtb_uv_status'],icon='INFO')
         box.label(text='World-projected texture scale is unchanged')
         props = getattr(material, 'tm_asset_properties', None)
         custom = bool(props and props.is_asset and props.asset_type == 'CUSTOMMATERIAL')
@@ -763,7 +768,7 @@ def register():
     bpy.types.Scene.mtb_palette_colorblind = bpy.props.BoolProperty(name='Colorblind palettes',default=False)
     bpy.types.Scene.mtb_palette_variant = bpy.props.EnumProperty(name='Native palette', items=VARIANT_ITEMS, default='classic')
     bpy.types.Scene.mtb_export_color = bpy.props.FloatVectorProperty(name='Export color', subtype='COLOR', size=4, default=(0., 1., 0., 1.), min=0, max=1)
-    bpy.types.Scene.mtb_uv_scale = bpy.props.FloatProperty(name='UV repeat multiplier', default=1, min=.001, soft_max=10)
+    bpy.types.Scene.mtb_uv_scale = bpy.props.FloatProperty(name='UV repeat multiplier',get=get_uv_scale,set=set_uv_scale,min=.001,soft_max=10,description='Live repeat relative to original BaseMaterial UVs on selected meshes; preserved in mesh export')
 
 
 def unregister():

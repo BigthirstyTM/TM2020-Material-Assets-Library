@@ -147,6 +147,7 @@ def snapshot(package):
     for scene in bpy.data.scenes:
         values={}
         for prop in scene.bl_rna.properties:
+            if prop.identifier=='mtb_uv_scale':continue  # Derived from mesh UV state; setter edits geometry.
             if prop.identifier.startswith('mtb_') or prop.identifier=='tm_foliage_enabled':
                 value=getattr(scene,prop.identifier)
                 values[prop.identifier]=list(value) if getattr(prop,'is_array',False) else value
