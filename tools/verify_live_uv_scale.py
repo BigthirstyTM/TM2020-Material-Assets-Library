@@ -1,5 +1,6 @@
 """Verify live absolute UV edits, persistent restore, selection and FBX output."""
 import argparse
+import importlib
 import json
 import sys
 from pathlib import Path
@@ -7,12 +8,18 @@ import bpy
 
 p = argparse.ArgumentParser()
 p.add_argument('--output', type=Path, required=True)
+p.add_argument('--addon-module')
 a = p.parse_args(sys.argv[sys.argv.index('--')+1:])
 a.output = a.output.resolve()
 a.output.mkdir(parents=True, exist_ok=True)
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from materials_toolbox import settings as s, uv
-s.register()
+if a.addon_module:
+    package=importlib.import_module(a.addon_module)
+    s=package.settings
+    uv=importlib.import_module(a.addon_module+'.uv')
+else:
+    from materials_toolbox import settings as s, uv
+    s.register()
 bpy.ops.object.select_all(action='DESELECT')
 bpy.ops.mesh.primitive_cube_add()
 first = bpy.context.object
@@ -101,4 +108,4 @@ receipt = dict(passed=True, live_property_without_apply=True, absolute_not_cumul
     per_slot_factors=True, changed_face_assignments_refused=True, game_tested=False)
 (a.output/'verification.json').write_text(json.dumps(receipt,indent=2),encoding='utf-8')
 print('LIVE_UV_SCALE_PASSED',json.dumps(receipt))
-s.unregister()
+if not a.addon_module: s.unregister()

@@ -1,7 +1,7 @@
-# Material Settings — version 0.3.5
+# Material Settings - version 0.4.6
 
 Open **3D Viewport > N > Materials Toolbox > Material Settings**. Enable
-Blendermania for export controls. Version 0.4.5 is published on the
+Blendermania for export controls. Version 0.4.6 is published on the
 [installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/).
 
 ## Color: three different operations
@@ -138,7 +138,7 @@ working standalone export. The actual game was not launched for these checks.
 | Falling tree leaves | Tree Leaf Settings (Export) | Native Tree Model leaf count per second, size, emission positions/radius/cone; also tree size variation and random rotation. Requires a correctly configured Tree Model and leaf textures in Blendermania. This is separate from terrain grass. |
 | Brush overlay | Editor palette and masked preview above | Native whole-item palette through map placement. Fixed standalone per-material brush override remains unsupported. |
 | Custom linked color | Material color | TargetColor for supported links, including the Custom material families. |
-| Texture repetition on a UV-mapped mesh | UV repeat multiplier / Scale Exported UVs | Edits BaseMaterial UVs on faces using the active material slot. Preserves LightMap and other objects sharing the original mesh. This is a multiplicative UV edit, not a persistent shader scale slider. |
+| Texture repetition on a UV-mapped mesh | Live UV repeat multiplier / Restore Original UVs | Edits BaseMaterial UVs on faces using the active material slot. Preserves LightMap and other objects sharing the original mesh. The live multiplier is absolute relative to saved originals; Restore Original UVs works after reopening a saved project. |
 | World-projected texture scale | Informational limitation | Mesh UV edits do not change native world projection; no generic linked-shader scale override in the current converter config. |
 | Custom texture animation | Custom texture animation (Export) | Up to two supported custom shader animation layers: period, input source, scroll speed or flipbook grid/count. Add/remove animations in the Toolbox. Gameplay-driven input is not necessarily elapsed time. |
 | Native linked animation speed | Material Animation Preview | Shared clock and simulation are Blender previews; native shader/gameplay speed has no current generic export override. |
@@ -177,3 +177,25 @@ Independent GBX.NET inspection confirmed CustomIce's display `#0099EE` exports
 as the same linear RGB used by the Blender color node, alongside a separate red
 CustomConcrete material. Matching parameter values do not imply identical
 lighting or pixel rendering between Blender and Trackmania.
+
+
+## Live UV repeat and restore (0.4.6)
+
+Changing UV repeat multiplier immediately edits BaseMaterial UVs on faces using
+the active slot of every selected editable mesh. Values are absolute relative
+to the original UVs: changing 2 to 3 gives 3x repetition, not 6x. The control
+shows the active mesh/slot's multiplier. Other slots retain their own factors.
+Restore Original UVs restores the active slots of the selected meshes and
+returns their multiplier to 1. Originals are stored with the mesh, so restore
+also works after saving/reopening. Shared meshes are copied before editing;
+unselected objects and LightMap UVs remain unchanged. The existing exporter
+receives the edited BaseMaterial coordinates, verified by actual FBX readback.
+
+Restore before changing topology or assigning faces to other materials. A
+changed face layout is refused instead of restoring to incorrect UV loops.
+UV-mapped viewport textures respond live; world-projected textures do not use
+these coordinates. This does not introduce a world-projection scale override.
+
+See [brush-colour export investigation](BRUSH-COLOR-EXPORT-RESEARCH.md) for the
+fresh converter test and typed named-constant GBX prototype. File-format
+feasibility is confirmed; runtime standalone brush-colour export is not.
