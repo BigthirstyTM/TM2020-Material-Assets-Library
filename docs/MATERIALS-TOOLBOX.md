@@ -6,9 +6,9 @@ be added without changing the Materials Library extension.
 
 Use the [Materials Toolbox installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/)
 for the installation button, instructions and four actual Blender examples.
-Version **0.3.8** is published. The public download, native installation, restart and sprite generation passed verification.
+Version **0.3.9** is published. The public download, native installation, restart and sprite generation passed verification.
 
-Version **0.3.8** adds [Material Settings](MATERIAL-SETTINGS.md):
+Version **0.3.9** adds [Material Settings](MATERIAL-SETTINGS.md):
 native placed-item palettes, supported export colors, masked palette previews,
 mesh UV scaling, custom UV animation controls and Tree Model leaf controls.
 The native material color picker updates the selected material immediately and
@@ -51,3 +51,29 @@ Build from source with `python tools/build_materials_toolbox.py --output dist/to
 See [Material Animation Preview](MATERIAL-ANIMATION-PREVIEW.md) for the shared Blendermania clock, timeline playback with Space and explicit gameplay-input simulation. Click Connect Scene Material Animations once after applying materials; then use the shared UV and playback controls.
 
 Version 0.3.8 fixes Expand failing to open a palette window. The native window lifecycle was tested in an isolated Blender UI process: open, palette selection, keep open while using the main window, prevent duplicates, close and reopen.
+
+## Updates without restarting Blender
+
+Starting with 0.3.9, open **N > Materials Toolbox > Materials Toolbox Updates**.
+With Blender **Online Access** enabled, the add-on checks the official listing
+15 seconds after startup and then hourly. **Check for Updates** checks manually.
+When a newer compatible release is found, **Update to <version>** appears.
+Click it to download, verify and install that update using Blender's native
+extension installer. Only update checks are automatic; installation requires
+the button. Automatic checks can be turned off in the panel or add-on preferences.
+
+The installer unloads the old Toolbox and imports the updated modules in the
+same session. Scene settings, current masked palette values and their restore
+backups, shared animation drivers, generated foliage and open palette-window
+tracking are retained. A failed activation attempts to reinstall the previous
+version. The temporary rollback ZIP is retained if rollback also fails.
+
+Installing the updater itself needs one initial Blender restart. Later updates
+through this button do not. The feature requires the standard Blender extension
+installation, rather than importing the source as a development Python module.
+The Materials Library and Studio Lights remain separate installations.
+
+Same-process native replacement and intentional failed-package rollback were
+tested in an isolated Blender profile, including preservation of previews,
+foliage counts, clocks, settings and the automatic-check preference. Fixture
+versions used for that test are not published releases.
