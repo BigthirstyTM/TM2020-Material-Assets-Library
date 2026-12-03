@@ -99,15 +99,16 @@ def draw_palette_grid(layout, context, columns=3, scale=1.):
     scene=context.scene
     grid=layout.grid_flow(row_major=True,columns=columns,even_columns=True,even_rows=True,align=True)
     material=context.object.active_material if context.object and context.object.type=='MESH' else None
-    material_row=record(material)
+    material_rows=[record(obj.active_material) for obj in selected_meshes(context)]
+    material_rows=[row for row in material_rows if row]
     for name,variant,colors in editor_palette_rows(scene.mtb_palette_colorblind):
         cell=grid.box();cell.label(text=name)
         swatches=cell.row(align=True);swatches.scale_y=scale
         for choice,color in zip(('White','Green','Blue','Red','Black'),colors):
-            valid=True
-            if material_row:
-                try:palette_rgb(material_row,choice,variant)
-                except ValueError:valid=False
+            valid=False
+            for material_row in material_rows:
+                try:palette_rgb(material_row,choice,variant);valid=True;break
+                except ValueError:pass
             button=swatches.row(align=True);button.enabled=valid
             op=button.operator(MTB_OT_palette_slot.bl_idname,text='',icon_value=palette_icon(color),
                 depress=scene.mtb_palette_variant==variant and scene.mtb_palette_choice==choice)
@@ -355,16 +356,17 @@ def set_target_color(material, color):
 
 
 def local_active_material(obj):
-    """Fork only the active object's slot, leaving the library and shared mesh alone."""
+    """Isolate this object slot from linked/shared materials and shared meshes."""
     if obj is None or obj.type != 'MESH' or obj.library or not obj.is_editable:
         raise ValueError('Select an editable local mesh object')
     source = obj.active_material
     if source is None:
         raise ValueError('Select a material slot first')
-    if not source.library:
+    slot = obj.material_slots[obj.active_material_index]
+    shared = source.users - int(source.use_fake_user) > 1 or (slot.link == 'DATA' and obj.data.users > 1)
+    if not source.library and not shared:
         return source
     local = source.copy()
-    slot = obj.material_slots[obj.active_material_index]
     previous_link = slot.link
     try:
         # DATA slots can belong to other objects too. An OBJECT slot isolates
@@ -385,10 +387,21 @@ def get_active_target_color(obj):
     return get_target_color(material) if material else (1., 1., 1.)
 
 
+def selected_meshes(context, anchor=None):
+    # Works in both the 3D sidebar and the floating Properties window.
+    objects=[o for o in context.view_layer.objects if o.type=='MESH' and o.select_get()
+             and not o.library and o.is_editable]
+    if anchor is not None and anchor not in objects:
+        return [anchor]
+    return objects
+
+
 def set_active_target_color(obj, color):
     if not supports_target_color(obj.active_material):
         raise ValueError('This material does not support native TargetColor export')
-    apply_target_color(local_active_material(obj), color)
+    for target in selected_meshes(bpy.context, anchor=obj):
+        if supports_target_color(target.active_material):
+            apply_target_color(local_active_material(target), color)
 
 
 def preview_active_palette(obj, choice, variant='classic'):
@@ -403,6 +416,23 @@ def preview_active_palette(obj, choice, variant='classic'):
             raise ValueError('No audited native color table for this material')
         palette_rgb(row, choice, variant)
     preview_palette(local_active_material(obj), choice, variant)
+
+
+def preview_selected_palette(context, choice, variant):
+    """Each selected mesh resolves its own native table/mask on its active slot."""
+    applied=[];skipped=[]
+    for obj in selected_meshes(context):
+        source=obj.active_material
+        if source is None or (choice!='Default' and not record(source)):
+            skipped.append(obj.name);continue
+        if choice=='Default' and BACKUP not in source:
+            continue
+        try:
+            preview_active_palette(obj,choice,variant)
+        except (ValueError,RuntimeError) as error:
+            skipped.append(obj.name+': '+str(error));continue
+        applied.append(obj)
+    return applied,skipped
 
 
 class MTB_OT_local_material(bpy.types.Operator):
@@ -456,34 +486,34 @@ class MTB_OT_palette_preview(bpy.types.Operator):
     restore: bpy.props.BoolProperty(default=False, options={'SKIP_SAVE'})
 
     def execute(self, context):
-        try:
-            preview_active_palette(context.object, 'Default' if self.restore else context.scene.mtb_palette_choice,
-                                   context.scene.mtb_palette_variant)
-            if self.restore: context.scene.mtb_palette_choice='Default'
-        except ValueError as error:
-            self.report({'ERROR'}, str(error)); return {'CANCELLED'}
+        choice='Default' if self.restore else context.scene.mtb_palette_choice
+        applied,skipped=preview_selected_palette(context,choice,context.scene.mtb_palette_variant)
+        if not applied and choice!='Default':
+            self.report({'ERROR'},'No selected mesh has a compatible palette material');return {'CANCELLED'}
+        if self.restore:context.scene.mtb_palette_choice='Default'
         return {'FINISHED'}
 
 
 class MTB_OT_palette_slot(bpy.types.Operator):
     bl_idname = 'tm_materials_toolbox.palette_slot'
     bl_label = 'Choose Native Palette Slot'
-    bl_description = 'Preview this native slot; for a placed map item also set its exported item color index. The target map must use the matching palette'
+    bl_description = 'Preview this native slot on all selected compatible meshes; placed map items also receive the native item color index. The target map must use the matching palette'
     bl_options = {'REGISTER', 'UNDO'}
     choice: bpy.props.EnumProperty(items=PALETTE_ITEMS)
     variant: bpy.props.StringProperty(default='', options={'SKIP_SAVE'})
 
     def execute(self, context):
-        try:
-            variant=self.variant or context.scene.mtb_palette_variant
-            if variant not in {v[0] for v in VARIANT_ITEMS}:raise ValueError('Unknown native palette')
-            preview_active_palette(context.object, self.choice, variant)
-        except ValueError as error:
-            self.report({'ERROR'}, str(error)); return {'CANCELLED'}
-        context.scene.mtb_palette_variant = variant
-        context.scene.mtb_palette_choice = self.choice
-        if context.object in map_items([context.object]):
-            context.object.tm_map_object_difficultycolor = self.choice
+        variant=self.variant or context.scene.mtb_palette_variant
+        if variant not in {v[0] for v in VARIANT_ITEMS}:
+            self.report({'ERROR'},'Unknown native palette');return {'CANCELLED'}
+        applied,skipped=preview_selected_palette(context,self.choice,variant)
+        if not applied:
+            self.report({'ERROR'},'No selected mesh has a compatible palette material');return {'CANCELLED'}
+        context.scene.mtb_palette_variant=variant
+        context.scene.mtb_palette_choice=self.choice
+        for obj in map_items(applied):
+            obj.tm_map_object_difficultycolor=self.choice
+        if skipped:self.report({'INFO'},f'Applied to {len(applied)} meshes; skipped {len(skipped)} incompatible meshes')
         return {'FINISHED'}
 
 
