@@ -1,14 +1,14 @@
 # Material Settings — version 0.3.5
 
 Open **3D Viewport > N > Materials Toolbox > Material Settings**. Enable
-Blendermania for export controls. Version 0.3.5 is published on the
+Blendermania for export controls. Version 0.3.6 is published on the
 [installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/).
 
 ## Color: three different operations
 
 **Editor Color — placed map items** sets Blendermania's native
 `tm_map_object_difficultycolor` on selected map-item objects that have an item
-path. Choose Default, White, Green, Blue, Red or Black and press **Set Selected
+path. Choose Default or Slot 1?5 and press **Set Selected
 Map Item Colors**. Use Blendermania's map-placement export. This is the native
 editor palette index of the whole placed item. It is not stored by standalone
 item export, and it cannot give two materials on the same item independent
@@ -17,7 +17,15 @@ palette slots. Default removes the palette override; White selects slot zero.
 **Brush palette — Blender preview** uses audited palettes for all 86 brush-badge
 materials. All 13 native map palette names (Classic, Stunt, Red, Orange, Yellow,
 Lime, Green, Cyan, Blue, Purple, Pink, White, Black) and their colorblind variants
-are included. The five numbered swatches choose a slot directly. Preview is
+are included. The **Color Palettes** overview follows the game layout: three columns of
+named cards, each with five clickable colour swatches. Classic, Stunt, Red,
+Orange, Yellow, Lime, Green, Cyan, Blue, Purple, Pink and White match the shown
+game overview; Black is also available from the native data. Use **Expand**
+for a larger popup and **Colorblind** for the alternate native palettes.
+Each click chooses both the palette and its slot immediately. The overview
+uses native Default-table display colours, while the actual shader still
+resolves the slot through its material-specific table and mask. These RGB
+values can differ, just as multiple material tables can share a native slot. Preview is
 connected for all 86 materials. Version 0.3.5 audits their actual active shader
 paths, including modern projected groups, legacy colour chains, ice internal
 layers, self-illumination and Vista sponsor decals. The native mask-alpha /
@@ -32,7 +40,7 @@ not visibly recolour; the tool does not invent an unmasked tint. Identical
 native table entries can also make two slots look the same. One conflicting
 Canopy table slot remains refused rather than guessed.
 
-Default restores all affected node-output and group-input values, including
+**Restore Original Preview** restores all affected node-output and group-input values, including
 after saving/reopening or disabling the add-on. Existing previews from older
 development versions retain their original restore values. After updating,
 restart Blender and select a swatch again to repair an existing scene copy.

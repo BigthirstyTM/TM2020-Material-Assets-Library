@@ -6,9 +6,9 @@ be added without changing the Materials Library extension.
 
 Use the [Materials Toolbox installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/)
 for the installation button, instructions and four actual Blender examples.
-Version **0.3.5** is published. The public download, native installation, restart and sprite generation passed verification.
+Version **0.3.6** is published. The public download, native installation, restart and sprite generation passed verification.
 
-Version **0.3.5** adds [Material Settings](MATERIAL-SETTINGS.md):
+Version **0.3.6** adds [Material Settings](MATERIAL-SETTINGS.md):
 native placed-item palettes, supported export colors, masked palette previews,
 mesh UV scaling, custom UV animation controls and Tree Model leaf controls.
 The native material color picker updates the selected material immediately and
@@ -16,7 +16,7 @@ uses the same color as Blendermania's standalone exporter (including CustomIce).
 Library-linked materials are automatically copied into the selected object's
 active material slot before a color edit, preserving native export identity.
 The palette preview includes 13 native palette names, colorblind variants and
-five slot swatches; the map-wide palette must currently be chosen in the target
+a game-style grid with five clickable swatches per palette, a colorblind toggle and a larger Expand popup; the map-wide palette must currently be chosen in the target
 map editor. Swatches set the item color when used on placed map items.
 Fixed brush color per standalone material still requires converter support;
 the preview must not be mistaken for that export feature.
