@@ -143,7 +143,7 @@ class MTB_PT_animation(bpy.types.Panel):
     bl_idname = 'MTB_PT_animation'
     bl_space_type = 'VIEW_3D'
     bl_region_type = 'UI'
-    bl_category = 'Materials Toolbox'
+    bl_category = 'TM Materials Toolbox'
     bl_order = 20
     bl_options = {'DEFAULT_CLOSED'}
 
@@ -181,7 +181,7 @@ class MTB_PT_animation(bpy.types.Panel):
             body.prop(scene, 'mtb_simulate_gameplay')
             if not scene.mtb_simulate_gameplay:
                 body.prop(scene, 'mtb_gameplay_time')
-            ui.note(body, 'Preview approximation of gameplay timing.', context, icon='INFO')
+            ui.markdown(body, '**Preview approximation** of gameplay timing.')
 
 
 CLASSES = (MTB_OT_animation_connect, MTB_OT_animation_disconnect, MTB_PT_animation)

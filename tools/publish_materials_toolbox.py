@@ -194,7 +194,7 @@ try:
     releases = api(prefix + '/releases?per_page=100&fresh=' + str(time.time_ns()))
     release = next((r for r in releases if r['tag_name'] == PLAN['tag']), None)
     if release is None:
-        command(GH, 'release', 'create', PLAN['tag'], '--repo', PLAN['repo'], '--target', 'main', '--draft', '--latest=false', '--title', 'Materials Toolbox | Blender 5.3 Add-on Extension', '--notes-file', OUT / 'release-notes.md')
+        command(GH, 'release', 'create', PLAN['tag'], '--repo', PLAN['repo'], '--target', 'main', '--draft', '--latest=false', '--title', 'TM Materials Toolbox | Blender 5.3 Add-on Extension', '--notes-file', OUT / 'release-notes.md')
         for attempt in range(6):
             release = next((r for r in api(prefix + '/releases?per_page=100&fresh=' + str(time.time_ns())) if r['tag_name'] == PLAN['tag']), None)
             if release:

@@ -3,7 +3,7 @@ from pathlib import Path
 import re
 
 BASE = 'https://bigthirstytm.github.io/TM2020-Material-Assets-Library/'
-NAV = '<nav aria-label="Installation pages" style="display:flex;gap:12px;flex-wrap:wrap;margin:0 0 36px"><a class="button" href="' + BASE + '">Materials Library</a><a class="button" href="' + BASE + 'studio-lights/">Studio Lights</a><a class="button" href="' + BASE + 'materials-toolbox/">Materials Toolbox</a></nav>'
+NAV = '<nav aria-label="Installation pages" style="display:flex;gap:12px;flex-wrap:wrap;margin:0 0 36px"><a class="button" href="' + BASE + '">Materials Library</a><a class="button" href="' + BASE + 'studio-lights/">Studio Lights</a><a class="button" href="' + BASE + 'materials-toolbox/">TM Materials Toolbox</a></nav>'
 DRAG = "document.querySelectorAll('a[draggable=\"true\"]').forEach(function(button){button.addEventListener('dragstart',function(e){const u=this.href;e.dataTransfer.setData('text/uri-list',u);e.dataTransfer.setData('text/plain',u);e.dataTransfer.effectAllowed='copy';});});"
 STYLE = '''<style id="installation-navigation-style">nav[aria-label="Installation pages"] .button{background:#304c68;color:#e5f1ff;border:1px solid #54779b;box-shadow:none;cursor:pointer;padding:12px 20px}nav[aria-label="Installation pages"] .button:hover{background:#3c6083}nav[aria-label="Installation pages"] .button:focus-visible{outline:3px solid #a7ceff;outline-offset:3px}.library-title{max-width:none;white-space:nowrap;font-size:clamp(1.1rem,4.2vw,3.7rem);margin-bottom:12px}.library-subtitle{margin:0 0 24px;color:#aebac6;font-size:.9rem;font-weight:400;letter-spacing:normal;text-transform:none}section[data-tool-summary][hidden]{display:none!important}@media(max-width:620px){.library-title{white-space:normal}}</style>'''
 
@@ -22,7 +22,7 @@ def organize(directory):
     text = text.replace('<main>', '<main>' + NAV, 1)
     for ident, folder, title, description in [
         ('viewport-hdris', 'studio-lights', 'Studio Lights', '20 original Trackmania HDRIs for Blender’s Material Preview lighting.'),
-        ('materials-toolbox', 'materials-toolbox', 'Materials Toolbox', 'Optional material tools, starting with vegetation sprite previews.')]:
+        ('materials-toolbox', 'materials-toolbox', 'TM Materials Toolbox', 'Optional material tools, starting with vegetation sprite previews.')]:
         pattern = r'<section id="' + ident + r'".*?</section>'
         match = re.search(pattern, text, flags=re.S)
         assert match, ident

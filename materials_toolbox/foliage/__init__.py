@@ -209,7 +209,7 @@ class TM_PT_foliage(bpy.types.Panel):
     bl_idname = 'TM_PT_foliage'
     bl_space_type = 'VIEW_3D'
     bl_region_type = 'UI'
-    bl_category = 'Materials Toolbox'
+    bl_category = 'TM Materials Toolbox'
     bl_order = 10
     bl_options = {'DEFAULT_CLOSED'}
 
@@ -240,7 +240,7 @@ CLASSES = (TM_OT_foliage_refresh, TM_PT_foliage)
 
 def register():
     if hasattr(bpy.types.Scene, 'tm_foliage_enabled'):
-        raise RuntimeError('Disable Trackmania Foliage Preview before enabling Materials Toolbox; both provide the same foliage preview.')
+        raise RuntimeError('Disable Trackmania Foliage Preview before enabling TM Materials Toolbox; both provide the same foliage preview.')
     for cls in CLASSES:
         bpy.utils.register_class(cls)
     bpy.types.Scene.tm_foliage_enabled = bpy.props.BoolProperty(name='Automatic foliage preview', default=True)

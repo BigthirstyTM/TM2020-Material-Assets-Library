@@ -1,5 +1,11 @@
 # Changelog
 
+## TM Materials Toolbox 0.4.11
+
+- Rename the addon and sidebar to TM Materials Toolbox, preserving its extension ID and update repository.
+- Replace the expanded title block with a compact native box, bold Markdown title and one version number. Remove the repeated Updates version.
+- Use Blender 5.3 Markdown for preview/export badges and selected short explanations. Dynamic material names and controls remain plain text. Global theme settings are unchanged.
+
 ## Materials Library 1.0.9, Studio Lights 1.1.0 and Materials Toolbox 0.4.9 ? 2026-12-03
 
 - Reconstruct direct sun/moon lighting for all 20 moods from measurements in the running game, retaining the native ambient panoramas. Actual Blender scene comparisons and fidelity limits are included on the Studio Lights installation page.

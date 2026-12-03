@@ -45,7 +45,7 @@ def version(value):
 def update_entry(raw, current=None, blender_version=None):
     data=json.loads(raw)
     rows=[r for r in data.get('data',[]) if r.get('id')=='materials_toolbox']
-    if len(rows)!=1:raise ValueError('The update listing must contain exactly one Materials Toolbox')
+    if len(rows)!=1:raise ValueError('The update listing must contain exactly one TM Materials Toolbox')
     row=rows[0];target=version(row['version'])
     if target<=version(current or installed_version()):return None
     bv=blender_version or bpy.app.version[:3]
@@ -122,7 +122,7 @@ def request_check():
     def worker():
         try:emit('check',update_entry(fetch(INDEX+'?check='+str(time.time_ns()),1024*1024),current,bv))
         except Exception as error:emit('error',str(error))
-    threading.Thread(target=worker,daemon=True,name='Materials Toolbox update check').start()
+    threading.Thread(target=worker,daemon=True,name='TM Materials Toolbox update check').start()
     return True
 
 
@@ -139,7 +139,7 @@ def request_download():
             validate_archive(path,entry);emit('download',(path,entry))
         except Exception as error:
             shutil.rmtree(directory,ignore_errors=True);emit('error',str(error))
-    threading.Thread(target=worker,daemon=True,name='Materials Toolbox update download').start()
+    threading.Thread(target=worker,daemon=True,name='TM Materials Toolbox update download').start()
     return True
 
 
@@ -214,7 +214,7 @@ def install_verified(path,entry):
     validate_archive(path,entry)
     import addon_utils
     parts=PACKAGE.split('.')
-    if len(parts)!=3 or parts[0]!='bl_ext':raise RuntimeError('Install Materials Toolbox as a Blender extension to use in-app updates')
+    if len(parts)!=3 or parts[0]!='bl_ext':raise RuntimeError('Install TM Materials Toolbox as a Blender extension to use in-app updates')
     repo=parts[1];package=sys.modules[PACKAGE]
     if version(entry['version'])<=version(installed_version()):raise ValueError('This update is no longer newer than the installed version')
     saved=snapshot(package);directory=Path(tempfile.mkdtemp(prefix='materials-toolbox-rollback-'));backup=directory/'previous.zip'
@@ -258,7 +258,7 @@ def install_callback(path,entry):
         current=sys.modules.get(PACKAGE)
         if current and hasattr(current,'updater') and not current.updater.STATE['message'].startswith('Update failed; previous version restored:'):
             current.updater.STATE.update(phase='error',message=str(error))
-        print('Materials Toolbox update:',error)
+        print('TM Materials Toolbox update:',error)
     finally:shutil.rmtree(path.parent,ignore_errors=True)
     return None
 
@@ -273,7 +273,7 @@ def drain():
             if kind=='download':shutil.rmtree(value[0].parent,ignore_errors=True)
             continue
         if kind=='error':STATE.update(phase='error',message=value)
-        elif kind=='check':STATE.update(phase='ready' if value else 'current',entry=value,message='Update available: '+value['version'] if value else 'Materials Toolbox is up to date')
+        elif kind=='check':STATE.update(phase='ready' if value else 'current',entry=value,message='Update available: '+value['version'] if value else 'TM Materials Toolbox is up to date')
         elif kind=='download':
             if not allowed():
                 shutil.rmtree(value[0].parent,ignore_errors=True);STATE.update(phase='error',message='Online Access was disabled; update cancelled')
@@ -302,14 +302,14 @@ class MTB_Preferences(bpy.types.AddonPreferences):
 class MTB_OT_check_update(bpy.types.Operator):
     bl_idname='tm_materials_toolbox.check_update'
     bl_label='Check for Updates'
-    bl_description='Check the official Materials Toolbox repository; requires Blender Online Access'
+    bl_description='Check the official TM Materials Toolbox repository; requires Blender Online Access'
     def execute(self,context):request_check();redraw();return {'FINISHED'}
 
 
 class MTB_OT_install_update(bpy.types.Operator):
     bl_idname='tm_materials_toolbox.install_update'
-    bl_label='Update Materials Toolbox'
-    bl_description='Download the verified update and reload Materials Toolbox using Blender’s extension installer without restarting Blender'
+    bl_label='Update TM Materials Toolbox'
+    bl_description='Download the verified update and reload TM Materials Toolbox using Blender’s extension installer without restarting Blender'
     @classmethod
     def poll(cls,context):return not _busy and STATE['phase']=='ready' and allowed()
     def execute(self,context):request_download();redraw();return {'FINISHED'}
@@ -318,13 +318,10 @@ class MTB_OT_install_update(bpy.types.Operator):
 class MTB_PT_updates(bpy.types.Panel):
     bl_label='Updates'
     bl_idname='MTB_PT_updates'
-    bl_space_type='VIEW_3D';bl_region_type='UI';bl_category='Materials Toolbox';bl_order=1
+    bl_space_type='VIEW_3D';bl_region_type='UI';bl_category='TM Materials Toolbox';bl_order=1
     bl_icon='FILE_REFRESH'
     def draw_header(self,context):
         ui.accent(self.layout,'update')
-
-    def draw_header_preset(self,context):
-        self.layout.label(text='v'+installed_version())
 
     def draw(self,context):
         ensure_timer()

@@ -585,7 +585,7 @@ class MTB_PT_material_settings(bpy.types.Panel):
     bl_idname = 'MTB_PT_material_settings'
     bl_space_type = 'VIEW_3D'
     bl_region_type = 'UI'
-    bl_category = 'Materials Toolbox'
+    bl_category = 'TM Materials Toolbox'
     bl_order = 30
 
     bl_icon = 'MATERIAL'
@@ -622,7 +622,7 @@ class MTB_PT_material_settings(bpy.types.Panel):
                 op.restore = True
                 if context.object and context.object in map_items([context.object]):
                     ui.note(box, 'Also sets this placed item export slot.', context, icon='INFO')
-                ui.note(box, 'Standalone brush color export is unsupported.', context, icon='INFO')
+                ui.markdown(box, '**Preview only:** standalone brush color export is unsupported.')
                 ui.note(box, 'Swatches show the default game palette. Material tables and masks can change RGB.', context)
                 if row and any(t.get('palette_sources', {}).get(scene.mtb_palette_variant) == 'default_table_fallback' for t in row['tables']):
                     ui.note(box, 'Default-table fallback preview.', context, icon='INFO')
@@ -637,7 +637,7 @@ class MTB_PT_material_settings(bpy.types.Panel):
                     box.prop(context.object, 'mtb_active_target_color', text='Color')
                     if not material.library:
                         box.prop(material, 'useColor', text='Export color override')
-                    ui.note(box, 'Live TargetColor. Choosing a color enables its export.', context)
+                    ui.markdown(box, '**Export:** choosing a color enables its TargetColor override.')
                 else:
                     ui.note(box, 'Native color node is missing.', context, icon='ERROR')
         box = ui.section(layout, 'uv', 'UV Coordinates', 'UV', 'export')
@@ -648,7 +648,7 @@ class MTB_PT_material_settings(bpy.types.Panel):
             ui.note(box, 'Live on selected meshes, for active material faces.', context)
             if scene.get('mtb_uv_status'):
                 ui.note(box, scene['mtb_uv_status'], context, icon='INFO')
-            ui.note(box, 'World-projected textures keep their original scale.', context)
+            ui.markdown(box, '**UV meshes only.** World-projected textures keep their original scale.')
         props = getattr(material, 'tm_asset_properties', None)
         custom = bool(props and props.is_asset and props.asset_type == 'CUSTOMMATERIAL')
         if custom:

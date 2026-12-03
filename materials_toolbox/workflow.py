@@ -220,7 +220,7 @@ class MTB_PT_organize(bpy.types.Panel):
     bl_label = 'Material Cleanup'
     bl_space_type = 'VIEW_3D'
     bl_region_type = 'UI'
-    bl_category = 'Materials Toolbox'
+    bl_category = 'TM Materials Toolbox'
     bl_order = 40
     bl_options = {'DEFAULT_CLOSED'}
 
