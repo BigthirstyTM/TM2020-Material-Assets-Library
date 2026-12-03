@@ -1,7 +1,7 @@
 # Material Settings — version 0.3.5
 
 Open **3D Viewport > N > Materials Toolbox > Material Settings**. Enable
-Blendermania for export controls. Version 0.3.6 is published on the
+Blendermania for export controls. Version 0.3.7 is published on the
 [installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/).
 
 ## Color: three different operations
@@ -21,7 +21,11 @@ are included. The **Color Palettes** overview follows the game layout: three col
 named cards, each with five clickable colour swatches. Classic, Stunt, Red,
 Orange, Yellow, Lime, Green, Cyan, Blue, Purple, Pink and White match the shown
 game overview; Black is also available from the native data. Use **Expand**
-for a larger popup and **Colorblind** for the alternate native palettes.
+for a separate, persistent Blender window and **Colorblind** for the alternate
+native palettes. Clicking outside that window keeps it open. Drag its edges
+to resize it; use **Swatch size** to scale the buttons and **Columns** to choose
+one to six card columns. Close it using the window close button. Expand reuses
+an already open palette window rather than creating duplicates.
 Each click chooses both the palette and its slot immediately. The overview
 uses native Default-table display colours, while the actual shader still
 resolves the slot through its material-specific table and mask. These RGB
