@@ -280,7 +280,7 @@ def tick():
     drain()
     preferences=bpy.context.preferences.addons.get(PACKAGE)
     auto=preferences.preferences.auto_check if preferences else False
-    if auto and allowed() and not _busy and STATE['phase']!='installing' and time.monotonic()-_last_check>3600:request_check()
+    if auto and allowed() and not _busy and STATE['phase']!='installing' and (_last_check==0. or time.monotonic()-_last_check>3600):request_check()
     return .5
 
 
