@@ -1,0 +1,64 @@
+﻿"""Prepare a separate Toolbox settings release from the current published site."""
+import argparse,hashlib,json,re,shutil,tomllib
+from pathlib import Path
+p=argparse.ArgumentParser();p.add_argument('--workspace',type=Path,required=True);p.add_argument('--state',type=Path,required=True)
+a=p.parse_args();root=a.workspace.resolve();out=a.state.resolve();source=Path(__file__).resolve().parents[1]
+manifest=tomllib.loads((source/'materials_toolbox/blender_manifest.toml').read_text(encoding='utf-8'))
+version=manifest['version'];repo='BigthirstyTM/TM2020-Material-Assets-Library';base='https://bigthirstytm.github.io/TM2020-Material-Assets-Library/'
+archive=root/'share/material-settings'/('materials_toolbox-'+version+'.zip');digest=hashlib.sha256(archive.read_bytes()).hexdigest()
+plan=dict(repo=repo,tag='materials-toolbox-v'+version,archive=archive.relative_to(root).as_posix(),archive_url='https://github.com/'+repo+'/releases/download/materials-toolbox-v'+version+'/'+archive.name,repository_url=base+'materials-toolbox/index.json',pages_url=base,sha256=digest,bytes=archive.stat().st_size)
+out.mkdir(parents=True,exist_ok=True)
+(out/'publication-plan.json').write_text(json.dumps(plan,indent=2),encoding='utf-8')
+# The caller fetches a current remote-library checkout first. Never regress a
+# newer live page from an old staged animation/foliage screenshot template.
+checkout=out/'pages-checkout';page=(checkout/'materials-toolbox/index.html').read_text(encoding='utf-8')
+section=re.search(r'<section id="materials-toolbox".*?</section>',page,re.S).group()
+section=re.sub(r'materials-toolbox-v\d+\.\d+\.\d+','materials-toolbox-v'+version,section)
+section=re.sub(r'materials_toolbox-\d+\.\d+\.\d+\.zip',archive.name,section)
+section=re.sub(r'Version \d+\.\d+\.\d+','Version '+version,section)
+section=section.replace('Materials Toolbox: foliage and animation previews','Materials Toolbox: foliage, animation and material settings')
+settings='''<div id="material-settings"><h3>Material Settings: palettes and masked colour previews</h3>
+<p>Select your mesh and open <strong>N &gt; Materials Toolbox &gt; Material Settings</strong>. Brush-badge materials offer 13 native palette names, their colourblind variants and five numbered colour slots. Click a swatch for an immediate masked Blender preview. Library-linked materials are automatically copied into the active object slot so the library and other objects using the linked material remain intact.</p>
+<figure style="margin:20px 0"><a href="materials-toolbox/brush-mask-examples.png"><img loading="lazy" src="materials-toolbox/brush-mask-preview.png" alt="Actual Blender render comparisons of RoadIce, TrackWall and DecalPlatform with Classic and Stunt colour slots and separate opacity" style="display:block;width:100%;height:auto;border-radius:8px"></a><figcaption>Actual Blender renders: UV plane and angled cube, Classic slots 2/3, Stunt slot 2, and opacity. Ice internal layers, projected colours and decal coverage keep their separate roles. Open the image for more examples.</figcaption></figure>
+<ol><li>Apply a brush-badge asset and select its material slot.</li><li>Choose a native palette and click one of its five numbered swatches. Some slots intentionally have the same colour.</li><li>Choose <strong>Default</strong> to restore the original preview. After updating, restart Blender and click a swatch again to correct an existing scene copy.</li></ol>
+<p>All 86 brush materials were checked in Blender on a UV plane and angled cube. 85 respond to the tested palettes; <strong>CanopyGlass has zero native mask alpha</strong> and does not visibly recolour. One ambiguous Canopy table slot is refused. Where a named palette is missing from the material table, the UI identifies a native Default-table fallback; its runtime selection still needs game validation.</p>
+<details><summary>Which changes are exported?</summary><p><strong>Brush palette swatches are Blender previews, not a fixed per-material colour override in standalone Item export.</strong> For placed map items, a swatch also sets the native whole-item colour slot; select the matching map-wide palette in the game editor. For native Custom/TargetColor materials supported by Blendermania, the live material colour picker writes the same colour property used by its exporter.</p><p>Other controls include active-material face UV scaling, supported custom-material UV animation settings, Tree Model leaf emission and native physics/gameplay overrides. UV scaling edits mesh coordinates; it does not rescale native world projection. Terrain sprite density and native game-driven animation speed are not standalone shader overrides. Foliage Preview remains an approximate Blender visualization.</p></details>
+<p><a href="https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/blob/main/docs/MATERIAL-SETTINGS.md">Material Settings guide and export limits</a> · <a href="https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/blob/main/docs/BRUSH-MASK-AUDIT.md">All 86 material checks</a></p></div>'''
+assert 'id="material-settings"' not in section
+section=section.replace('<details><summary>Install from Disk',settings+'\n<details><summary>Install from Disk',1)
+assert 'id="material-settings"' in section
+(out/'section.html').write_text(section,encoding='utf-8')
+site=out/'site/materials-toolbox';shutil.copytree(checkout/'materials-toolbox',site,dirs_exist_ok=True)
+entry={k:v for k,v in manifest.items() if k in ('schema_version','id','version','name','tagline','maintainer','type','blender_version_min','license','tags','permissions','website')}
+entry.update(archive_url=plan['archive_url'],archive_size=plan['bytes'],archive_hash='sha256:'+digest)
+(site/'index.json').write_text(json.dumps(dict(version='v1',blocklist=[],data=[entry]),indent=2),encoding='utf-8')
+shutil.copyfile(source/'docs/images/brush-mask-examples.png',site/'brush-mask-examples.png')
+# Crop actual render rows; no generated/illustrated substitutes.
+import sys
+sys.path.insert(0,str(root/'.tools/page-tools'))
+from PIL import Image
+image=Image.open(site/'brush-mask-examples.png');image.crop((0,0,image.width,110+3*158)).save(site/'brush-mask-preview.png')
+notes='''Materials Toolbox 0.3.5 adds Material Settings and corrects masked palette previews across all 86 brush-badge materials.
+
+- Native palette selector: 13 names, colourblind variants and five slot swatches.
+- Correct active colour controls for projected groups; native mask-alpha/chroma reconstruction replaces legacy HSV mixing. RoadIce internal layers, TrackWall and decals keep their separate roles. Eight Vista sponsor adapters now include their source colour masks.
+- Automatically create an editable material copy in the active object slot when editing a library-linked material. Restore previews with Default, including after save/reopen.
+- Supported native Custom/TargetColor materials have a live colour picker sharing Blendermania's export colour property. Mesh UV, supported custom UV animation, Tree Model leaf and native physics/gameplay controls are also included.
+- Existing foliage and shared Blendermania animation previews remain included.
+
+All 86 materials were rendered on UV planes and angled cubes across three native palette/slot choices, with separate invariant opacity passes. 85 respond; CanopyGlass has zero native mask alpha. Equal table entries can yield equal colours. One ambiguous Canopy slot is refused. Native Default-table fallbacks are identified and need runtime validation. No new game test is claimed.
+
+Brush palettes are Blender previews: fixed per-material brush colour in standalone Item export is not implemented. Placed map items use a whole-item slot and the target map palette. Supported native TargetColor export is separate. See the Material Settings guide for exact export scope.
+
+Restart Blender after updating and click a swatch again for an existing material copy. Update through Preferences > Get Extensions > Check for Updates, or use the installation-page drag button. The remote Materials Library and Studio Lights do not require updating for this change. Offline editions remain deferred.
+'''
+(out/'release-notes.md').write_text(notes,encoding='utf-8')
+# Scan the actual archive, never infer cleanliness merely from a source tree.
+import zipfile
+with zipfile.ZipFile(archive) as z:
+ for name in z.namelist():
+  assert not name.startswith(('/','\\')) and '..' not in Path(name).parts
+  if name.endswith(('.py','.json','.md','.toml')):
+   assert not re.search(rb'(?i)C:[/\\]Users|micph|ik-wil-de-nieuwe-assets',z.read(name)),name
+(out/'verification.json').write_text(json.dumps(dict(zip_sha256=digest,private_paths_absent=True),indent=2),encoding='utf-8')
+print(json.dumps(plan))

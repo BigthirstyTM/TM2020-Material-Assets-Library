@@ -1,14 +1,14 @@
 # Materials Toolbox
 
 Materials Toolbox is a separate optional Blender 5.3 extension for tools used
-with the material library. It includes Foliage Preview and Material Animation Preview. More tools can
+with the material library. It includes Foliage Preview, Material Animation Preview and Material Settings. More tools can
 be added without changing the Materials Library extension.
 
 Use the [Materials Toolbox installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/)
 for the installation button, instructions and four actual Blender examples.
-Version **0.2.1** is published. The public download, native installation, restart and sprite generation passed verification.
+Version **0.3.5** is published. The public download, native installation, restart and sprite generation passed verification.
 
-Development version **0.3.5** adds [Material Settings](MATERIAL-SETTINGS.md):
+Version **0.3.5** adds [Material Settings](MATERIAL-SETTINGS.md):
 native placed-item palettes, supported export colors, masked palette previews,
 mesh UV scaling, custom UV animation controls and Tree Model leaf controls.
 The native material color picker updates the selected material immediately and

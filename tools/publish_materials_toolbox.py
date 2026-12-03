@@ -140,6 +140,24 @@ assert a.disconnect()==3
 assert before==[(x.name,x.path) for x in bpy.context.preferences.filepaths.asset_libraries]
 assert bpy.context.scene.world==world
 print('PUBLIC_SHARED_ANIMATION_CLOCK_PASSED')
+
+# Public ZIP must contain working settings/mask adapters, not just old tools.
+if hasattr(toolbox, 'settings'):
+ settings=toolbox.settings
+ rows=list(settings.palettes().values())
+ with bpy.data.libraries.load(LIBRARY,link=False) as (src,dst):
+  dst.materials=[r['name'] for r in rows]
+ assert len(dst.materials)==86
+ for material in dst.materials:
+  asset_id=material.get('tm_asset_id')
+  settings.preview_palette(material,'Green')
+  assert settings.BACKUP in material
+  settings.preview_palette(material,'Blue')
+  settings.preview_palette(material,'Default')
+  assert settings.BACKUP not in material
+  assert material.get('tm_asset_id')==asset_id
+ print('PUBLIC_ALL_86_MASK_SETTINGS_PASSED')
+
 """
     preamble = 'ADDON_PARENT=' + repr(str(args.blendermania.resolve().parent)) + '\nDEPENDENCIES=' + repr(str(args.dependencies.resolve())) + '\nLIBRARY=' + repr(str(args.library.resolve())) + '\n'
     script.write_text(preamble + script.read_text(encoding='utf-8') + extra, encoding='utf-8')
@@ -219,7 +237,7 @@ try:
     organize(CHECKOUT)
     git('add', '--', 'index.html', 'materials-toolbox', 'studio-lights')
     if git('diff', '--cached', '--name-only').strip():
-        git('commit', '-m', 'Update Materials Toolbox with shared animation preview and comparison GIF')
+        git('commit', '-m', 'Update Materials Toolbox extension, instructions and rendered previews')
     git('push', 'origin', 'remote-library')
     save('waiting-for-pages')
     for attempt in range(60):
