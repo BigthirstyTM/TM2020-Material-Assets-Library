@@ -1,4 +1,4 @@
-﻿"""Verify native palette grid display and real swatch operations independently."""
+"""Verify native palette grid display and real swatch operations independently."""
 import sys,json,argparse
 from pathlib import Path
 from types import SimpleNamespace
@@ -48,9 +48,22 @@ def srgb(v):return round((12.92*v if v<=.0031308 else 1.055*v**(1/2.4)-.055)*255
 classic=next(s.editor_palette_rows())[2]
 assert len(classic)==5
 assert s.palette_rgb(s.record(obj.active_material),'Green','classic')!=classic[1]
+# Configure a real isolated Blender editor, without opening a user GUI window.
+window=bpy.context.window;area=window.screen.areas[0];old_type=area.type
+s.configure_palette_window(window)
+assert area.type=='PROPERTIES' and area.spaces.active.context=='MATERIAL'
+assert area.spaces.active.search_filter==''  # Background regions must not run RNA UI search callbacks
+assert s.MTB_PT_palette_window.poll(bpy.context)
+bpy.context.scene.mtb_palette_window_scale=2.2
+bpy.context.scene.mtb_palette_window_columns=5
+scaled=Layout();s.draw_palette_grid(scaled,bpy.context,columns=5,scale=2.2)
+assert scaled.columns==5 and abs(scaled.scale_y-2.2)<1e-6 and len(scaled.buttons)==65
+area.type=old_type
 name=obj.active_material.name;bpy.ops.wm.save_as_mainfile(filepath=str(a.output/'palette-grid.blend'))
 bpy.ops.wm.open_mainfile(filepath=str(a.output/'palette-grid.blend'),load_ui=False)
 assert bpy.context.scene.mtb_palette_colorblind and bpy.context.scene.mtb_palette_variant=='cyan'
+assert abs(bpy.context.scene.mtb_palette_window_scale-2.2)<1e-6 and bpy.context.scene.mtb_palette_window_columns==5
 s.unregister();assert not hasattr(bpy.types.Scene,'mtb_palette_colorblind')
-receipt=dict(passed=True,palette_cards=13,normal_buttons=65,colorblind_buttons=65,columns=3,linked_material_localized=True,native_item_slot_separate=True,display_table_separate=True,restore_and_save_reopen=True,game_tested=False)
+assert not hasattr(bpy.types.Scene,'mtb_palette_window_scale') and not s._palette_windows
+receipt=dict(passed=True,palette_cards=13,normal_buttons=65,colorblind_buttons=65,columns=3,linked_material_localized=True,native_item_slot_separate=True,display_table_separate=True,restore_and_save_reopen=True,persistent_editor_configured=True,scale_columns_save_reopen=True,interactive_window_tested=False,game_tested=False)
 (a.output/'verification.json').write_text(json.dumps(receipt,indent=2));print('PALETTE_GRID_PASSED',json.dumps(receipt))

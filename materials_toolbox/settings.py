@@ -10,6 +10,7 @@ PALETTE_ITEMS = [('Default', 'Default (no override)', '')] + [(key, 'Slot '+str(
 BACKUP = '_mtb_palette_preview_backup'
 _palettes = None
 _swatches = None
+_palette_windows = set()
 NATIVE_PALETTES = ('Classic', 'Stunt', 'Red', 'Orange', 'Yellow', 'Lime', 'Green',
                    'Cyan', 'Blue', 'Purple', 'Pink', 'White', 'Black')
 VARIANT_ITEMS = [('classic', 'Classic', ''), ('colorblind', 'Classic (colorblind)', '')] + [
@@ -93,14 +94,14 @@ def editor_palette_rows(colorblind=False):
         yield name,variant,colors
 
 
-def draw_palette_grid(layout, context, columns=3):
+def draw_palette_grid(layout, context, columns=3, scale=1.):
     scene=context.scene
     grid=layout.grid_flow(row_major=True,columns=columns,even_columns=True,even_rows=True,align=True)
     material=context.object.active_material if context.object and context.object.type=='MESH' else None
     material_row=record(material)
     for name,variant,colors in editor_palette_rows(scene.mtb_palette_colorblind):
         cell=grid.box();cell.label(text=name)
-        swatches=cell.row(align=True)
+        swatches=cell.row(align=True);swatches.scale_y=scale
         for choice,color in zip(('White','Green','Blue','Red','Black'),colors):
             valid=True
             if material_row:
@@ -112,21 +113,94 @@ def draw_palette_grid(layout, context, columns=3):
             op.choice=choice;op.variant=variant
 
 
+def palette_window(context):
+    return bool(context.window and context.window.as_pointer() in _palette_windows)
+
+
+def configure_palette_window(window):
+    """Only the newly duplicated area is changed; the main workspace stays put."""
+    area=window.screen.areas[0]
+    area.type='PROPERTIES'
+    area.spaces.active.context='MATERIAL'
+    # Filter this temporary editor to our palette panel. No global preferences
+    # or the original Properties editor are changed.
+    pointer=window.as_pointer()
+    _palette_windows.add(pointer)
+    area.tag_redraw()
+    if not bpy.app.background:
+        def filter_after_first_redraw():
+            if pointer not in _palette_windows:return None
+            try:
+                region=next((r for r in area.regions if r.type=='WINDOW'),None)
+                if region is None or area.type!='PROPERTIES':return None
+                # RNA search updates need the *new* editor's initialized region,
+                # not the launching sidebar or a headless uninitialized region.
+                with bpy.context.temp_override(window=window,area=area,region=region):
+                    area.spaces.active.search_filter='Color Palettes'
+            except ReferenceError:
+                pass  # Window was closed before its first redraw.
+            return None
+        bpy.app.timers.register(filter_after_first_redraw,first_interval=.2)
+
+
 class MTB_OT_palette_grid(bpy.types.Operator):
     bl_idname='tm_materials_toolbox.palette_grid'
     bl_label='Color Palettes'
-    bl_description='Open the native palette overview with five colour slots per palette'
+    bl_description='Open a persistent, resizable palette window; close it with its window close button'
+
+    @classmethod
+    def poll(cls,context):
+        return bool(context.window and context.area and not bpy.app.background)
 
     def invoke(self,context,event):
-        return context.window_manager.invoke_popup(self,width=500)
-
-    def draw(self,context):
-        self.layout.prop(context.scene,'mtb_palette_colorblind',text='Colorblind palettes')
-        draw_palette_grid(self.layout,context)
-        self.layout.label(text='Swatches select slots; material masks determine the result')
+        return self.execute(context)
 
     def execute(self,context):
+        alive={w.as_pointer() for w in context.window_manager.windows}
+        _palette_windows.intersection_update(alive)
+        if _palette_windows:
+            self.report({'INFO'},'The Color Palettes window is already open')
+            return {'FINISHED'}
+        previous=set(alive)
+        result=bpy.ops.screen.area_dupli('EXEC_DEFAULT')
+        if result!={'FINISHED'}:
+            self.report({'ERROR'},'Blender could not open a palette window')
+            return {'CANCELLED'}
+        window=next((w for w in context.window_manager.windows if w.as_pointer() not in previous),None)
+        if window is None:
+            self.report({'ERROR'},'No new palette window was created')
+            return {'CANCELLED'}
+        configure_palette_window(window)
         return {'FINISHED'}
+
+
+class MTB_PT_palette_window(bpy.types.Panel):
+    bl_label='Color Palettes'
+    bl_idname='MTB_PT_palette_window'
+    bl_space_type='PROPERTIES'
+    bl_region_type='WINDOW'
+    bl_context='material'
+    bl_order=-100
+
+    @classmethod
+    def poll(cls,context):
+        return palette_window(context)
+
+    def draw(self,context):
+        layout=self.layout;scene=context.scene
+        material=context.object.active_material if context.object and context.object.type=='MESH' else None
+        layout.label(text=material.name if material else 'Select a mesh material in the main window',icon='MATERIAL')
+        controls=layout.row(align=True)
+        controls.prop(scene,'mtb_palette_colorblind',text='Colorblind')
+        controls.prop(scene,'mtb_palette_window_scale',text='Swatch size')
+        controls.prop(scene,'mtb_palette_window_columns',text='Columns')
+        if material and record(material):
+            draw_palette_grid(layout,context,columns=scene.mtb_palette_window_columns,scale=scene.mtb_palette_window_scale)
+            op=layout.operator(MTB_OT_palette_preview.bl_idname,text='Restore Original Preview',icon='LOOP_BACK');op.restore=True
+        else:
+            layout.label(text='Choose a brush-badge material to preview its colours',icon='INFO')
+        layout.label(text='Resize this window by dragging its edges')
+        layout.label(text='Clicking elsewhere keeps this window open')
 
 
 def restore_preview(material):
@@ -612,7 +686,7 @@ class MTB_PT_tree_settings(bpy.types.Panel):
         layout.label(text='Uses Blendermania VegetTrees export fields')
 
 
-CLASSES = (MTB_OT_palette_grid, MTB_OT_local_material, MTB_OT_palette_preview, MTB_OT_palette_slot, MTB_OT_map_palette, MTB_OT_target_color, MTB_OT_scale_uv, MTB_OT_uv_animation,
+CLASSES = (MTB_OT_palette_grid, MTB_PT_palette_window, MTB_OT_local_material, MTB_OT_palette_preview, MTB_OT_palette_slot, MTB_OT_map_palette, MTB_OT_target_color, MTB_OT_scale_uv, MTB_OT_uv_animation,
            MTB_PT_material_settings, MTB_OT_leaf_position, MTB_PT_tree_settings)
 
 
@@ -625,6 +699,8 @@ def register():
         name='Color', description='Live color of the active material; linked materials are copied into this object slot',
         subtype='COLOR', size=3, min=0, max=1, get=get_active_target_color, set=set_active_target_color)
     bpy.types.Scene.mtb_palette_choice = bpy.props.EnumProperty(name='Editor color', items=PALETTE_ITEMS, default='Green')
+    bpy.types.Scene.mtb_palette_window_scale = bpy.props.FloatProperty(name='Swatch size',default=1.3,min=.6,max=3.,description='Height of swatches in the separate palette window')
+    bpy.types.Scene.mtb_palette_window_columns = bpy.props.IntProperty(name='Columns',default=3,min=1,max=6)
     bpy.types.Scene.mtb_palette_colorblind = bpy.props.BoolProperty(name='Colorblind palettes',default=False)
     bpy.types.Scene.mtb_palette_variant = bpy.props.EnumProperty(name='Native palette', items=VARIANT_ITEMS, default='classic')
     bpy.types.Scene.mtb_export_color = bpy.props.FloatVectorProperty(name='Export color', subtype='COLOR', size=4, default=(0., 1., 0., 1.), min=0, max=1)
@@ -633,13 +709,14 @@ def register():
 
 def unregister():
     global _swatches
+    _palette_windows.clear()
     if _swatches is not None:
         from bpy.utils import previews
         previews.remove(_swatches)
         _swatches = None
     for material in bpy.data.materials:
         if not material.library and BACKUP in material: restore_preview(material)
-    for name in ('mtb_palette_colorblind', 'mtb_palette_choice', 'mtb_palette_variant', 'mtb_export_color', 'mtb_uv_scale'):
+    for name in ('mtb_palette_window_scale', 'mtb_palette_window_columns', 'mtb_palette_colorblind', 'mtb_palette_choice', 'mtb_palette_variant', 'mtb_export_color', 'mtb_uv_scale'):
         delattr(bpy.types.Scene, name)
     del bpy.types.Material.mtb_target_color
     del bpy.types.Object.mtb_active_target_color
