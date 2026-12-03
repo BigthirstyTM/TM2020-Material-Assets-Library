@@ -26,6 +26,10 @@ settings='''<div id="material-settings"><h3>Material Settings: palettes and mask
 <p><a href="https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/blob/main/docs/MATERIAL-SETTINGS.md">Material Settings guide and export limits</a> · <a href="https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/blob/main/docs/BRUSH-MASK-AUDIT.md">All 86 material checks</a></p></div>'''
 section=re.sub(r'<div id="material-settings">.*?(?=<details><summary>Install from Disk)', '', section, flags=re.S)
 section=section.replace('<details><summary>Install from Disk',settings+'\n<details><summary>Install from Disk',1)
+section=re.sub(r'<div id="toolbox-updates">.*?</div>', '', section, flags=re.S)
+updates='''<div id="toolbox-updates"><h3>Update without restarting Blender</h3><p>Open <strong>N &gt; Materials Toolbox &gt; Materials Toolbox Updates</strong>. With Blender Online Access enabled, the add-on checks for updates after startup and then hourly. You can also click <strong>Check for Updates</strong>. An <strong>Update to ?</strong> button appears when a compatible newer version is available.</p><p>Click the update button to download the verified package and reload Materials Toolbox through Blender's native extension installer. Settings, masked colour previews, connected animation clocks and open palette windows are retained. A failed activation attempts to restore the previous version. The first installation of this updater needs one restart; subsequent Toolbox updates do not. Automatic checks can be disabled in the panel or add-on preferences. The Materials Library and Studio Lights remain separate installations.</p></div>'''
+section=section.replace('<details><summary>Install from Disk',updates+'\n<details><summary>Install from Disk',1)
+
 assert 'id="material-settings"' in section
 (out/'section.html').write_text(section,encoding='utf-8')
 site=out/'site/materials-toolbox';shutil.copytree(checkout/'materials-toolbox',site,dirs_exist_ok=True)
