@@ -6,9 +6,9 @@ be added without changing the Materials Library extension.
 
 Use the [Materials Toolbox installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/)
 for the installation button, instructions and four actual Blender examples.
-Version **0.4.4** is published. The public download, native installation, restart and sprite generation passed verification.
+Version **0.4.5** is published. The public download, native installation, restart and sprite generation passed verification.
 
-Version **0.4.4** includes [Material Settings](MATERIAL-SETTINGS.md):
+Version **0.4.5** includes [Material Settings](MATERIAL-SETTINGS.md):
 native placed-item palettes, supported export colors, masked palette previews,
 mesh UV scaling, custom UV animation controls and Tree Model leaf controls.
 The native material color picker updates the selected material immediately and
@@ -105,3 +105,13 @@ Version 0.4.4 also shows the installed version in the Updates panel header,
 even when collapsed. When a newer compatible version is available, the
 Update to <version> button uses Blender's red alert styling; the normal
 Check for Updates button stays neutral.
+
+Version 0.4.5 fixes update checks freezing after opening a blend file. The
+result-processing timer and deferred installation survive file loads. Manual
+checks and panel redraws restore a missing timer. Native GUI event-loop tests
+cover checks after loading files, a missing timer, and file loads during an
+in-flight check, without manually processing updater results.
+
+If 0.4.0?0.4.4 is stuck on Checking for updates, install the 0.4.5 ZIP once
+through Preferences > Get Extensions > Install from Disk. If the fixed files
+were already installed on disk, one Blender restart loads the repair.
