@@ -1,0 +1,1626 @@
+{
+  "game_build": "2026-02-02 17:51:19",
+  "openplanet": "1.29.14 next Public 6fd4200f",
+  "measurements": {
+    "Stadium-Sunrise": {
+      "direction_game": [
+        -0.970241,
+        0.0569849,
+        0.235339
+      ],
+      "direction_blender": [
+        -0.970241,
+        -0.235339,
+        0.0569849
+      ],
+      "color_srgb": [
+        1.0,
+        0.85098,
+        0.592157
+      ],
+      "intensity": 1.80022,
+      "angular_size_degrees": 0.75,
+      "source": "Native runtime camera.Zone.PImp.LightDir_Lights; positive-up z basis",
+      "environment": "Stadium",
+      "mood": "Sunrise",
+      "rgb_irradiance": [
+        1.80022,
+        1.24912,
+        0.557112
+      ],
+      "native_xml": {
+        "environment": "Stadium",
+        "mood": "Sunrise",
+        "light": {
+          "EnableStars": "1",
+          "Latitude": "45",
+          "DayTime01": "0.52",
+          "LocalLightX": "1",
+          "HelperHdrX": "1"
+        },
+        "sun": {
+          "HdrColor": "1.80022 1.24912 0.557112"
+        },
+        "moon": {
+          "HdrColor": "0 0 0"
+        },
+        "ambient": {
+          "HdrColor": "0.17888 0.218505 0.260498"
+        },
+        "atmo": {
+          "MoonHdrScale": "0",
+          "FxSmSelfIllumScaleGamePlay": "2",
+          "FogUseLighting": "1"
+        },
+        "hdrsun": {
+          "Power": "100000"
+        },
+        "fog": {
+          "Version": "1",
+          "Enabled": "1",
+          "DepthMin": "2",
+          "DepthMax": "6000",
+          "Exponant": "1",
+          "IntensMin": "0",
+          "IntensMax": "1",
+          "ExpDensity": "0",
+          "Diffuse_sRGB": "7a8597",
+          "Color": "8f9cb1"
+        },
+        "size": [
+          2048,
+          1024
+        ],
+        "min": 0.0010845196666195989,
+        "max": 14.45150375366211,
+        "max_luminance": 14.101783716201782,
+        "mean_luminance": 0.10660862784511342,
+        "peak_pixel": [
+          335,
+          565
+        ],
+        "image_sha256": "02dc3ec93f904b7c5c29febc6c764e47e6b77549b982fcb53103cdb622b68fef"
+      },
+      "direction_runtime_verified": true
+    },
+    "Stadium-Day": {
+      "direction_game": [
+        -0.392679,
+        0.622553,
+        0.676927
+      ],
+      "direction_blender": [
+        -0.392679,
+        -0.676927,
+        0.622553
+      ],
+      "color_srgb": [
+        1.0,
+        0.909805,
+        0.776471
+      ],
+      "intensity": 3.00027,
+      "angular_size_degrees": 0.75,
+      "source": "Native runtime camera.Zone.PImp.LightDir_Lights; positive-up z basis",
+      "environment": "Stadium",
+      "mood": "Day",
+      "rgb_irradiance": [
+        3.00027,
+        2.42108,
+        1.69429
+      ],
+      "native_xml": {
+        "environment": "Stadium",
+        "mood": "Day",
+        "light": {
+          "EnableStars": "1",
+          "Latitude": "45",
+          "DayTime01": "0.6",
+          "LocalLightX": "1",
+          "HelperHdrX": "1"
+        },
+        "sun": {
+          "HdrColor": "3.00027 2.42108 1.69429"
+        },
+        "moon": {
+          "HdrColor": "0 0 0"
+        },
+        "ambient": {
+          "HdrColor": "0.245533 0.332724 0.500045"
+        },
+        "atmo": {
+          "MoonHdrScale": "0",
+          "FxSmSelfIllumScaleGamePlay": "2",
+          "FogUseLighting": "1"
+        },
+        "hdrsun": {
+          "Power": "80000"
+        },
+        "fog": {
+          "Version": "1",
+          "Enabled": "1",
+          "DepthMin": "2",
+          "DepthMax": "12000",
+          "Exponant": "0.9",
+          "IntensMin": "0",
+          "IntensMax": "0.052",
+          "ExpDensity": "0",
+          "Diffuse_sRGB": "97b2db",
+          "Color": "abc9f6"
+        },
+        "size": [
+          2048,
+          1024
+        ],
+        "min": 0.0,
+        "max": 21.260929107666016,
+        "max_luminance": 18.36486240119934,
+        "mean_luminance": 0.48812943405979614,
+        "peak_pixel": [
+          411,
+          572
+        ],
+        "image_sha256": "0ecdcc7d6b124d3d8ac1b9cf32863781142d014f4ada46156adef3986a85322b"
+      },
+      "direction_runtime_verified": true
+    },
+    "Stadium-Sunset": {
+      "direction_game": [
+        0.970241,
+        0.0569849,
+        0.235339
+      ],
+      "direction_blender": [
+        0.970241,
+        -0.235339,
+        0.0569849
+      ],
+      "color_srgb": [
+        1.0,
+        0.560784,
+        0.223529
+      ],
+      "intensity": 2.00018,
+      "angular_size_degrees": 0.75,
+      "source": "Native runtime camera.Zone.PImp.LightDir_Lights; positive-up z basis",
+      "environment": "Stadium",
+      "mood": "Sunset",
+      "rgb_irradiance": [
+        2.00018,
+        0.549404,
+        0.0818378
+      ],
+      "native_xml": {
+        "environment": "Stadium",
+        "mood": "Sunset",
+        "light": {
+          "EnableStars": "1",
+          "Latitude": "45",
+          "DayTime01": "0.73",
+          "LocalLightX": "1",
+          "HelperHdrX": "1"
+        },
+        "sun": {
+          "HdrColor": "2.00018 0.549404 0.0818378"
+        },
+        "moon": {
+          "HdrColor": "0 0 0"
+        },
+        "ambient": {
+          "HdrColor": "0.518425 0.418344 0.482193"
+        },
+        "atmo": {
+          "MoonHdrScale": "0.2",
+          "FxSmSelfIllumScaleGamePlay": "2",
+          "FogUseLighting": "1"
+        },
+        "hdrsun": {
+          "Power": "400000"
+        },
+        "fog": {
+          "Version": "1",
+          "Enabled": "1",
+          "DepthMin": "2",
+          "DepthMax": "5000",
+          "Exponant": "0.9",
+          "IntensMin": "0",
+          "IntensMax": "1",
+          "ExpDensity": "0",
+          "Diffuse_sRGB": "5a5065",
+          "Color": "685d74"
+        },
+        "size": [
+          2048,
+          1024
+        ],
+        "min": 0.00043939490569755435,
+        "max": 13.613971710205078,
+        "max_luminance": 10.10493966884613,
+        "mean_luminance": 0.03369295906497434,
+        "peak_pixel": [
+          307,
+          552
+        ],
+        "image_sha256": "d7ec2f4938654730120714aea83fb7f94a62c52f0fd2df63c2a6ebd447332913"
+      },
+      "direction_runtime_verified": true
+    },
+    "Stadium-Night": {
+      "direction_game": [
+        -0.707107,
+        0.235702,
+        0.666667
+      ],
+      "direction_blender": [
+        -0.707107,
+        -0.666667,
+        0.235702
+      ],
+      "color_srgb": [
+        0.596079,
+        0.705882,
+        1.0
+      ],
+      "intensity": 0.100007,
+      "angular_size_degrees": 0.75,
+      "source": "Native runtime camera.Zone.PImp.LightDir_Lights; positive-up z basis",
+      "environment": "Stadium",
+      "mood": "Night",
+      "rgb_irradiance": [
+        0.0314011,
+        0.0456443,
+        0.100007
+      ],
+      "native_xml": {
+        "environment": "Stadium",
+        "mood": "Night",
+        "light": {
+          "EnableStars": "1",
+          "Latitude": "45",
+          "DayTime01": "0.15",
+          "LocalLightX": "1",
+          "HelperHdrX": "0.5"
+        },
+        "sun": {
+          "HdrColor": "0 0 0"
+        },
+        "moon": {
+          "HdrColor": "0.0314011 0.0456443 0.100007"
+        },
+        "ambient": {
+          "HdrColor": "0.00406201 0.00426893 0.00539485"
+        },
+        "atmo": {
+          "MoonHdrScale": "1",
+          "FxSmSelfIllumScaleGamePlay": "2",
+          "FogUseLighting": "1"
+        },
+        "hdrsun": {
+          "Power": "300000"
+        },
+        "fog": {
+          "Version": "1",
+          "Enabled": "1",
+          "DepthMin": "2",
+          "DepthMax": "4000",
+          "Exponant": "1",
+          "IntensMin": "0",
+          "IntensMax": "0.6",
+          "ExpDensity": "0",
+          "Diffuse_sRGB": "3b3b4f",
+          "Color": "353547"
+        },
+        "size": [
+          2048,
+          1024
+        ],
+        "min": 0.0030178974848240614,
+        "max": 3.4031760692596436,
+        "max_luminance": 3.333669171619415,
+        "mean_luminance": 0.07911343801999088,
+        "peak_pixel": [
+          558,
+          584
+        ],
+        "image_sha256": "f4db4709410065b60c4d5b009ec8d35eb278d5090e830cde9bd732bf73e00cb4"
+      },
+      "direction_runtime_verified": true
+    },
+    "BlueBay-Sunrise": {
+      "direction_game": [
+        -0.995175,
+        0.0255366,
+        0.0947324
+      ],
+      "direction_blender": [
+        -0.995175,
+        -0.0947324,
+        0.0255366
+      ],
+      "color_srgb": [
+        1.0,
+        0.870345,
+        0.49561
+      ],
+      "intensity": 1.9,
+      "angular_size_degrees": 2.25,
+      "source": "Native runtime camera.Zone.PImp.LightDir_Lights; positive-up z basis",
+      "environment": "BlueBay",
+      "mood": "Sunrise",
+      "rgb_irradiance": [
+        1.9,
+        1.387,
+        0.399
+      ],
+      "native_xml": {
+        "environment": "BlueBay",
+        "mood": "Sunrise",
+        "light": {
+          "EnableStars": "1",
+          "Latitude": "20",
+          "DayTime01": "0.515",
+          "LocalLightX": "1",
+          "HelperHdrX": "1"
+        },
+        "sun": {
+          "HdrColor": "1.9 1.387 0.399"
+        },
+        "moon": {
+          "HdrColor": "0 0 0"
+        },
+        "ambient": {
+          "HdrColor": "0.407062 0.458064 0.546095"
+        },
+        "atmo": {
+          "MoonHdrScale": "0",
+          "FxSmSelfIllumScaleGamePlay": "2",
+          "FogUseLighting": "1"
+        },
+        "hdrsun": {
+          "Power": "300000"
+        },
+        "fog": {
+          "Version": "1",
+          "Enabled": "1",
+          "DepthMin": "64",
+          "DepthMax": "6000",
+          "Exponant": "0.7",
+          "IntensMin": "0",
+          "IntensMax": "1",
+          "ExpDensity": "0.000166667",
+          "Diffuse_sRGB": "606166",
+          "Color": "7c7d83"
+        },
+        "size": [
+          2048,
+          1024
+        ],
+        "min": 0.0046159084886312485,
+        "max": 1.5480952262878418,
+        "max_luminance": 1.22639368288517,
+        "mean_luminance": 0.15214821563088182,
+        "peak_pixel": [
+          1962,
+          547
+        ],
+        "image_sha256": "8c2d51ecc1154956f9c9117f6d8dee9b9ea94922d013697b18ee21dfc46c22b1"
+      },
+      "direction_runtime_verified": true
+    },
+    "BlueBay-Day": {
+      "direction_game": [
+        0.552326,
+        0.763984,
+        0.333563
+      ],
+      "direction_blender": [
+        0.552326,
+        -0.333563,
+        0.763984
+      ],
+      "color_srgb": [
+        1.0,
+        0.996078,
+        0.945098
+      ],
+      "intensity": 2.86093,
+      "angular_size_degrees": 2.25,
+      "source": "Native runtime camera.Zone.PImp.LightDir_Lights; positive-up z basis",
+      "environment": "BlueBay",
+      "mood": "Day",
+      "rgb_irradiance": [
+        2.86093,
+        2.83547,
+        2.51654
+      ],
+      "native_xml": {
+        "environment": "BlueBay",
+        "mood": "Day",
+        "light": {
+          "EnableStars": "0",
+          "Latitude": "20",
+          "DayTime01": "0.644",
+          "LocalLightX": "1",
+          "HelperHdrX": "1"
+        },
+        "sun": {
+          "HdrColor": "2.86093 2.83547 2.51654"
+        },
+        "moon": {
+          "HdrColor": "0 0 0"
+        },
+        "ambient": {
+          "HdrColor": "0.492269 0.620016 0.815248"
+        },
+        "atmo": {
+          "MoonHdrScale": "0",
+          "FxSmSelfIllumScaleGamePlay": "2",
+          "FogUseLighting": "1"
+        },
+        "hdrsun": {
+          "Power": "500000"
+        },
+        "fog": {
+          "Version": "1",
+          "Enabled": "1",
+          "DepthMin": "256",
+          "DepthMax": "25000",
+          "Exponant": "0.7",
+          "IntensMin": "0",
+          "IntensMax": "0.976",
+          "ExpDensity": "3.904e-05",
+          "Diffuse_sRGB": "697c8e",
+          "Color": "b8d7f5"
+        },
+        "size": [
+          2048,
+          1024
+        ],
+        "min": 0.011001814156770706,
+        "max": 2.6326045989990234,
+        "max_luminance": 1.7533920801639555,
+        "mean_luminance": 0.31827958268826234,
+        "peak_pixel": [
+          1337,
+          582
+        ],
+        "image_sha256": "a8bbd3bbf64869a31ac21692f4c86932feacb2f32fa1a633616ef718db474b1e"
+      },
+      "direction_runtime_verified": true
+    },
+    "BlueBay-Sunset": {
+      "direction_game": [
+        0.999355,
+        0.0035287,
+        0.0357509
+      ],
+      "direction_blender": [
+        0.999355,
+        -0.0357509,
+        0.0035287
+      ],
+      "color_srgb": [
+        1.0,
+        0.62621,
+        0.449204
+      ],
+      "intensity": 2.84039,
+      "angular_size_degrees": 2.25,
+      "source": "Native runtime camera.Zone.PImp.LightDir_Lights; positive-up z basis",
+      "environment": "BlueBay",
+      "mood": "Sunset",
+      "rgb_irradiance": [
+        2.84039,
+        0.994136,
+        0.482866
+      ],
+      "native_xml": {
+        "environment": "BlueBay",
+        "mood": "Sunset",
+        "light": {
+          "EnableStars": "1",
+          "Latitude": "20",
+          "DayTime01": "0.75",
+          "LocalLightX": "1",
+          "HelperHdrX": "0.75"
+        },
+        "sun": {
+          "HdrColor": "2.84039 0.994136 0.482866"
+        },
+        "moon": {
+          "HdrColor": "0 0 0"
+        },
+        "ambient": {
+          "HdrColor": "0.395648 0.361113 0.515065"
+        },
+        "atmo": {
+          "MoonHdrScale": "0.2",
+          "FxSmSelfIllumScaleGamePlay": "2",
+          "FogUseLighting": "1"
+        },
+        "hdrsun": {
+          "Power": "500000"
+        },
+        "fog": {
+          "Version": "0",
+          "Enabled": "1",
+          "DepthMin": "64",
+          "DepthMax": "4000",
+          "Exponant": "1",
+          "IntensMin": "0",
+          "IntensMax": "0.774",
+          "ExpDensity": "0.0001935",
+          "Diffuse_sRGB": "4c4653",
+          "Color": "686071"
+        },
+        "size": [
+          2048,
+          1024
+        ],
+        "min": 0.0,
+        "max": 7.241645812988281,
+        "max_luminance": 2.9985746012210845,
+        "mean_luminance": 0.15560534902638976,
+        "peak_pixel": [
+          1045,
+          556
+        ],
+        "image_sha256": "eed0ee4c5fbc38d3aafecb624f564dfb9960d2cf90905cff25b81f74e2d4c7fd"
+      },
+      "direction_runtime_verified": true
+    },
+    "BlueBay-Night": {
+      "direction_game": [
+        -0.707107,
+        0.235702,
+        0.666667
+      ],
+      "direction_blender": [
+        -0.707107,
+        -0.666667,
+        0.235702
+      ],
+      "color_srgb": [
+        0.568628,
+        0.643138,
+        1.0
+      ],
+      "intensity": 0.2,
+      "angular_size_degrees": 2.25,
+      "source": "Native runtime camera.Zone.PImp.LightDir_Lights; positive-up z basis",
+      "environment": "BlueBay",
+      "mood": "Night",
+      "rgb_irradiance": [
+        0.0566298,
+        0.0742476,
+        0.2
+      ],
+      "native_xml": {
+        "environment": "BlueBay",
+        "mood": "Night",
+        "light": {
+          "EnableStars": "1",
+          "Latitude": "20",
+          "DayTime01": "0.15",
+          "LocalLightX": "1",
+          "HelperHdrX": "0.4"
+        },
+        "sun": {
+          "HdrColor": "0 0 0"
+        },
+        "moon": {
+          "HdrColor": "0.0566298 0.0742476 0.2"
+        },
+        "ambient": {
+          "HdrColor": "0.00973407 0.00973407 0.0123014"
+        },
+        "atmo": {
+          "MoonHdrScale": "0.21",
+          "FxSmSelfIllumScaleGamePlay": "2",
+          "FogUseLighting": "1"
+        },
+        "hdrsun": {
+          "Power": "500000"
+        },
+        "fog": {
+          "Version": "1",
+          "Enabled": "1",
+          "DepthMin": "32",
+          "DepthMax": "8000",
+          "Exponant": "0.8",
+          "IntensMin": "0",
+          "IntensMax": "0.768",
+          "ExpDensity": "9.6e-05",
+          "Diffuse_sRGB": "46464d",
+          "Color": "0c0c0e"
+        },
+        "size": [
+          2048,
+          1024
+        ],
+        "min": 5.400181180448271e-05,
+        "max": 0.32459312677383423,
+        "max_luminance": 0.25102810488939287,
+        "mean_luminance": 0.0049928278753059215,
+        "peak_pixel": [
+          1796,
+          623
+        ],
+        "image_sha256": "23ff0dd139afdd35ba1e2c4b2489f9e06a62e306e7f6b6cbdcf0179dee6b1b23"
+      },
+      "direction_runtime_verified": true
+    },
+    "GreenCoast-Sunrise": {
+      "direction_game": [
+        -0.977816,
+        0.0388212,
+        0.205836
+      ],
+      "direction_blender": [
+        -0.977816,
+        -0.205836,
+        0.0388212
+      ],
+      "color_srgb": [
+        1.0,
+        0.863534,
+        0.425591
+      ],
+      "intensity": 1.683,
+      "angular_size_degrees": 2.25,
+      "source": "Native runtime camera.Zone.PImp.LightDir_Lights; positive-up z basis",
+      "environment": "GreenCoast",
+      "mood": "Sunrise",
+      "rgb_irradiance": [
+        1.683,
+        1.207,
+        0.255
+      ],
+      "native_xml": {
+        "environment": "GreenCoast",
+        "mood": "Sunrise",
+        "light": {
+          "EnableStars": "1",
+          "Latitude": "48",
+          "DayTime01": "0.515",
+          "LocalLightX": "1",
+          "HelperHdrX": "1"
+        },
+        "sun": {
+          "HdrColor": "1.683 1.207 0.255"
+        },
+        "moon": {
+          "HdrColor": "0 0 0"
+        },
+        "ambient": {
+          "HdrColor": "0.407062 0.458064 0.546095"
+        },
+        "atmo": {
+          "MoonHdrScale": "0",
+          "FxSmSelfIllumScaleGamePlay": "2",
+          "FogUseLighting": "1"
+        },
+        "hdrsun": {
+          "Power": "300000"
+        },
+        "fog": {
+          "Version": "0",
+          "Enabled": "1",
+          "DepthMin": "64",
+          "DepthMax": "6000",
+          "Exponant": "0.7",
+          "IntensMin": "0",
+          "IntensMax": "1",
+          "ExpDensity": "0.000166667",
+          "Diffuse_sRGB": "606166",
+          "Color": "7c7d83"
+        },
+        "size": [
+          2048,
+          1024
+        ],
+        "min": 0.0,
+        "max": 1.8633167743682861,
+        "max_luminance": 1.4867925901174546,
+        "mean_luminance": 0.2149093154123276,
+        "peak_pixel": [
+          1974,
+          562
+        ],
+        "image_sha256": "6bc88be7f0f3dcf74a39180a1b1b54667a629142588e5a08946bad123e38d587"
+      },
+      "direction_runtime_verified": true
+    },
+    "GreenCoast-Day": {
+      "direction_game": [
+        0.291672,
+        0.624209,
+        0.724769
+      ],
+      "direction_blender": [
+        0.291672,
+        -0.724769,
+        0.624209
+      ],
+      "color_srgb": [
+        1.0,
+        0.996078,
+        0.945098
+      ],
+      "intensity": 2.86093,
+      "angular_size_degrees": 2.25,
+      "source": "Native runtime camera.Zone.PImp.LightDir_Lights; positive-up z basis",
+      "environment": "GreenCoast",
+      "mood": "Day",
+      "rgb_irradiance": [
+        2.86093,
+        2.83547,
+        2.51654
+      ],
+      "native_xml": {
+        "environment": "GreenCoast",
+        "mood": "Day",
+        "light": {
+          "EnableStars": "0",
+          "Latitude": "48",
+          "DayTime01": "0.644",
+          "LocalLightX": "1",
+          "HelperHdrX": "1"
+        },
+        "sun": {
+          "HdrColor": "2.86093 2.83547 2.51654"
+        },
+        "moon": {
+          "HdrColor": "0 0 0"
+        },
+        "ambient": {
+          "HdrColor": "0.492269 0.620016 0.815248"
+        },
+        "atmo": {
+          "MoonHdrScale": "0",
+          "FxSmSelfIllumScaleGamePlay": "2",
+          "FogUseLighting": "1"
+        },
+        "hdrsun": {
+          "Power": "500000"
+        },
+        "fog": {
+          "Version": "0",
+          "Enabled": "1",
+          "DepthMin": "256",
+          "DepthMax": "25000",
+          "Exponant": "0.7",
+          "IntensMin": "0",
+          "IntensMax": "0.976",
+          "ExpDensity": "3.904e-05",
+          "Diffuse_sRGB": "697c8e",
+          "Color": "b8d7f5"
+        },
+        "size": [
+          2048,
+          1024
+        ],
+        "min": 0.008773106150329113,
+        "max": 2.134732961654663,
+        "max_luminance": 1.4267802109241485,
+        "mean_luminance": 0.29546417346299547,
+        "peak_pixel": [
+          1491,
+          515
+        ],
+        "image_sha256": "545dcf4ba6fbed87d2274db1d2a14e822e67edba63fca14cd46ec1b06ba849bb"
+      },
+      "direction_runtime_verified": true
+    },
+    "GreenCoast-Sunset": {
+      "direction_game": [
+        0.996963,
+        0.00544654,
+        0.07768
+      ],
+      "direction_blender": [
+        0.996963,
+        -0.07768,
+        0.00544654
+      ],
+      "color_srgb": [
+        1.0,
+        0.62621,
+        0.449204
+      ],
+      "intensity": 2.84039,
+      "angular_size_degrees": 2.25,
+      "source": "Native runtime camera.Zone.PImp.LightDir_Lights; positive-up z basis",
+      "environment": "GreenCoast",
+      "mood": "Sunset",
+      "rgb_irradiance": [
+        2.84039,
+        0.994136,
+        0.482866
+      ],
+      "native_xml": {
+        "environment": "GreenCoast",
+        "mood": "Sunset",
+        "light": {
+          "EnableStars": "1",
+          "Latitude": "48",
+          "DayTime01": "0.75",
+          "LocalLightX": "1",
+          "HelperHdrX": "0.75"
+        },
+        "sun": {
+          "HdrColor": "2.84039 0.994136 0.482866"
+        },
+        "moon": {
+          "HdrColor": "0 0 0"
+        },
+        "ambient": {
+          "HdrColor": "0.395648 0.361113 0.515065"
+        },
+        "atmo": {
+          "MoonHdrScale": "0.2",
+          "FxSmSelfIllumScaleGamePlay": "2",
+          "FogUseLighting": "1"
+        },
+        "hdrsun": {
+          "Power": "500000"
+        },
+        "fog": {
+          "Version": "0",
+          "Enabled": "1",
+          "DepthMin": "64",
+          "DepthMax": "4000",
+          "Exponant": "1",
+          "IntensMin": "0",
+          "IntensMax": "0.774",
+          "ExpDensity": "0.0001935",
+          "Diffuse_sRGB": "4c4653",
+          "Color": "686071"
+        },
+        "size": [
+          2048,
+          1024
+        ],
+        "min": 0.0028739103581756353,
+        "max": 3.8060646057128906,
+        "max_luminance": 1.9237774738311766,
+        "mean_luminance": 0.15198220805237508,
+        "peak_pixel": [
+          1055,
+          519
+        ],
+        "image_sha256": "acf8632954d4eeabd5a04f8722356ff674f821ec0bbb9056b7b8039652c90526"
+      },
+      "direction_runtime_verified": true
+    },
+    "GreenCoast-Night": {
+      "direction_game": [
+        -0.707107,
+        0.235702,
+        0.666667
+      ],
+      "direction_blender": [
+        -0.707107,
+        -0.666667,
+        0.235702
+      ],
+      "color_srgb": [
+        0.568628,
+        0.643138,
+        1.0
+      ],
+      "intensity": 0.2,
+      "angular_size_degrees": 2.25,
+      "source": "Native runtime camera.Zone.PImp.LightDir_Lights; positive-up z basis",
+      "environment": "GreenCoast",
+      "mood": "Night",
+      "rgb_irradiance": [
+        0.0566298,
+        0.0742476,
+        0.2
+      ],
+      "native_xml": {
+        "environment": "GreenCoast",
+        "mood": "Night",
+        "light": {
+          "EnableStars": "1",
+          "Latitude": "48",
+          "DayTime01": "0.15",
+          "LocalLightX": "1",
+          "HelperHdrX": "0.4"
+        },
+        "sun": {
+          "HdrColor": "0 0 0"
+        },
+        "moon": {
+          "HdrColor": "0.0566298 0.0742476 0.2"
+        },
+        "ambient": {
+          "HdrColor": "0.00973407 0.00973407 0.0123014"
+        },
+        "atmo": {
+          "MoonHdrScale": "0.7",
+          "FxSmSelfIllumScaleGamePlay": "2",
+          "FogUseLighting": "1"
+        },
+        "hdrsun": {
+          "Power": "500000"
+        },
+        "fog": {
+          "Version": "0",
+          "Enabled": "1",
+          "DepthMin": "32",
+          "DepthMax": "8000",
+          "Exponant": "0.8",
+          "IntensMin": "0",
+          "IntensMax": "0.768",
+          "ExpDensity": "9.6e-05",
+          "Diffuse_sRGB": "46464d",
+          "Color": "0c0c0e"
+        },
+        "size": [
+          2048,
+          1024
+        ],
+        "min": 6.922065222170204e-05,
+        "max": 0.11165045201778412,
+        "max_luminance": 0.10610114093869924,
+        "mean_luminance": 0.003746993371116777,
+        "peak_pixel": [
+          1797,
+          445
+        ],
+        "image_sha256": "d41e356685e4f73ac1c22da7d1d978f8d67bf4d1d3285fe25919fa8c625c4999"
+      },
+      "direction_runtime_verified": true
+    },
+    "RedIsland-Sunrise": {
+      "direction_game": [
+        -0.985948,
+        0.0374332,
+        0.162804
+      ],
+      "direction_blender": [
+        -0.985948,
+        -0.162804,
+        0.0374332
+      ],
+      "color_srgb": [
+        1.0,
+        0.863535,
+        0.425591
+      ],
+      "intensity": 1.8,
+      "angular_size_degrees": 2.25,
+      "source": "Native runtime camera.Zone.PImp.LightDir_Lights; positive-up z basis",
+      "environment": "RedIsland",
+      "mood": "Sunrise",
+      "rgb_irradiance": [
+        1.8,
+        1.29091,
+        0.272727
+      ],
+      "native_xml": {
+        "environment": "RedIsland",
+        "mood": "Sunrise",
+        "light": {
+          "EnableStars": "1",
+          "Latitude": "36",
+          "DayTime01": "0.515",
+          "LocalLightX": "1",
+          "HelperHdrX": "0.8"
+        },
+        "sun": {
+          "HdrColor": "1.8 1.29091 0.272727"
+        },
+        "moon": {
+          "HdrColor": "0 0 0"
+        },
+        "ambient": {
+          "HdrColor": "0.407062 0.458064 0.546095"
+        },
+        "atmo": {
+          "MoonHdrScale": "0",
+          "FxSmSelfIllumScaleGamePlay": "2",
+          "FogUseLighting": "1"
+        },
+        "hdrsun": {
+          "Power": "300000"
+        },
+        "fog": {
+          "Version": "1",
+          "Enabled": "1",
+          "DepthMin": "64",
+          "DepthMax": "6000",
+          "Exponant": "0.7",
+          "IntensMin": "0",
+          "IntensMax": "1",
+          "ExpDensity": "0.000166667",
+          "Diffuse_sRGB": "606166",
+          "Color": "7c7d83"
+        },
+        "size": [
+          2048,
+          1024
+        ],
+        "min": 0.002787962555885315,
+        "max": 1.625613808631897,
+        "max_luminance": 0.9723317197084427,
+        "mean_luminance": 0.15190175625271357,
+        "peak_pixel": [
+          1983,
+          605
+        ],
+        "image_sha256": "a44fb81d59130158242163e7f0c55435d9d77a28186c5f57f1e839d3789c27fa"
+      },
+      "direction_runtime_verified": true
+    },
+    "RedIsland-Day": {
+      "direction_game": [
+        0.359721,
+        0.736196,
+        0.573251
+      ],
+      "direction_blender": [
+        0.359721,
+        -0.573251,
+        0.736196
+      ],
+      "color_srgb": [
+        1.0,
+        0.996078,
+        0.945098
+      ],
+      "intensity": 2.86093,
+      "angular_size_degrees": 2.25,
+      "source": "Native runtime camera.Zone.PImp.LightDir_Lights; positive-up z basis",
+      "environment": "RedIsland",
+      "mood": "Day",
+      "rgb_irradiance": [
+        2.86093,
+        2.83547,
+        2.51654
+      ],
+      "native_xml": {
+        "environment": "RedIsland",
+        "mood": "Day",
+        "light": {
+          "EnableStars": "0",
+          "Latitude": "36",
+          "DayTime01": "0.644",
+          "LocalLightX": "1",
+          "HelperHdrX": "1"
+        },
+        "sun": {
+          "HdrColor": "2.86093 2.83547 2.51654"
+        },
+        "moon": {
+          "HdrColor": "0 0 0"
+        },
+        "ambient": {
+          "HdrColor": "0.492269 0.620016 0.815248"
+        },
+        "atmo": {
+          "MoonHdrScale": "0",
+          "FxSmSelfIllumScaleGamePlay": "2",
+          "FogUseLighting": "1"
+        },
+        "hdrsun": {
+          "Power": "500000"
+        },
+        "fog": {
+          "Version": "1",
+          "Enabled": "1",
+          "DepthMin": "2",
+          "DepthMax": "12000",
+          "Exponant": "0.9",
+          "IntensMin": "0",
+          "IntensMax": "0.07",
+          "ExpDensity": "3.904e-05",
+          "Diffuse_sRGB": "697c8e",
+          "Color": "b8d7f5"
+        },
+        "size": [
+          2048,
+          1024
+        ],
+        "min": 0.011297767981886864,
+        "max": 2.1640264987945557,
+        "max_luminance": 1.5847178049087525,
+        "mean_luminance": 0.3797177206704962,
+        "peak_pixel": [
+          482,
+          557
+        ],
+        "image_sha256": "26528200efd887a4142afee72f18c714a705114f8644fb11fc0146071fd028df"
+      },
+      "direction_runtime_verified": true
+    },
+    "RedIsland-Sunset": {
+      "direction_game": [
+        0.998097,
+        0.00521442,
+        0.0614405
+      ],
+      "direction_blender": [
+        0.998097,
+        -0.0614405,
+        0.00521442
+      ],
+      "color_srgb": [
+        1.0,
+        0.62621,
+        0.449204
+      ],
+      "intensity": 2.84039,
+      "angular_size_degrees": 2.25,
+      "source": "Native runtime camera.Zone.PImp.LightDir_Lights; positive-up z basis",
+      "environment": "RedIsland",
+      "mood": "Sunset",
+      "rgb_irradiance": [
+        2.84039,
+        0.994136,
+        0.482866
+      ],
+      "native_xml": {
+        "environment": "RedIsland",
+        "mood": "Sunset",
+        "light": {
+          "EnableStars": "1",
+          "Latitude": "36",
+          "DayTime01": "0.75",
+          "LocalLightX": "1",
+          "HelperHdrX": "0.75"
+        },
+        "sun": {
+          "HdrColor": "2.84039 0.994136 0.482866"
+        },
+        "moon": {
+          "HdrColor": "0 0 0"
+        },
+        "ambient": {
+          "HdrColor": "0.395648 0.361113 0.515065"
+        },
+        "atmo": {
+          "MoonHdrScale": "0.2",
+          "FxSmSelfIllumScaleGamePlay": "2",
+          "FogUseLighting": "1"
+        },
+        "hdrsun": {
+          "Power": "500000"
+        },
+        "fog": {
+          "Version": "1",
+          "Enabled": "1",
+          "DepthMin": "64",
+          "DepthMax": "4000",
+          "Exponant": "1",
+          "IntensMin": "0",
+          "IntensMax": "0.774",
+          "ExpDensity": "0.0001935",
+          "Diffuse_sRGB": "4c4653",
+          "Color": "686071"
+        },
+        "size": [
+          2048,
+          1024
+        ],
+        "min": 0.0019709935877472162,
+        "max": 7.834356784820557,
+        "max_luminance": 3.5860539655208585,
+        "mean_luminance": 0.11604890011970195,
+        "peak_pixel": [
+          1045,
+          539
+        ],
+        "image_sha256": "e81f7f32b80e00304d97925db8b017b5b62a9aaec8f353ede26f8ff04959b024"
+      },
+      "direction_runtime_verified": true
+    },
+    "RedIsland-Night": {
+      "direction_game": [
+        -0.707107,
+        0.235702,
+        0.666667
+      ],
+      "direction_blender": [
+        -0.707107,
+        -0.666667,
+        0.235702
+      ],
+      "color_srgb": [
+        0.568629,
+        0.643137,
+        1.0
+      ],
+      "intensity": 0.2,
+      "angular_size_degrees": 2.25,
+      "source": "Native runtime camera.Zone.PImp.LightDir_Lights; positive-up z basis",
+      "environment": "RedIsland",
+      "mood": "Night",
+      "rgb_irradiance": [
+        0.05663,
+        0.0742475,
+        0.2
+      ],
+      "native_xml": {
+        "environment": "RedIsland",
+        "mood": "Night",
+        "light": {
+          "EnableStars": "1",
+          "Latitude": "36",
+          "DayTime01": "0.15",
+          "LocalLightX": "1",
+          "HelperHdrX": "0.4"
+        },
+        "sun": {
+          "HdrColor": "0 0 0"
+        },
+        "moon": {
+          "HdrColor": "0.05663 0.0742475 0.2"
+        },
+        "ambient": {
+          "HdrColor": "0.00973407 0.00973407 0.0123014"
+        },
+        "atmo": {
+          "MoonHdrScale": "0.8",
+          "FxSmSelfIllumScaleGamePlay": "2",
+          "FogUseLighting": "1"
+        },
+        "hdrsun": {
+          "Power": "500000"
+        },
+        "fog": {
+          "Version": "1",
+          "Enabled": "1",
+          "DepthMin": "32",
+          "DepthMax": "8000",
+          "Exponant": "0.8",
+          "IntensMin": "0",
+          "IntensMax": "0.768",
+          "ExpDensity": "9.6e-05",
+          "Diffuse_sRGB": "46464d",
+          "Color": "0c0c0e"
+        },
+        "size": [
+          2048,
+          1024
+        ],
+        "min": 7.269454363267869e-05,
+        "max": 0.8259201049804688,
+        "max_luminance": 0.7092290524244309,
+        "mean_luminance": 0.006453189570957241,
+        "peak_pixel": [
+          1797,
+          624
+        ],
+        "image_sha256": "ab43b1e2baaacaf2e8fb950010da6e0d8c84fc74ec6ee099dcf72bb61689211e"
+      },
+      "direction_runtime_verified": true
+    },
+    "WhiteShore-Sunrise": {
+      "direction_game": [
+        -0.970225,
+        0.0335428,
+        0.239871
+      ],
+      "direction_blender": [
+        -0.970225,
+        -0.239871,
+        0.0335428
+      ],
+      "color_srgb": [
+        1.0,
+        0.891143,
+        0.584314
+      ],
+      "intensity": 1.7,
+      "angular_size_degrees": 2.25,
+      "source": "Native runtime camera.Zone.PImp.LightDir_Lights; positive-up z basis",
+      "environment": "WhiteShore",
+      "mood": "Sunrise",
+      "rgb_irradiance": [
+        1.7,
+        1.309,
+        0.510925
+      ],
+      "native_xml": {
+        "environment": "WhiteShore",
+        "mood": "Sunrise",
+        "light": {
+          "EnableStars": "1",
+          "Latitude": "60",
+          "DayTime01": "0.515",
+          "LocalLightX": "1",
+          "HelperHdrX": "0.8"
+        },
+        "sun": {
+          "HdrColor": "1.7 1.309 0.510925"
+        },
+        "moon": {
+          "HdrColor": "0 0 0"
+        },
+        "ambient": {
+          "HdrColor": "0.407062 0.458064 0.546095"
+        },
+        "atmo": {
+          "MoonHdrScale": "0",
+          "FxSmSelfIllumScaleGamePlay": "2",
+          "FogUseLighting": "1"
+        },
+        "hdrsun": {
+          "Power": "300000"
+        },
+        "fog": {
+          "Version": "1",
+          "Enabled": "1",
+          "DepthMin": "64",
+          "DepthMax": "6000",
+          "Exponant": "0.7",
+          "IntensMin": "0",
+          "IntensMax": "1",
+          "ExpDensity": "0.000166667",
+          "Diffuse_sRGB": "606166",
+          "Color": "7c7d83"
+        },
+        "size": [
+          2048,
+          1024
+        ],
+        "min": 0.0016365943010896444,
+        "max": 1.1009536981582642,
+        "max_luminance": 0.9014714395403861,
+        "mean_luminance": 0.1409474451137561,
+        "peak_pixel": [
+          1962,
+          603
+        ],
+        "image_sha256": "889249a9a5ecebac70e751e231005d766dfb94b559c0b81b3697198fde11648c"
+      },
+      "direction_runtime_verified": true
+    },
+    "WhiteShore-Day": {
+      "direction_game": [
+        0.253142,
+        0.471754,
+        0.844611
+      ],
+      "direction_blender": [
+        0.253142,
+        -0.844611,
+        0.471754
+      ],
+      "color_srgb": [
+        1.0,
+        0.996078,
+        0.945098
+      ],
+      "intensity": 2.86093,
+      "angular_size_degrees": 2.25,
+      "source": "Native runtime camera.Zone.PImp.LightDir_Lights; positive-up z basis",
+      "environment": "WhiteShore",
+      "mood": "Day",
+      "rgb_irradiance": [
+        2.86093,
+        2.83547,
+        2.51654
+      ],
+      "native_xml": {
+        "environment": "WhiteShore",
+        "mood": "Day",
+        "light": {
+          "EnableStars": "0",
+          "Latitude": "60",
+          "DayTime01": "0.644",
+          "LocalLightX": "1",
+          "HelperHdrX": "1"
+        },
+        "sun": {
+          "HdrColor": "2.86093 2.83547 2.51654"
+        },
+        "moon": {
+          "HdrColor": "0 0 0"
+        },
+        "ambient": {
+          "HdrColor": "0.492269 0.620016 0.815248"
+        },
+        "atmo": {
+          "MoonHdrScale": "0",
+          "FxSmSelfIllumScaleGamePlay": "2",
+          "FogUseLighting": "1"
+        },
+        "hdrsun": {
+          "Power": "500000"
+        },
+        "fog": {
+          "Version": "1",
+          "Enabled": "1",
+          "DepthMin": "256",
+          "DepthMax": "25000",
+          "Exponant": "0.7",
+          "IntensMin": "0",
+          "IntensMax": "0.976",
+          "ExpDensity": "3.904e-05",
+          "Diffuse_sRGB": "697c8e",
+          "Color": "b8d7f5"
+        },
+        "size": [
+          2048,
+          1024
+        ],
+        "min": 0.011177276261150837,
+        "max": 1.825243353843689,
+        "max_luminance": 1.7025805482387542,
+        "mean_luminance": 0.3676643009756422,
+        "peak_pixel": [
+          499,
+          662
+        ],
+        "image_sha256": "498e565fb8082c0ee4fb43c78be2dd55ba72c231b3632bd8b998a518f94e63b6"
+      },
+      "direction_runtime_verified": true
+    },
+    "WhiteShore-Sunset": {
+      "direction_game": [
+        0.995883,
+        0.00473768,
+        0.0905245
+      ],
+      "direction_blender": [
+        0.995883,
+        -0.0905245,
+        0.00473768
+      ],
+      "color_srgb": [
+        1.0,
+        0.639216,
+        0.470588
+      ],
+      "intensity": 2.84039,
+      "angular_size_degrees": 2.25,
+      "source": "Native runtime camera.Zone.PImp.LightDir_Lights; positive-up z basis",
+      "environment": "WhiteShore",
+      "mood": "Sunset",
+      "rgb_irradiance": [
+        2.84039,
+        1.0403,
+        0.533484
+      ],
+      "native_xml": {
+        "environment": "WhiteShore",
+        "mood": "Sunset",
+        "light": {
+          "EnableStars": "1",
+          "Latitude": "60",
+          "DayTime01": "0.75",
+          "LocalLightX": "1",
+          "HelperHdrX": "0.75"
+        },
+        "sun": {
+          "HdrColor": "2.84039 1.0403 0.533484"
+        },
+        "moon": {
+          "HdrColor": "0 0 0"
+        },
+        "ambient": {
+          "HdrColor": "0.395648 0.361113 0.515065"
+        },
+        "atmo": {
+          "MoonHdrScale": "0.2",
+          "FxSmSelfIllumScaleGamePlay": "2",
+          "FogUseLighting": "1"
+        },
+        "hdrsun": {
+          "Power": "500000"
+        },
+        "fog": {
+          "Version": "1",
+          "Enabled": "1",
+          "DepthMin": "64",
+          "DepthMax": "4000",
+          "Exponant": "1",
+          "IntensMin": "0",
+          "IntensMax": "0.774",
+          "ExpDensity": "0.0001935",
+          "Diffuse_sRGB": "4c4653",
+          "Color": "686071"
+        },
+        "size": [
+          2048,
+          1024
+        ],
+        "min": 0.0021478261332958937,
+        "max": 3.5007662773132324,
+        "max_luminance": 1.7210224707484245,
+        "mean_luminance": 0.1315713944918832,
+        "peak_pixel": [
+          1064,
+          556
+        ],
+        "image_sha256": "7040deb9b7b1c330d4a32bf26698cbfdc0bcc64a714743faed39d1ae72a1a4e2"
+      },
+      "direction_runtime_verified": true
+    },
+    "WhiteShore-Night": {
+      "direction_game": [
+        -0.707107,
+        0.235702,
+        0.666667
+      ],
+      "direction_blender": [
+        -0.707107,
+        -0.666667,
+        0.235702
+      ],
+      "color_srgb": [
+        0.568628,
+        0.643138,
+        1.0
+      ],
+      "intensity": 0.0887126,
+      "angular_size_degrees": 2.25,
+      "source": "Native runtime camera.Zone.PImp.LightDir_Lights; positive-up z basis",
+      "environment": "WhiteShore",
+      "mood": "Night",
+      "rgb_irradiance": [
+        0.0251189,
+        0.0329335,
+        0.0887126
+      ],
+      "native_xml": {
+        "environment": "WhiteShore",
+        "mood": "Night",
+        "light": {
+          "EnableStars": "1",
+          "Latitude": "60",
+          "DayTime01": "0.15",
+          "LocalLightX": "1",
+          "HelperHdrX": "0.4"
+        },
+        "sun": {
+          "HdrColor": "0 0 0"
+        },
+        "moon": {
+          "HdrColor": "0.0251189 0.0329335 0.0887126"
+        },
+        "ambient": {
+          "HdrColor": "0.00973407 0.00973407 0.0123014"
+        },
+        "atmo": {
+          "MoonHdrScale": "0.8",
+          "FxSmSelfIllumScaleGamePlay": "2",
+          "FogUseLighting": "1"
+        },
+        "hdrsun": {
+          "Power": "500000"
+        },
+        "fog": {
+          "Version": "1",
+          "Enabled": "1",
+          "DepthMin": "32",
+          "DepthMax": "8000",
+          "Exponant": "0.8",
+          "IntensMin": "0",
+          "IntensMax": "0.768",
+          "ExpDensity": "9.6e-05",
+          "Diffuse_sRGB": "46464d",
+          "Color": "0c0c0e"
+        },
+        "size": [
+          2048,
+          1024
+        ],
+        "min": 8.870175224728882e-05,
+        "max": 0.8433520793914795,
+        "max_luminance": 0.7751575381994247,
+        "mean_luminance": 0.0035604615634070814,
+        "peak_pixel": [
+          1796,
+          623
+        ],
+        "image_sha256": "a119ae254062a383de250c0ca684fe4130dc47d7fcfc5f39a636631de30dcb2a"
+      },
+      "direction_runtime_verified": true
+    }
+  }
+}

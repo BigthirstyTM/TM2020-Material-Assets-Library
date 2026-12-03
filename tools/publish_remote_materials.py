@@ -63,7 +63,7 @@ try:
  # Retain older content-addressed binaries for clients with a cached listing.
  # Later material updates append just new binaries and reuse matching files.
  for extra in set(existing)-set(files):
-  assert re.fullmatch(r'(?:(?:mat-[0-9a-f]{24}|bundle-[0-9]{4})\.[0-9a-f]{16}\.blend|trackmania_2020_materials_library-[0-9]+\.[0-9]+\.[0-9]+\.zip)',extra),('Unrelated file on production release',extra)
+  assert re.fullmatch(r'(?:(?:mat-[0-9a-f]{24}|bundle-[0-9]{4})\.[0-9a-f]{16}\.blend|trackmania_2020_materials_library-[0-9]+\.[0-9]+\.[0-9]+\.zip|TM2020-Viewport-HDRIs-[0-9]+\.[0-9]+\.[0-9]+\.zip)',extra),('Unrelated file on production release',extra)
  jobs=[(name,path) for name,path in files.items() if not (name in existing and existing[name]['state']=='uploaded' and existing[name].get('digest')=='sha256:'+digests[name] and existing[name]['size']==path.stat().st_size)]
  save(phase='uploading',pending_files=len(jobs),total_files=len(files),total_bytes=sum(p.stat().st_size for _,p in jobs),release_id=release_id)
  def upload(job):
