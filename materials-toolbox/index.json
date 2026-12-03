@@ -5,9 +5,9 @@
     {
       "schema_version": "1.0.0",
       "id": "materials_toolbox",
-      "version": "0.2.1",
+      "version": "0.3.5",
       "name": "Materials Toolbox",
-      "tagline": "Preview Trackmania foliage and sync material animations",
+      "tagline": "Preview foliage and edit supported Trackmania material settings",
       "maintainer": "BigthirstyTM",
       "type": "add-on",
       "blender_version_min": "5.3.0",
@@ -19,9 +19,9 @@
         "Material",
         "3D View"
       ],
-      "archive_url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-toolbox-v0.2.1/materials_toolbox-0.2.1.zip",
-      "archive_size": 30488219,
-      "archive_hash": "sha256:8917e128aab006caad0532963d7317f39f8d7590ba0335cee3bd96790701cfac"
+      "archive_url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-toolbox-v0.3.5/materials_toolbox-0.3.5.zip",
+      "archive_size": 30513777,
+      "archive_hash": "sha256:822beb93015dd8f05bb2e85e707c8d225250283529e284c836f95c73475df2bb"
     }
   ]
 }
