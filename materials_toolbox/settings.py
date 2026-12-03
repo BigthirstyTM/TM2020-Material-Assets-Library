@@ -11,6 +11,7 @@ BACKUP = '_mtb_palette_preview_backup'
 _palettes = None
 _swatches = None
 _palette_windows = set()
+_palette_panel_polls = {}
 NATIVE_PALETTES = ('Classic', 'Stunt', 'Red', 'Orange', 'Yellow', 'Lime', 'Green',
                    'Cyan', 'Blue', 'Purple', 'Pink', 'White', 'Black')
 VARIANT_ITEMS = [('classic', 'Classic', ''), ('colorblind', 'Classic (colorblind)', '')] + [
@@ -117,30 +118,53 @@ def palette_window(context):
     return bool(context.window and context.window.as_pointer() in _palette_windows)
 
 
+def isolate_palette_panels():
+    """Hide unrelated panels only in our floating windows; preserve host polls."""
+    pending=list(bpy.types.Panel.__subclasses__())
+    while pending:
+        cls=pending.pop();pending.extend(cls.__subclasses__())
+        if cls is MTB_PT_palette_window or cls in _palette_panel_polls:
+            continue
+        if getattr(cls,'bl_space_type',None)!='PROPERTIES':
+            continue
+        if not getattr(cls,'is_registered',False):
+            continue
+        own=cls.__dict__.get('poll')
+        original=getattr(cls,'poll',None)
+        def wrap_poll(previous):
+            # Blender RNA callbacks require exactly (cls, context), without
+            # additional default arguments in their Python signature.
+            def scoped_poll(panel,context):
+                if palette_window(context):
+                    return False
+                return previous(context) if previous else True
+            return classmethod(scoped_poll)
+        replacement=wrap_poll(original)
+        _palette_panel_polls[cls]=(own,replacement)
+        cls.poll=replacement
+
+
+def restore_palette_panels():
+    for cls,(original,replacement) in _palette_panel_polls.items():
+        # Do not overwrite a later change by another extension.
+        if cls.__dict__.get('poll') is replacement:
+            if original is None:delattr(cls,'poll')
+            else:cls.poll=original
+    _palette_panel_polls.clear()
+
+
 def configure_palette_window(window):
-    """Only the newly duplicated area is changed; the main workspace stays put."""
+    """A palette-only native window, with no search or material editor chrome."""
     area=window.screen.areas[0]
     area.type='PROPERTIES'
-    area.spaces.active.context='MATERIAL'
-    # Filter this temporary editor to our palette panel. No global preferences
-    # or the original Properties editor are changed.
-    pointer=window.as_pointer()
-    _palette_windows.add(pointer)
+    space=area.spaces.active
+    space.context='MATERIAL'
+    space.show_region_header=False
+    with bpy.context.temp_override(window=window,area=area):
+        bpy.ops.screen.region_toggle(region_type='NAVIGATION_BAR')
+    _palette_windows.add(window.as_pointer())
+    isolate_palette_panels()
     area.tag_redraw()
-    if not bpy.app.background:
-        def filter_after_first_redraw():
-            if pointer not in _palette_windows:return None
-            try:
-                region=next((r for r in area.regions if r.type=='WINDOW'),None)
-                if region is None or area.type!='PROPERTIES':return None
-                # RNA search updates need the *new* editor's initialized region,
-                # not the launching sidebar or a headless uninitialized region.
-                with bpy.context.temp_override(window=window,area=area,region=region):
-                    area.spaces.active.search_filter='Color Palettes'
-            except ReferenceError:
-                pass  # Window was closed before its first redraw.
-            return None
-        bpy.app.timers.register(filter_after_first_redraw,first_interval=.2)
 
 
 class MTB_OT_palette_grid(bpy.types.Operator):
@@ -182,6 +206,7 @@ class MTB_PT_palette_window(bpy.types.Panel):
     bl_region_type='WINDOW'
     bl_context='material'
     bl_order=-100
+    bl_options={'HIDE_HEADER'}
 
     @classmethod
     def poll(cls,context):
@@ -693,6 +718,7 @@ CLASSES = (MTB_OT_palette_grid, MTB_PT_palette_window, MTB_OT_local_material, MT
 
 def register():
     for cls in CLASSES: bpy.utils.register_class(cls)
+    isolate_palette_panels()
     bpy.types.Material.mtb_target_color = bpy.props.FloatVectorProperty(
         name='Color', description='Live native material color, also exported by Blendermania; editing enables Use Color',
         subtype='COLOR', size=3, min=0, max=1, get=get_target_color, set=set_target_color)
@@ -711,6 +737,7 @@ def register():
 def unregister():
     global _swatches
     _palette_windows.clear()
+    restore_palette_panels()
     if _swatches is not None:
         from bpy.utils import previews
         previews.remove(_swatches)
