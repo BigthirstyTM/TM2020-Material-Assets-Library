@@ -6,9 +6,9 @@ be added without changing the Materials Library extension.
 
 Use the [Materials Toolbox installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/)
 for the installation button, instructions and four actual Blender examples.
-Version **0.3.7** is published. The public download, native installation, restart and sprite generation passed verification.
+Version **0.3.8** is published. The public download, native installation, restart and sprite generation passed verification.
 
-Version **0.3.7** adds [Material Settings](MATERIAL-SETTINGS.md):
+Version **0.3.8** adds [Material Settings](MATERIAL-SETTINGS.md):
 native placed-item palettes, supported export colors, masked palette previews,
 mesh UV scaling, custom UV animation controls and Tree Model leaf controls.
 The native material color picker updates the selected material immediately and
@@ -49,3 +49,5 @@ No interactive drag-and-drop or game exporter test is claimed.
 Build from source with `python tools/build_materials_toolbox.py --output dist/toolbox`.
 
 See [Material Animation Preview](MATERIAL-ANIMATION-PREVIEW.md) for the shared Blendermania clock, timeline playback with Space and explicit gameplay-input simulation. Click Connect Scene Material Animations once after applying materials; then use the shared UV and playback controls.
+
+Version 0.3.8 fixes Expand failing to open a palette window. The native window lifecycle was tested in an isolated Blender UI process: open, palette selection, keep open while using the main window, prevent duplicates, close and reopen.

@@ -1,7 +1,7 @@
 # Material Settings — version 0.3.5
 
 Open **3D Viewport > N > Materials Toolbox > Material Settings**. Enable
-Blendermania for export controls. Version 0.3.7 is published on the
+Blendermania for export controls. Version 0.3.8 is published on the
 [installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/).
 
 ## Color: three different operations
