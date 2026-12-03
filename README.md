@@ -46,7 +46,7 @@ The [installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Li
 
 - Materials Library **1.0.8**, revision **2026.12.02-library-hygiene-1**.
 - [Studio Lights **1.0.0**](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/studio-lights/): installs the 20 viewport HDRIs; [details](docs/STUDIO-LIGHTS.md).
-- [Materials Toolbox **0.4.2**](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/): Foliage Preview, shared Blendermania animation controls and Material Settings with audited masked palette previews; [details](docs/MATERIALS-TOOLBOX.md).
+- [Materials Toolbox **0.4.4**](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/): Foliage Preview, shared Blendermania animation controls and Material Settings with audited masked palette previews; [details](docs/MATERIALS-TOOLBOX.md).
 
 All three public installations passed isolated native verification. The optional tools keep the existing Materials Library extension and its settings unchanged. Offline editions remain at **2026.11.27-colorpicker-red-brush-1**; their hygiene update is deferred.
 
