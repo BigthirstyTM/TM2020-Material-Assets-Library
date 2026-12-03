@@ -310,9 +310,14 @@ class MTB_PT_updates(bpy.types.Panel):
     bl_label='Materials Toolbox Updates'
     bl_idname='MTB_PT_updates'
     bl_space_type='VIEW_3D';bl_region_type='UI';bl_category='Materials Toolbox';bl_order=0
+    def draw_header_preset(self,context):
+        self.layout.label(text='v'+installed_version())
+
     def draw(self,context):
         layout=self.layout;layout.label(text='Installed: '+installed_version())
-        if STATE['phase']=='ready':layout.operator(MTB_OT_install_update.bl_idname,text='Update to '+STATE['entry']['version'],icon='IMPORT')
+        if STATE['phase']=='ready':
+            row=layout.row();row.alert=True
+            row.operator(MTB_OT_install_update.bl_idname,text='Update to '+STATE['entry']['version'],icon='IMPORT')
         else:
             row=layout.row();row.enabled=not _busy and STATE['phase']!='installing';row.operator(MTB_OT_check_update.bl_idname,icon='FILE_REFRESH')
         if STATE['message']:
