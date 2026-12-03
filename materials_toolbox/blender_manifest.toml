@@ -1,6 +1,6 @@
 schema_version = "1.0.0"
 id = "materials_toolbox"
-version = "0.4.4"
+version = "0.4.5"
 name = "Materials Toolbox"
 tagline = "Preview foliage and edit supported Trackmania material settings"
 maintainer = "BigthirstyTM"

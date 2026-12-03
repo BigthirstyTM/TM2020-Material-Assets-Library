@@ -104,8 +104,15 @@ def emit(kind,value):
     elif kind=='download':shutil.rmtree(value[0].parent,ignore_errors=True)
 
 
+def ensure_timer(first_interval=.1):
+    """Keep result processing alive across file loads and recover lost timers."""
+    if _alive and not bpy.app.timers.is_registered(tick):
+        bpy.app.timers.register(tick,first_interval=first_interval,persistent=True)
+
+
 def request_check():
     global _busy,_last_check
+    ensure_timer()
     if _busy:return False
     if not allowed():
         STATE.update(phase='error',message='Enable Blender Online Access to check for updates');return False
@@ -271,7 +278,7 @@ def drain():
             else:
                 STATE.update(phase='installing',message='Installing update…')
                 path,entry=value
-                bpy.app.timers.register(lambda:install_callback(path,entry),first_interval=.1)
+                bpy.app.timers.register(lambda:install_callback(path,entry),first_interval=.1,persistent=True)
         redraw()
 
 
@@ -314,6 +321,7 @@ class MTB_PT_updates(bpy.types.Panel):
         self.layout.label(text='v'+installed_version())
 
     def draw(self,context):
+        ensure_timer()
         layout=self.layout;layout.label(text='Installed: '+installed_version())
         if STATE['phase']=='ready':
             row=layout.row();row.alert=True
@@ -336,7 +344,7 @@ def register():
     global _alive
     _alive=True
     for cls in CLASSES:bpy.utils.register_class(cls)
-    if not bpy.app.background:bpy.app.timers.register(tick,first_interval=15.)
+    if not bpy.app.background:ensure_timer(first_interval=15.)
 
 
 def unregister():
