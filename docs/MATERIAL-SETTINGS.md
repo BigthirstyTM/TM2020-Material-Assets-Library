@@ -100,9 +100,10 @@ without losing the chosen Blender preview color. Copy a shared material first
 if only one object's material should change. Color edits persist through saving,
 reopening and disabling the Toolbox.
 
-For a library-linked material, both the live color picker and **Preview Material
-Palette** automatically create a local material copy and assign it to the active
-object's slot before editing. **Make Local Material Copy** also performs this
+For a library-linked material, the native custom-material live color picker
+automatically creates a local material copy in the active slot before editing.
+Brush palette previews instead use the shared Scene/Collection/Selected workflow
+described below, including all compatible slots in that scope. **Make Local Material Copy** also performs this
 step explicitly. Native asset ID, material link, export settings and textures
 are retained. An object-linked slot isolates the assignment, including when
 other objects share the same mesh. The source library is never modified.

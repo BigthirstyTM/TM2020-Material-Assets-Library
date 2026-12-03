@@ -1,5 +1,15 @@
 # Changelog
 
+## Materials Library 1.0.9, Studio Lights 1.1.0 and Materials Toolbox 0.4.9 ? 2026-12-03
+
+- Reconstruct direct sun/moon lighting for all 20 moods from measurements in the running game, retaining the native ambient panoramas. Actual Blender scene comparisons and fidelity limits are included on the Studio Lights installation page.
+- Remote Library 1.0.9 updates only the 20 World bundles; all 102 material bundles retain their exact bytes. Refresh Remote Listing and download updated Worlds. Already appended Worlds require fresh copies.
+- Studio Lights updates replace older installed EXRs automatically; isolated public installation, restart, repair and unchanged material-library preferences were verified.
+- Palette previews now apply to the entire Scene by default, or to a Collection/Selected scope, using every compatible material slot and its own native mask.
+- Linked materials automatically share reusable editable copies. Repeated palette edits and newly assigned equivalent assets reuse those copies.
+- Material Cleanup consolidates equivalent duplicate materials while preserving differing/animated materials. Scoped operations support Undo.
+- Refresh the Toolbox layout with a title/version, clearer labelled sections and collapsed Foliage/Animation panels. Offline editions remain deferred.
+
 ## 2026.11.23-native-inputs-1
 
 - Move 15 conditional ColorBlindness variants and six unsupported Warp originals to Complete / Preview only. Materials Only now contains 826 materials; Complete retains 1,119, including 293 Preview only.

@@ -1,4 +1,4 @@
-Remote extension **1.0.8** publishes the independently verified library hygiene update. Offline editions retain their previous release; their hygiene update is deferred. It fixes actual Trackmania2020 export properties, removes machine-specific metadata and the six rejected Warp MaterialLib aliases, and adds viewport HDRI installation. See [details](docs/LIBRARY-HYGIENE.md).
+Remote extension **1.0.9** updates all 20 World moods with measured native sun/moon lighting. Studio Lights **1.1.0** provides the same lighting for Material Preview, while Materials Toolbox **0.4.9** adds scene/collection palette scope and duplicate-material cleanup. [Lighting evidence, examples and limits](docs/MOOD-LIGHTING.md). Offline editions remain deferred at their previously published revision; the earlier library hygiene fixes are retained.
 
 # TM2020 Material Assets Library
 
@@ -16,15 +16,15 @@ The preceding [Dyna corrections](docs/DYNA-MATERIALS.md), [555 shader follow-up 
 
 ## Sponsor logo correction published
 
-The sixteen corrected vista sponsor decals and thumbnails, first published in remote extension **1.0.5**, are included in current extension **1.0.8** and both offline editions. All public files, native listing, catalog assignments, isolated installation and sampled public appends passed independent verification. Both offline editions now publish the sixteen sponsor corrections and 86 colorpicker badges after isolated installer and independent public-file verification. See [the exact shader/channel correction](docs/VISTA-LOGO-MASKS.md).
+The sixteen corrected vista sponsor decals and thumbnails, first published in remote extension **1.0.5**, are included in current extension **1.0.9** and both offline editions. All public files, native listing, catalog assignments, isolated installation and sampled public appends passed independent verification. Both offline editions now publish the sixteen sponsor corrections and 86 colorpicker badges after isolated installer and independent public-file verification. See [the exact shader/channel correction](docs/VISTA-LOGO-MASKS.md).
 
 ## Clearer red colorpicker badge
 
-Remote extension **1.0.8** and both offline editions publish the red paintbrush redesign after independent installation and public-file verification. The 86 colorpicker materials now use a red badge with a larger, recognisable paintbrush, distinct from the purple parallax marker. Shader graphs and the material selection are unchanged.
+Remote extension **1.0.9** and both offline editions publish the red paintbrush redesign after independent installation and public-file verification. The 86 colorpicker materials now use a red badge with a larger, recognisable paintbrush, distinct from the purple parallax marker. Shader graphs and the material selection are unchanged.
 
 ## Ingame colorpicker badges
 
-Published remote extension **1.0.8**, revision **2026.12.02-library-hygiene-1**, marks **86 native-linked materials** with a brush badge, based on explicit native color-table references. Material graphs, export identities and existing badges are preserved. All current remote files, native listing, isolated installation and sampled public appends passed independent verification. Both offline editions now publish the same badges and sixteen corrected vista sponsor logos; both isolated installers and all public files passed independent verification. [Full material list and evidence](docs/COLORPICKER-MATERIALS.md).
+Published remote extension **1.0.9**, revision **2026.12.03-measured-mood-lighting-1**, marks **86 native-linked materials** with a brush badge, based on explicit native color-table references. Material graphs, export identities and existing badges are preserved. All current remote files, native listing, isolated installation and sampled public appends passed independent verification. Both offline editions now publish the same badges and sixteen corrected vista sponsor logos; both isolated installers and all public files passed independent verification. [Full material list and evidence](docs/COLORPICKER-MATERIALS.md).
 
 ## Current combined refresh
 
@@ -34,18 +34,18 @@ Both full packages include the improvements to 31 projected previews, two light 
 
 ## Vista update and catalog correction: remote and offline published
 
-The local library now includes [53 additional vista materials](docs/VISTA-CANDIDATES.md) after a Trackmania linked-item load check and user visual confirmation. Six projected previews/icons use corrected separate top/side dimensions. Local totals are 873 Materials Only / 1,172 Complete (299 Preview only), plus 20 HDRI Worlds. The remote library is now published as extension **1.0.8**, content revision **2026.12.02-library-hygiene-1**. The 53 additions are correctly placed below their own environment material categories; HDRI World Moods contains only World assets. All 893 public catalog assignments, current release digests and native installation checks passed independent verification. Both offline editions are also published with content revision **2026.11.27-colorpicker-red-brush-1**. All six public files per edition match the independently verified local packages, and both isolated installers passed.
+The local library now includes [53 additional vista materials](docs/VISTA-CANDIDATES.md) after a Trackmania linked-item load check and user visual confirmation. Six projected previews/icons use corrected separate top/side dimensions. Local totals are 873 Materials Only / 1,172 Complete (299 Preview only), plus 20 HDRI Worlds. The remote library is now published as extension **1.0.9**, content revision **2026.12.03-measured-mood-lighting-1**. The 53 additions are correctly placed below their own environment material categories; HDRI World Moods contains only World assets. All 893 public catalog assignments, current release digests and native installation checks passed independent verification. Both offline editions are also published with content revision **2026.11.27-colorpicker-red-brush-1**. All six public files per edition match the independently verified local packages, and both isolated installers passed.
 
 ## Blender 5.3 asset-library extension
 
-The full **Trackmania 2020 - Materials Library** extension is published with all 873 Materials Only entries and 20 HDRI Worlds. Install it from the [drag-and-drop installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/) or the [separate Blender 5.3+ asset-library extension release](https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/tag/materials-library-extension-v1.0.0). It uses our GitHub-hosted extension repository. See [installation and update details](docs/REMOTE-MATERIALS-LIBRARY.md). The full remote download is 4.24 GB in 122 files (102 material bundles and 20 HDRI Worlds); only changed bundles need downloading again. Five legacy screen materials with missing game targets are retained only under Preview only in Complete. Original texture resolutions are retained. Offline ZIPs remain available.
+The full **Trackmania 2020 - Materials Library** extension is published with all 873 Materials Only entries and 20 HDRI Worlds. Install it from the [drag-and-drop installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/) or the [separate Blender 5.3+ asset-library extension release](https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/tag/materials-library-extension-v1.0.0). It uses our GitHub-hosted extension repository. See [installation and update details](docs/REMOTE-MATERIALS-LIBRARY.md). The full remote download is 4.29 GB in 122 files (102 material bundles and 20 HDRI Worlds); only changed bundles need downloading again. Five legacy screen materials with missing game targets are retained only under Preview only in Complete. Original texture resolutions are retained. Offline ZIPs remain available.
 
 ## Optional tools
 
 The [installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/) links to three separate tools:
 
-- Materials Library **1.0.8**, revision **2026.12.02-library-hygiene-1**.
-- [Studio Lights **1.0.0**](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/studio-lights/): installs the 20 viewport HDRIs; [details](docs/STUDIO-LIGHTS.md).
+- Materials Library **1.0.9**, revision **2026.12.03-measured-mood-lighting-1**.
+- [Studio Lights **1.1.0**](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/studio-lights/): installs 20 viewport HDRIs with measured sun/moon lighting; [details](docs/STUDIO-LIGHTS.md).
 - [Materials Toolbox **0.4.9**](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/): Foliage Preview, shared Blendermania animation controls and Material Settings with audited masked palette previews; [details](docs/MATERIALS-TOOLBOX.md).
 
 All three public installations passed isolated native verification. The optional tools keep the existing Materials Library extension and its settings unchanged. Offline editions remain at **2026.11.27-colorpicker-red-brush-1**; their hygiene update is deferred.

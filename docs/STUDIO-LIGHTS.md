@@ -16,8 +16,8 @@ include **Install or repair**. Extension updates install changed EXRs when
 enabled. Disabling it retains the installed lights; they can be removed through
 Preferences > Lights > HDRIs.
 
-The compressed initial download is about 429 MB. The EXRs occupy about 671 MB
-inside the installed extension and another 671 MB in Blender Studio Lights.
+The compressed initial download is about 429 MB. The EXRs occupy about 431 MB
+inside the installed extension and another 431 MB in Blender Studio Lights.
 Only the Studio Lights package includes these EXRs; materials remain separate
 remote downloads. Existing World assets still provide scene lighting and
 rendering. Installing Studio Lights does not change scene Worlds, material

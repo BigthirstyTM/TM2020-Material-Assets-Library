@@ -9,15 +9,16 @@ for the installation button, instructions and four actual Blender examples.
 Version **0.4.9** is published. The public download, native installation, restart and sprite generation passed verification.
 
 Version **0.4.9** includes [Material Settings](MATERIAL-SETTINGS.md):
-native placed-item palettes, supported export colors, masked palette previews,
+supported custom material export colors, scoped masked palette previews,
 live mesh UV scaling and supported custom material controls.
-The native material color picker updates the selected material immediately and
-uses the same color as Blendermania's standalone exporter (including CustomIce).
-Library-linked materials are automatically copied into the selected object's
-active material slot before a color edit, preserving native export identity.
+The native custom-material color picker updates the active material immediately
+and uses the same supported color as Blendermania's standalone exporter
+(including CustomIce). Brush palette previews apply to Scene by default, or to
+a Collection/Selected scope, covering every compatible material slot. Linked
+materials automatically share reusable editable copies; native identity is retained.
 The palette preview includes 13 native palette names, colorblind variants and
 a game-style grid with five clickable swatches per palette, a colorblind toggle and a persistent, resizable Expand window with Swatch size and Columns controls; the map-wide palette must currently be chosen in the target
-map editor. Swatches set the item color when used on placed map items.
+map editor. Brush swatches provide a Blender material preview; choose the map palette in the game's map editor.
 Fixed brush color per standalone material still requires converter support;
 the preview must not be mistaken for that export feature.
 
