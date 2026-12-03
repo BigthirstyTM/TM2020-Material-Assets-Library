@@ -162,7 +162,8 @@ class MTB_OT_palette_grid(bpy.types.Operator):
             self.report({'INFO'},'The Color Palettes window is already open')
             return {'FINISHED'}
         previous=set(alive)
-        result=bpy.ops.screen.area_dupli('EXEC_DEFAULT')
+        # SCREEN_OT_area_dupli registers invoke only, no exec callback.
+        result=bpy.ops.screen.area_dupli('INVOKE_DEFAULT')
         if result!={'FINISHED'}:
             self.report({'ERROR'},'Blender could not open a palette window')
             return {'CANCELLED'}
