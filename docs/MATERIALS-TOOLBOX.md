@@ -6,9 +6,9 @@ be added without changing the Materials Library extension.
 
 Use the [Materials Toolbox installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/)
 for the installation button, instructions and four actual Blender examples.
-Version **0.3.9** is published. The public download, native installation, restart and sprite generation passed verification.
+Version **0.4.0** is published. The public download, native installation, restart and sprite generation passed verification.
 
-Version **0.3.9** adds [Material Settings](MATERIAL-SETTINGS.md):
+Version **0.4.0** includes [Material Settings](MATERIAL-SETTINGS.md):
 native placed-item palettes, supported export colors, masked palette previews,
 mesh UV scaling, custom UV animation controls and Tree Model leaf controls.
 The native material color picker updates the selected material immediately and
@@ -77,3 +77,8 @@ Same-process native replacement and intentional failed-package rollback were
 tested in an isolated Blender profile, including preservation of previews,
 foliage counts, clocks, settings and the automatic-check preference. Fixture
 versions used for that test are not published releases.
+
+The real public update from 0.3.9 to 0.4.0 was also verified in one Blender
+process through the official listing and download, without restarting Blender.
+Version 0.4.0 also ensures the first automatic check runs on computers with
+less than one hour of uptime.
