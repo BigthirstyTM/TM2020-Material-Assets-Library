@@ -6,9 +6,9 @@ be added without changing the Materials Library extension.
 
 Use the [Materials Toolbox installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/)
 for the installation button, instructions and four actual Blender examples.
-Version **0.4.7** is published. The public download, native installation, restart and sprite generation passed verification.
+Version **0.4.9** is published. The public download, native installation, restart and sprite generation passed verification.
 
-Version **0.4.7** includes [Material Settings](MATERIAL-SETTINGS.md):
+Version **0.4.9** includes [Material Settings](MATERIAL-SETTINGS.md):
 native placed-item palettes, supported export colors, masked palette previews,
 live mesh UV scaling and supported custom material controls.
 The native material color picker updates the selected material immediately and
@@ -48,13 +48,13 @@ No interactive drag-and-drop or game exporter test is claimed.
 
 Build from source with `python tools/build_materials_toolbox.py --output dist/toolbox`.
 
-See [Material Animation Preview](MATERIAL-ANIMATION-PREVIEW.md) for the shared Blendermania clock, timeline playback with Space and explicit gameplay-input simulation. Click Connect Scene Material Animations once after applying materials; then use the shared UV and playback controls.
+See [Material Animation Preview](MATERIAL-ANIMATION-PREVIEW.md) for the shared Blendermania clock, timeline playback with Space and explicit gameplay-input simulation. Click Connect Materials once after applying materials; then use the shared UV and playback controls.
 
 Version 0.3.8 fixes Expand failing to open a palette window. The native window lifecycle was tested in an isolated Blender UI process: open, palette selection, keep open while using the main window, prevent duplicates, close and reopen.
 
 ## Updates without restarting Blender
 
-Starting with 0.3.9, open **N > Materials Toolbox > Materials Toolbox Updates**.
+Starting with 0.3.9, open **N > Materials Toolbox > Updates**.
 With Blender **Online Access** enabled, the add-on checks the official listing
 15 seconds after startup and then hourly. **Check for Updates** checks manually.
 When a newer compatible release is found, **Update to <version>** appears.
@@ -98,7 +98,7 @@ restores the selected material previews. Placed map items also receive the
 native color slot when their palette preview succeeds. Existing standalone
 brush-palette export limitations still apply.
 
-Version 0.4.3 loads Materials Toolbox Updates first at the top of the sidebar,
+Version 0.4.3 loads Updates first at the top of the sidebar,
 followed by Foliage Preview, Material Animation Preview and Material Settings.
 
 Version 0.4.4 also shows the installed version in the Updates panel header,
@@ -124,3 +124,12 @@ converter limitation and GBX named-constant feasibility test.
 
 
 Version 0.4.7 simplifies Material Settings by removing the separate map-item colour export section, native material override block, linked shader projection/speed notice, native terrain vegetation notice and Tree Leaf Settings panel. Existing Blendermania data and settings are retained.
+
+
+## Scoped color palettes and cleanup (0.4.9)
+
+Apply to Scene (default), Collection and its children, or Selected. Every compatible material slot receives the same palette and slot, using its own native table and mask. Linked assets cannot be edited directly. The Toolbox automatically shares editable scene copies; repeat color changes reuse them. A collection or selection change isolates materials from users outside the scope. Palette colors remain Blender previews with the existing map/item export limits.
+
+Material Cleanup > Consolidate Duplicate Materials compares native identity, complete shader graphs, current colors and export properties. Equivalent `.001` copies share one datablock; differing and animated materials remain separate. Names alone are insufficient. Orphan datablocks are retained, and the operation supports Undo.
+
+The visual refresh adds the Materials Toolbox title/version and labeled blue preview, green export, purple material and orange update markers. Foliage and Animation start collapsed in a fresh sidebar.

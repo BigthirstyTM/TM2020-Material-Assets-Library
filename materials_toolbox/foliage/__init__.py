@@ -7,6 +7,7 @@ from pathlib import Path
 import bpy
 from bpy.app.handlers import persistent
 from mathutils import Vector
+from .. import ui
 
 DATA = Path(__file__).parent / 'data'
 TAG = 'tm_foliage_preview'
@@ -210,17 +211,28 @@ class TM_PT_foliage(bpy.types.Panel):
     bl_region_type = 'UI'
     bl_category = 'Materials Toolbox'
     bl_order = 10
+    bl_options = {'DEFAULT_CLOSED'}
+
+    bl_icon = 'OUTLINER_OB_CURVES'
+
+    def draw_header(self, context):
+        ui.accent(self.layout, 'preview')
 
     def draw(self, context):
         layout = self.layout
-        layout.prop(context.scene, 'tm_foliage_enabled', text='Automatic foliage preview')
-        layout.operator('tm_materials_toolbox.foliage_refresh')
-        layout.label(text=f"Native materials: {len(effect_sources()['material_records'])}")
-        layout.label(text='Native atlas sprites; approximate projection')
+        ui.badge(layout, 'VIEWPORT PREVIEW')
+        box = layout.box()
+        box.prop(context.scene, 'tm_foliage_enabled', text='Automatic foliage')
+        row = box.row()
+        row.scale_y = 1.2
+        row.operator('tm_materials_toolbox.foliage_refresh', icon='FILE_REFRESH')
         previews = preview_objects(context.scene)
-        layout.label(text=f"Sprites: {sum(o.get('tm_foliage_count', 0) for o in previews)}")
+        row = layout.row(align=True)
+        row.label(text=f"{sum(o.get('tm_foliage_count', 0) for o in previews):,} sprites", icon='OUTLINER_OB_POINTCLOUD')
+        row.label(text=f"{len(effect_sources()['material_records'])} materials", icon='MATERIAL')
+        ui.note(layout, 'Native atlas sprites with approximate placement. Preview only.', context)
         if any(o.get('tm_foliage_capped') for o in previews):
-            layout.label(text='Preview limit reached on a large surface', icon='INFO')
+            ui.note(layout, 'Preview limit reached on a large surface.', context, icon='INFO')
 
 
 CLASSES = (TM_OT_foliage_refresh, TM_PT_foliage)

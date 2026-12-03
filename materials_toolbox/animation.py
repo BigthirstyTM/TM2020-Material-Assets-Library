@@ -1,6 +1,7 @@
 """Opt-in bridge for native library clocks; never rebuild custom UV animations."""
 import json
 import bpy
+from . import ui
 
 BACKUP = '_tm_toolbox_animation_backup'
 PREFIX = 'mtb_'
@@ -138,38 +139,49 @@ class MTB_OT_animation_disconnect(bpy.types.Operator):
 
 
 class MTB_PT_animation(bpy.types.Panel):
-    bl_label = 'Material Animation Preview'
+    bl_label = 'Animation Preview'
     bl_idname = 'MTB_PT_animation'
     bl_space_type = 'VIEW_3D'
     bl_region_type = 'UI'
     bl_category = 'Materials Toolbox'
     bl_order = 20
+    bl_options = {'DEFAULT_CLOSED'}
+
+    bl_icon = 'PLAY'
+
+    def draw_header(self, context):
+        ui.accent(self.layout, 'preview')
 
     def draw(self, context):
         layout, scene = self.layout, context.scene
+        ui.badge(layout, 'VIEWPORT PREVIEW')
         if not available(scene):
-            layout.label(text='Enable the latest Blendermania preview', icon='INFO')
+            ui.note(layout, 'Enable the latest Blendermania animation preview to use these controls.', context, icon='INFO')
             return
         count = sum(len(json.loads(tree[BACKUP])) for tree in connected_trees())
-        layout.label(text=f'Connected clocks in this file: {count}', icon='LINKED' if count else 'INFO')
-        if not count:
-            layout.label(text='1. Apply materials, then connect below')
-        layout.operator(MTB_OT_animation_connect.bl_idname)
-        layout.operator(MTB_OT_animation_disconnect.bl_idname)
-        layout.prop(scene, 'tm_preview_uv_anims', text='UV / Material Animations')
-        layout.prop(scene, 'tm_preview_use_timeline')
-        layout.label(text='Same clock and switches as Blendermania')
-        if scene.tm_preview_use_timeline:
-            layout.label(text='Space: play / pause timeline')
-        else:
-            layout.prop(scene, 'tm_preview_time')
-            layout.prop(scene, 'tm_preview_playing')
-            layout.prop(scene, 'tm_preview_speed')
-        layout.prop(scene, 'mtb_simulate_gameplay')
-        if not scene.mtb_simulate_gameplay:
-            layout.prop(scene, 'mtb_gameplay_time')
-        layout.label(text='Gameplay timing is a preview approximation', icon='INFO')
-        layout.label(text='Connect again after adding more materials')
+        box = layout.box()
+        box.label(text=f'{count} connected material clocks', icon='LINKED')
+        row = box.row()
+        row.scale_y = 1.2
+        row.operator(MTB_OT_animation_connect.bl_idname, text='Connect Materials', icon='LINKED')
+        box.operator(MTB_OT_animation_disconnect.bl_idname, text='Restore Original Clocks', icon='LOOP_BACK')
+        ui.note(layout, 'Uses the same clock and switches as Blendermania. Connect again after adding materials.', context)
+        body = ui.section(layout, 'playback', 'Playback', 'TIME')
+        if body:
+            body.prop(scene, 'tm_preview_uv_anims', text='Material animations')
+            body.prop(scene, 'tm_preview_use_timeline')
+            if scene.tm_preview_use_timeline:
+                ui.note(body, 'Space: play / pause timeline', context, icon='EVENT_SPACEKEY')
+            else:
+                body.prop(scene, 'tm_preview_time')
+                body.prop(scene, 'tm_preview_playing')
+                body.prop(scene, 'tm_preview_speed')
+        body = ui.section(layout, 'gameplay', 'Gameplay States', 'MOD_TIME')
+        if body:
+            body.prop(scene, 'mtb_simulate_gameplay')
+            if not scene.mtb_simulate_gameplay:
+                body.prop(scene, 'mtb_gameplay_time')
+            ui.note(body, 'Preview approximation of gameplay timing.', context, icon='INFO')
 
 
 CLASSES = (MTB_OT_animation_connect, MTB_OT_animation_disconnect, MTB_PT_animation)

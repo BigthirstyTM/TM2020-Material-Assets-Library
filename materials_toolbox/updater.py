@@ -21,6 +21,7 @@ import urllib.request
 import zipfile
 
 import bpy
+from . import ui
 
 INDEX='https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/index.json'
 DOWNLOAD_PREFIX='https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/'
@@ -315,27 +316,31 @@ class MTB_OT_install_update(bpy.types.Operator):
 
 
 class MTB_PT_updates(bpy.types.Panel):
-    bl_label='Materials Toolbox Updates'
+    bl_label='Updates'
     bl_idname='MTB_PT_updates'
-    bl_space_type='VIEW_3D';bl_region_type='UI';bl_category='Materials Toolbox';bl_order=0
+    bl_space_type='VIEW_3D';bl_region_type='UI';bl_category='Materials Toolbox';bl_order=1
+    bl_icon='FILE_REFRESH'
+    def draw_header(self,context):
+        ui.accent(self.layout,'update')
+
     def draw_header_preset(self,context):
         self.layout.label(text='v'+installed_version())
 
     def draw(self,context):
         ensure_timer()
-        layout=self.layout;layout.label(text='Installed: '+installed_version())
+        layout=self.layout;layout.use_property_decorate=False
         if STATE['phase']=='ready':
-            row=layout.row();row.alert=True
+            ui.badge(layout,'New version available','update')
+            row=layout.row();row.alert=True;row.scale_y=1.35
             row.operator(MTB_OT_install_update.bl_idname,text='Update to '+STATE['entry']['version'],icon='IMPORT')
         else:
             row=layout.row();row.enabled=not _busy and STATE['phase']!='installing';row.operator(MTB_OT_check_update.bl_idname,icon='FILE_REFRESH')
         if STATE['message']:
             # Wrapped labels keep network errors from widening the sidebar.
-            import textwrap
-            for line in textwrap.wrap(STATE['message'],width=42):layout.label(text=line)
+            ui.note(layout,STATE['message'],context)
         preferences=context.preferences.addons.get(PACKAGE)
         if preferences:layout.prop(preferences.preferences,'auto_check')
-        if not allowed():layout.label(text='Enable Online Access in Preferences',icon='INFO')
+        if not allowed():ui.note(layout,'Enable Online Access in Preferences.',context,icon='INFO')
 
 
 CLASSES=(MTB_Preferences,MTB_OT_check_update,MTB_OT_install_update,MTB_PT_updates)

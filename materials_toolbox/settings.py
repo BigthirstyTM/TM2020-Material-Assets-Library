@@ -5,6 +5,7 @@ from pathlib import Path
 import sys
 
 import bpy
+from . import ui
 
 PALETTE_ITEMS = [('Default', 'Default (no override)', '')] + [(key, 'Slot '+str(i+1), 'Native whole-item colour slot') for i,key in enumerate(('White','Green','Blue','Red','Black'))]
 BACKUP = '_mtb_palette_preview_backup'
@@ -99,7 +100,8 @@ def draw_palette_grid(layout, context, columns=3, scale=1.):
     scene=context.scene
     grid=layout.grid_flow(row_major=True,columns=columns,even_columns=True,even_rows=True,align=True)
     material=context.object.active_material if context.object and context.object.type=='MESH' else None
-    material_rows=[record(obj.active_material) for obj in selected_meshes(context)]
+    from . import workflow
+    material_rows=[record(slot.material) for obj in workflow.objects(context) for slot in obj.material_slots]
     material_rows=[row for row in material_rows if row]
     for name,variant,colors in editor_palette_rows(scene.mtb_palette_colorblind):
         cell=grid.box();cell.label(text=name)
@@ -221,7 +223,9 @@ class MTB_PT_palette_window(bpy.types.Panel):
         controls.prop(scene,'mtb_palette_colorblind',text='Colorblind')
         controls.prop(scene,'mtb_palette_window_scale',text='Swatch size')
         controls.prop(scene,'mtb_palette_window_columns',text='Columns')
-        if material and record(material):
+        from . import workflow
+        workflow.scope_ui(layout, context)
+        if any(record(slot.material) for obj in workflow.objects(context) for slot in obj.material_slots):
             draw_palette_grid(layout,context,columns=scene.mtb_palette_window_columns,scale=scene.mtb_palette_window_scale)
             op=layout.operator(MTB_OT_palette_preview.bl_idname,text='Restore Original Preview',icon='LOOP_BACK');op.restore=True
         else:
@@ -419,20 +423,9 @@ def preview_active_palette(obj, choice, variant='classic'):
 
 
 def preview_selected_palette(context, choice, variant):
-    """Each selected mesh resolves its own native table/mask on its active slot."""
-    applied=[];skipped=[]
-    for obj in selected_meshes(context):
-        source=obj.active_material
-        if source is None or (choice!='Default' and not record(source)):
-            skipped.append(obj.name);continue
-        if choice=='Default' and BACKUP not in source:
-            continue
-        try:
-            preview_active_palette(obj,choice,variant)
-        except (ValueError,RuntimeError) as error:
-            skipped.append(obj.name+': '+str(error));continue
-        applied.append(obj)
-    return applied,skipped
+    """Apply the chosen slot across the scope, sharing equivalent local copies."""
+    from . import workflow
+    return workflow.apply_palette(context, choice, variant)
 
 
 class MTB_OT_local_material(bpy.types.Operator):
@@ -489,7 +482,7 @@ class MTB_OT_palette_preview(bpy.types.Operator):
         choice='Default' if self.restore else context.scene.mtb_palette_choice
         applied,skipped=preview_selected_palette(context,choice,context.scene.mtb_palette_variant)
         if not applied and choice!='Default':
-            self.report({'ERROR'},'No selected mesh has a compatible palette material');return {'CANCELLED'}
+            self.report({'ERROR'},'No mesh in the chosen scope has a compatible palette material');return {'CANCELLED'}
         if self.restore:context.scene.mtb_palette_choice='Default'
         return {'FINISHED'}
 
@@ -497,7 +490,7 @@ class MTB_OT_palette_preview(bpy.types.Operator):
 class MTB_OT_palette_slot(bpy.types.Operator):
     bl_idname = 'tm_materials_toolbox.palette_slot'
     bl_label = 'Choose Native Palette Slot'
-    bl_description = 'Preview this native slot on all selected compatible meshes; placed map items also receive the native item color index. The target map must use the matching palette'
+    bl_description = 'Preview this native slot across the scene, collection or selected meshes, reusing shared editable materials. The target map must use the matching palette'
     bl_options = {'REGISTER', 'UNDO'}
     choice: bpy.props.EnumProperty(items=PALETTE_ITEMS)
     variant: bpy.props.StringProperty(default='', options={'SKIP_SAVE'})
@@ -508,7 +501,7 @@ class MTB_OT_palette_slot(bpy.types.Operator):
             self.report({'ERROR'},'Unknown native palette');return {'CANCELLED'}
         applied,skipped=preview_selected_palette(context,self.choice,variant)
         if not applied:
-            self.report({'ERROR'},'No selected mesh has a compatible palette material');return {'CANCELLED'}
+            self.report({'ERROR'},'No mesh in the chosen scope has a compatible palette material');return {'CANCELLED'}
         context.scene.mtb_palette_variant=variant
         context.scene.mtb_palette_choice=self.choice
         for obj in map_items(applied):
@@ -595,81 +588,104 @@ class MTB_PT_material_settings(bpy.types.Panel):
     bl_category = 'Materials Toolbox'
     bl_order = 30
 
+    bl_icon = 'MATERIAL'
+
+    def draw_header(self, context):
+        ui.accent(self.layout, 'selection')
+
     def draw(self, context):
         layout, scene = self.layout, context.scene
+        layout.use_property_decorate = False
         material = context.object.active_material if context.object and context.object.type == 'MESH' else None
+        from . import workflow
+        workflow.scope_ui(layout, context)
         if material is None:
-            layout.label(text='Select a mesh material for more tools'); return
-        layout.label(text=material.name, icon='MATERIAL')
-        if material.library:
-            layout.label(text='Library-linked material', icon='LINKED')
-            layout.label(text='Color edits create a local copy for this slot')
-            layout.operator(MTB_OT_local_material.bl_idname)
+            ui.note(layout, 'Select a mesh to edit UVs and export settings. Palettes apply across the chosen scope.', context, icon='RESTRICT_SELECT_OFF')
+        box = layout.box()
+        ui.badge(box, 'ACTIVE MATERIAL', 'selection')
+        ui.note(box, material.name if material else 'No active material', context, icon='MATERIAL')
+        if material and material.library:
+            ui.note(box, 'Library-linked. Coloring automatically reuses shared editable scene materials.', context, icon='LINKED')
         row = record(material)
-        if row:
-            box = layout.box(); box.label(text='Color Palettes - material preview', icon='BRUSH_DATA')
-            header=box.row(align=True)
-            header.prop(scene,'mtb_palette_colorblind',text='Colorblind')
-            header.operator(MTB_OT_palette_grid.bl_idname,text='Expand',icon='FULLSCREEN_ENTER')
-            draw_palette_grid(box,context)
-            box.label(text='Click a colour to preview its masked slot')
-            current=dict((v[0],v[1]) for v in VARIANT_ITEMS)[scene.mtb_palette_variant]
-            box.label(text='Selected: '+current+' / '+next(v[1] for v in PALETTE_ITEMS if v[0]==scene.mtb_palette_choice))
-            op=box.operator(MTB_OT_palette_preview.bl_idname,text='Restore Original Preview',icon='LOOP_BACK');op.restore=True
-            if context.object in map_items([context.object]):
-                box.label(text="Also sets this placed item export slot",icon="INFO")
-            box.label(text='Standalone brush colour export unsupported')
-            details=box.column()
-            details.label(text='Game swatches show the default palette')
-            details.label(text='Material tables and masks can change RGB')
-            if any(t.get('palette_sources',{}).get(scene.mtb_palette_variant)=='default_table_fallback' for t in row['tables']):
-                details.label(text='Default-table fallback preview',icon='INFO')
+        if row or any(record(slot.material) for obj in workflow.objects(context) for slot in obj.material_slots):
+            box = ui.section(layout, 'palettes', 'Color Palettes', 'BRUSH_DATA')
+            if box:
+                ui.badge(box, 'MASKED MATERIAL PREVIEW')
+                header = box.row(align=True)
+                header.prop(scene, 'mtb_palette_colorblind', text='Colorblind')
+                header.operator(MTB_OT_palette_grid.bl_idname, text='Expand', icon='FULLSCREEN_ENTER')
+                draw_palette_grid(box, context)
+                ui.note(box, 'Choose one palette and slot for all compatible materials in the chosen scope.', context)
+                current = dict((v[0], v[1]) for v in VARIANT_ITEMS)[scene.mtb_palette_variant]
+                ui.note(box, 'Selected: ' + current + ' / ' + next(v[1] for v in PALETTE_ITEMS if v[0] == scene.mtb_palette_choice), context)
+                op = box.operator(MTB_OT_palette_preview.bl_idname, text='Restore Original Preview', icon='LOOP_BACK')
+                op.restore = True
+                if context.object and context.object in map_items([context.object]):
+                    ui.note(box, 'Also sets this placed item export slot.', context, icon='INFO')
+                ui.note(box, 'Standalone brush color export is unsupported.', context, icon='INFO')
+                ui.note(box, 'Swatches show the default game palette. Material tables and masks can change RGB.', context)
+                if row and any(t.get('palette_sources', {}).get(scene.mtb_palette_variant) == 'default_table_fallback' for t in row['tables']):
+                    ui.note(box, 'Default-table fallback preview.', context, icon='INFO')
+        if material is None:
+            return
         if supports_target_color(material):
-            box = layout.box(); box.label(text='Material color - native TargetColor')
-            node = material.node_tree.nodes.get('cus_color') if material.node_tree else None
-            if node:
-                box.prop(context.object, 'mtb_active_target_color', text='Color')
-                if not material.library:
-                    box.prop(material, 'useColor', text='Export color override')
-                box.label(text='Live material color / Blendermania export')
-                box.label(text='Choosing a color enables its export')
-            else:
-                box.label(text='Native color node is missing', icon='ERROR')
-        box = layout.box(); box.label(text='UV coordinates - exported mesh')
-        box.prop(scene, 'mtb_uv_scale'); box.operator(MTB_OT_scale_uv.bl_idname)
-        box.label(text='Live / selected meshes / active material faces')
-        if scene.get('mtb_uv_status'):box.label(text=scene['mtb_uv_status'],icon='INFO')
-        box.label(text='World-projected texture scale is unchanged')
+            box = ui.section(layout, 'target_color', 'Material Color', 'COLOR', 'export')
+            if box:
+                ui.badge(box, 'BLENDERMANIA EXPORT', 'export')
+                node = material.node_tree.nodes.get('cus_color') if material.node_tree else None
+                if node:
+                    box.prop(context.object, 'mtb_active_target_color', text='Color')
+                    if not material.library:
+                        box.prop(material, 'useColor', text='Export color override')
+                    ui.note(box, 'Live TargetColor. Choosing a color enables its export.', context)
+                else:
+                    ui.note(box, 'Native color node is missing.', context, icon='ERROR')
+        box = ui.section(layout, 'uv', 'UV Coordinates', 'UV', 'export')
+        if box:
+            ui.badge(box, 'MESH EXPORT', 'export')
+            box.prop(scene, 'mtb_uv_scale', text='UV repeat')
+            box.operator(MTB_OT_scale_uv.bl_idname, icon='LOOP_BACK')
+            ui.note(box, 'Live on selected meshes, for active material faces.', context)
+            if scene.get('mtb_uv_status'):
+                ui.note(box, scene['mtb_uv_status'], context, icon='INFO')
+            ui.note(box, 'World-projected textures keep their original scale.', context)
         props = getattr(material, 'tm_asset_properties', None)
         custom = bool(props and props.is_asset and props.asset_type == 'CUSTOMMATERIAL')
         if custom:
             cm = props.custom_material
-            box = layout.box(); box.label(text='Custom material surface - export')
-            box.prop(cm, 'surface_material'); box.prop(cm, 'gameplay_effect')
-            if cm.model in addon_module('properties.AssetProperties').SELFILLUM_SCALE_MODELS:
-                box.prop(cm, 'selfillum_scale')
-            box = layout.box(); box.label(text='Custom texture animation - export')
-            try:
-                supported = cm.model in addon_module('properties.AssetProperties').UV_ANIM_MODELS
-            except RuntimeError:
-                supported = False
-            if supported:
-                box.prop(cm, 'use_tiling')
-                if cm.use_tiling:
-                    box.prop(cm, 'tiling_u'); box.prop(cm, 'tiling_v')
-                for index, anim in enumerate(list(cm.uv_anims)[:2]):
-                    box.label(text=f'Animation {index+1}')
-                    for field in ('layer', 'anim_type', 'period', 'input_val'):
-                        box.prop(anim, field)
-                    for field in (('speed_u', 'speed_v') if anim.anim_type == 'TransLinear' else ('frame_count', 'frames_x', 'frames_y')):
-                        box.prop(anim, field)
-                if len(cm.uv_anims) > 2:
-                    box.label(text='Only the first two animations export', icon='INFO')
-                row = box.row(align=True)
-                row.operator(MTB_OT_uv_animation.bl_idname, text='Add Animation', icon='ADD')
-                row.operator(MTB_OT_uv_animation.bl_idname, text='Remove Last', icon='REMOVE').remove = True
-            else:
-                box.label(text='This custom shader model does not export UV animation')
+            box = ui.section(layout, 'surface', 'Custom Surface', 'MOD_PHYSICS', 'export')
+            if box:
+                ui.badge(box, 'BLENDERMANIA EXPORT', 'export')
+                box.prop(cm, 'surface_material')
+                box.prop(cm, 'gameplay_effect')
+                if cm.model in addon_module('properties.AssetProperties').SELFILLUM_SCALE_MODELS:
+                    box.prop(cm, 'selfillum_scale')
+            box = ui.section(layout, 'custom_animation', 'Custom Texture Animation', 'TIME', 'export')
+            if box:
+                ui.badge(box, 'BLENDERMANIA EXPORT', 'export')
+                try:
+                    supported = cm.model in addon_module('properties.AssetProperties').UV_ANIM_MODELS
+                except RuntimeError:
+                    supported = False
+                if supported:
+                    box.prop(cm, 'use_tiling')
+                    if cm.use_tiling:
+                        box.prop(cm, 'tiling_u')
+                        box.prop(cm, 'tiling_v')
+                    for index, anim in enumerate(list(cm.uv_anims)[:2]):
+                        box.separator()
+                        box.label(text=f'Animation {index+1}', icon='KEY_HLT')
+                        for field in ('layer', 'anim_type', 'period', 'input_val'):
+                            box.prop(anim, field)
+                        for field in (('speed_u', 'speed_v') if anim.anim_type == 'TransLinear' else ('frame_count', 'frames_x', 'frames_y')):
+                            box.prop(anim, field)
+                    if len(cm.uv_anims) > 2:
+                        ui.note(box, 'Only the first two animations export.', context, icon='INFO')
+                    row = box.row(align=True)
+                    row.operator(MTB_OT_uv_animation.bl_idname, text='Add', icon='ADD')
+                    row.operator(MTB_OT_uv_animation.bl_idname, text='Remove Last', icon='REMOVE').remove = True
+                else:
+                    ui.note(box, 'This custom shader model does not export UV animation.', context)
 
 
 CLASSES = (MTB_OT_palette_grid, MTB_PT_palette_window, MTB_OT_local_material, MTB_OT_palette_preview, MTB_OT_palette_slot, MTB_OT_map_palette, MTB_OT_target_color, MTB_OT_scale_uv, MTB_OT_uv_animation,

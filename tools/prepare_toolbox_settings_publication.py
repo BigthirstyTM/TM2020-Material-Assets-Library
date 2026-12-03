@@ -32,6 +32,14 @@ updates='''<div id="toolbox-updates"><h3>Update without restarting Blender</h3><
 if previous_updates: updates=previous_updates.group()
 section=section.replace('<details><summary>Install from Disk',updates+'\n<details><summary>Install from Disk',1)
 
+section=section.replace('Materials Toolbox Updates','Updates').replace('Materials Toolbox &gt; Material Animation Preview','Materials Toolbox &gt; Animation Preview').replace('Connect Scene Material Animations','Connect Materials')
+section=section.replace('automatically copied into the active object slot so the library and other objects using the linked material remain intact.', 'automatically adapted into shared editable scene materials. Repeated palette changes reuse these materials; the source library remains unchanged.')
+section=section.replace('Click a swatch for an immediate masked Blender preview.', 'Choose Scene, Collection or Selected, then click a swatch for an immediate masked preview across every compatible material slot in that scope. Scene is the default.')
+section=section.replace('After updating, restart Blender and click a swatch again to correct an existing scene copy.', 'Click a swatch again to update existing scene copies. The Toolbox update button supports updating without restarting Blender.')
+style='<div id="toolbox-workflow"><h3>One palette across your item or scene</h3><p>The <strong>Apply to</strong> control offers <strong>Scene</strong> (default), <strong>Collection</strong> (including children) and <strong>Selected</strong>. Every compatible material slot uses the chosen palette and color slot, resolving its own native mask and table. Linked assets are read-only in Blender, so the Toolbox automatically shares editable copies instead of creating a copy for every object.</p><p>In <strong>Material Cleanup</strong>, use <strong>Consolidate Duplicate Materials</strong> to reuse one datablock for equivalent materials in that scope. Matching graphs, colors, native identity and export properties are required. Different or animated materials stay separate. Unused datablocks are retained; Undo restores assignments.</p><p>The refreshed sidebar has a Materials Toolbox title and version, collapsible sections and labeled color markers: blue for previews, green for export, purple for material context and orange for updates.</p></div>'
+section=re.sub(r'<div id="toolbox-workflow">.*?</div>', '', section, flags=re.S)
+section=section.replace('<div id="foliage-examples">',style+'\n<div id="foliage-examples">',1)
+
 assert 'id="material-settings"' in section
 (out/'section.html').write_text(section,encoding='utf-8')
 site=out/'site/materials-toolbox';shutil.copytree(checkout/'materials-toolbox',site,dirs_exist_ok=True)
