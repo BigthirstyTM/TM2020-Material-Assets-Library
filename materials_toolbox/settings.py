@@ -581,7 +581,7 @@ class MTB_OT_uv_animation(bpy.types.Operator):
 
 
 class MTB_PT_material_settings(bpy.types.Panel):
-    bl_label = 'Material Settings'
+    bl_label = ''
     bl_idname = 'MTB_PT_material_settings'
     bl_space_type = 'VIEW_3D'
     bl_region_type = 'UI'
@@ -591,7 +591,7 @@ class MTB_PT_material_settings(bpy.types.Panel):
     bl_icon = 'MATERIAL'
 
     def draw_header(self, context):
-        ui.accent(self.layout, 'selection')
+        ui.panel_header(self.layout, 'Material Settings', 'settings')
 
     def draw(self, context):
         layout, scene = self.layout, context.scene
@@ -601,11 +601,6 @@ class MTB_PT_material_settings(bpy.types.Panel):
         workflow.scope_ui(layout, context)
         if material is None:
             ui.note(layout, 'Select a mesh to edit UVs and export settings. Palettes apply across the chosen scope.', context, icon='RESTRICT_SELECT_OFF')
-        box = layout.box()
-        ui.badge(box, 'ACTIVE MATERIAL', 'selection')
-        ui.note(box, material.name if material else 'No active material', context, icon='MATERIAL')
-        if material and material.library:
-            ui.note(box, 'Library-linked. Coloring automatically reuses shared editable scene materials.', context, icon='LINKED')
         row = record(material)
         if row or any(record(slot.material) for obj in workflow.objects(context) for slot in obj.material_slots):
             box = ui.section(layout, 'palettes', 'Color Palettes', 'BRUSH_DATA')

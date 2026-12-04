@@ -217,7 +217,7 @@ class MTB_OT_consolidate(bpy.types.Operator):
 
 class MTB_PT_organize(bpy.types.Panel):
     bl_idname = 'MTB_PT_organize'
-    bl_label = 'Material Cleanup'
+    bl_label = ''
     bl_space_type = 'VIEW_3D'
     bl_region_type = 'UI'
     bl_category = 'TM Materials Toolbox'
@@ -225,7 +225,7 @@ class MTB_PT_organize(bpy.types.Panel):
     bl_options = {'DEFAULT_CLOSED'}
 
     def draw_header(self, context):
-        ui.accent(self.layout, 'selection')
+        ui.panel_header(self.layout, 'Material Cleanup', 'cleanup')
 
     def draw(self, context):
         scope_ui(self.layout, context)

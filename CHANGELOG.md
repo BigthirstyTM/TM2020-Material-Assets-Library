@@ -1,5 +1,11 @@
 # Changelog
 
+## TM Materials Toolbox 0.4.12
+
+- Add an opaque dark title banner with colored logo, larger uppercase name and a single version number. It scrolls with the sidebar without changing the global Blender theme.
+- Use bold panel/section titles and matching colored tool icons instead of dots.
+- Remove the redundant Viewport Preview labels and entire Active Material information block.
+
 ## TM Materials Toolbox 0.4.11
 
 - Rename the addon and sidebar to TM Materials Toolbox, preserving its extension ID and update repository.

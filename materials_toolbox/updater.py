@@ -316,12 +316,12 @@ class MTB_OT_install_update(bpy.types.Operator):
 
 
 class MTB_PT_updates(bpy.types.Panel):
-    bl_label='Updates'
+    bl_label=''
     bl_idname='MTB_PT_updates'
     bl_space_type='VIEW_3D';bl_region_type='UI';bl_category='TM Materials Toolbox';bl_order=1
     bl_icon='FILE_REFRESH'
     def draw_header(self,context):
-        ui.accent(self.layout,'update')
+        ui.panel_header(self.layout, 'Updates', 'updates')
 
     def draw(self,context):
         ensure_timer()

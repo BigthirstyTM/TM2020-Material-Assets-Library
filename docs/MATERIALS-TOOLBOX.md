@@ -6,9 +6,9 @@ be added without changing the Materials Library extension.
 
 Use the [TM Materials Toolbox installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/)
 for the installation button, instructions and four actual Blender examples.
-Version **0.4.11** is published. The public download, native installation, restart and sprite generation passed verification.
+Version **0.4.12** is published. The public download, native installation, restart and sprite generation passed verification.
 
-Version **0.4.11** includes [Material Settings](MATERIAL-SETTINGS.md):
+Version **0.4.12** includes [Material Settings](MATERIAL-SETTINGS.md):
 supported custom material export colors, scoped masked palette previews,
 live mesh UV scaling and supported custom material controls.
 The native custom-material color picker updates the active material immediately
@@ -127,7 +127,7 @@ converter limitation and GBX named-constant feasibility test.
 Version 0.4.7 simplifies Material Settings by removing the separate map-item colour export section, native material override block, linked shader projection/speed notice, native terrain vegetation notice and Tree Leaf Settings panel. Existing Blendermania data and settings are retained.
 
 
-## Scoped color palettes and cleanup (0.4.11)
+## Scoped color palettes and cleanup (0.4.12)
 
 Apply to Scene (default), Collection and its children, or Selected. Every compatible material slot receives the same palette and slot, using its own native table and mask. Linked assets cannot be edited directly. The Toolbox automatically shares editable scene copies; repeat color changes reuse them. A collection or selection change isolates materials from users outside the scope. Palette colors remain Blender previews with the existing map/item export limits.
 
@@ -136,4 +136,4 @@ Material Cleanup > Consolidate Duplicate Materials compares native identity, com
 The visual refresh adds the TM Materials Toolbox title/version and labeled blue preview, green export, purple material and orange update markers. Foliage and Animation start collapsed in a fresh sidebar.
 
 
-The compact boxed title uses Blender 5.3 Markdown for the bold addon name, with one current version on the right. The Updates header no longer repeats it. Preview/export badges and key limitations use bold Markdown; material names stay plain text. The addon follows the Blender theme and never changes global UI colours/fonts.
+The opaque dark title banner shows a colored logo, uppercase TM MATERIALS TOOLBOX name and one version. It follows the sidebar scroll position and is limited to this tab. Bold panel titles use matching colored tool icons: update arrow, foliage leaf, animation play button, material sliders and cleanup brush. The redundant Viewport Preview labels and Active Material information block are removed. The addon never changes global UI colours or fonts.

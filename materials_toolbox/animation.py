@@ -139,7 +139,7 @@ class MTB_OT_animation_disconnect(bpy.types.Operator):
 
 
 class MTB_PT_animation(bpy.types.Panel):
-    bl_label = 'Animation Preview'
+    bl_label = ''
     bl_idname = 'MTB_PT_animation'
     bl_space_type = 'VIEW_3D'
     bl_region_type = 'UI'
@@ -150,11 +150,10 @@ class MTB_PT_animation(bpy.types.Panel):
     bl_icon = 'PLAY'
 
     def draw_header(self, context):
-        ui.accent(self.layout, 'preview')
+        ui.panel_header(self.layout, 'Animation Preview', 'animation')
 
     def draw(self, context):
         layout, scene = self.layout, context.scene
-        ui.badge(layout, 'VIEWPORT PREVIEW')
         if not available(scene):
             ui.note(layout, 'Enable the latest Blendermania animation preview to use these controls.', context, icon='INFO')
             return

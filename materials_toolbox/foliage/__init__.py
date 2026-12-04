@@ -205,7 +205,7 @@ class TM_OT_foliage_refresh(bpy.types.Operator):
 
 
 class TM_PT_foliage(bpy.types.Panel):
-    bl_label = 'Foliage Preview'
+    bl_label = ''
     bl_idname = 'TM_PT_foliage'
     bl_space_type = 'VIEW_3D'
     bl_region_type = 'UI'
@@ -216,11 +216,10 @@ class TM_PT_foliage(bpy.types.Panel):
     bl_icon = 'OUTLINER_OB_CURVES'
 
     def draw_header(self, context):
-        ui.accent(self.layout, 'preview')
+        ui.panel_header(self.layout, 'Foliage Preview', 'foliage')
 
     def draw(self, context):
         layout = self.layout
-        ui.badge(layout, 'VIEWPORT PREVIEW')
         box = layout.box()
         box.prop(context.scene, 'tm_foliage_enabled', text='Automatic foliage')
         row = box.row()
