@@ -52,6 +52,7 @@ def check_open():
    assert s.MTB_PT_palette_window.poll(bpy.context)
    assert s._palette_panel_polls
    assert all(not cls.poll(bpy.context) for cls in s._palette_panel_polls)
+   assert bpy.ops.tm_materials_toolbox.choose_palette(variant='classic')=={'FINISHED'}
    assert bpy.ops.tm_materials_toolbox.palette_slot(choice='Blue',variant='classic')=={'FINISHED'}
    bpy.context.scene.mtb_palette_window_scale=2.;bpy.context.scene.mtb_palette_window_columns=4
   # Operating in the main window must neither dismiss nor duplicate palettes.

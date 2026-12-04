@@ -121,48 +121,69 @@ def assign(slots, material):
             slot.material = material
 
 
-def apply_palette(context, choice, variant):
+def apply_palette(context, choice, variant, *, targets=None, material_choices=None, atomic=False):
     from . import settings as s
     before_groups = {g.as_pointer() for g in bpy.data.node_groups}
     groups = {}
     skipped = []
-    for obj in objects(context):
+    for obj in objects(context) if targets is None else targets:
         for index, slot in enumerate(obj.material_slots):
             material = slot.material
             if material is None or not s.record(material):
+                continue
+            if material_choices is not None and material not in material_choices:
                 continue
             if choice == 'Default' and s.BACKUP not in material:
                 continue
             groups.setdefault(material, []).append((obj, index))
     cache = {}
+    pending = []
     applied = set()
     for source, slots in groups.items():
+        source_choice = material_choices[source] if material_choices is not None else choice
         candidate = None
         try:
             # Prepare once per material, rather than once per object or slot.
             candidate = source.copy()
-            s.preview_palette(candidate, choice, variant)
+            s.preview_palette(candidate, source_choice, variant)
             try:
                 key = (source.get('tm_asset_id'), signature(candidate))
             except (ValueError, TypeError, RuntimeError):
                 key = ('unique', source.as_pointer())
             target = cache.get(key)
             if target is None:
-                if not source.library and not outside_users(source, slots):
-                    s.preview_palette(source, choice, variant)
+                if not atomic and not source.library and not outside_users(source, slots):
+                    s.preview_palette(source, source_choice, variant)
                     target = source
                 else:
                     target = candidate
                     target['_mtb_managed_palette'] = True
                     candidate = None
                 cache[key] = target
-            assign(slots, target)
+            if atomic:pending.append((source,slots,target,source_choice))
+            else:assign(slots, target)
             applied.update(obj for obj, index in slots)
         except (ValueError, RuntimeError) as error:
             skipped.append(source.name + ': ' + str(error))
         finally:
             if candidate is not None:
                 bpy.data.materials.remove(candidate)
+    if atomic:
+        if skipped:
+            for target in set(cache.values()):
+                if target.users==0:bpy.data.materials.remove(target)
+            applied.clear()
+        else:
+            committed={}
+            for source,slots,target,source_choice in pending:
+                if target not in committed:
+                    if not source.library and not outside_users(source,slots):
+                        s.preview_palette(source,source_choice,variant)
+                        committed[target]=source
+                    else:committed[target]=target
+                assign(slots,committed[target])
+            for target in set(cache.values()):
+                if target.users==0:bpy.data.materials.remove(target)
     # Remove only unused adapter groups made for discarded temporary copies.
     for _ in range(8):
         unused = [g for g in bpy.data.node_groups if g.as_pointer() not in before_groups and g.users == 0]

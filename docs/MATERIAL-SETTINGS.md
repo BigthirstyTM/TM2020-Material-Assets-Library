@@ -1,7 +1,7 @@
-# Material Settings - version 0.4.9
+# Material Settings - version 0.4.15
 
-Open **3D Viewport > N > Materials Toolbox > Material Settings**. Enable
-Blendermania for export controls. Version 0.4.9 is published on the
+Open **3D Viewport > N > TM Materials Toolbox > Material Settings**. Enable
+Blendermania for export controls. Version 0.4.15 is published on the
 [installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/).
 
 ## Color controls
@@ -20,7 +20,7 @@ native palettes. Clicking outside that window keeps it open. Drag its edges
 to resize it; use **Swatch size** to scale the buttons and **Columns** to choose
 one to six card columns. Close it using the window close button. Expand reuses
 an already open palette window rather than creating duplicates.
-Each click chooses both the palette and its slot immediately. The overview
+First click a palette card to choose the one palette for the whole scene. Only its five colour swatches are enabled. Scene applies one colour to all compatible materials; Selected and Collection allow different colour slots within that same palette. Clicking a different palette card updates existing coloured scene materials while preserving their slots, regardless of the current application scope. If a material cannot switch, the complete switch is cancelled and the existing previews are retained. The choice persists when saving and reopening the scene. The overview
 uses native Default-table display colours, while the actual shader still
 resolves the slot through its material-specific table and mask. These RGB
 values can differ, just as multiple material tables can share a native slot. Preview is
@@ -40,8 +40,7 @@ Canopy table slot remains refused rather than guessed.
 
 **Restore Original Preview** restores all affected node-output and group-input values, including
 after saving/reopening or disabling the add-on. Existing previews from older
-development versions retain their original restore values. After updating,
-restart Blender and select a swatch again to repair an existing scene copy.
+development versions retain their original restore values. After updating, select the scene palette and click a swatch again to repair an existing scene copy. The Toolbox update button supports updating without restarting Blender.
 
 See the [all-86 audit](BRUSH-MASK-AUDIT.md) and
 [rendered examples](images/brush-mask-examples.png). Synthetic render checks

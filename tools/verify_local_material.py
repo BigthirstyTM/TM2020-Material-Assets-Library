@@ -62,7 +62,7 @@ assert bpy.ops.tm_materials_toolbox.palette_preview()=={'FINISHED'}
 assert values(local_road)==original[road.name]
 host.tm_map_object_kind='Item'
 host.tm_map_object_path='PaletteTest.Item.Gbx'
-scene.mtb_palette_variant='green'
+bpy.ops.tm_materials_toolbox.choose_palette(variant='green')
 assert bpy.ops.tm_materials_toolbox.palette_slot(choice='Blue')=={'FINISHED'}
 assert host.tm_map_object_difficultycolor=='Blue'
 assert scene.mtb_palette_choice=='Blue'

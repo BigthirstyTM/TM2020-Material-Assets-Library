@@ -104,8 +104,13 @@ def draw_palette_grid(layout, context, columns=3, scale=1.):
     material_rows=[record(slot.material) for obj in workflow.objects(context) for slot in obj.material_slots]
     material_rows=[row for row in material_rows if row]
     for name,variant,colors in editor_palette_rows(scene.mtb_palette_colorblind):
-        cell=grid.box();cell.label(text=name)
+        active=scene.mtb_palette_chosen and scene.mtb_palette_variant==variant
+        cell=grid.box()
+        op=cell.operator(MTB_OT_choose_palette.bl_idname,text=name,
+                         icon='RADIOBUT_ON' if active else 'RADIOBUT_OFF',depress=active)
+        op.variant=variant
         swatches=cell.row(align=True);swatches.scale_y=scale
+        swatches.enabled=active
         for choice,color in zip(('White','Green','Blue','Red','Black'),colors):
             valid=False
             for material_row in material_rows:
@@ -249,6 +254,8 @@ def restore_preview(material):
             node = material.node_tree.nodes.get(key)
             if node: node.outputs[0].default_value = value
     del material[BACKUP]
+    for key in ('_mtb_palette_slot', '_mtb_palette_variant'):
+        if key in material:del material[key]
 
 
 def preview_palette(material, choice, variant='classic'):
@@ -277,6 +284,71 @@ def preview_palette(material, choice, variant='classic'):
             backup[key]=list(value) if kind.startswith('color') else value
         socket.default_value = color[:3] if kind=='color3' else color if kind=='color' else 1.
     material[BACKUP]=json.dumps(backup)
+    material['_mtb_palette_slot']=choice
+    material['_mtb_palette_variant']=variant
+
+
+def previous_palette_slot(material, variant, fallback):
+    """Migrate older previews using their actual adapter colour when possible."""
+    stored=material.get('_mtb_palette_slot')
+    if stored in {v[0] for v in PALETTE_ITEMS[1:]}:return stored
+    backup=json.loads(material.get(BACKUP,'{}'))
+    for key in backup:
+        if not key.startswith('socket:'):continue
+        name,direction,index=json.loads(key[7:])
+        node=material.node_tree.nodes.get(name)
+        if not node:continue
+        socket=(node.outputs if direction=='out' else node.inputs)[index]
+        value=socket.default_value
+        if not hasattr(value,'__len__') or len(value)<3:continue
+        for choice,_,_ in PALETTE_ITEMS[1:]:
+            try:color=palette_rgb(record(material),choice,variant)
+            except ValueError:continue
+            if all(abs(a-b)<1e-5 for a,b in zip(value[:3],color[:3])):return choice
+    return fallback if fallback!='Default' else 'Green'
+
+
+class MTB_OT_choose_palette(bpy.types.Operator):
+    bl_idname='tm_materials_toolbox.choose_palette'
+    bl_label='Choose Scene Palette'
+    bl_description='Use one palette for this entire scene; existing coloured materials retain their colour slots'
+    bl_options={'REGISTER','UNDO'}
+    variant:bpy.props.StringProperty()
+
+    def execute(self,context):
+        if self.variant not in {v[0] for v in VARIANT_ITEMS}:return {'CANCELLED'}
+        scene=context.scene
+        from . import workflow
+        targets=[o for o in scene.objects if o.type=='MESH' and not o.library and o.is_editable]
+        choices={slot.material:previous_palette_slot(slot.material,scene.mtb_palette_variant,scene.mtb_palette_choice)
+                 for obj in targets for slot in obj.material_slots
+                 if slot.material and record(slot.material) and BACKUP in slot.material}
+        # Refuse an unsupported palette before touching any scene material.
+        try:
+            for material,choice in choices.items():palette_rgb(record(material),choice,self.variant)
+        except ValueError as error:
+            self.report({'ERROR'},str(error));return {'CANCELLED'}
+        applied,skipped=workflow.apply_palette(context,'Green',self.variant,targets=targets,material_choices=choices,atomic=True)
+        if skipped:
+            self.report({'ERROR'},'Palette switch cancelled: '+skipped[0])
+            return {'CANCELLED'}
+        scene.mtb_palette_variant=self.variant
+        scene.mtb_palette_chosen=True
+        for window in context.window_manager.windows:
+            for area in window.screen.areas:area.tag_redraw()
+        return {'FINISHED'}
+
+
+def update_colorblind_palette(scene,context):
+    if not scene.mtb_palette_chosen:return
+    base=scene.mtb_palette_variant.replace('_colorblind','')
+    if base=='colorblind':base='classic'
+    variant=('colorblind' if base=='classic' else base+'_colorblind') if scene.mtb_palette_colorblind else base
+    if variant!=scene.mtb_palette_variant:
+        try:result=bpy.ops.tm_materials_toolbox.choose_palette(variant=variant)
+        except RuntimeError:result={'CANCELLED'}
+        if result!={'FINISHED'}:
+            scene.mtb_palette_colorblind=scene.mtb_palette_variant=='colorblind' or scene.mtb_palette_variant.endswith('_colorblind')
 
 
 def supports_target_color(material):
@@ -480,6 +552,7 @@ class MTB_OT_palette_preview(bpy.types.Operator):
 
     def execute(self, context):
         choice='Default' if self.restore else context.scene.mtb_palette_choice
+        if not self.restore and not context.scene.mtb_palette_chosen:return {'CANCELLED'}
         applied,skipped=preview_selected_palette(context,choice,context.scene.mtb_palette_variant)
         if not applied and choice!='Default':
             self.report({'ERROR'},'No mesh in the chosen scope has a compatible palette material');return {'CANCELLED'}
@@ -499,6 +572,8 @@ class MTB_OT_palette_slot(bpy.types.Operator):
         variant=self.variant or context.scene.mtb_palette_variant
         if variant not in {v[0] for v in VARIANT_ITEMS}:
             self.report({'ERROR'},'Unknown native palette');return {'CANCELLED'}
+        if not context.scene.mtb_palette_chosen or variant!=context.scene.mtb_palette_variant:
+            self.report({'WARNING'},'Choose this palette for the scene before selecting one of its colours');return {'CANCELLED'}
         applied,skipped=preview_selected_palette(context,self.choice,variant)
         if not applied:
             self.report({'ERROR'},'No mesh in the chosen scope has a compatible palette material');return {'CANCELLED'}
@@ -610,9 +685,9 @@ class MTB_PT_material_settings(bpy.types.Panel):
                 header.prop(scene, 'mtb_palette_colorblind', text='Colorblind')
                 header.operator(MTB_OT_palette_grid.bl_idname, text='Expand', icon='FULLSCREEN_ENTER')
                 draw_palette_grid(box, context)
-                ui.note(box, 'Choose one palette and slot for all compatible materials in the chosen scope.', context)
+                ui.note(box, 'First choose one palette for the scene. Apply a colour to Scene, Collection or Selected; other colours must use this same palette.', context)
                 current = dict((v[0], v[1]) for v in VARIANT_ITEMS)[scene.mtb_palette_variant]
-                ui.note(box, 'Selected: ' + current + ' / ' + next(v[1] for v in PALETTE_ITEMS if v[0] == scene.mtb_palette_choice), context)
+                ui.note(box, ('Scene palette: ' + current + ' / last colour: ' + next(v[1] for v in PALETTE_ITEMS if v[0] == scene.mtb_palette_choice)) if scene.mtb_palette_chosen else 'Choose a palette card to enable its colours.', context)
                 op = box.operator(MTB_OT_palette_preview.bl_idname, text='Restore Original Preview', icon='LOOP_BACK')
                 op.restore = True
                 if context.object and context.object in map_items([context.object]):
@@ -683,7 +758,7 @@ class MTB_PT_material_settings(bpy.types.Panel):
                     ui.note(box, 'This custom shader model does not export UV animation.', context)
 
 
-CLASSES = (MTB_OT_palette_grid, MTB_PT_palette_window, MTB_OT_local_material, MTB_OT_palette_preview, MTB_OT_palette_slot, MTB_OT_map_palette, MTB_OT_target_color, MTB_OT_scale_uv, MTB_OT_uv_animation,
+CLASSES = (MTB_OT_choose_palette, MTB_OT_palette_grid, MTB_PT_palette_window, MTB_OT_local_material, MTB_OT_palette_preview, MTB_OT_palette_slot, MTB_OT_map_palette, MTB_OT_target_color, MTB_OT_scale_uv, MTB_OT_uv_animation,
            MTB_PT_material_settings)
 
 
@@ -699,8 +774,9 @@ def register():
     bpy.types.Scene.mtb_palette_choice = bpy.props.EnumProperty(name='Editor color', items=PALETTE_ITEMS, default='Green')
     bpy.types.Scene.mtb_palette_window_scale = bpy.props.FloatProperty(name='Swatch size',default=1.3,min=.6,max=3.,description='Height of swatches in the separate palette window')
     bpy.types.Scene.mtb_palette_window_columns = bpy.props.IntProperty(name='Columns',default=3,min=1,max=6)
-    bpy.types.Scene.mtb_palette_colorblind = bpy.props.BoolProperty(name='Colorblind palettes',default=False)
+    bpy.types.Scene.mtb_palette_colorblind = bpy.props.BoolProperty(name='Colorblind palettes',default=False,update=update_colorblind_palette)
     bpy.types.Scene.mtb_palette_variant = bpy.props.EnumProperty(name='Native palette', items=VARIANT_ITEMS, default='classic')
+    bpy.types.Scene.mtb_palette_chosen = bpy.props.BoolProperty(name='Scene palette selected',default=False)
     bpy.types.Scene.mtb_export_color = bpy.props.FloatVectorProperty(name='Export color', subtype='COLOR', size=4, default=(0., 1., 0., 1.), min=0, max=1)
     bpy.types.Scene.mtb_uv_scale = bpy.props.FloatProperty(name='UV repeat multiplier',get=get_uv_scale,set=set_uv_scale,min=.001,soft_max=10,description='Live repeat relative to original BaseMaterial UVs on selected meshes; preserved in mesh export')
 
@@ -715,7 +791,7 @@ def unregister():
         _swatches = None
     for material in bpy.data.materials:
         if not material.library and BACKUP in material: restore_preview(material)
-    for name in ('mtb_palette_window_scale', 'mtb_palette_window_columns', 'mtb_palette_colorblind', 'mtb_palette_choice', 'mtb_palette_variant', 'mtb_export_color', 'mtb_uv_scale'):
+    for name in ('mtb_palette_chosen', 'mtb_palette_window_scale', 'mtb_palette_window_columns', 'mtb_palette_colorblind', 'mtb_palette_choice', 'mtb_palette_variant', 'mtb_export_color', 'mtb_uv_scale'):
         delattr(bpy.types.Scene, name)
     del bpy.types.Material.mtb_target_color
     del bpy.types.Object.mtb_active_target_color

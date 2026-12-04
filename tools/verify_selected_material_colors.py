@@ -57,6 +57,7 @@ for obj in selected:
     obj.tm_map_object_path = 'SelectionTest.Item.Gbx'
 
 for choice, variant in [('Green', 'classic'), ('Blue', 'stunt')]:
+    assert bpy.ops.tm_materials_toolbox.choose_palette(variant=variant)=={'FINISHED'}
     assert bpy.ops.tm_materials_toolbox.palette_slot(choice=choice, variant=variant) == {'FINISHED'}
     for obj in selected:
         material = obj.active_material
