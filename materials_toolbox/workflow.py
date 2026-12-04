@@ -52,7 +52,8 @@ def rna(item, seen=None):
     result = {}
     ignored = {'rna_type', 'id_data', 'node', 'name', 'name_full', 'node_tree',
                'preview', 'asset_data', 'active', 'select', 'location', 'dimensions',
-               'width', 'width_hidden', 'height', 'enabled', 'hide', 'hide_value', 'show_expanded'}
+               'width', 'width_hidden', 'height', 'enabled', 'hide', 'hide_value', 'show_expanded',
+               'use_fake_user'}
     for prop in item.bl_rna.properties:
         key = prop.identifier
         if key in ignored or prop.is_readonly:
@@ -201,37 +202,89 @@ def consolidate(context):
             if slot.material:
                 slots.setdefault(slot.material, []).append((obj, index))
     buckets = {}
+    signatures = {}
     skipped = 0
     for material in slots:
         try:
             # Native ID, export settings, current colors and complete graph must agree.
             key = (material.get('tm_asset_id'), signature(material))
+            signatures[material] = key
             buckets.setdefault(key, []).append(material)
         except (ValueError, TypeError, RuntimeError):
             skipped += 1
     replaced = 0
+    removed = 0
+    suffix = re.compile(r'(?:\.\d{3,})+$')
     for group in buckets.values():
-        if len(group) < 2:
-            continue
-        # Prefer an already-editable canonical asset; retain linked originals.
-        target = min(group, key=lambda m: (bool(m.library), bool(re.search(r'\.\d{3}$', m.name)), m.name))
+        # The original may be unused, unselected, or outside the collection.
+        roots = {suffix.sub('', material.name) for material in group}
+        candidates = list(group)
+        for material in bpy.data.materials:
+            if material in candidates or material.name not in roots:continue
+            try:
+                if (material.get('tm_asset_id'),signature(material)) == signatures[group[0]]:
+                    candidates.append(material)
+            except (ValueError,TypeError,RuntimeError):pass
+        target = min(candidates, key=lambda m: (bool(suffix.search(m.name)), bool(m.library), m.name))
+        root=suffix.sub('',target.name)
+        if not target.library and root!=target.name and not any(m.name==root for m in bpy.data.materials):
+            target.name=root
         for source in group:
             if source != target:
-                assign(slots[source], target)
-                replaced += 1
-    # Retain orphan datablocks: this is a slot repair, not a global data purge.
+                targets=slots[source]
+                keys={(obj.as_pointer(),index) for obj,index in targets}
+                meshes={obj.data for obj,index in targets}
+                for obj,index in targets:
+                    slot=obj.material_slots[index]
+                    if slot.material!=source:continue
+                    data_users=[other for other in bpy.data.objects if other.type=='MESH' and other.data==obj.data
+                                and index<len(other.material_slots) and other.material_slots[index].link=='DATA']
+                    if slot.link=='DATA' and obj.data.is_editable and all((other.as_pointer(),index) in keys for other in data_users):
+                        obj.data.materials[index]=target
+                    else:assign([(obj,index)],target)
+                # OBJECT overrides can leave a duplicate in the hidden mesh slot.
+                # Replace only entries with no effective DATA users anywhere.
+                for mesh in meshes:
+                    if not mesh.is_editable:continue
+                    users=[obj for obj in bpy.data.objects if obj.type=='MESH' and obj.data==mesh]
+                    for index,material in enumerate(mesh.materials):
+                        if material==source and all(obj.material_slots[index].link=='OBJECT' for obj in users):
+                            mesh.materials[index]=target
+                replaced += len(targets)
+                if not source.library and suffix.search(source.name) and source.users==int(source.use_fake_user):
+                    source.use_fake_user=False
+                    bpy.data.materials.remove(source)
+                    removed+=1
+    # Also repair numbered duplicates hidden behind OBJECT overrides, bounded
+    # to the meshes in this operation rather than purging arbitrary orphans.
+    for mesh in {obj.data for obj in objects(context)}:
+        if not mesh.is_editable:continue
+        users=[obj for obj in bpy.data.objects if obj.type=='MESH' and obj.data==mesh]
+        for index,source in enumerate(mesh.materials):
+            if not source or source.library or not suffix.search(source.name):continue
+            if any(obj.material_slots[index].link=='DATA' for obj in users):continue
+            target=bpy.data.materials.get(suffix.sub('',source.name))
+            if target is None or target==source:continue
+            try:
+                if source.get('tm_asset_id')!=target.get('tm_asset_id') or signature(source)!=signature(target):continue
+            except (ValueError,TypeError,RuntimeError):continue
+            mesh.materials[index]=target
+            if source.users==int(source.use_fake_user):
+                source.use_fake_user=False;bpy.data.materials.remove(source);removed+=1
+    context.scene['mtb_consolidation_removed']=removed
     return replaced, skipped
 
 
 class MTB_OT_consolidate(bpy.types.Operator):
     bl_idname = 'tm_materials_toolbox.consolidate_materials'
     bl_label = 'Consolidate Duplicate Materials'
-    bl_description = 'Reuse one material for equivalent graphs and export settings in the chosen scope; differing and animated materials are preserved'
+    bl_description = 'Assign equivalent duplicates to the original material and remove unused numbered copies; different settings and users outside the scope are preserved'
     bl_options = {'REGISTER', 'UNDO'}
 
     def execute(self, context):
         count, skipped = consolidate(context)
-        context.scene['mtb_consolidation_status'] = f'Replaced {count} duplicate material assignments; {skipped} animated/unsupported materials retained'
+        removed=context.scene.get('mtb_consolidation_removed',0)
+        context.scene['mtb_consolidation_status'] = f'Updated {count} material slots; removed {removed} unused duplicates; {skipped} animated/unsupported materials retained'
         self.report({'INFO'}, context.scene['mtb_consolidation_status'])
         return {'FINISHED'}
 
@@ -251,7 +304,7 @@ class MTB_PT_organize(bpy.types.Panel):
     def draw(self, context):
         scope_ui(self.layout, context)
         self.layout.operator(MTB_OT_consolidate.bl_idname, icon='AUTOMERGE_ON')
-        ui.note(self.layout, 'Equivalent materials share one datablock. Different shaders, export settings and animations stay separate.', context)
+        ui.note(self.layout, 'Reuse the original material and remove unused numbered copies. Different colours, shaders, export settings and animations stay separate. Users outside the scope are preserved.', context)
         if context.scene.get('mtb_consolidation_status'):
             ui.note(self.layout, context.scene['mtb_consolidation_status'], context)
 

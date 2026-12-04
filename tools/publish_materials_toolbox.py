@@ -157,6 +157,19 @@ if hasattr(toolbox, 'settings'):
   assert settings.BACKUP not in material
   assert material.get('tm_asset_id')==asset_id
  print('PUBLIC_ALL_86_MASK_SETTINGS_PASSED')
+ if hasattr(toolbox.workflow, 'consolidate'):
+  original=bpy.data.materials.get('TM_RoadTech_asset')
+  duplicate=original.copy();duplicate_name=duplicate.name
+  cleanup_mesh=bpy.data.meshes.new('Toolbox cleanup test')
+  cleanup_mesh.materials.append(duplicate)
+  cleanup_obj=bpy.data.objects.new('Toolbox cleanup test',cleanup_mesh)
+  bpy.context.scene.collection.objects.link(cleanup_obj)
+  bpy.context.scene.mtb_palette_scope='SCENE'
+  toolbox.workflow.consolidate(bpy.context)
+  assert cleanup_obj.active_material==original
+  assert bpy.data.materials.get(duplicate_name) is None
+  print('PUBLIC_CANONICAL_MATERIAL_CLEANUP_PASSED')
+
 
 """
     preamble = 'ADDON_PARENT=' + repr(str(args.blendermania.resolve().parent)) + '\nDEPENDENCIES=' + repr(str(args.dependencies.resolve())) + '\nLIBRARY=' + repr(str(args.library.resolve())) + '\n'

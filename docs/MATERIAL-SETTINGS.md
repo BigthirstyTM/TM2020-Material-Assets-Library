@@ -1,7 +1,7 @@
-# Material Settings - version 0.4.15
+# Material Settings - version 0.4.16
 
 Open **3D Viewport > N > TM Materials Toolbox > Material Settings**. Enable
-Blendermania for export controls. Version 0.4.15 is published on the
+Blendermania for export controls. Version 0.4.16 is published on the
 [installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/).
 
 ## Color controls
@@ -196,4 +196,4 @@ feasibility is confirmed; runtime standalone brush-colour export is not.
 
 Apply to Scene by default, Collection including children, or Selected. All compatible material slots are included. The Toolbox automatically shares editable copies of linked source materials. Repeated color changes reuse the copies; newly assigned source materials join the shared copies on the next palette selection. The linked library itself remains read-only. Changes outside a smaller selected scope are isolated.
 
-Material Cleanup > Consolidate Duplicate Materials reuses equivalent datablocks in that scope by comparing native identity, shader graph, current colors and export settings. Numeric suffixes alone do not qualify. Different and animated materials stay separate; orphan datablocks remain available, and Undo restores assignments.
+Material Cleanup > Consolidate Duplicate Materials reuses equivalent datablocks in that scope by comparing native identity, shader graph, current colors and export settings. Numeric suffixes alone do not qualify. Equivalent numbered copies are assigned to the canonical original, even when it is outside the selection. Unused numbered copies involved in the cleanup are removed, including hidden mesh-slot references. Different colours, settings and animated materials stay separate; copies still used outside the scope and unrelated orphan datablocks are retained. Undo restores the operation.

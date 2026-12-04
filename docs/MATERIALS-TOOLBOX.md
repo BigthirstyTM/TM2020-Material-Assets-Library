@@ -6,9 +6,9 @@ be added without changing the Materials Library extension.
 
 Use the [TM Materials Toolbox installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/)
 for the installation button, instructions and four actual Blender examples.
-Version **0.4.15** is published. The public download, native installation, restart and sprite generation passed verification.
+Version **0.4.16** is published. The public download, native installation, restart and sprite generation passed verification.
 
-Version **0.4.15** includes [Material Settings](MATERIAL-SETTINGS.md):
+Version **0.4.16** includes [Material Settings](MATERIAL-SETTINGS.md):
 supported custom material export colors, scoped masked palette previews,
 live mesh UV scaling and supported custom material controls.
 The native custom-material color picker updates the active material immediately
@@ -127,11 +127,11 @@ converter limitation and GBX named-constant feasibility test.
 Version 0.4.7 simplifies Material Settings by removing the separate map-item colour export section, native material override block, linked shader projection/speed notice, native terrain vegetation notice and Tree Leaf Settings panel. Existing Blendermania data and settings are retained.
 
 
-## Scoped color palettes and cleanup (0.4.15)
+## Scoped color palettes and cleanup (0.4.16)
 
 Apply to Scene (default), Collection and its children, or Selected. First click a palette card to select the single scene-wide palette. Its five swatches become available; other palettes have inactive swatches. Scene applies one colour to every compatible slot. Selected and Collection allow different colour slots within that same palette. Switching palette updates existing coloured scene materials while retaining their slots. Each material uses its own native table and mask. Linked assets cannot be edited directly. The Toolbox automatically shares editable scene copies; repeat color changes reuse them. A collection or selection change isolates materials from users outside the scope. Palette colors remain Blender previews with the existing map/item export limits.
 
-Material Cleanup > Consolidate Duplicate Materials compares native identity, complete shader graphs, current colors and export properties. Equivalent `.001` copies share one datablock; differing and animated materials remain separate. Names alone are insufficient. Orphan datablocks are retained, and the operation supports Undo.
+Material Cleanup > Consolidate Duplicate Materials compares native identity, complete shader graphs, current colors and export properties. Equivalent `.001` copies share one datablock; differing and animated materials remain separate. Names alone are insufficient. Unused numbered duplicates involved in this operation are removed, including hidden duplicate mesh-slot references. Unrelated orphan datablocks, different settings and materials still used outside the scope are retained. The operation supports Undo.
 
 The visual refresh adds the TM Materials Toolbox title/version and labeled blue preview, green export, purple material and orange update markers. Foliage and Animation start collapsed in a fresh sidebar.
 
