@@ -45,7 +45,7 @@ def draw_banner():
     try:
         # Extend to the Updates panel and round only the two upper corners.
         radius = 8 * scale
-        points = [(left, bottom-14*scale), (right, bottom-14*scale), (right, top-radius)]
+        points = [(left, bottom), (right, bottom), (right, top-radius)]
         for index in range(9):
             angle = math.pi/2 * index/8
             points.append((right-radius+radius*math.cos(angle), top-radius+radius*math.sin(angle)))
@@ -145,7 +145,7 @@ class MTB_PT_title(bpy.types.Panel):
     def draw(self, context):
         # Reserve space for the opaque draw handler; no clickable title content.
         row = self.layout.row()
-        row.scale_y = 2.2
+        row.scale_y = 1.5
         row.label(text='')
 
 

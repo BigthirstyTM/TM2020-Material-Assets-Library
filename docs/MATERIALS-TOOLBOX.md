@@ -6,9 +6,9 @@ be added without changing the Materials Library extension.
 
 Use the [TM Materials Toolbox installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/)
 for the installation button, instructions and four actual Blender examples.
-Version **0.4.13** is published. The public download, native installation, restart and sprite generation passed verification.
+Version **0.4.14** is published. The public download, native installation, restart and sprite generation passed verification.
 
-Version **0.4.13** includes [Material Settings](MATERIAL-SETTINGS.md):
+Version **0.4.14** includes [Material Settings](MATERIAL-SETTINGS.md):
 supported custom material export colors, scoped masked palette previews,
 live mesh UV scaling and supported custom material controls.
 The native custom-material color picker updates the active material immediately
@@ -127,7 +127,7 @@ converter limitation and GBX named-constant feasibility test.
 Version 0.4.7 simplifies Material Settings by removing the separate map-item colour export section, native material override block, linked shader projection/speed notice, native terrain vegetation notice and Tree Leaf Settings panel. Existing Blendermania data and settings are retained.
 
 
-## Scoped color palettes and cleanup (0.4.13)
+## Scoped color palettes and cleanup (0.4.14)
 
 Apply to Scene (default), Collection and its children, or Selected. Every compatible material slot receives the same palette and slot, using its own native table and mask. Linked assets cannot be edited directly. The Toolbox automatically shares editable scene copies; repeat color changes reuse them. A collection or selection change isolates materials from users outside the scope. Palette colors remain Blender previews with the existing map/item export limits.
 
