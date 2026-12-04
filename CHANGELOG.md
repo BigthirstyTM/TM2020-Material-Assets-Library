@@ -1,5 +1,10 @@
 # Changelog
 
+## TM Materials Toolbox 0.4.13
+
+- Round the title banner upper corners, use opaque dark grey, join its lower edge to Updates and restore the screwdriver/wrench logo in color.
+- Use matching blue car, stopwatch, painter palette, UV grid and mesh-export icons for Gameplay States, Playback, Color Palettes, UV Coordinates and Mesh Export.
+
 ## TM Materials Toolbox 0.4.12
 
 - Add an opaque dark title banner with colored logo, larger uppercase name and a single version number. It scrolls with the sidebar without changing the global Blender theme.

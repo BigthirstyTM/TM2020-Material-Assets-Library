@@ -7,6 +7,7 @@ import bpy.utils.previews
 
 _icons = None
 _banner_handler = None
+_logo_texture = None
 
 
 def icon(layout, name):
@@ -28,6 +29,7 @@ def draw_banner():
         return
     import gpu
     import blf
+    import math
     from gpu_extras.batch import batch_for_shader
     from .updater import installed_version
     scale = context.preferences.system.ui_scale
@@ -41,13 +43,27 @@ def draw_banner():
         shader.bind(); shader.uniform_float('color', color); batch.draw(shader)
     gpu.state.blend_set('ALPHA')
     try:
-        rect(left, bottom, right, top, (.012, .014, .018, 1))
-        # Three coloured sliders form the toolbox logo.
-        for index, color in enumerate(((.30,.74,1,1),(.78,.52,1,1),(.35,.88,.58,1))):
-            x = left + (10 + index * 6) * scale
-            rect(x, bottom+11*scale, x+2*scale, top-11*scale, color)
-            y = bottom + (24 if index != 1 else 16)*scale
-            rect(x-2*scale,y,x+4*scale,y+4*scale,color)
+        # Extend to the Updates panel and round only the two upper corners.
+        radius = 8 * scale
+        points = [(left, bottom-14*scale), (right, bottom-14*scale), (right, top-radius)]
+        for index in range(9):
+            angle = math.pi/2 * index/8
+            points.append((right-radius+radius*math.cos(angle), top-radius+radius*math.sin(angle)))
+        for index in range(9):
+            angle = math.pi/2 + math.pi/2 * index/8
+            points.append((left+radius+radius*math.cos(angle), top-radius+radius*math.sin(angle)))
+        batch = batch_for_shader(shader, 'TRI_FAN', {'pos': points})
+        shader.bind(); shader.uniform_float('color', (.065, .070, .078, 1)); batch.draw(shader)
+        global _logo_texture
+        if _logo_texture is None and _icons:
+            preview = _icons['logo']
+            pixels = list(preview.image_pixels_float)
+            if pixels:
+                _logo_texture = gpu.types.GPUTexture(tuple(preview.image_size), format='RGBA16F',
+                    data=gpu.types.Buffer('FLOAT', len(pixels), pixels))
+        if _logo_texture is not None:
+            from gpu_extras.presets import draw_texture_2d
+            draw_texture_2d(_logo_texture, (left+5*scale, bottom+9*scale), 26*scale, 26*scale)
         text = 'TM MATERIALS TOOLBOX'
         version = 'v' + installed_version()
         blf.size(0, 11 * scale)
@@ -82,7 +98,9 @@ def accent(layout, tone):
 
 def badge(layout, text, tone='preview'):
     row = layout.row(align=True)
-    icon(row, {'preview':'animation','export':'settings','update':'updates','selection':'settings'}[tone])
+    name = {'MESH EXPORT':'mesh','MASKED MATERIAL PREVIEW':'palette','BLENDERMANIA EXPORT':'export'}.get(text,
+        {'preview':'animation','export':'export','update':'updates','selection':'settings'}[tone])
+    icon(row, name)
     row.label_markdown(text='**' + text + '**')
     return row
 
@@ -104,7 +122,8 @@ def section(layout, key, title, icon, tone='preview'):
     layout.separator(factor=0.5)
     header, body = layout.panel('mtb_' + key, default_closed=False)
     row = header.row(align=True)
-    name = {'TIME':'animation','MOD_TIME':'animation','BRUSH_DATA':'settings','UV':'settings'}.get(icon, 'settings')
+    name = {'playback':'clock','gameplay':'car','palettes':'palette','uv':'uv',
+        'target_color':'color','surface':'surface','custom_animation':'clock'}.get(key, 'settings')
     globals()['icon'](row, name)
     row.ui_units_x = max(9, len(title)*.48+1.5)
     row.label_markdown(text='**' + title + '**')
@@ -141,7 +160,8 @@ def register():
 
 
 def unregister():
-    global _icons, _banner_handler
+    global _icons, _banner_handler, _logo_texture
+    _logo_texture = None
     if _banner_handler is not None:
         bpy.types.SpaceView3D.draw_handler_remove(_banner_handler, 'UI')
         _banner_handler = None
