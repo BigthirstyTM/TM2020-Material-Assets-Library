@@ -68,8 +68,11 @@ def rna(item, seen=None):
         else:
             result[key] = value(current)
     try:
+        # Internal restore metadata only records preview state. It must not make
+        # otherwise equivalent material copies compare differently.
+        from .settings import BACKUP
         result['custom'] = {k: value(v) for k, v in item.items()
-                            if not k.startswith('_mtb_managed_')}
+                            if k not in (BACKUP, '_mtb_managed_palette', '_mtb_palette_slot', '_mtb_palette_variant')}
     except (TypeError, AttributeError):
         pass
     return result

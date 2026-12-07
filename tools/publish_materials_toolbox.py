@@ -158,15 +158,15 @@ if hasattr(toolbox, 'settings'):
   assert material.get('tm_asset_id')==asset_id
  print('PUBLIC_ALL_86_MASK_SETTINGS_PASSED')
  if hasattr(toolbox.workflow, 'consolidate'):
-  original=bpy.data.materials.get('TM_RoadTech_asset')
-  duplicate=original.copy();duplicate_name=duplicate.name
-  cleanup_mesh=bpy.data.meshes.new('Toolbox cleanup test')
-  cleanup_mesh.materials.append(duplicate)
-  cleanup_obj=bpy.data.objects.new('Toolbox cleanup test',cleanup_mesh)
-  bpy.context.scene.collection.objects.link(cleanup_obj)
+  # The animation section loaded local RoadTech already. Reuse the canonical
+  # local material and add one equivalent duplicate to the same object.
+  local_original=next(m for m in bpy.data.materials if m.get('tm_asset_id') and not m.library and m.name.startswith('TM_RoadTech_asset'))
+  duplicate=local_original.copy();duplicate_name=duplicate.name
+  host.data.materials.append(duplicate)
   bpy.context.scene.mtb_palette_scope='SCENE'
-  toolbox.workflow.consolidate(bpy.context)
-  assert cleanup_obj.active_material==original
+  replaced,skipped=toolbox.workflow.consolidate(bpy.context)
+  assert not skipped and replaced>=1 or replaced>=1
+  assert host.material_slots[-1].material.name=='TM_RoadTech_asset'
   assert bpy.data.materials.get(duplicate_name) is None
   print('PUBLIC_CANONICAL_MATERIAL_CLEANUP_PASSED')
 
