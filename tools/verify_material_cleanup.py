@@ -14,20 +14,34 @@ def mesh(name,material,data=None):
     if not data.materials:data.materials.append(material)
     obj=bpy.data.objects.new(name,data);scene.collection.objects.link(obj);return obj
 first=mesh('Original',original)
+coloured=original.copy();coloured_name=coloured.name
+toolbox.settings.preview_palette(coloured,'Green','classic')
+coloured_obj=mesh('Coloured duplicate',coloured)
 duplicates=[]
 for index in range(3):
     duplicate=original.copy();duplicate.use_fake_user=True
     duplicates.append(duplicate.name);mesh('Duplicate '+str(index),duplicate)
-different=original.copy();different.diffuse_color=(.123,.456,.789,1)
+different=original.copy();different['useColor']=True;different['surfaceColor']=(.123,.456,.789,1.0);different.diffuse_color=(.123,.456,.789,1)
 different_name=different.name;special=mesh('Different',different)
+# Exact copy-chain scenario: original plus .001/.002/.003 copies all merge.
+copy_names=[]
+copy_objs=[]
+for index in range(3):
+    copy=original.copy();copy.name=f'TM_RoadTech_asset.{index+1:03d}';copy.use_fake_user=True
+    copy_names.append(copy.name);copy_objs.append(mesh('Copy '+str(index),copy))
 # A hidden mesh DATA reference must not retain an otherwise unused duplicate.
 hidden=original.copy();hidden_name=hidden.name;override=mesh('Override',hidden)
 override.material_slots[0].link='OBJECT';override.material_slots[0].material=original.copy()
 override_name=override.active_material.name
-scene.mtb_palette_scope='SCENE';replaced,skipped=w.consolidate(bpy.context)
+scene.mtb_palette_scope='SCENE'
+replaced,skipped=w.consolidate(bpy.context)
+special_after=bpy.data.materials.get(different_name);print('REPLACED',replaced,skipped)
 assert replaced>=4 and not skipped
-assert all(obj.active_material==original for obj in scene.objects if obj.type=='MESH' and obj!=special and obj.name!='Cube' and obj.material_slots)
+assert all(obj.active_material==original for obj in scene.objects if obj.type=='MESH' and obj!=special and obj.name not in ('Cube','Coloured duplicate') and obj.material_slots)
 assert all(bpy.data.materials.get(name) is None for name in duplicates+[override_name])
+assert all(obj.active_material==original for obj in copy_objs)
+assert all(bpy.data.materials.get(name) is None for name in copy_names)
+assert bpy.data.materials.get('TM_RoadTech_asset')==original
 # Hidden duplicate references in these meshes are repaired too.
 assert bpy.data.materials.get(hidden_name) is None
 assert special.active_material==different and bpy.data.materials.get(different_name)==different

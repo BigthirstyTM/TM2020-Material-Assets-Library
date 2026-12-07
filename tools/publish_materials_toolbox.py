@@ -69,6 +69,7 @@ def get(url):
 
 def native_test(public):
     profile = OUT / (('public-native-test-' if public else 'native-test-') + PLAN['tag'])
+    if profile.exists():import shutil;shutil.rmtree(profile)
     profile.mkdir(exist_ok=True)
     env = os.environ.copy()
     for key, folder in [('BLENDER_USER_CONFIG', 'config'), ('BLENDER_USER_EXTENSIONS', 'extensions'), ('BLENDER_USER_DATAFILES', 'datafiles'), ('BLENDER_USER_SCRIPTS', 'scripts')]:

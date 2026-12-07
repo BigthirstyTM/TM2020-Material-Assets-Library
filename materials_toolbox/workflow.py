@@ -4,6 +4,7 @@ import json
 import re
 
 import bpy
+from . import settings as s
 from . import ui
 
 
@@ -109,6 +110,15 @@ def signature(material):
     return hashlib.sha256(json.dumps(data, sort_keys=True).encode()).hexdigest()
 
 
+
+def consolidation_key(material):
+    asset_id = material.get('tm_asset_id')
+    if asset_id:
+        root = re.sub(r'(?:\.\d{3,})+$', '', material.name)
+        if material.get('useColor'):
+            return ('colored', str(asset_id), tuple(round(float(v), 6) for v in material.get('surfaceColor', (0.0, 0.0, 0.0))))
+        return ('asset', str(asset_id), root)
+    return ('signature', signature(material))
 def outside_users(material, targets):
     keys = {(obj.as_pointer(), index) for obj, index in targets}
     return any((obj.as_pointer(), index) not in keys
@@ -206,18 +216,19 @@ def consolidate(context):
                 slots.setdefault(slot.material, []).append((obj, index))
     buckets = {}
     signatures = {}
+    suffix = re.compile(r'(?:\.\d{3,})+$')
     skipped = 0
     for material in slots:
         try:
-            # Native ID, export settings, current colors and complete graph must agree.
-            key = (material.get('tm_asset_id'), signature(material))
-            signatures[material] = key
-            buckets.setdefault(key, []).append(material)
+            # Native copies always share one canonical bucket. A deliberate
+            # palette/export color is retained as its own visual variant;
+            # materials without a native ID remain signature-based.
+            signatures[material] = consolidation_key(material)
+            buckets.setdefault(signatures[material], []).append(material)
         except (ValueError, TypeError, RuntimeError):
             skipped += 1
     replaced = 0
     removed = 0
-    suffix = re.compile(r'(?:\.\d{3,})+$')
     for group in buckets.values():
         # The original may be unused, unselected, or outside the collection.
         roots = {suffix.sub('', material.name) for material in group}
@@ -225,7 +236,7 @@ def consolidate(context):
         for material in bpy.data.materials:
             if material in candidates or material.name not in roots:continue
             try:
-                if (material.get('tm_asset_id'),signature(material)) == signatures[group[0]]:
+                if consolidation_key(material) == signatures[group[0]]:
                     candidates.append(material)
             except (ValueError,TypeError,RuntimeError):pass
         target = min(candidates, key=lambda m: (bool(suffix.search(m.name)), bool(m.library), m.name))
@@ -269,7 +280,7 @@ def consolidate(context):
             target=bpy.data.materials.get(suffix.sub('',source.name))
             if target is None or target==source:continue
             try:
-                if source.get('tm_asset_id')!=target.get('tm_asset_id') or signature(source)!=signature(target):continue
+                if consolidation_key(source) != consolidation_key(target):continue
             except (ValueError,TypeError,RuntimeError):continue
             mesh.materials[index]=target
             if source.users==int(source.use_fake_user):
