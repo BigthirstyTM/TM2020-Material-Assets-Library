@@ -5,7 +5,7 @@
     {
       "schema_version": "1.0.0",
       "id": "materials_toolbox",
-      "version": "0.4.18",
+      "version": "0.4.19",
       "name": "TM Materials Toolbox",
       "tagline": "Preview foliage and edit supported Trackmania material settings",
       "maintainer": "BigthirstyTM",
@@ -23,9 +23,9 @@
         "network": "Check and download TM Materials Toolbox updates when Online Access is enabled",
         "files": "Stage verified extension updates and a temporary rollback archive"
       },
-      "archive_url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-toolbox-v0.4.18/materials_toolbox-0.4.18.zip",
-      "archive_size": 30556457,
-      "archive_hash": "sha256:62f9d3277696585165f4acd9cb7c71755edcba84b1e0099152e4606d68595549"
+      "archive_url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-toolbox-v0.4.19/materials_toolbox-0.4.19.zip",
+      "archive_size": 30556696,
+      "archive_hash": "sha256:f6da74640f8cde94420b6ba1a5ac9ada15e2f4ff8d0bae657a73ca701bdb0a31"
     }
   ]
 }
