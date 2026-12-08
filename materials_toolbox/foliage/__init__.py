@@ -114,9 +114,8 @@ def signature(obj):
 
 def build(obj, scene, depsgraph):
     from .surfaces import build as build_surfaces
-    density = max(0.05, getattr(scene, 'tm_foliage_density', 1.0))
     return build_surfaces(obj, scene, depsgraph, effect_sources(), material_routes,
-                          sprite_material, MAX_SPRITES, MAX_CANDIDATES, density)
+                          sprite_material, MAX_SPRITES, MAX_CANDIDATES)
 
 
 def refresh(scene, force=False):
@@ -138,7 +137,7 @@ def refresh(scene, force=False):
                 _signatures.pop(host, None)
         depsgraph = bpy.context.evaluated_depsgraph_get()
         for name, obj in hosts.items():
-            sig = signature(obj) + (round(getattr(scene, 'tm_foliage_density', 1.0), 2),)
+            sig = signature(obj)
             preview = previews.get(name)
             if not force and name not in _dirty and sig == _signatures.get(name) and preview:
                 continue
@@ -223,7 +222,6 @@ class TM_PT_foliage(bpy.types.Panel):
         layout = self.layout
         box = layout.box()
         box.prop(context.scene, 'tm_foliage_enabled', text='Automatic foliage')
-        box.prop(context.scene, 'tm_foliage_density', text='Density')
         row = box.row()
         row.scale_y = 1.2
         row.operator('tm_materials_toolbox.foliage_refresh', icon='FILE_REFRESH')
@@ -231,7 +229,7 @@ class TM_PT_foliage(bpy.types.Panel):
         row = layout.row(align=True)
         row.label(text=f"{sum(o.get('tm_foliage_count', 0) for o in previews):,} sprites", icon='OUTLINER_OB_POINTCLOUD')
         row.label(text=f"{len(effect_sources()['material_records'])} materials", icon='MATERIAL')
-        ui.note(layout, 'Native atlas sprites; density approximates the game until native masking is recovered.', context)
+        ui.note(layout, 'Native atlas sprites, sizes and per-tile placements.', context)
         if any(o.get('tm_foliage_capped') for o in previews):
             ui.note(layout, 'Preview limit reached on a large surface.', context, icon='INFO')
 
@@ -245,7 +243,6 @@ def register():
     for cls in CLASSES:
         bpy.utils.register_class(cls)
     bpy.types.Scene.tm_foliage_enabled = bpy.props.BoolProperty(name='Automatic foliage preview', default=True)
-    bpy.types.Scene.tm_foliage_density = bpy.props.FloatProperty(name='Sprite density', default=1.0, min=0.05, max=1.0, description='Scale the number of preview sprites; lower values approximate the in-game vegetation density until native masking is recovered')
     bpy.app.handlers.depsgraph_update_post.append(changed)
     bpy.app.handlers.load_post.append(loaded)
     if not bpy.app.background:
@@ -265,5 +262,4 @@ def unregister():
     for cls in reversed(CLASSES):
         bpy.utils.unregister_class(cls)
     del bpy.types.Scene.tm_foliage_enabled
-    del bpy.types.Scene.tm_foliage_density
     _signatures.clear()

@@ -6,9 +6,9 @@ be added without changing the Materials Library extension.
 
 Use the [TM Materials Toolbox installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/)
 for the installation button, instructions and four actual Blender examples.
-Version **0.4.19** is published. The public download, native installation, restart and sprite generation passed verification.
+Version **0.4.20** is published. The public download, native installation, restart and sprite generation passed verification.
 
-Version **0.4.19** includes [Material Settings](MATERIAL-SETTINGS.md):
+Version **0.4.20** includes [Material Settings](MATERIAL-SETTINGS.md):
 supported custom material export colors, scoped masked palette previews,
 live mesh UV scaling and supported custom material controls.
 The native custom-material color picker updates the active material immediately

@@ -1,14 +1,14 @@
-# Material Settings - version 0.4.19
+# Material Settings - version 0.4.20
 
 Open **3D Viewport > N > TM Materials Toolbox > Material Settings**. Enable
-Blendermania for export controls. Version 0.4.19 is published on the
+Blendermania for export controls. Version 0.4.20 is published on the
 [installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/).
 
 ## Color controls
 
 Map-item colour selection belongs to Blendermania map placement and is omitted from this material panel. The material palette remains a masked Blender preview; it does not create a standalone item colour override.
 
-**Brush palette — Blender preview** uses audited palettes for all 86 brush-badge
+**Brush palette â€” Blender preview** uses audited palettes for all 86 brush-badge
 materials. All 13 native map palette names (Classic, Stunt, Red, Orange, Yellow,
 Lime, Green, Cyan, Blue, Purple, Pink, White, Black) and their colorblind variants
 are included. The **Color Palettes** overview follows the game layout: three columns of
@@ -80,7 +80,7 @@ Red slots all target `#F9F9F9`. The panel displays the actual target RGB. Select
 Green cannot promise green for every brush material. The table's fourth byte is
 not used as Blender opacity.
 
-**Material color — native TargetColor** offers a live color picker for the
+**Material color â€” native TargetColor** offers a live color picker for the
 16 native link families explicitly supported by Blendermania, including
 `CustomIce`. Select a mesh and its material slot, then choose **Color** in the
 Toolbox. The surface updates immediately; there is no Apply step. Editing enables
