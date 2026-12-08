@@ -99,6 +99,11 @@ bpy.context.view_layer.update()
 bpy.ops.tm_materials_toolbox.foliage_refresh()
 previews=toolbox.foliage.preview_objects(bpy.context.scene)
 assert len(previews)==1 and previews[0]['tm_foliage_count']>0
+full=previews[0]['tm_foliage_count']
+bpy.context.scene.tm_foliage_density=0.25
+bpy.ops.tm_materials_toolbox.foliage_refresh()
+previews=toolbox.foliage.preview_objects(bpy.context.scene)
+assert len(previews)==1 and 0<previews[0]['tm_foliage_count']<full
 for atlas in toolbox.foliage.effect_sources()['atlases'].values():
  image=bpy.data.images.load(str(toolbox.foliage.DATA/atlas['file']))
  assert image.size[0]>0

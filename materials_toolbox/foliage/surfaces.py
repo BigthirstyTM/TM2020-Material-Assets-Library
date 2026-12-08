@@ -89,7 +89,7 @@ def hits(surface_data, x, y, projection):
             origin = point - Vector((0, 0, 0.0005))
 
 
-def build(obj, scene, depsgraph, data, routes_for, material_for, max_sprites, max_candidates):
+def build(obj, scene, depsgraph, data, routes_for, material_for, max_sprites, max_candidates, density=1.0):
     routes = {}
     for index, slot in enumerate(obj.material_slots):
         for route in routes_for(slot.material):
@@ -119,12 +119,19 @@ def build(obj, scene, depsgraph, data, routes_for, material_for, max_sprites, ma
                     if candidates > max_candidates or count >= max_sprites:
                         capped = True
                         break
+                    if density < 1.0 and (candidates + 1) % max(1, int(round(1.0 / density))) != 0:
+                        continue
                     x, y = (tx + (float(r['U07']) % 1.0)) * tiles[0], (ty + (float(r['U08']) % 1.0)) * tiles[1]
                     if not (lo.x - 1e-6 <= x <= hi.x + 1e-6 and lo.y - 1e-6 <= y <= hi.y + 1e-6):
                         continue
+                    seen = set()
                     for point, normal in hits(geo, x, y, projection):
                         if normal.z < model['MaxAngleN3dCos']:
                             continue
+                        identity = tuple(round(v, 4) for v in (*point, *normal))
+                        if identity in seen:
+                            continue
+                        seen.add(identity)
                         if count >= max_sprites:
                             capped = True
                             break
