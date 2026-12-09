@@ -1,4 +1,4 @@
-Remote extension **1.0.9** updates all 20 World moods with measured native sun/moon lighting. Studio Lights **1.1.0** provides the same lighting for Material Preview, while TM Materials Toolbox **0.4.20** adds scene/collection palette scope and duplicate-material cleanup. [Lighting evidence, examples and limits](docs/MOOD-LIGHTING.md). Offline editions remain deferred at their previously published revision; the earlier library hygiene fixes are retained.
+Remote extension **1.0.9** updates all 20 World moods with measured native sun/moon lighting. Studio Lights **1.1.0** provides the same lighting for Material Preview, while TM Materials Toolbox **0.4.21** adds scene/collection palette scope and duplicate-material cleanup. [Lighting evidence, examples and limits](docs/MOOD-LIGHTING.md). Offline editions remain deferred at their previously published revision; the earlier library hygiene fixes are retained.
 
 # TM2020 Material Assets Library
 
@@ -46,7 +46,7 @@ The [installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Li
 
 - Materials Library **1.0.9**, revision **2026.12.03-measured-mood-lighting-1**.
 - [Studio Lights **1.1.0**](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/studio-lights/): installs 20 viewport HDRIs with measured sun/moon lighting; [details](docs/STUDIO-LIGHTS.md).
-- [TM Materials Toolbox **0.4.20**](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/): Foliage Preview, shared Blendermania animation controls and Material Settings with audited masked palette previews; [details](docs/MATERIALS-TOOLBOX.md).
+- [TM Materials Toolbox **0.4.21**](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/): Foliage Preview, shared Blendermania animation controls and Material Settings with audited masked palette previews; [details](docs/MATERIALS-TOOLBOX.md).
 
 All three public installations passed isolated native verification. The optional tools keep the existing Materials Library extension and its settings unchanged. Offline editions remain at **2026.11.27-colorpicker-red-brush-1**; their hygiene update is deferred.
 

@@ -1,11 +1,27 @@
 """Project native placement records onto matching mesh materials and UV layers."""
 import math
+import struct
 import bpy
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 from mathutils.geometry import barycentric_transform
 
 _prepared = {}
+_atlas_span = {}
+ATLASES = {}
+
+
+def atlas_span(data_dir, model):
+    key = (model['atlas'], model['TexelByMeter'])
+    if key not in _atlas_span:
+        path = data_dir / ATLASES[model['atlas']]['file']
+        with open(path, 'rb') as handle:
+            header = handle.read(24)
+        assert header[:4] == b'DDS ', (model['atlas'], header[:4])
+        height, width = struct.unpack('<II', header[12:20])
+        texel = model['TexelByMeter']
+        _atlas_span[key] = (width / texel, height / texel)
+    return _atlas_span[key]
 
 
 def placements(data, key):
@@ -89,7 +105,8 @@ def hits(surface_data, x, y, projection):
             origin = point - Vector((0, 0, 0.0005))
 
 
-def build(obj, scene, depsgraph, data, routes_for, material_for, max_sprites, max_candidates):
+def build(obj, scene, depsgraph, data, routes_for, material_for, max_sprites, max_candidates, data_dir=None):
+    ATLASES.update(data['atlases'])
     routes = {}
     for index, slot in enumerate(obj.material_slots):
         for route in routes_for(slot.material):
@@ -137,11 +154,13 @@ def build(obj, scene, depsgraph, data, routes_for, material_for, max_sprites, ma
                         if kind not in materials:
                             materials.append(kind)
                         mat_index = materials.index(kind)
-                        width = float(r['U03']) * physical_tile
-                        height = float(r['U04']) * physical_tile
+                        # Native record sizes are fractions of the atlas image span,
+                        # where the atlas covers width/TexelByMeter by height/TexelByMeter meters.
+                        span_w, span_h = atlas_span(data_dir, model)
                         u, v = int(a['U05']) / int(a['U03']), int(a['U06']) / int(a['U04'])
                         du, dv = int(a['U07']) / int(a['U03']), int(a['U08']) / int(a['U04'])
-                        width *= du / dv
+                        height = float(r['U04']) * span_h
+                        width = float(r['U03']) * span_w * du / dv
                         coords = [(u, v), (u + du, v), (u + du, v + dv), (u, v + dv)]
                         yaw = math.atan2(float(r['U11']), float(r['U09']))
                         for angle in (yaw, yaw + math.pi / 2):
@@ -168,4 +187,3 @@ def build(obj, scene, depsgraph, data, routes_for, material_for, max_sprites, ma
     result['tm_foliage_route_counts'] = str(route_counts)
     result.update()
     return result, count, capped
-

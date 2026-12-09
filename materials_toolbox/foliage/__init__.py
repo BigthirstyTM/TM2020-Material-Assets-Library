@@ -115,7 +115,7 @@ def signature(obj):
 def build(obj, scene, depsgraph):
     from .surfaces import build as build_surfaces
     return build_surfaces(obj, scene, depsgraph, effect_sources(), material_routes,
-                          sprite_material, MAX_SPRITES, MAX_CANDIDATES)
+                          sprite_material, MAX_SPRITES, MAX_CANDIDATES, data_dir=DATA)
 
 
 def refresh(scene, force=False):
