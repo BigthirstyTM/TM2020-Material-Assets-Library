@@ -6,9 +6,9 @@ be added without changing the Materials Library extension.
 
 Use the [TM Materials Toolbox installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/)
 for the installation button, instructions and four actual Blender examples.
-Version **0.4.22** is published. The public download, native installation, restart and sprite generation passed verification.
+Version **0.4.23** is published. The public download, native installation, restart and sprite generation passed verification.
 
-Version **0.4.22** includes [Material Settings](MATERIAL-SETTINGS.md):
+Version **0.4.23** includes [Material Settings](MATERIAL-SETTINGS.md):
 supported custom material export colors, scoped masked palette previews,
 live mesh UV scaling and supported custom material controls.
 The native custom-material color picker updates the active material immediately
@@ -132,11 +132,15 @@ Version 0.4.7 simplifies Material Settings by removing the separate map-item col
 UV-projected foliage routes now collapse repeated hits on the same world position, removing repeated sprites on reused UV islands. A new Sprite density slider (default 1.0) scales generated sprites down to approximate the in-game vegetation density while the native runtime transition mask remains unrecovered. The preview label and quality text describe the approximation. Placement records, atlas cutouts, tile scale and rotation remain the native values described in 
 ative-effects.json. Chraz's TransitionToLand feedback is addressed by the density control plus deduplication; exact per-material masking still needs a game-side capture.
 
-## Transition vertex-alpha culling (0.4.22)
+## Native spawn probability (0.4.23)
+
+All native foliage models use RandomInstances. The decoded U05/U03 ratio is a per-placement spawn probability (discrete values like 0.05, 0.15, 0.25, 0.5, 0.6 per material family). The preview now rolls deterministic per-tile dice against that probability, reproducing the in-game behavior where some placed items generate no or sparse foliage and dense families appear only after several placements. The dice are stable across rebuilds; the distribution converges to the native probabilities.
+
+## Transition vertex-alpha culling (0.4.23)
 
 The game culls transition-layer foliage with the mesh vertex alpha (Color attribute). The preview now reads that same attribute: sprites on triangles whose corner alpha averages below 0.5 are skipped. Painting vertex alpha therefore matches the in-game transition masking. Regular Land/Grass/Dirt materials without a Color attribute are unaffected.
 
-## Foliage sprite scale from atlas span (0.4.22)
+## Foliage sprite scale from atlas span (0.4.23)
 
 Native placement sizes are fractions of the atlas image span, computed as atlas pixels divided by the model's TexelByMeter (256 for grass and plants, 64 for bushes and rocks). This replaces the previous tile-based guess and matches measured in-game grass heights of roughly 0.4-1 m. The manual density control remains removed; placement data stays fully native.
 

@@ -1,4 +1,5 @@
 """Project native placement records onto matching mesh materials and UV layers."""
+import hashlib
 import math
 import struct
 import bpy
@@ -150,6 +151,14 @@ def build(obj, scene, depsgraph, data, routes_for, material_for, max_sprites, ma
                     x, y = (tx + (float(r['U07']) % 1.0)) * tiles[0], (ty + (float(r['U08']) % 1.0)) * tiles[1]
                     if not (lo.x - 1e-6 <= x <= hi.x + 1e-6 and lo.y - 1e-6 <= y <= hi.y + 1e-6):
                         continue
+                    # RandomInstances: U05/U03 is the native spawn probability for
+                    # this placement. Roll deterministic dice so the preview shows
+                    # the expected distribution without flickering between rebuilds.
+                    probability = min(1.0, max(0.0, float(r['U05']) / float(r['U03'])))
+                    if probability < 1.0:
+                        digest = hashlib.md5(f'{tx}:{ty}:{r['U07']}:{r['U08']}:{r['U02']}'.encode()).digest()
+                        if int.from_bytes(digest[:8], 'big') / 2 ** 64 >= probability:
+                            continue
                     seen = set()
                     for point, normal in hits(geo, x, y, projection, 0.5):
                         if normal.z < model['MaxAngleN3dCos']:
