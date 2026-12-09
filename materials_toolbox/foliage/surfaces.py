@@ -25,6 +25,38 @@ def atlas_span(data_dir, model):
     return _atlas_span[key]
 
 
+def mask_for_material(material):
+    '''Return a UV sampler of the terrain M mask, or None when unavailable.'''
+    if material is None or not material.use_nodes:
+        return None
+    for node in material.node_tree.nodes:
+        if node.type != 'TEX_IMAGE' or node.image is None:
+            continue
+        name = node.image.name
+        if not name.endswith('_M.dds'):
+            continue
+        image = node.image
+        width, height = image.size
+        if not width or not height:
+            return None
+        import numpy
+        pixels = numpy.empty(width * height * 4, dtype=numpy.float32)
+        image.pixels.foreach_get(pixels)
+        red = pixels.reshape(height, width, 4)[:, :, 0]
+        # Flip Y: image pixels start at the bottom row in Blender.
+        red = red[::-1]
+
+        def sampler(u, v, _red=red, _width=width, _height=height):
+            if not u or not v or u != u or v != v:
+                return True
+            x = min(_width - 1, max(0, int(u * _width)))
+            y = min(_height - 1, max(0, int(v * _height)))
+            return bool(_red[y, x] >= 0.5)
+
+        return sampler
+    return None
+
+
 def placements(data, key):
     if key not in _prepared:
         s = data['datasets'][key]
@@ -53,7 +85,7 @@ def surface(obj, depsgraph, indices, projection):
         uv = mesh.uv_layers.get('BaseMaterial') or mesh.uv_layers.active
         # The game culls transition-layer sprites with the mesh vertex alpha (Color attribute).
         alpha = mesh.color_attributes.get('Color') or mesh.color_attributes.active_color
-        triangles, positions, world_triangles, normals, alphas = [], [], [], [], []
+        triangles, positions, world_triangles, normals, alphas, uv_triangles = [], [], [], [], [], []
         for triangle in mesh.loop_triangles:
             if triangle.material_index not in indices:
                 continue
@@ -61,6 +93,10 @@ def surface(obj, depsgraph, indices, projection):
                 corner_alpha = sum(alpha.data[i].color[3] for i in triangle.loops) / 3
             else:
                 corner_alpha = None
+            if uv is not None:
+                corner_uv = tuple(uv.data[i].uv for i in triangle.loops)
+            else:
+                corner_uv = None
             world = tuple(vertices[i] for i in triangle.vertices)
             normal = (world[1] - world[0]).cross(world[2] - world[0])
             if normal.length < 1e-10:
@@ -80,27 +116,31 @@ def surface(obj, depsgraph, indices, projection):
             world_triangles.append(world)
             normals.append(normal)
             alphas.append(corner_alpha)
+            uv_triangles.append(corner_uv)
         if not triangles:
             return None
         lo = Vector(tuple(min(p[a] for p in positions) for a in range(3)))
         hi = Vector(tuple(max(p[a] for p in positions) for a in range(3)))
         tree = BVHTree.FromPolygons(positions, triangles, all_triangles=True)
-        return tree, lo, hi, positions, triangles, world_triangles, normals, alphas
+        return tree, lo, hi, positions, triangles, world_triangles, normals, alphas, uv_triangles
     finally:
         evaluated.to_mesh_clear()
 
 
-def hits(surface_data, x, y, projection, alpha_threshold):
-    tree, lo, hi, positions, triangles, world_triangles, normals, alphas = surface_data
+def hits(surface_data, x, y, projection, alpha_threshold, mask_sampler=None):
+    tree, lo, hi, positions, triangles, world_triangles, normals, alphas, uv_triangles = surface_data
     if projection == 'UV':
         # Reused UV islands can correspond to multiple physical faces.
         seen = set()
         for point, _, index, _ in tree.find_nearest_range(Vector((x, y, 0)), 1e-4):
             tri = triangles[index]
             target = barycentric_transform(point, *(positions[i] for i in tri), *world_triangles[index])
+            uv_point = barycentric_transform(point, *(positions[i] for i in tri), *uv_triangles[index]) if uv_triangles[index] else None
             identity = tuple(round(v, 5) for v in (*target, *normals[index]))
             if identity not in seen:
                 if alphas[index] is not None and alphas[index] < alpha_threshold:
+                    continue
+                if mask_sampler is not None and uv_point is not None and not mask_sampler(uv_point[0], uv_point[1]):
                     continue
                 seen.add(identity)
                 yield target, normals[index]
@@ -113,6 +153,12 @@ def hits(surface_data, x, y, projection, alpha_threshold):
                 break
             if alphas[index] is not None and alphas[index] < alpha_threshold:
                 continue
+            if mask_sampler is not None and uv_triangles[index]:
+                tri = triangles[index]
+                uvtri3d = [Vector((v.x, v.y, 0.0)) for v in uv_triangles[index]]
+                uv_point = barycentric_transform(point, *world_triangles[index], *uvtri3d)
+                if not mask_sampler(uv_point[0], uv_point[1]):
+                    continue
             yield point, normal
             origin = point - Vector((0, 0, 0.0005))
 
@@ -137,6 +183,13 @@ def build(obj, scene, depsgraph, data, routes_for, material_for, max_sprites, ma
         physical_tile = 1.0 / abs(s['scale'][0])
         tiles = (physical_tile, 1.0 / abs(s['scale'][1]))
         route_count = 0
+        # Terrain families gate the T-layer (and thus foliage) with the M mask texture
+        # sampled through BaseMaterial UVs. Build a sampler from the first matching slot material.
+        mask_sampler = None
+        if projection == 'WORLD':
+            slot_index = next(iter(indices))
+            slot_material = obj.material_slots[slot_index].material
+            mask_sampler = mask_for_material(slot_material)
         for tx in range(math.floor(lo.x / tiles[0]), math.ceil(hi.x / tiles[0])):
             if capped:
                 break
@@ -160,7 +213,7 @@ def build(obj, scene, depsgraph, data, routes_for, material_for, max_sprites, ma
                         if int.from_bytes(digest[:8], 'big') / 2 ** 64 >= probability:
                             continue
                     seen = set()
-                    for point, normal in hits(geo, x, y, projection, 0.5):
+                    for point, normal in hits(geo, x, y, projection, 0.5, mask_sampler):
                         if normal.z < model['MaxAngleN3dCos']:
                             continue
                         identity = tuple(round(v, 4) for v in (*point, *normal))
