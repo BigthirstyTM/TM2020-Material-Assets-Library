@@ -50,10 +50,16 @@ def surface(obj, depsgraph, indices, projection):
         mesh.calc_loop_triangles()
         vertices = [evaluated.matrix_world @ v.co for v in mesh.vertices]
         uv = mesh.uv_layers.get('BaseMaterial') or mesh.uv_layers.active
-        triangles, positions, world_triangles, normals = [], [], [], []
+        # The game culls transition-layer sprites with the mesh vertex alpha (Color attribute).
+        alpha = mesh.color_attributes.get('Color') or mesh.color_attributes.active_color
+        triangles, positions, world_triangles, normals, alphas = [], [], [], [], []
         for triangle in mesh.loop_triangles:
             if triangle.material_index not in indices:
                 continue
+            if alpha is not None and alpha.domain == 'POINT':
+                corner_alpha = sum(alpha.data[i].color[3] for i in triangle.loops) / 3
+            else:
+                corner_alpha = None
             world = tuple(vertices[i] for i in triangle.vertices)
             normal = (world[1] - world[0]).cross(world[2] - world[0])
             if normal.length < 1e-10:
@@ -72,18 +78,19 @@ def surface(obj, depsgraph, indices, projection):
             triangles.append((offset, offset + 1, offset + 2))
             world_triangles.append(world)
             normals.append(normal)
+            alphas.append(corner_alpha)
         if not triangles:
             return None
         lo = Vector(tuple(min(p[a] for p in positions) for a in range(3)))
         hi = Vector(tuple(max(p[a] for p in positions) for a in range(3)))
         tree = BVHTree.FromPolygons(positions, triangles, all_triangles=True)
-        return tree, lo, hi, positions, triangles, world_triangles, normals
+        return tree, lo, hi, positions, triangles, world_triangles, normals, alphas
     finally:
         evaluated.to_mesh_clear()
 
 
-def hits(surface_data, x, y, projection):
-    tree, lo, hi, positions, triangles, world_triangles, normals = surface_data
+def hits(surface_data, x, y, projection, alpha_threshold):
+    tree, lo, hi, positions, triangles, world_triangles, normals, alphas = surface_data
     if projection == 'UV':
         # Reused UV islands can correspond to multiple physical faces.
         seen = set()
@@ -92,6 +99,8 @@ def hits(surface_data, x, y, projection):
             target = barycentric_transform(point, *(positions[i] for i in tri), *world_triangles[index])
             identity = tuple(round(v, 5) for v in (*target, *normals[index]))
             if identity not in seen:
+                if alphas[index] is not None and alphas[index] < alpha_threshold:
+                    continue
                 seen.add(identity)
                 yield target, normals[index]
     else:
@@ -101,6 +110,8 @@ def hits(surface_data, x, y, projection):
             point, normal, index, _ = tree.ray_cast(origin, Vector((0, 0, -1)), hi.z - lo.z + 2)
             if point is None:
                 break
+            if alphas[index] is not None and alphas[index] < alpha_threshold:
+                continue
             yield point, normal
             origin = point - Vector((0, 0, 0.0005))
 
@@ -121,7 +132,7 @@ def build(obj, scene, depsgraph, data, routes_for, material_for, max_sprites, ma
         geo = surface(obj, depsgraph, indices, projection)
         if geo is None:
             continue
-        _, lo, hi, *_ = geo
+        _, lo, hi, *_ = geo  # alphas ride along inside geo
         physical_tile = 1.0 / abs(s['scale'][0])
         tiles = (physical_tile, 1.0 / abs(s['scale'][1]))
         route_count = 0
@@ -140,7 +151,7 @@ def build(obj, scene, depsgraph, data, routes_for, material_for, max_sprites, ma
                     if not (lo.x - 1e-6 <= x <= hi.x + 1e-6 and lo.y - 1e-6 <= y <= hi.y + 1e-6):
                         continue
                     seen = set()
-                    for point, normal in hits(geo, x, y, projection):
+                    for point, normal in hits(geo, x, y, projection, 0.5):
                         if normal.z < model['MaxAngleN3dCos']:
                             continue
                         identity = tuple(round(v, 4) for v in (*point, *normal))

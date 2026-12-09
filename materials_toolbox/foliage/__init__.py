@@ -34,6 +34,22 @@ def material_routes(material):
     if material is None:
         return []
     effects = effect_sources()
+    # Material assets carry their native routes as custom properties; the plain
+    # link attribute only exists on materials created inside Blendermania.
+    embedded = material.get('tm_foliage_datasets')
+    if embedded:
+        try:
+            return json.loads(embedded)
+        except (TypeError, ValueError):
+            pass
+    props = material.get('MAT_PROPS_AS_JSON')
+    if props:
+        try:
+            link = json.loads(props).get('link')
+            if link:
+                return effects['links'].get(link) or []
+        except (TypeError, ValueError):
+            pass
     link = getattr(material, 'link', '')
     return effects['links'].get(link) or effects['assets'].get(material.name.split('.')[0], [])
 

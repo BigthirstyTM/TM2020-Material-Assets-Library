@@ -100,6 +100,18 @@ bpy.ops.tm_materials_toolbox.foliage_refresh()
 previews=toolbox.foliage.preview_objects(bpy.context.scene)
 assert len(previews)==1 and previews[0]['tm_foliage_count']>0
 full=previews[0]['tm_foliage_count']
+import bmesh as _bmmod
+_bm=_bmmod.new();_bm.from_mesh(host.data);_bmmod.ops.subdivide_edges(_bm,edges=_bm.edges[:],cuts=16);_bm.to_mesh(host.data);_bm.free()
+_attr=host.data.color_attributes.new(name='Color',type='BYTE_COLOR',domain='POINT')
+for _i,_v in enumerate(host.data.vertices):
+    _attr.data[_i].color=(1,1,1,0.0) if _v.co.x>0.01 else (1,1,1,1.0)
+host.data.update();bpy.context.view_layer.update()
+bpy.ops.tm_materials_toolbox.foliage_refresh()
+_masked=toolbox.foliage.preview_objects(bpy.context.scene)[0]['tm_foliage_count']
+assert 0<_masked<full,(_masked,full)
+print('FOLIAGE_TRANSITION_MASK_CULLING_PASSED',full,_masked)
+host.data.color_attributes.remove(_attr)
+toolbox.foliage._dirty.add(host.name)
 bpy.ops.tm_materials_toolbox.foliage_refresh()
 previews=toolbox.foliage.preview_objects(bpy.context.scene)
 assert len(previews)==1 and previews[0]['tm_foliage_count']==full
