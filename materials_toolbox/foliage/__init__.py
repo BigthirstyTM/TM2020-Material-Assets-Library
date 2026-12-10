@@ -30,7 +30,7 @@ def effect_sources():
     return _effects
 
 
-def material_routes(material):
+def _legacy_material_routes(material):
     if material is None:
         return []
     effects = effect_sources()
@@ -52,6 +52,33 @@ def material_routes(material):
             pass
     link = getattr(material, 'link', '')
     return effects['links'].get(link) or effects['assets'].get(material.name.split('.')[0], [])
+
+
+def material_routes(material):
+    """Prefer audited central routes over stale properties in saved assets."""
+    if material is None:
+        return []
+    effects = effect_sources()
+    keys = [getattr(material, 'link', ''), material.name.split('.')[0],
+            material.name.split('.')[0].removeprefix('TM_').removesuffix('_asset')]
+    try:
+        keys.insert(0, json.loads(material.get('MAT_PROPS_AS_JSON', '{}')).get('link', ''))
+    except (TypeError, ValueError):
+        pass
+    routes = next((effects['links'][key] for key in keys if key in effects['links']), None)
+    if routes is None:
+        routes = _legacy_material_routes(material)
+    routes = list(routes)
+    # This native binding disagrees with the older inferred Grass route.
+    if 'GreenCoast_TrackWallInWorld' in keys or any(
+            key.replace('\\', '/').endswith('GreenCoast/Media/Modifier/StadiumOnTerrain/TrackWallInWorld')
+            for key in keys):
+        return []
+    if getattr(bpy.context.scene, 'tm_foliage_embedded_preview', False):
+        extra = next((effects.get('experimental_links', {}).get(key) for key in keys
+                      if effects.get('experimental_links', {}).get(key)), [])
+        routes.extend(extra)
+    return routes
 
 
 def supported(material):
@@ -123,6 +150,7 @@ def preview_objects(scene):
 def signature(obj):
     return (obj.data.as_pointer(), len(obj.data.vertices), len(obj.data.polygons),
             tuple(v for row in obj.matrix_world for v in row),
+            bpy.context.scene.tm_foliage_embedded_preview,
             obj.hide_get(), obj.hide_render,
             tuple((s.material.as_pointer(), getattr(s.material, 'link', ''), s.material.name)
                   if s.material else None for s in obj.material_slots))
@@ -238,6 +266,9 @@ class TM_PT_foliage(bpy.types.Panel):
         layout = self.layout
         box = layout.box()
         box.prop(context.scene, 'tm_foliage_enabled', text='Automatic foliage')
+        box.prop(context.scene, 'tm_foliage_embedded_preview', text='Experimental transition placements')
+        if context.scene.tm_foliage_embedded_preview:
+            ui.note(box, 'Placement data preview; game mask filtering is unverified.', context)
         row = box.row()
         row.scale_y = 1.2
         row.operator('tm_materials_toolbox.foliage_refresh', icon='FILE_REFRESH')
@@ -259,6 +290,9 @@ def register():
     for cls in CLASSES:
         bpy.utils.register_class(cls)
     bpy.types.Scene.tm_foliage_enabled = bpy.props.BoolProperty(name='Automatic foliage preview', default=True)
+    bpy.types.Scene.tm_foliage_embedded_preview = bpy.props.BoolProperty(
+        name='Experimental transition placements', default=False,
+        description='Include authored placements embedded in transition textures. Combination and filtering in the game are not verified')
     bpy.app.handlers.depsgraph_update_post.append(changed)
     bpy.app.handlers.load_post.append(loaded)
     if not bpy.app.background:
@@ -277,5 +311,6 @@ def unregister():
             remove_preview(obj)
     for cls in reversed(CLASSES):
         bpy.utils.unregister_class(cls)
+    del bpy.types.Scene.tm_foliage_embedded_preview
     del bpy.types.Scene.tm_foliage_enabled
     _signatures.clear()

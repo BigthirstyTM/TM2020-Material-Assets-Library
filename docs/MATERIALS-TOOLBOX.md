@@ -175,3 +175,18 @@ The visual refresh adds the TM Materials Toolbox title/version and labeled blue 
 
 
 The opaque dark-grey title banner has rounded upper corners, joins the Updates panel and shows a colored screwdriver/wrench logo, uppercase TM MATERIALS TOOLBOX name and one version. It follows the sidebar scroll position and is limited to this tab. Bold panel titles use matching colored tool icons: update arrow, foliage leaf, animation play button, material sliders and cleanup brush. The redundant Viewport Preview labels and Active Material information block are removed. The addon never changes global UI colours or fonts.
+
+
+### Version 0.4.26: transition foliage
+
+The Foliage Preview panel includes **Experimental transition placements**, off
+by default. Enable it and refresh foliage to compare authored placements embedded
+in transition textures with the existing base preview. The added route uses the
+texture's normalized UV placement coordinates and does not apply an extra image
+alpha cutoff. Its combination with base foliage, native mask filtering and
+texture rotation have not been validated against the game. Counts describe the
+preview, not guaranteed exported instances. Solid and ground decals remain
+outside this crossed-sprite preview. Switching the option off restores baseline
+routing. The unverified GreenCoast TrackWallInWorld grass route is disabled.
+
+The new data does not alter an exported item's RandomInstances flags. The experimental placement option is off by default.

@@ -1,5 +1,13 @@
 # Changelog
 
+## TM Materials Toolbox 0.4.26
+
+- Add 13 native datasets embedded in transition textures, including their sprite models and atlases.
+- Add an opt-in Experimental transition placements preview; authored UV placements are shown without an additional guessed alpha cutoff. Game filtering and combination with base foliage remain unverified.
+- Prefer current known material routes over stale saved asset properties. Disable the unverified GreenCoast TrackWallInWorld grass route.
+- Keep existing default mask rules and transforms pending further engine evidence. No export or runtime RandomInstances override.
+
+
 ## TM Materials Toolbox 0.4.13
 
 - Round the title banner upper corners, use opaque dark grey, join its lower edge to Updates and restore the screwdriver/wrench logo in color.

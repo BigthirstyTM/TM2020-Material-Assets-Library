@@ -1,5 +1,5 @@
 """Native regression checks for foliage placements, dedup and record sizes."""
-import argparse, json, sys
+import argparse, json, sys, math
 from pathlib import Path
 import bpy
 p = argparse.ArgumentParser(); p.add_argument('--library', required=True); p.add_argument('--output', type=Path, required=True)
@@ -15,7 +15,10 @@ for key, s in data['datasets'].items():
         for batch in group:
             for r in batch:
                 rows += 1
-                assert 0 < float(r['U03']) <= 0.5 and 0 < float(r['U04']) <= 0.5, (key, r['U03'], r['U04'])
+                # Embedded datasets also contain ground decals and larger authored sizes.
+                model = data['models'][s['models'][int(r['U01'])]]
+                if model['mode'] == 'sprite':
+                    assert all(math.isfinite(float(r[k])) and float(r[k]) > 0 for k in ('U03', 'U04')), (key, r['U03'], r['U04'])
 # 2. Land route on a 32 m plane still builds after the size formula change.
 with bpy.data.libraries.load(a.library, link=False) as (src, dst):
     dst.materials = ['TM_BlueBay_Land_asset']

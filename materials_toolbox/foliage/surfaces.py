@@ -183,22 +183,24 @@ def build(obj, scene, depsgraph, data, routes_for, material_for, max_sprites, ma
     routes = {}
     for index, slot in enumerate(obj.material_slots):
         for route in routes_for(slot.material):
-            routes.setdefault((route['dataset'], route['projection'], index), set()).add(index)
+            routes.setdefault((route['dataset'], route['projection'], index,
+                               route.get('mask', 'overlay')), set()).add(index)
     verts, faces, uv_faces, face_materials = [], [], [], []
     materials = []
     count = candidates = 0
     capped = False
     route_counts = {}
-    for (key, projection, slot_index), indices in routes.items():
+    for (key, projection, slot_index, mask_mode), indices in routes.items():
         s = data['datasets'][key]
         geo = surface(obj, depsgraph, indices, projection)
         if geo is None:
             continue
         _, lo, hi, *_ = geo  # alphas ride along inside geo
         physical_tile = 1.0 / abs(s['scale'][0])
-        tiles = (physical_tile, 1.0 / abs(s['scale'][1]))
+        tiles = ((1.0, 1.0) if mask_mode == 'authored_placements' else
+                 (physical_tile, 1.0 / abs(s['scale'][1])))
         route_count = 0
-        mask_sampler = mask_for_material(obj.material_slots[slot_index].material, projection)
+        mask_sampler = (lambda u, v, a: True) if mask_mode == 'authored_placements' else mask_for_material(obj.material_slots[slot_index].material, projection)
         for tx in range(math.floor(lo.x / tiles[0]), math.ceil(hi.x / tiles[0])):
             if capped:
                 break
