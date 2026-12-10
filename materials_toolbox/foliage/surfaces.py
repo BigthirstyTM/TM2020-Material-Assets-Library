@@ -1,5 +1,4 @@
 """Project native placement records onto matching mesh materials and UV layers."""
-import hashlib
 import math
 import struct
 import bpy
@@ -25,36 +24,50 @@ def atlas_span(data_dir, model):
     return _atlas_span[key]
 
 
-def mask_for_material(material):
-    '''Return a UV sampler of the terrain M mask, or None when unavailable.'''
+def mask_for_material(material, projection):
+    """Use the authored T-layer opacity, never an arbitrary *_M source image.
+
+    WORLD routes describe the projected terrain under the UV overlay; UV routes
+    describe the overlay itself. The visibility cutoff is a preview convention,
+    not a recovered engine vegetation test.
+    """
     if material is None or not material.use_nodes:
         return None
-    for node in material.node_tree.nodes:
-        if node.type != 'TEX_IMAGE' or node.image is None:
-            continue
-        name = node.image.name
-        if not name.endswith('_M.dds'):
-            continue
-        image = node.image
-        width, height = image.size
-        if not width or not height:
-            return None
-        import numpy
-        pixels = numpy.empty(width * height * 4, dtype=numpy.float32)
-        image.pixels.foreach_get(pixels)
-        red = pixels.reshape(height, width, 4)[:, :, 0]
-        # Flip Y: image pixels start at the bottom row in Blender.
-        red = red[::-1]
-
-        def sampler(u, v, _red=red, _width=width, _height=height):
-            if not u or not v or u != u or v != v:
-                return True
-            x = min(_width - 1, max(0, int(u * _width)))
-            y = min(_height - 1, max(0, int(v * _height)))
-            return bool(_red[y, x] >= 0.5)
-
-        return sampler
-    return None
+    group = material.node_tree.nodes.get('Deco native layer controls')
+    tree = group.node_tree if group and group.node_tree else material.node_tree
+    overlay = next((n for n in tree.nodes if n.type == 'TEX_IMAGE' and n.image
+                    and ('TBaseColor' in n.name or 'TBaseColor' in n.label)
+                    and n.outputs['Alpha'].is_linked), None)
+    if overlay is None:
+        return None
+    image = overlay.image
+    width, height = image.size
+    if not width or not height:
+        return None
+    import numpy
+    pixels = numpy.empty(width * height * 4, dtype=numpy.float32)
+    image.pixels.foreach_get(pixels)
+    alpha = pixels.reshape(height, width, 4)[:, :, 3].copy()
+    # Blender's image buffer and UVs both start at the bottom left.
+    def sampler(u, v, vertex_alpha):
+        if not math.isfinite(u) or not math.isfinite(v):
+            return True
+        if overlay.extension == 'CLIP' and not (0 <= u <= 1 and 0 <= v <= 1):
+            opacity = 0.0
+        else:
+            if overlay.extension == 'REPEAT':
+                u, v = u % 1.0, v % 1.0
+            x = min(width - 1, max(0, int(u * width)))
+            y = min(height - 1, max(0, int(v * height)))
+            opacity = float(alpha[y, x])
+        if group and 'Use painted vertex alpha' in group.inputs:
+            painted = group.inputs['Use painted vertex alpha'].default_value
+            fallback = group.inputs['Fallback alpha'].default_value
+            vertex_alpha = fallback * (1 - painted) + vertex_alpha * painted
+        opacity *= vertex_alpha
+        visibility = opacity if projection == 'UV' else 1.0 - opacity
+        return visibility >= 0.5
+    return sampler
 
 
 def placements(data, key):
@@ -83,18 +96,20 @@ def surface(obj, depsgraph, indices, projection):
         mesh.calc_loop_triangles()
         vertices = [evaluated.matrix_world @ v.co for v in mesh.vertices]
         uv = mesh.uv_layers.get('BaseMaterial') or mesh.uv_layers.active
-        # The game culls transition-layer sprites with the mesh vertex alpha (Color attribute).
+        # Preserve per-corner alpha for interpolation at each candidate hit.
         alpha = mesh.color_attributes.get('Color') or mesh.color_attributes.active_color
         triangles, positions, world_triangles, normals, alphas, uv_triangles = [], [], [], [], [], []
         for triangle in mesh.loop_triangles:
             if triangle.material_index not in indices:
                 continue
             if alpha is not None and alpha.domain == 'POINT':
-                corner_alpha = sum(alpha.data[i].color[3] for i in triangle.loops) / 3
+                corner_alpha = tuple(alpha.data[i].color[3] for i in triangle.vertices)
+            elif alpha is not None and alpha.domain == 'CORNER':
+                corner_alpha = tuple(alpha.data[i].color[3] for i in triangle.loops)
             else:
                 corner_alpha = None
             if uv is not None:
-                corner_uv = tuple(uv.data[i].uv for i in triangle.loops)
+                corner_uv = tuple(Vector((*uv.data[i].uv, 0)) for i in triangle.loops)
             else:
                 corner_uv = None
             world = tuple(vertices[i] for i in triangle.vertices)
@@ -129,38 +144,38 @@ def surface(obj, depsgraph, indices, projection):
 
 def hits(surface_data, x, y, projection, alpha_threshold, mask_sampler=None):
     tree, lo, hi, positions, triangles, world_triangles, normals, alphas, uv_triangles = surface_data
+
+    def allowed(point, index):
+        tri = triangles[index]
+        source = tuple(positions[i] for i in tri)
+        corners = alphas[index]
+        vertex_alpha = (barycentric_transform(point, *source,
+                        *(Vector((a, 0, 0)) for a in corners)).x
+                        if corners is not None else 1.0)
+        if mask_sampler is not None and uv_triangles[index] is not None:
+            uv = barycentric_transform(point, *source, *uv_triangles[index])
+            return mask_sampler(uv.x, uv.y, vertex_alpha)
+        return vertex_alpha >= alpha_threshold
+
     if projection == 'UV':
-        # Reused UV islands can correspond to multiple physical faces.
         seen = set()
         for point, _, index, _ in tree.find_nearest_range(Vector((x, y, 0)), 1e-4):
             tri = triangles[index]
             target = barycentric_transform(point, *(positions[i] for i in tri), *world_triangles[index])
-            uv_point = barycentric_transform(point, *(positions[i] for i in tri), *uv_triangles[index]) if uv_triangles[index] else None
             identity = tuple(round(v, 5) for v in (*target, *normals[index]))
-            if identity not in seen:
-                if alphas[index] is not None and alphas[index] < alpha_threshold:
-                    continue
-                if mask_sampler is not None and uv_point is not None and not mask_sampler(uv_point[0], uv_point[1]):
-                    continue
+            if identity not in seen and allowed(point, index):
                 seen.add(identity)
                 yield target, normals[index]
     else:
         origin = Vector((x, y, hi.z + 1))
-        # Include stacked floors. Lower matching faces must not disappear behind the top one.
         for _ in range(32):
             point, normal, index, _ = tree.ray_cast(origin, Vector((0, 0, -1)), hi.z - lo.z + 2)
             if point is None:
                 break
-            if alphas[index] is not None and alphas[index] < alpha_threshold:
-                continue
-            if mask_sampler is not None and uv_triangles[index]:
-                tri = triangles[index]
-                uvtri3d = [Vector((v.x, v.y, 0.0)) for v in uv_triangles[index]]
-                uv_point = barycentric_transform(point, *world_triangles[index], *uvtri3d)
-                if not mask_sampler(uv_point[0], uv_point[1]):
-                    continue
-            yield point, normal
+            # Advance even when the upper face is masked out.
             origin = point - Vector((0, 0, 0.0005))
+            if allowed(point, index):
+                yield point, normal
 
 
 def build(obj, scene, depsgraph, data, routes_for, material_for, max_sprites, max_candidates, data_dir=None):
@@ -168,13 +183,13 @@ def build(obj, scene, depsgraph, data, routes_for, material_for, max_sprites, ma
     routes = {}
     for index, slot in enumerate(obj.material_slots):
         for route in routes_for(slot.material):
-            routes.setdefault((route['dataset'], route['projection']), set()).add(index)
+            routes.setdefault((route['dataset'], route['projection'], index), set()).add(index)
     verts, faces, uv_faces, face_materials = [], [], [], []
     materials = []
     count = candidates = 0
     capped = False
     route_counts = {}
-    for (key, projection), indices in routes.items():
+    for (key, projection, slot_index), indices in routes.items():
         s = data['datasets'][key]
         geo = surface(obj, depsgraph, indices, projection)
         if geo is None:
@@ -183,13 +198,7 @@ def build(obj, scene, depsgraph, data, routes_for, material_for, max_sprites, ma
         physical_tile = 1.0 / abs(s['scale'][0])
         tiles = (physical_tile, 1.0 / abs(s['scale'][1]))
         route_count = 0
-        # Terrain families gate the T-layer (and thus foliage) with the M mask texture
-        # sampled through BaseMaterial UVs. Build a sampler from the first matching slot material.
-        mask_sampler = None
-        if projection == 'WORLD':
-            slot_index = next(iter(indices))
-            slot_material = obj.material_slots[slot_index].material
-            mask_sampler = mask_for_material(slot_material)
+        mask_sampler = mask_for_material(obj.material_slots[slot_index].material, projection)
         for tx in range(math.floor(lo.x / tiles[0]), math.ceil(hi.x / tiles[0])):
             if capped:
                 break
@@ -204,14 +213,8 @@ def build(obj, scene, depsgraph, data, routes_for, material_for, max_sprites, ma
                     x, y = (tx + (float(r['U07']) % 1.0)) * tiles[0], (ty + (float(r['U08']) % 1.0)) * tiles[1]
                     if not (lo.x - 1e-6 <= x <= hi.x + 1e-6 and lo.y - 1e-6 <= y <= hi.y + 1e-6):
                         continue
-                    # RandomInstances: U05/U03 is the native spawn probability for
-                    # this placement. Roll deterministic dice so the preview shows
-                    # the expected distribution without flickering between rebuilds.
-                    probability = min(1.0, max(0.0, float(r['U05']) / float(r['U03'])))
-                    if probability < 1.0:
-                        digest = hashlib.md5(f'{tx}:{ty}:{r['U07']}:{r['U08']}:{r['U02']}'.encode()).digest()
-                        if int.from_bytes(digest[:8], 'big') / 2 ** 64 >= probability:
-                            continue
+                    # RandomInstances does not establish a probability formula.
+                    # U03/U05 are undecoded fields; do not invent a spawn gate.
                     seen = set()
                     for point, normal in hits(geo, x, y, projection, 0.5, mask_sampler):
                         if normal.z < model['MaxAngleN3dCos']:
@@ -247,7 +250,7 @@ def build(obj, scene, depsgraph, data, routes_for, material_for, max_sprites, ma
                             face_materials.append(mat_index)
                         count += 1
                         route_count += 1
-        route_counts[key + ':' + projection] = route_count
+        route_counts[key + ':' + projection + ':' + str(slot_index)] = route_count
     result = bpy.data.meshes.new('_ignore_TM foliage mesh')
     result.from_pydata(verts, [], faces)
     for kind in materials:
