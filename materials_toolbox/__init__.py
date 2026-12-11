@@ -1,7 +1,7 @@
 """Independent material tools, with individually registered feature modules."""
-from . import foliage, animation, settings, updater, ui, workflow, vertex_alpha
+from . import foliage, animation, settings, updater, ui, workflow, vertex_alpha, vertex_alpha_tools
 
-TOOLS = (ui, updater, foliage, animation, settings, workflow, vertex_alpha)
+TOOLS = (ui, updater, foliage, animation, settings, workflow, vertex_alpha, vertex_alpha_tools)
 _registered = []
 
 

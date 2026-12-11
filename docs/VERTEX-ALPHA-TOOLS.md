@@ -1,0 +1,81 @@
+# Vertex Alpha tools
+
+Materials Toolbox **0.4.29**, Blender 5.3 or newer.
+
+Open **N > TM Materials Toolbox > Vertex Alpha** with a mesh selected. The tools
+edit the mesh's actual `Color` alpha, which the exporter reads. RGB colours,
+UV maps and other colour attributes are preserved.
+
+![Vertex Alpha controls and native material preview](images/vertex-alpha-toolbox.png)
+
+## Fill and preview
+
+- Pick a material slot directly in the panel when the object has multiple slots.
+- **Faces: Active material** changes only faces using that slot. This is the default.
+- **Selected faces** uses the current face selection; select faces in Edit Mode first.
+- **Whole object** changes all faces on the active object.
+- Drag **Alpha** from 0% to 100%, or use the **0% / 50% / 100%** presets.
+- **Invert** reverses alpha inside the chosen scope.
+- Mixed alpha shows its range; the slider displays the mean and fills the chosen
+  faces uniformly when moved. Use painting to retain a spatial gradient.
+
+The viewport switches to Material Preview when applying alpha. The endpoints
+depend on the shader: for reviewed DecoHill/transition materials, zero reveals
+the projected base and one applies the UV decoration through its texture mask.
+For water or opacity shaders, alpha has the material's own meaning.
+
+The panel checks whether `Color` alpha reaches the current material output,
+including group socket connections. An unused alpha node does not count.
+It separately reports the known native Color0 export declaration. A material
+without a connected alpha input will not acquire a new shader input just by
+painting mesh colours. Use current library materials for the corrected previews.
+
+## Paint directly in the viewport
+
+1. Choose the object, active material slot and face scope.
+2. Click **Paint to 0%** or **Paint to 100%**.
+3. Paint on the mesh with Blender's native Vertex Paint mode. The dedicated
+   **TM Vertex Alpha** brush uses Erase Alpha or Add Alpha and preserves RGB.
+4. Adjust **Brush Radius** and **Brush Strength** in the same panel.
+5. Click **Finish Painting** to return to Object Mode and restore the face
+   selection and paint-mask settings recorded when this painting session began.
+
+The paint mask follows active material-slot changes and scope changes. Vertex
+alpha interpolates across the mesh, so more vertices allow finer transitions.
+The tools do not subdivide or otherwise change topology automatically.
+
+## Automatic preparation and data preservation
+
+**Prepare Color** creates an active, render/export-selected **Float Color / Face
+Corner** attribute named exactly `Color`. Fill and Paint buttons prepare it too,
+so a separate preparation click is optional. A newly created layer starts at
+alpha 1, matching the reviewed native missing-colour default. If another active
+colour layer exists, its RGB is copied into the new Color layer; the original
+layer remains unchanged.
+
+Existing Point or Byte Color data is converted to Float Color / Face Corner,
+preserving its linear RGBA values. Corner storage prevents edits on one face
+from changing the alpha of an adjacent face using another material. A shared
+mesh is copied for the active object before editing, preserving other objects.
+An incompatible non-colour attribute named `Color` is refused rather than erased.
+
+Older preview graphs with a manual **Use painted vertex alpha** switch are enabled
+for editing. If changing that switch would affect other users of the material,
+the active object's slot receives an editable copy with its native export
+properties retained. The source library is not saved or rewritten.
+
+Presets and painting support Blender Undo. Changes remain after saving and
+reopening a project. These are real colour-data edits, not temporary shader
+overrides; export them with the appropriate current MaterialLib declaration.
+
+## Verification
+
+Integration checks cover material/selected-face scope, shared-mesh isolation,
+RGB and other-attribute preservation, Point/Byte conversion, slider/presets,
+Invert, legacy preview isolation, conversion while painting, empty selections,
+Edit Mode selection, undo/redo and save/reopen. Native viewport strokes in both
+directions were tested on a subdivided DecoHill2 mesh, including RGB preservation,
+material-boundary masking and automatic mask changes after switching slots.
+
+The extension is also installed and exercised from its public repository in
+an isolated Blender profile. Offline material-library packages are unchanged.

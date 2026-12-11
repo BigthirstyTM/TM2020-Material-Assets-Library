@@ -91,3 +91,7 @@ Portable image hashes and the reviewed target list are recorded in
 Eight additional full-material Cycles renders compare the old and corrected library on a flat plane, cube and vertical plane for all four vistas. Every image has missing Color on its left set and stored Color alpha 0 on its right set, with matching camera, UVs and lighting. These illustrate the preview correction; they are not in-game captures.
 
 ![Before and after on three mesh orientations](images/decohill-alpha-fixtures.png)
+
+## Vertex Alpha editing panel
+
+Toolbox 0.4.29 adds [material-scoped fills and native viewport painting](VERTEX-ALPHA-TOOLS.md). It edits the real mesh Color alpha used by these previews and by export. The remote material library remains 1.0.11.

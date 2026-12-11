@@ -205,6 +205,23 @@ if hasattr(toolbox, 'settings'):
    assert sample(u,v,0)
   bpy.data.objects.remove(probe,do_unlink=True)
   print('PUBLIC_NATIVE_DECOHILL_ALPHA_AND_FOLIAGE_MASK_PASSED')
+ if hasattr(toolbox, 'vertex_alpha_tools'):
+  bpy.ops.mesh.primitive_plane_add(size=4)
+  alpha_probe=bpy.context.object;alpha_probe.data.materials.append(reviewed)
+  assert bpy.ops.tm_materials_toolbox.vertex_alpha(action='SET',value=0)=={'FINISHED'}
+  assert alpha_probe.data.color_attributes.active_color.name=='Color'
+  assert all(item.color[3]==0 for item in alpha_probe.data.color_attributes['Color'].data)
+  alpha_probe.mtb_vertex_alpha_percent=75
+  assert all(abs(item.color[3]-.75)<1e-6 for item in alpha_probe.data.color_attributes['Color'].data)
+  assert bpy.ops.tm_materials_toolbox.vertex_alpha(action='INVERT')=={'FINISHED'}
+  assert all(abs(item.color[3]-.25)<1e-6 and tuple(item.color[:3])==(1.,1.,1.) for item in alpha_probe.data.color_attributes['Color'].data)
+  assert bpy.ops.tm_materials_toolbox.vertex_alpha_paint(action='ZERO')=={'FINISHED'}
+  assert bpy.context.tool_settings.vertex_paint.brush.blend=='ERASE_ALPHA'
+  assert bpy.ops.tm_materials_toolbox.vertex_alpha_paint(action='ONE')=={'FINISHED'}
+  assert bpy.context.tool_settings.vertex_paint.brush.blend=='ADD_ALPHA'
+  assert bpy.ops.tm_materials_toolbox.vertex_alpha_paint(action='EXIT')=={'FINISHED'}
+  bpy.data.objects.remove(alpha_probe,do_unlink=True)
+  print('PUBLIC_VERTEX_ALPHA_TOOLS_PASSED')
  if hasattr(toolbox.workflow, 'consolidate'):
   # The animation section loaded local RoadTech already. Reuse the canonical
   # local material and add one equivalent duplicate to the same object.
