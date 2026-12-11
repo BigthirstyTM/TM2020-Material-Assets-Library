@@ -124,13 +124,25 @@ try:
   rel=entry['url'];page_path=out/'public-verification-profile/_asset_download_location'/rel;page=json.loads(page_path.read_text());listing.extend(page['assets']);assert page_path.read_bytes()==(out/'site/remote/tm2020-materials'/rel).read_bytes()
  assert len(listing)==plan.get('asset_count',len(plan['materials'])) and {x['name'] for x in listing}==set(plan['materials']+plan.get('worlds',[]));assert not any('Preview only' in c['path'] for c in index['catalogs'])
  selected=[]
+ def verified_public_bundle(row):
+  # Several sampled materials share one bundle. Reuse only bytes that match
+  # the expected public artifact, including downloads from an interrupted run.
+  dest=out/'public-verification-profile'/Path(row['path']).name
+  if dest.is_file() and sha(dest)==row['sha256']:
+   print('PUBLIC_BUNDLE_CACHE_VERIFIED',dest.name,flush=True)
+   return dest
+  payload=next(x for x in plan['assets'] if x['path']==row['path'])
+  data=get(assets[payload['name']]['browser_download_url'])
+  assert hashlib.sha256(data).hexdigest()==row['sha256']
+  dest.write_bytes(data)
+  return dest
  for name in plan.get('verification_materials',['TM_CustomBricks_asset','TM_Water_asset','TM_PlatformDirt_DecoHill_asset','TM_RedIsland_DetailsToDirt_asset']):
-  row=next(x for x in build['materials'] if x['name']==name);payload=next(x for x in plan['assets'] if x['path']==row['path']);asset=assets[payload['name']];data=get(asset['browser_download_url']);assert hashlib.sha256(data).hexdigest()==row['sha256'];dest=out/'public-verification-profile'/Path(row['path']).name;dest.write_bytes(data);selected.append(dict(name=name,path=str(dest),id=row['id']))
+  row=next(x for x in build['materials'] if x['name']==name);dest=verified_public_bundle(row);selected.append(dict(name=name,path=str(dest),id=row['id']))
  (out/'selected-public-materials.json').write_text(json.dumps(selected));blender('public-material-append',['--python-exit-code','1','--python',out/'verify_downloaded_materials.py'],factory=True)
  if plan.get('worlds'):
   worlds=[]
   for row in [build['worlds'][0],build['worlds'][-1]]:
-   payload=next(x for x in plan['assets'] if x['path']==row['path']);data=get(assets[payload['name']]['browser_download_url']);assert hashlib.sha256(data).hexdigest()==row['sha256'];dest=out/'public-verification-profile'/Path(row['path']).name;dest.write_bytes(data);worlds.append(dict(name=row['name'],path=str(dest),id=row['id']))
+   dest=verified_public_bundle(row);worlds.append(dict(name=row['name'],path=str(dest),id=row['id']))
   (out/'selected-public-worlds.json').write_text(json.dumps(worlds));blender('public-world-append',['--python-exit-code','1','--python',out/'verify_downloaded_worlds.py'],factory=True)
  assert sha(Path(build['source']))==plan['source_sha256']
  retired=[]
