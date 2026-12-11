@@ -50,4 +50,3 @@ path=root/'lifecycle.blend';bpy.ops.wm.save_as_mainfile(filepath=str(path));bpy.
 v.unregister();assert all(h not in getattr(bpy.app.handlers,n) for n,h in v.HANDLERS);assert all(v.PROPERTY not in o for o in bpy.data.objects)
 v.register();assert bpy.data.objects['Missing'][v.PROPERTY]==0;assert bpy.data.objects['Zero'][v.PROPERTY]==1;v.unregister()
 (root/'alpha-preview-verification.json').write_text(json.dumps(dict(renders=rows,shared_material=True,add_remove_color=True,byte_point=True,duplicate=True,material_removal=True,save_reopen=True,register_unregister=True),indent=2));print('ALPHA_PREVIEW_AND_LIFECYCLE_PASSED',len(rows),flush=True)
-
