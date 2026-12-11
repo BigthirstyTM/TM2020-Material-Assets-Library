@@ -34,7 +34,9 @@ for key,x in assets.items():
   assert {k:value(v) for k,v in x.items() if k not in ['tm_asset_preview_style','tm_thumbnail_style_revision','tm_thumbnail_geometry_note']}==metadata[x.name],key
   if x.name in targets:assert x['tm_thumbnail_style_revision']==report['revision']
 for name,old in groups.items():assert graph(bpy.data.node_groups[name])==old,name
-counts=[sum(bool(x.asset_data) for x in c) for c in [bpy.data.materials,bpy.data.worlds,bpy.data.node_groups]];assert counts==[1119,20,42]
+counts=[sum(bool(x.asset_data) for x in c) for c in [bpy.data.materials,bpy.data.worlds,bpy.data.node_groups]]
+expected_counts=[sum(key.startswith(kind+':') for key in baseline) for kind in ['Material','World','ShaderNodeTree']]
+assert counts==expected_counts,(counts,expected_counts)
 ids=[x.get('tm_asset_id') for x in assets.values() if x.get('tm_asset_id')];assert len(set(ids))==len(ids)
 missing=[]
 for im in bpy.data.images:
@@ -50,5 +52,5 @@ for row in report['changes']:
  # Badge bytes are checked exactly against the original library above.
  assert np.array_equal(actual[~mask],expected[~mask]),('Saved thumbnail mismatch',m.name)
  if row['style']=='B':assert 'source-sprite' in m['tm_thumbnail_geometry_note']
-proof=dict(revision=report['revision'],staged_sha256=report['staged_sha256'],materials=1119,worlds=20,groups=42,missing_images=0,graphs_preserved=len(assets),all_node_groups_preserved=len(groups),badges_preserved=True,source_metadata_preserved=True,icons_updated=len(targets),counts=report['counts'],preserved=len(report['preserved']))
+proof=dict(revision=report['revision'],staged_sha256=report['staged_sha256'],materials=counts[0],worlds=counts[1],groups=counts[2],missing_images=0,graphs_preserved=len(assets),all_node_groups_preserved=len(groups),badges_preserved=True,source_metadata_preserved=True,icons_updated=len(targets),counts=report['counts'],preserved=len(report['preserved']))
 a.output.write_text(json.dumps(proof,indent=2));print('THUMBNAIL_STYLES_VERIFIED',json.dumps(proof),flush=True)

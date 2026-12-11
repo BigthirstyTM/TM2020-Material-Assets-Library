@@ -1,5 +1,11 @@
 # Material thumbnail styles
 
+## DecoHill lighting correction — remote library 1.0.12
+
+Revision `2026.12.11-decohill-soft-icons-1` restores the approved soft A studio for fourteen DecoHill/Hill2 icons after the native-mask update accidentally reused the older Deco/Ice renderer. The neutral world is RGB (0.3, 0.3, 0.3), strength 0.65; two area lights use the original positions, sizes and energies. AgX Medium High Contrast, exposure -0.1, seed 31 and 16 samples match the approved soft A recipe. The thumbnail compositor subtracts Glossy Direct × Glossy Color before denoising, removing direct studio-lamp highlights without modifying the material shader. Camera (0, -7, 43), orthographic scale 30, and a 27 m panel restore that recipe's framing.
+
+Both embedded previews and the remote listing thumbnails are updated. Native masks, vertex-alpha behavior, export bindings, catalogs, and badge pixels are preserved. Refresh the remote listing and download the affected assets again. Toolbox remains 0.4.29. Offline edition packages remain unchanged.
+
 Published thumbnail revision `2026.11.26-thumbnail-shadow-lift-1` slightly lifts the six dark icons listed below. The preceding material revision is `2026.11.26-terrain-uv-layers-1`: 15 terrain icons are rerendered after restoring missing UV layers; the other 22 retain the preceding terrain C artwork. See [terrain UV layers](TERRAIN-UV-LAYERS.md). These changes are included in combined full-package revision `2026.11.26-thumbnail-shadow-lift-1`; check the downloaded manifest for its revision. The remote extension pilot is unchanged. The other icon styles retain the preceding aspect/family/readability refinements.
 
 ## Approved terrain C layout

@@ -2,6 +2,8 @@
 
 Large Blender libraries and textures are distributed as GitHub release assets. They are not stored in Git. The repository includes the release installer, build scripts, catalog template and material inventory.
 
+For DecoHill/Hill2 icon-only updates, use `tools/repair_decohill_thumbnail_lighting.py --library INSTALLED_ROOT --output STAGED_ROOT` in background Blender. It reuses `thumbnail_lighting.without_studio_reflections` and the approved soft A studio; the older `apply_deco_ice.py` thumbnail fixture omits highlight removal and must not be reused for these icons. Verify with `verify_thumbnail_styles.py` before `install_thumbnail_styles.py`. Publish both the embedded previews in changed remote bundles and the matching content-addressed remote-listing thumbnails. Preserve all shader graphs, badges and export bindings. Offline packages remain deferred until the full library review is complete.
+
 ## Inputs
 
 - Blender 5.2.3 LTS or compatible newer Blender, and Python 3.11+ for packaging.
