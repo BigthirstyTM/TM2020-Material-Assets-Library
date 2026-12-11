@@ -9,12 +9,14 @@ from bpy.app.handlers import persistent
 
 PROPERTY = '_mtb_deco_color_present'
 REVISION = '2026.12.11-native-decohill-alpha-1'
+PAINT_REVISION = '2026.12.11-vertex-paint-preview-1'
 _updating = False
 
 
 def supported(obj):
     return obj.type == 'MESH' and any(
-        slot.material and slot.material.get('tm_deco_alpha_revision') == REVISION
+        slot.material and (slot.material.get('tm_deco_alpha_revision') == REVISION
+                          or slot.material.get('tm_vertex_paint_preview_revision') == PAINT_REVISION)
         for slot in obj.material_slots)
 
 
@@ -58,7 +60,9 @@ def on_update(scene, depsgraph):
             objects.add(item)
         elif isinstance(item, bpy.types.Mesh):
             meshes.add(item)
-        elif isinstance(item, bpy.types.Material) and item.get('tm_deco_alpha_revision') == REVISION:
+        elif isinstance(item, bpy.types.Material) and (
+                item.get('tm_deco_alpha_revision') == REVISION
+                or item.get('tm_vertex_paint_preview_revision') == PAINT_REVISION):
             materials.add(item)
     if meshes or materials:
         objects.update(obj for obj in scene.objects if obj.type == 'MESH' and

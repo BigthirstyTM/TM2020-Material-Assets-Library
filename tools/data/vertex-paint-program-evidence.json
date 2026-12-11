@@ -40,6 +40,16 @@
       "program": "Sea_p.hlsl.GpuCache.Gbx.00.asm.txt",
       "sha256": "ba73fc904e9966e65bc4ba0be10f85fa4963b24c3266e4c4d8cf08e57d9fdf9d",
       "color_input_lines": []
+    },
+    {
+      "program": "Block_PyPxz_ids_p.hlsl.GpuCache.Gbx.15.asm.txt",
+      "sha256": "62869254ed5dec1a7163ca903057a5cc6089a7a1f8ba89148aabf609f9d6ae1e",
+      "operation": "Tex permutation: vertex alpha multiplies TBaseColorOp alpha before layer mixing. No T-layer samplers means this does not establish paint support."
+    },
+    {
+      "program": "Sea_p.hlsl.GpuCache.Gbx.00.asm.txt",
+      "sha256": "ba73fc904e9966e65bc4ba0be10f85fa4963b24c3266e4c4d8cf08e57d9fdf9d",
+      "operation": "TEXCOORD3.w multiplies BumpScalePC3 before horizontal normal scaling and normalization."
     }
   ]
 }

@@ -55,7 +55,7 @@ def main():
         row=dict(name=m.name,id=m.get('tm_asset_id'),preview_alpha=alpha_connected(m),preview_rgb=rgb_connected(m))
         if native:
             assert native['details']['kind']=='material'
-            row['native']=dict(path=native['path'],details={k:native['details'].get(k) for k in ['shader','chunks']})
+            row['native']=dict(path=native['path'],details={k:native['details'].get(k) for k in ['shader','chunks','slots']})
         rows.append(row)
     assert {r['name'] for r in rows}==set(inventory)
     a.output.parent.mkdir(parents=True,exist_ok=True);a.output.write_text(json.dumps(rows,indent=2))

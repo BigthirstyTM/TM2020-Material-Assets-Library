@@ -14,7 +14,7 @@ ORIGINAL = '_mtb_original_vertex_alpha_v1'
 _mask_owner = object()
 
 
-def alpha_connected(material):
+def channel_connected(material, channel='Alpha'):
     if not material or not material.use_nodes:
         return False
     visited = set()
@@ -32,9 +32,9 @@ def alpha_connected(material):
         visited.add(key)
         node = socket.node
         if node.type == 'VERTEX_COLOR':
-            return socket.name == 'Alpha' and node.layer_name == 'Color'
+            return socket.name == channel and node.layer_name == 'Color'
         if node.type == 'ATTRIBUTE':
-            return socket.name == 'Alpha' and node.attribute_type == 'GEOMETRY' and node.attribute_name == 'Color'
+            return socket.name == channel and node.attribute_type == 'GEOMETRY' and node.attribute_name == 'Color'
         if node.type == 'GROUP' and node.node_tree:
             return any(input_used(s, parents + (node,)) for out in node.node_tree.nodes
                        if out.type == 'GROUP_OUTPUT' and out.is_active_output
@@ -49,6 +49,33 @@ def alpha_connected(material):
     return any(input_used(socket, ()) for node in material.node_tree.nodes
                if node.type == 'OUTPUT_MATERIAL' and node.is_active_output
                for socket in node.inputs if socket.is_linked)
+
+
+def alpha_connected(material):
+    return channel_connected(material, 'Alpha')
+
+
+def rgb_connected(material):
+    return channel_connected(material, 'Color')
+
+
+def paint_support(material):
+    if not material:
+        return None
+    if paint_support.records is None:
+        paint_support.records = json.loads((Path(__file__).parent / 'data/vertex-paint-materials.json').read_text())
+    return paint_support.records.get(material.get('tm_asset_id'))
+
+
+paint_support.records = None
+
+
+def selected_channel(context):
+    mode = context.scene.mtb_vertex_paint_channel
+    if mode != 'AUTO':
+        return mode
+    record = paint_support(context.object.active_material) if context.object else None
+    return 'RGB' if record and record['channel'] == 'RGB' else 'ALPHA'
 
 
 def native_support(material):
@@ -353,6 +380,23 @@ def refresh_paint_mask(*args):
         for polygon in obj.data.polygons:
             polygon.select = polygon.index in faces
     obj.data.update()
+    sync_tool_brush(bpy.context)
+
+
+def sync_tool_brush(context):
+    obj = context.object
+    if not obj or obj.mode != 'VERTEX_PAINT':
+        return
+    from . import vertex_rgb_tools as rgb
+    brush = context.tool_settings.vertex_paint.brush
+    if not brush or not (brush.get(BRUSH_TAG) or brush.get(rgb.BRUSH_TAG)):
+        return
+    channel = selected_channel(context)
+    if channel == 'RGB' and not brush.get(rgb.BRUSH_TAG):
+        rgb.start_paint(context)
+    elif channel == 'ALPHA' and not brush.get(BRUSH_TAG):
+        previous = next((b for b in bpy.data.brushes if b.get(BRUSH_TAG)), None)
+        start_paint(context, not previous or previous.blend != 'ERASE_ALPHA')
 
 
 def subscribe_mask():
@@ -418,21 +462,31 @@ class MTB_PT_vertex_alpha(bpy.types.Panel):
     bl_options = {'DEFAULT_CLOSED'}
 
     def draw_header(self, context):
-        ui.panel_header(self.layout, 'Vertex Alpha', 'color')
+        ui.panel_header(self.layout, 'Vertex Paint', 'color')
 
     def draw(self, context):
         layout = self.layout
         layout.use_property_decorate = False
         obj = context.object
         if not obj or obj.type != 'MESH':
-            ui.note(layout, 'Select a mesh to edit its Color alpha.', context)
+            ui.note(layout, 'Select a mesh to edit its vertex RGB or alpha.', context)
             return
         material = obj.active_material
         layout.label(text=material.name if material else 'No active material', icon='MATERIAL')
         if len(obj.material_slots) > 1:
             layout.template_list('MATERIAL_UL_matslots', 'mtb_vertex_alpha', obj, 'material_slots',
                                  obj, 'active_material_index', rows=2)
+        layout.prop(context.scene, 'mtb_vertex_paint_channel', expand=True)
+        if selected_channel(context) == 'RGB':
+            from . import vertex_rgb_tools
+            vertex_rgb_tools.draw(layout, context)
+            return
         support = native_support(material)
+        record = paint_support(material)
+        if record and record['status'] == 'alpha_option_without_layer':
+            ui.note(layout, 'Native VertexAlpha option is inactive here: this shader has no UV decoration layer. Painting alpha does not reveal a game layer.', context, icon='INFO')
+        if record and record['channel'] == 'RGB':
+            ui.note(layout, 'This shader uses RGB. Select RGB to recolour it; alpha does not change its colour.', context, icon='INFO')
         if alpha_connected(material):
             ui.note(layout, 'Color alpha connected in preview.', context, icon='CHECKMARK')
         else:
@@ -463,7 +517,7 @@ class MTB_PT_vertex_alpha(bpy.types.Panel):
         row.enabled = ORIGINAL in obj.data
         row.operator(MTB_OT_vertex_alpha.bl_idname, text='Reset to original', icon='LOOP_BACK').action = 'RESET'
         ui.note(editable_layout, 'Original alpha is recorded before the first Toolbox edit and saved with the mesh.', context)
-        ui.note(editable_layout, 'Writes mesh alpha; preserves RGB. 0% / 100% show the blend endpoints.', context)
+        ui.note(editable_layout, 'Writes mesh alpha; preserves RGB. The shader determines whether alpha blends layers, fades a decal or scales water normals.', context)
         editable_layout.separator()
         row = editable_layout.row(align=True)
         row.operator(MTB_OT_vertex_alpha_paint.bl_idname, text='Paint to 0%', icon='BRUSH_DATA').action = 'ZERO'
@@ -498,6 +552,11 @@ def register():
         ('MATERIAL','Active material','Only faces using the active material slot'),
         ('SELECTED','Selected faces','Only selected faces; select them in Edit Mode first'),
         ('OBJECT','Whole object','Every face on the active object')], default='MATERIAL', update=lambda self, context: refresh_paint_mask())
+    bpy.types.Scene.mtb_vertex_paint_channel = bpy.props.EnumProperty(name='Channel', items=[
+        ('AUTO', 'Auto', 'Follow the active material\'s verified native channel'),
+        ('ALPHA', 'Alpha', 'Paint alpha while preserving RGB'),
+        ('RGB', 'RGB', 'Paint colour while preserving alpha')], default='AUTO',
+        update=lambda self, context: sync_tool_brush(context))
     bpy.types.Object.mtb_vertex_alpha_percent = bpy.props.FloatProperty(name='Vertex Alpha', min=0, max=100,
         subtype='PERCENTAGE', get=slider_get, set=slider_set, options=set(),
         description='Fill actual Color alpha in this face scope; preserve RGB. Mixed values show their mean')
@@ -512,5 +571,6 @@ def unregister():
         bpy.app.handlers.load_post.remove(on_load)
     del bpy.types.Object.mtb_vertex_alpha_percent
     del bpy.types.Scene.mtb_vertex_alpha_scope
+    del bpy.types.Scene.mtb_vertex_paint_channel
     for cls in reversed(CLASSES):
         bpy.utils.unregister_class(cls)

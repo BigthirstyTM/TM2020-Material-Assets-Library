@@ -13,4 +13,6 @@ assert classify(row(options=[('VertexAlpha',1)]),True)['channel']=='Alpha'
 assert classify(row('Tech3 Block TAddModCV.Material.gbx'),True)['channel']=='RGB'
 assert not classify(row('Tech3 Block TAdd.Material.gbx'),True)['badge']
 assert not classify(row('Tech3 Block PyPxz_Ids.Material.gbx',options=[('cIndexPerVertex',1)]),True)['badge']
+assert not classify(row('Tech3 Block PyPxz_Ids.Material.gbx',options=[('VertexAlpha',1)]),True)['badge']
+assert classify(row('Water_MultiH.Material.gbx',alpha=True),True)['status']=='water_alpha'
 print('VERTEX_PAINT_CLASSIFICATION_REGRESSIONS_PASSED')

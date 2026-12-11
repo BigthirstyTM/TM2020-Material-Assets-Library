@@ -17,18 +17,21 @@ def classify(row, declared):
     result = dict(name=row['name'], id=row['id'], native=native.get('path'),
         shader_family=family, options=options, color0=declared,
         preview_alpha=row['preview_alpha'], preview_rgb=row.get('preview_rgb',False), channel=None, badge=False)
-    if declared and options.get('VertexAlpha') == 0:
+    if declared and options.get('VertexAlpha') == 1 and 'pypxz_ids.material.' in family.lower():
+        result.update(status='alpha_option_without_layer',
+            evidence='VertexAlpha=1 is stored, but this PyPxz_Ids shader has no UV T-layer samplers. The compiled alpha multiplies TBaseColorOp alpha only in the Tex permutation; no paint effect is established for this no-T-layer configuration. No badge.')
+    elif declared and options.get('VertexAlpha') == 0:
         result.update(status='disabled_alpha', evidence='Native material explicitly disables VertexAlpha.')
+    elif declared and 'Water_MultiH' in family:
+        result.update(channel='Alpha', badge=True, status='water_alpha',
+            evidence='MaterialLib Color0; Sea_v consumes COLOR0.w and forwards it as TEXCOORD3.w. Technical water control, not generic surface opacity.')
     elif declared and (row['preview_alpha'] or options.get('VertexAlpha') == 1):
         result.update(channel='Alpha', badge=True, status='alpha',
             evidence='MaterialLib Color0 plus ' + ('native VertexAlpha=1 override.'
                 if options.get('VertexAlpha') == 1 else 'reachable Blender Color.Alpha preview. Exact native decal permutation remains unverified where no decoded shader is available.'))
     elif declared and ('TAddModCV' in family or 'PyPxz_Hue' in family):
         result.update(channel='RGB', badge=True, status='rgb',
-            evidence='MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.')
-    elif declared and 'Water_MultiH' in family:
-        result.update(channel='Alpha', badge=True, status='water_alpha',
-            evidence='MaterialLib Color0; Sea_v consumes COLOR0.w and forwards it as TEXCOORD3.w. Technical water control, not generic surface opacity.')
+            evidence='MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.')
     elif declared:
         result.update(status='declaration_only', evidence='Color0 is declared, but no editable paint channel is established for this native configuration. No badge.')
     elif row['preview_alpha']:
@@ -45,7 +48,7 @@ def main():
     for row in json.loads(a.inspection.read_text()):
         record=classify(row,decl.get(row['id']));record['preview_only']=inventory[row['name']]['preview_only'];rows.append(record)
     assert len(rows)==len(inventory) and {r['name'] for r in rows}==set(inventory)
-    result=dict(revision='2026.12.11-vertex-paint-badges-1',
+    result=dict(revision='2026.12.11-vertex-paint-preview-1',
         scope='All current material assets; native material/export inspection and Blender graph inspection, not a new game runtime test.',
         counts=dict(collections.Counter(r['status'] for r in rows)),
         badge_count=sum(r['badge'] for r in rows),remote_badge_count=sum(r['badge'] and not r['preview_only'] for r in rows),

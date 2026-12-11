@@ -224,6 +224,19 @@ if hasattr(toolbox, 'settings'):
    assert bpy.ops.tm_materials_toolbox.vertex_alpha(action='RESET')=={'FINISHED'}
    assert alpha_probe.data.color_attributes.get('Color') is None
    print('PUBLIC_VERTEX_ALPHA_RESET_PASSED')
+  if hasattr(toolbox, 'vertex_rgb_tools'):
+   bpy.context.scene.mtb_vertex_paint_channel='RGB'
+   bpy.context.scene.mtb_vertex_rgb_color=(.2,.4,.6)
+   assert bpy.ops.tm_materials_toolbox.vertex_rgb(action='FILL')=={'FINISHED'}
+   assert all(abs(item.color[0]-.2)<1e-6 and item.color[3]==1 for item in alpha_probe.data.color_attributes['Color'].data)
+   assert bpy.ops.tm_materials_toolbox.vertex_rgb(action='PAINT')=={'FINISHED'}
+   brush=bpy.context.tool_settings.vertex_paint.brush
+   assert brush.blend=='MIX' and not brush.use_alpha
+   assert abs(brush.color[0]-.2)<1e-6
+   assert bpy.ops.tm_materials_toolbox.vertex_alpha_paint(action='EXIT')=={'FINISHED'}
+   assert bpy.ops.tm_materials_toolbox.vertex_rgb(action='RESET')=={'FINISHED'}
+   assert alpha_probe.data.color_attributes.get('Color') is None
+   print('PUBLIC_VERTEX_RGB_TOOLS_PASSED')
   bpy.data.objects.remove(alpha_probe,do_unlink=True)
   print('PUBLIC_VERTEX_ALPHA_TOOLS_PASSED')
  if hasattr(toolbox.workflow, 'consolidate'):

@@ -1,42 +1,40 @@
 # Vertex paint materials
 
-The purple **palette badge** uses the same palette artwork as the Toolbox tab. Search the Asset Browser for **Vertex paint** to find tagged materials. This is separate from the red brush badge for the game item/block colorpicker.
+The purple palette badge identifies supported mesh-paint channels. Search **Vertex paint** in the Asset Browser. The Toolbox **Vertex Paint** tab automatically selects the verified channel for the active material, with manual Alpha / RGB selection available.
 
-All **1,172 material assets** were inspected. **146** receive a badge: **110 alpha**, **35 RGB** and **1 technical water-alpha** material. **141** are exportable entries in the remote library; the remaining five retain their existing Preview only classification. All 873 exportable materials have a resolved native material descriptor in this audit. The 277 unresolved native identities are confined to Preview only entries.
+All **1,172 material assets** were inspected. **140** qualify: **104 alpha**, **35 RGB** and **one technical water alpha**. **135** are remote-library entries; five retain their existing Preview only classification. Every supported channel now has a reachable Blender preview connection.
 
-## What the badge means
-
-| Channel | Use | Blender preview / controls |
+| Channel | Behaviour | Toolbox controls |
 | --- | --- | --- |
-| Alpha | Terrain transitions, DecoHill layers, decal fading, WaterWall controls | 104 materials have a reachable `Color.Alpha` preview connection. Six other native materials explicitly enable VertexAlpha, but their current preview does not display it. |
-| RGB | Custom hue-family surfaces and additive TriggerFX / CustomMod effects | The compiled shaders consume vertex RGB. The current alpha Toolbox deliberately preserves RGB; use Blender's ordinary RGB Vertex Paint tools. 20 effect previews have a reachable Color.RGB connection; 15 Custom surface previews do not yet reproduce the native RGB modulation. |
-| Technical water alpha | Native Water / Sea shader input | The shader forwards mesh alpha as TEXCOORD3.w. Its specific water behaviour needs a separate native-formula review; this is not a general opacity slider. Current Blender preview does not consume this painted channel. |
+| Alpha | Material-specific blending, decal fading and transitions | 0% / 100%, slider, invert, paint and Reset to original; preserves RGB |
+| RGB | 15 Custom/Hue-family surfaces multiply base colour; 20 TriggerFX/CustomMod effects multiply emission | Colour picker, scoped fill, white/neutral, black, live fill, native RGB brush and Reset RGB to original; preserves alpha |
+| Water alpha | Scales horizontal normal perturbation: 0 gives a flat normal, 1 restores authored ripples | Alpha controls; does not change surface opacity |
 
-The badge identifies an established editable channel. It does not promise matching native rendering for every material or mean every badged material works with the **alpha-only** Toolbox. No new in-game per-material test was performed. For decals whose exact native shader descriptor is unavailable, the evidence is the export Color0 declaration and connected Blender alpha preview; the exact native permutation remains unverified.
+Use Material Preview or Rendered shading. The Toolbox creates the exportable **Color**, Corner / Float Color attribute. Paint is interpolated between vertices: increase brush radius or subdivide before editing for finer strokes. Face scope can target the object, active material or selected faces. Separate persistent RGB/alpha snapshots support reset after save/reopen; reset rejects changed topology. A tool-created layer is removed only when both channels can safely return to their original missing-layer state.
 
-Use a mesh color attribute named **Color**. The Vertex Alpha tab prepares its export-compatible Corner / Float Color layer and edits only alpha. Paint is interpolated between vertices: subdivide coarse geometry if you need finer strokes. Use Material Preview or Rendered shading. Updating the remote library does not replace materials already appended into a scene.
+**Requires Toolbox 0.4.31 and fresh material copies from Materials Library 1.0.14.** Update both, refresh the remote listing and re-download the affected materials. Updating does not replace existing scene materials. The Toolbox supplies exact Color-attribute presence, so a missing layer uses native white RGB / alpha 1 while deliberately painted zero remains effective.
 
-## Evidence and classification
+## Native shader evidence
 
-The audit joins current asset identities, native MaterialLib `DColor0`, decoded native material options, compiled shader **input** signatures and reachable Blender shader connections. A `COLOR` output signature, a colorpicker table or `DColor0` on its own is insufficient evidence.
+The audit joins MaterialLib Color0 declarations, decoded material options, actual compiled shader inputs and reachable Blender graph connections. COLOR output or Color0 declaration alone is insufficient.
 
-[Compiler input records and disassembly hashes](../tools/data/vertex-paint-program-evidence.json) identify the exact inspected files.
+* Custom/PyPxz_Hue: native base colour multiplied by exported RGB to power 2.2.
+* TriggerFX/CustomModAddSelfIllum: emission multiplied by exported RGB squared. Previously optional preview tint controls no longer suppress this paint input.
+* Blender Float Color is scene-linear. Preview adapters reproduce exporter sRGB byte encoding/truncation before the native exponent. White is neutral; painting cannot brighten a source beyond white modulation.
+* Sea_v forwards COLOR0.w to TEXCOORD3.w. Sea_p multiplies BumpScalePC3 by this alpha before horizontal normal scaling and normalization. Existing Blender water refraction/depth approximations remain.
 
-RGB evidence: `Block_TAddModCV_v.hlsl` consumes COLOR0.xyz and squares it before forwarding it to the additive pixel shader. `Block_PyPxz_X2H2_Hue_v.hlsl` converts COLOR0.xyz with a 2.2 exponent and the corresponding pixel shader multiplies the surface colour by it. `Sea_v.hlsl` consumes COLOR0.w. Terrain materials require their own VertexAlpha option; indexed terrain RGB is not treated as unrestricted paint.
+[Compiler records and hashes](../tools/data/vertex-paint-program-evidence.json). [Complete audit CSV](../tools/data/vertex-paint-audit.csv) / [JSON](../tools/data/vertex-paint-audit.json).
 
-Download the [complete per-material CSV](../tools/data/vertex-paint-audit.csv) or [JSON with options and evidence](../tools/data/vertex-paint-audit.json). The list includes all unbadged materials and the reason each was withheld.
+## Six inactive native options corrected
 
-## Badged materials
+BlueBay CliffPxz, HillPxz, RocksTop, Sand, SeaFloor and GreenCoast Lake store VertexAlpha=1, but their inspected PyPxz_Ids configurations have no UV T-layer samplers. In the Tex permutation, vertex alpha multiplies TBaseColorOp alpha; that does not establish a blend layer in these no-T-layer configurations. Their previous palette badges were false positives and are removed. Their shader graphs remain unchanged.
 
-| Asset | Channel | Painted channel preview connected | Edition |
+## Supported materials
+
+| Asset | Channel | Preview connected | Edition |
 | --- | --- | --- | --- |
-| TM_BlueBay_CliffPxz_asset | Alpha | No | Remote |
 | TM_BlueBay_DecoHill2_asset | Alpha | Yes | Remote |
 | TM_BlueBay_DecoHill_asset | Alpha | Yes | Remote |
-| TM_BlueBay_HillPxz_asset | Alpha | No | Remote |
-| TM_BlueBay_RocksTop_asset | Alpha | No | Remote |
-| TM_BlueBay_Sand_asset | Alpha | No | Remote |
-| TM_BlueBay_SeaFloor_asset | Alpha | No | Remote |
 | TM_BlueBay_TransitionRocksToCliffPxz_asset | Alpha | Yes | Remote |
 | TM_BlueBay_TransitionRocksToLand_asset | Alpha | Yes | Remote |
 | TM_BlueBay_TransitionRocksToRocksTop_asset | Alpha | Yes | Remote |
@@ -56,23 +54,23 @@ Download the [complete per-material CSV](../tools/data/vertex-paint-audit.csv) o
 | TM_Boost_TriggerFX_ColorBlindness_asset | RGB | Yes | Preview only |
 | TM_Cruise_Decal_asset | Alpha | Yes | Remote |
 | TM_Cruise_TriggerFX_asset | RGB | Yes | Remote |
-| TM_CustomBricks_asset | RGB | No | Remote |
-| TM_CustomConcrete_asset | RGB | No | Remote |
-| TM_CustomDirt_asset | RGB | No | Remote |
-| TM_CustomGrass_asset | RGB | No | Remote |
-| TM_CustomIce_asset | RGB | No | Remote |
-| TM_CustomMetal_asset | RGB | No | Remote |
-| TM_CustomMetalPainted_asset | RGB | No | Remote |
+| TM_CustomBricks_asset | RGB | Yes | Remote |
+| TM_CustomConcrete_asset | RGB | Yes | Remote |
+| TM_CustomDirt_asset | RGB | Yes | Remote |
+| TM_CustomGrass_asset | RGB | Yes | Remote |
+| TM_CustomIce_asset | RGB | Yes | Remote |
+| TM_CustomMetal_asset | RGB | Yes | Remote |
+| TM_CustomMetalPainted_asset | RGB | Yes | Remote |
 | TM_CustomModAddSelfIllum2_asset | RGB | Yes | Remote |
 | TM_CustomModAddSelfIllum_asset | RGB | Yes | Remote |
 | TM_CustomModDecal2_asset | Alpha | Yes | Remote |
 | TM_CustomModDecal_asset | Alpha | Yes | Remote |
-| TM_CustomPlastic_asset | RGB | No | Remote |
-| TM_CustomPlasticShiny_asset | RGB | No | Remote |
-| TM_CustomRock_asset | RGB | No | Remote |
-| TM_CustomRoughWood_asset | RGB | No | Remote |
-| TM_CustomSand_asset | RGB | No | Remote |
-| TM_CustomSnow_asset | RGB | No | Remote |
+| TM_CustomPlastic_asset | RGB | Yes | Remote |
+| TM_CustomPlasticShiny_asset | RGB | Yes | Remote |
+| TM_CustomRock_asset | RGB | Yes | Remote |
+| TM_CustomRoughWood_asset | RGB | Yes | Remote |
+| TM_CustomSand_asset | RGB | Yes | Remote |
+| TM_CustomSnow_asset | RGB | Yes | Remote |
 | TM_DecalCurbs_asset | Alpha | Yes | Remote |
 | TM_DecalGateGameplay_asset | Alpha | Yes | Remote |
 | TM_DecalMarks_asset | Alpha | Yes | Remote |
@@ -121,7 +119,6 @@ Download the [complete per-material CSV](../tools/data/vertex-paint-audit.csv) o
 | TM_GreenCoast_CliffTransitionToGrass_asset | Alpha | Yes | Remote |
 | TM_GreenCoast_DecoHill2_asset | Alpha | Yes | Remote |
 | TM_GreenCoast_DecoHill_asset | Alpha | Yes | Remote |
-| TM_GreenCoast_Lake_asset | Alpha | No | Remote |
 | TM_GreenCoast_LakeShoreToGrass_asset | Alpha | Yes | Remote |
 | TM_GreenCoast_LakeShoreToLake_asset | Alpha | Yes | Remote |
 | TM_GreenCoast_TransitionForestToGrass_asset | Alpha | Yes | Remote |
@@ -134,12 +131,12 @@ Download the [complete per-material CSV](../tools/data/vertex-paint-audit.csv) o
 | TM_NoSteering_Decal_asset | Alpha | Yes | Remote |
 | TM_NoSteering_TriggerFX_asset | RGB | Yes | Remote |
 | TM_PlatformDirt_DecalPlatform_asset | Alpha | Yes | Remote |
-| TM_PlatformDirt_DecoGrass_asset | RGB | No | Remote |
+| TM_PlatformDirt_DecoGrass_asset | RGB | Yes | Remote |
 | TM_PlatformDirt_DecoHill2_asset | Alpha | Yes | Remote |
 | TM_PlatformDirt_DecoHill_asset | Alpha | Yes | Remote |
 | TM_PlatformGrass_DecalPlatform_asset | Alpha | Yes | Remote |
 | TM_PlatformIce_DecalPlatform_asset | Alpha | Yes | Remote |
-| TM_PlatformIce_DecoGrass_asset | RGB | No | Remote |
+| TM_PlatformIce_DecoGrass_asset | RGB | Yes | Remote |
 | TM_PlatformIce_DecoHill2_asset | Alpha | Yes | Remote |
 | TM_PlatformIce_DecoHill_asset | Alpha | Yes | Remote |
 | TM_PlatformPlastic_DecalPlatform_asset | Alpha | Yes | Remote |
@@ -168,7 +165,7 @@ Download the [complete per-material CSV](../tools/data/vertex-paint-audit.csv) o
 | TM_Turbo2_TriggerFX_asset | RGB | Yes | Remote |
 | TM_TurboRoulette_Decal_asset | Alpha | Yes | Remote |
 | TM_TurboRoulette_TriggerFX_asset | RGB | Yes | Remote |
-| TM_Water_asset | Technical alpha | No | Remote |
+| TM_Water_asset | Technical alpha | Yes | Remote |
 | TM_WhiteShore_DecoHill2_asset | Alpha | Yes | Remote |
 | TM_WhiteShore_DecoHill_asset | Alpha | Yes | Remote |
 | TM_WhiteShore_WaterShore_asset | Alpha | Yes | Remote |
@@ -177,76 +174,16 @@ Download the [complete per-material CSV](../tools/data/vertex-paint-audit.csv) o
 | TM_WhiteShore_WaterShoreToBeach_asset | Alpha | Yes | Remote |
 | TM_WhiteShore_WaterShoreToWaterBottom_asset | Alpha | Yes | Remote |
 
-## Preview connections that are not currently export-supported
+## Other discrepancies
 
-These **18** materials have a Blender alpha connection but no Color0 export declaration. They receive no badge. This discrepancy is recorded for a separate shader/export correction; no native link, shader or MaterialLib declaration was changed in this badge update. RedIsland DetailsToDirt additionally has an explicit native `VertexAlpha=0` override, so adding Color0 alone would not fix it.
+18 Blender alpha previews have no Color0 export declaration; 32 declarations alone do not establish an editable channel. They remain unbadged and unchanged. Exact native decal permutations remain unverified where decoded descriptors are unavailable. No new per-material game runtime test was performed.
 
-- TM_BlueBay_DecalPaint2Sponsor4x1D_asset
-- TM_BlueBay_DecalPaint2Sponsor4x1NoColorizeD_asset
-- TM_BlueBay_DecalPaintSponsor4x1D_asset
-- TM_BlueBay_DecalPaintSponsor4x1NoColorizeD_asset
-- TM_GreenCoast_DecalPaint2Sponsor4x1D_asset
-- TM_GreenCoast_DecalPaint2Sponsor4x1NoColorizeD_asset
-- TM_GreenCoast_DecalPaintSponsor4x1D_asset
-- TM_GreenCoast_DecalPaintSponsor4x1NoColorizeD_asset
-- TM_GreenCoast_TransitionForestToTrunkA_asset
-- TM_RedIsland_DecalPaint2Sponsor4x1D_asset
-- TM_RedIsland_DecalPaint2Sponsor4x1NoColorizeD_asset
-- TM_RedIsland_DecalPaintSponsor4x1D_asset
-- TM_RedIsland_DecalPaintSponsor4x1NoColorizeD_asset
-- TM_RedIsland_DetailsToDirt_asset
-- TM_WhiteShore_DecalPaint2Sponsor4x1D_asset
-- TM_WhiteShore_DecalPaint2Sponsor4x1NoColorizeD_asset
-- TM_WhiteShore_DecalPaintSponsor4x1D_asset
-- TM_WhiteShore_DecalPaintSponsor4x1NoColorizeD_asset
+## Verification and release scope
 
-## Declaration alone is insufficient
+Toolbox 0.4.31 tests cover face scopes, shared meshes, independent RGB/alpha reset, live fill, native brush channel preservation and save/reopen. A real native RGB stroke on CustomGrass visibly updates the preview while staying in Vertex Paint and preserves alpha. Representative CustomGrass and TriggerFX renders confirm base/emission modulation. Fourteen numerical renders verify native RGB transfer and water-normal alpha, including missing-layer defaults. The source was saved and reopened: all 1,234 asset blocks, native export bindings, IDs and catalogs checked. All existing shader groups and unrelated assets remain unchanged. All 140 supported channels have reachable preview connections.
 
-These **32** materials declare Color0, but their current native configuration does not establish ordinary editable RGB/alpha paint. In particular, the inspected TAdd, CubeOut, LM1 and Layered vertex programs do not consume a COLOR0 paint input. Their declarations do not justify a palette badge. These entries remain unchanged.
-
-- TM_Boost2_SpecialFX_asset
-- TM_Boost2_SpecialFX_ColorBlindness_asset
-- TM_Boost_SpecialFX_asset
-- TM_Boost_SpecialFX_ColorBlindness_asset
-- TM_Canopy_asset
-- TM_Cruise_SpecialFX_asset
-- TM_DecoCliff_asset
-- TM_Fragile_SpecialFX_asset
-- TM_ItemFlagNoAnim_asset
-- TM_ItemTorchFlame_asset
-- TM_NoBrake_SpecialFX_asset
-- TM_NoEngine_SpecialFX_asset
-- TM_NoSteering_SpecialFX_asset
-- TM_PlatformDirt_DecoCliff_asset
-- TM_PlatformDirt_PlatformTech_asset
-- TM_PlatformDirt_TrackWall_asset
-- TM_PlatformGrass_DecoCliff_asset
-- TM_PlatformGrass_TrackWall_asset
-- TM_PlatformIce_DecoCliff_asset
-- TM_PlatformIce_OpenTechBorders_asset
-- TM_PlatformIce_PlatformTech_asset
-- TM_PlatformIce_TrackWall_asset
-- TM_PlatformPlastic_PlatformTech_asset
-- TM_Reset_SpecialFX_asset
-- TM_RoadIce_asset
-- TM_SlowMotion_SpecialFX_asset
-- TM_SpecialFXGateGameplay_asset
-- TM_SpecialFXTurbo_asset
-- TM_ThemeRallyCastleWall_asset
-- TM_Turbo2_SpecialFX_asset
-- TM_TurboRoulette_SpecialFX_asset
-- TM_Waterground_asset
-
-## Release scope
-
-Remote Materials Library **1.0.13** adds the palette to embedded asset previews and remote-listing thumbnails and adds the searchable tag. Existing thumbnail artwork, badges, graphs, export bindings, IDs and catalogs are preserved. Offline edition ZIPs are unchanged. Toolbox remains **0.4.30**.
+Materials Library 1.0.14 updates 35 RGB previews, Water and six inactive badges. Offline edition ZIPs remain unchanged. Full in-game visual parity still requires tester confirmation.
 
 ## Reproduction
 
-`tools/inspect_vertex_paint_materials.py` runs read-only in background Blender. Supply the source blend, `data/source-materials.json`, and each decoded `resources.json` as a separate `--resources` argument. It writes native material options plus reachable alpha/RGB connections without saving the blend. `tools/build_vertex_paint_audit.py` joins that inspection with `materials_toolbox/data/vertex-alpha-materials.json` and the current inventory to reproduce the JSON/CSV. `tools/verify_vertex_paint_audit.py` guards against marking declaration-only, disabled-alpha or preview-only connections as supported export paint.
-
-`tools/apply_vertex_paint_badges.py` accepts the audit and a hash-verified installation receipt. It verifies every saved asset, shader group and unchanged preview pixel before optional source installation. Remote exports rebuild only affected bundles and verify every member, including bundled neighbours. Offline release archives are outside this process.
-
-## Verification
-
-The saved source was reopened and all **1,234 asset blocks** were checked. Existing graphs, all shader groups, native IDs, export bindings, catalog assignments, existing badge pixels and every thumbnail pixel outside the new palette were preserved. No unpacked image references were missing. A second read-only inspection reproduced all **1,172 audit records** exactly, including RGB reachability.
+Run tools/inspect_vertex_paint_materials.py read-only in background Blender with the source, inventory and decoded resources. Join with tools/build_vertex_paint_audit.py, then tools/verify_vertex_paint_audit.py. tools/apply_vertex_paint_previews.py applies only audited adapters and removes inactive badges, with saved-source contract verification. tools/verify_vertex_rgb_tools.py and tools/verify_vertex_paint_preview_formulas.py reproduce the editing and numeric render checks.

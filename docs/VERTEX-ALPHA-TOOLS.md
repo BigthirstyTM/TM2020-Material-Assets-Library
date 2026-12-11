@@ -1,14 +1,20 @@
-# Vertex Alpha tools
+# Vertex Paint tools
 
-Materials Toolbox **0.4.30**, Blender 5.3 or newer.
+Materials Toolbox **0.4.31**, Blender 5.3 or newer.
 
-Open **N > TM Materials Toolbox > Vertex Alpha** with a mesh selected. The tools
-edit the mesh's actual `Color` alpha, which the exporter reads. RGB colours,
-UV maps and other colour attributes are preserved.
+Open **N > TM Materials Toolbox > Vertex Paint** with a mesh selected. Auto follows the active material's verified native channel; Alpha and RGB can also be selected manually. The tools edit the exportable mesh `Color` attribute. Alpha edits preserve RGB; RGB edits preserve alpha. UV maps and other colour attributes are preserved.
 
 ![Vertex Alpha controls and native material preview](images/vertex-alpha-toolbox.png)
 
-## Fill and preview
+## RGB controls
+
+Choose **RGB** or use **Auto** on a supported RGB material. Use the colour picker and **Fill colour**, **White / neutral**, **Black**, or enable **Live fill in this face scope** to preview picker changes immediately. These write the actual exportable RGB values.
+
+**Paint RGB** activates Blender's native MIX brush with alpha writing disabled. The picker controls this dedicated brush; radius and strength are available in the panel. **Reset RGB to original** restores RGB captured before the first Toolbox RGB edit, within the chosen face scope, while retaining alpha changes. RGB and alpha snapshots persist separately after saving and reopening.
+
+Updated materials require **Materials Library 1.0.14** and fresh asset copies. Custom/Hue-family surfaces multiply base colour; TriggerFX and CustomMod effects multiply emission. White is neutral and black suppresses that contribution. Water uses alpha to scale normal ripples, not transparency. See the [complete material guide](VERTEX-PAINT-MATERIALS.md).
+
+## Alpha fill and preview
 
 - Pick a material slot directly in the panel when the object has multiple slots.
 - **Faces: Active material** changes only faces using that slot. This is the default.
