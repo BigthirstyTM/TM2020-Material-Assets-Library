@@ -85,3 +85,9 @@ Portable image hashes and the reviewed target list are recorded in
 `tools/data/decohill-alpha-review.json`. Native shader binaries are not included.
 
 ![Reviewed vista thumbnails and alpha rules](images/decohill-alpha-review.png)
+
+## Surface fixture renders
+
+Eight additional full-material Cycles renders compare the old and corrected library on a flat plane, cube and vertical plane for all four vistas. Every image has missing Color on its left set and stored Color alpha 0 on its right set, with matching camera, UVs and lighting. These illustrate the preview correction; they are not in-game captures.
+
+![Before and after on three mesh orientations](images/decohill-alpha-fixtures.png)
