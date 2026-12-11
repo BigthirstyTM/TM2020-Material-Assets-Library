@@ -1263,8 +1263,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-009e6e5c34c2df13c04f160c.8afd00b020963949.webp",
-        "hash": "SHA256:8afd00b0209639495ed99434c7c2fb7903ea1e72a4700df62154df321996881e"
+        "url": "thumbnails/mat-009e6e5c34c2df13c04f160c.a2e710d4a54d72f6.webp",
+        "hash": "SHA256:a2e710d4a54d72f6674e9b6104e68fca492d13521a8ca0c04b8396cc14c1e7cf"
       },
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
@@ -1278,11 +1278,10 @@
           "Export: Native binding",
           "Usage: Projection",
           "Usage: Animation",
-          "Evidence: Historical file check",
-          "Vertex paint"
+          "Evidence: Historical file check"
         ],
         "author": "Ubisoft Nadeo (source textures)",
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Vertex paint: Alpha (native channel; preview connection missing)"
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
       }
     },
     {
@@ -3630,7 +3629,7 @@
           "Evidence: Export readback inconclusive",
           "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: RGB (native channel; preview connection missing)"
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: RGB (preview connected; Toolbox 0.4.31)"
       }
     },
     {
@@ -3978,8 +3977,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-05dc31853a5cfa18e09bf532.e2c2acf847314194.webp",
-        "hash": "SHA256:e2c2acf8473141947381154389fffa6c5f6de95513a41bac780d051979756c20"
+        "url": "thumbnails/mat-05dc31853a5cfa18e09bf532.88e61b4f13678df6.webp",
+        "hash": "SHA256:88e61b4f13678df6c12f3992a6bc8d5222ae7ecf0ba298bdf0e8b72843be864a"
       },
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
@@ -3993,11 +3992,10 @@
           "Export: Native binding",
           "Usage: Projection",
           "Usage: Animation",
-          "Evidence: Historical file check",
-          "Vertex paint"
+          "Evidence: Historical file check"
         ],
         "author": "Ubisoft Nadeo (source textures)",
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Vertex paint: Alpha (native channel; preview connection missing)"
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
       }
     },
     {
@@ -4050,10 +4048,10 @@
     },
     {
       "path": "materials/bundle-0004.blend",
-      "size_in_bytes": 36115403,
-      "hash": "SHA256:253914d24fc630a6a0c033d31bfc934f0f632ebba1e7fa22458b6c9f33c9173f",
+      "size_in_bytes": 36111129,
+      "hash": "SHA256:7b6bbaa9bebe2852201668d2f4986bb2022ac927705fdc16bc44a79fc6b11d66",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0004.253914d24fc630a6.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0004.7b6bbaa9bebe2852.blend"
     },
     {
       "path": "materials/bundle-0005.blend",
@@ -4078,10 +4076,10 @@
     },
     {
       "path": "materials/bundle-0008.blend",
-      "size_in_bytes": 429676070,
-      "hash": "SHA256:b10a8c178efd9dc6a43158abbd9b9ab4696a454c91947e9c235b37374be69c6f",
+      "size_in_bytes": 429726240,
+      "hash": "SHA256:09daa77d3b84936d2b993d1c0ae91843ead01f81b09a15776e2909a881e936d4",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0008.b10a8c178efd9dc6.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0008.09daa77d3b84936d.blend"
     },
     {
       "path": "materials/bundle-0009.blend",
@@ -4092,10 +4090,10 @@
     },
     {
       "path": "materials/bundle-0010.blend",
-      "size_in_bytes": 10891910,
-      "hash": "SHA256:c760385e74e6bdd526421d3baaed7fdce6084fd0a0f70f51db970fd24b1b2ecc",
+      "size_in_bytes": 10892266,
+      "hash": "SHA256:a1b6e53b9da44373416409ec3763d2578e970f380a67f4566a3d9ad9a46b462f",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0010.c760385e74e6bdd5.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0010.a1b6e53b9da44373.blend"
     },
     {
       "path": "materials/bundle-0011.blend",

@@ -1731,7 +1731,7 @@
           "Evidence: Export readback inconclusive",
           "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Transparent plus emission; black adds no light. Native soft-depth and exact game tonemapping remain approximate. | Vertex Tint Amount: 0 uses the original image, 1 multiplies by the Color attribute RGB; not the exact native vertex/depth formula. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: RGB (preview connected)"
+        "description": "Native binding established | Preview: Source texture | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Transparent plus emission; black adds no light. Native soft-depth and exact game tonemapping remain approximate. | Vertex Tint Amount: 0 uses the original image, 1 multiplies by the Color attribute RGB; not the exact native vertex/depth formula. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: RGB (preview connected; Toolbox 0.4.31)"
       }
     },
     {
@@ -2587,7 +2587,7 @@
           "Evidence: Export readback inconclusive",
           "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Transparent plus emission; black adds no light. Native soft-depth and exact game tonemapping remain approximate. | Vertex Tint Amount: 0 uses the original image, 1 multiplies by the Color attribute RGB; not the exact native vertex/depth formula. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: RGB (preview connected)"
+        "description": "Native binding established | Preview: Source texture | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Transparent plus emission; black adds no light. Native soft-depth and exact game tonemapping remain approximate. | Vertex Tint Amount: 0 uses the original image, 1 multiplies by the Color attribute RGB; not the exact native vertex/depth formula. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: RGB (preview connected; Toolbox 0.4.31)"
       }
     },
     {
@@ -2668,7 +2668,7 @@
           "Evidence: Export readback inconclusive",
           "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Technical alpha (native channel; preview connection missing)"
+        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Water normal alpha (preview connected; Toolbox 0.4.31)"
       }
     },
     {
@@ -3926,10 +3926,10 @@
   "files": [
     {
       "path": "materials/bundle-0021.blend",
-      "size_in_bytes": 585692075,
-      "hash": "SHA256:73651c5ecdb3e6a9acdb0e72b1d1edd4d1d3c6abeb22e64dd7e072d2eea6bcd8",
+      "size_in_bytes": 585694260,
+      "hash": "SHA256:1e571dc8ffb6365ed186896c13f875a58430a13467b101f2b48a976cee665a68",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0021.73651c5ecdb3e6a9.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0021.1e571dc8ffb6365e.blend"
     },
     {
       "path": "materials/bundle-0022.blend",
@@ -3989,10 +3989,10 @@
     },
     {
       "path": "materials/bundle-0030.blend",
-      "size_in_bytes": 4635370,
-      "hash": "SHA256:906b5dbb852ba628adea754c1f8e669df58b26ee117918ff8d4b7da9308b7f70",
+      "size_in_bytes": 4649520,
+      "hash": "SHA256:3778fb6e99a5d342fe41a5771f85697acd6267dc74b3b3ac4e90eb0fd67a0d60",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0030.906b5dbb852ba628.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0030.3778fb6e99a5d342.blend"
     },
     {
       "path": "materials/bundle-0031.blend",

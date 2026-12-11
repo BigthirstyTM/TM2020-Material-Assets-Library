@@ -1,17 +1,18 @@
 {
-  "revision": "2026.12.11-vertex-paint-badges-1",
+  "revision": "2026.12.11-vertex-paint-preview-1",
   "scope": "All current material assets; native material/export inspection and Blender graph inspection, not a new game runtime test.",
   "counts": {
     "unresolved": 277,
     "not_established": 699,
-    "alpha": 110,
+    "alpha_option_without_layer": 6,
     "preview_only_alpha": 18,
+    "alpha": 104,
     "declaration_only": 32,
     "rgb": 35,
     "water_alpha": 1
   },
-  "badge_count": 146,
-  "remote_badge_count": 141,
+  "badge_count": 140,
+  "remote_badge_count": 135,
   "materials": [
     {
       "name": "TM_16x9ScreenOff_asset",
@@ -295,10 +296,10 @@
       "color0": true,
       "preview_alpha": false,
       "preview_rgb": false,
-      "channel": "Alpha",
-      "badge": true,
-      "status": "alpha",
-      "evidence": "MaterialLib Color0 plus native VertexAlpha=1 override.",
+      "channel": null,
+      "badge": false,
+      "status": "alpha_option_without_layer",
+      "evidence": "VertexAlpha=1 is stored, but this PyPxz_Ids shader has no UV T-layer samplers. The compiled alpha multiplies TBaseColorOp alpha only in the Tex permutation; no paint effect is established for this no-T-layer configuration. No badge.",
       "preview_only": false
     },
     {
@@ -471,10 +472,10 @@
       "color0": true,
       "preview_alpha": false,
       "preview_rgb": false,
-      "channel": "Alpha",
-      "badge": true,
-      "status": "alpha",
-      "evidence": "MaterialLib Color0 plus native VertexAlpha=1 override.",
+      "channel": null,
+      "badge": false,
+      "status": "alpha_option_without_layer",
+      "evidence": "VertexAlpha=1 is stored, but this PyPxz_Ids shader has no UV T-layer samplers. The compiled alpha multiplies TBaseColorOp alpha only in the Tex permutation; no paint effect is established for this no-T-layer configuration. No badge.",
       "preview_only": false
     },
     {
@@ -567,10 +568,10 @@
       "color0": true,
       "preview_alpha": false,
       "preview_rgb": false,
-      "channel": "Alpha",
-      "badge": true,
-      "status": "alpha",
-      "evidence": "MaterialLib Color0 plus native VertexAlpha=1 override.",
+      "channel": null,
+      "badge": false,
+      "status": "alpha_option_without_layer",
+      "evidence": "VertexAlpha=1 is stored, but this PyPxz_Ids shader has no UV T-layer samplers. The compiled alpha multiplies TBaseColorOp alpha only in the Tex permutation; no paint effect is established for this no-T-layer configuration. No badge.",
       "preview_only": false
     },
     {
@@ -585,10 +586,10 @@
       "color0": true,
       "preview_alpha": false,
       "preview_rgb": false,
-      "channel": "Alpha",
-      "badge": true,
-      "status": "alpha",
-      "evidence": "MaterialLib Color0 plus native VertexAlpha=1 override.",
+      "channel": null,
+      "badge": false,
+      "status": "alpha_option_without_layer",
+      "evidence": "VertexAlpha=1 is stored, but this PyPxz_Ids shader has no UV T-layer samplers. The compiled alpha multiplies TBaseColorOp alpha only in the Tex permutation; no paint effect is established for this no-T-layer configuration. No badge.",
       "preview_only": false
     },
     {
@@ -603,10 +604,10 @@
       "color0": true,
       "preview_alpha": false,
       "preview_rgb": false,
-      "channel": "Alpha",
-      "badge": true,
-      "status": "alpha",
-      "evidence": "MaterialLib Color0 plus native VertexAlpha=1 override.",
+      "channel": null,
+      "badge": false,
+      "status": "alpha_option_without_layer",
+      "evidence": "VertexAlpha=1 is stored, but this PyPxz_Ids shader has no UV T-layer samplers. The compiled alpha multiplies TBaseColorOp alpha only in the Tex permutation; no paint effect is established for this no-T-layer configuration. No badge.",
       "preview_only": false
     },
     {
@@ -1453,7 +1454,7 @@
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -1468,7 +1469,7 @@
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": true
     },
     {
@@ -1609,7 +1610,7 @@
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -1624,7 +1625,7 @@
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": true
     },
     {
@@ -2094,7 +2095,7 @@
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -2107,11 +2108,11 @@
       },
       "color0": true,
       "preview_alpha": false,
-      "preview_rgb": false,
+      "preview_rgb": true,
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -2124,11 +2125,11 @@
       },
       "color0": true,
       "preview_alpha": false,
-      "preview_rgb": false,
+      "preview_rgb": true,
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -2141,11 +2142,11 @@
       },
       "color0": true,
       "preview_alpha": false,
-      "preview_rgb": false,
+      "preview_rgb": true,
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -2173,11 +2174,11 @@
       },
       "color0": true,
       "preview_alpha": false,
-      "preview_rgb": false,
+      "preview_rgb": true,
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -2190,11 +2191,11 @@
       },
       "color0": true,
       "preview_alpha": false,
-      "preview_rgb": false,
+      "preview_rgb": true,
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -2207,11 +2208,11 @@
       },
       "color0": true,
       "preview_alpha": false,
-      "preview_rgb": false,
+      "preview_rgb": true,
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -2224,11 +2225,11 @@
       },
       "color0": true,
       "preview_alpha": false,
-      "preview_rgb": false,
+      "preview_rgb": true,
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -2243,7 +2244,7 @@
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -2258,7 +2259,7 @@
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -2455,11 +2456,11 @@
       },
       "color0": true,
       "preview_alpha": false,
-      "preview_rgb": false,
+      "preview_rgb": true,
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -2472,11 +2473,11 @@
       },
       "color0": true,
       "preview_alpha": false,
-      "preview_rgb": false,
+      "preview_rgb": true,
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -2489,11 +2490,11 @@
       },
       "color0": true,
       "preview_alpha": false,
-      "preview_rgb": false,
+      "preview_rgb": true,
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -2506,11 +2507,11 @@
       },
       "color0": true,
       "preview_alpha": false,
-      "preview_rgb": false,
+      "preview_rgb": true,
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -2523,11 +2524,11 @@
       },
       "color0": true,
       "preview_alpha": false,
-      "preview_rgb": false,
+      "preview_rgb": true,
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -2540,11 +2541,11 @@
       },
       "color0": true,
       "preview_alpha": false,
-      "preview_rgb": false,
+      "preview_rgb": true,
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -9063,7 +9064,7 @@
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -9818,10 +9819,10 @@
       "color0": true,
       "preview_alpha": false,
       "preview_rgb": false,
-      "channel": "Alpha",
-      "badge": true,
-      "status": "alpha",
-      "evidence": "MaterialLib Color0 plus native VertexAlpha=1 override.",
+      "channel": null,
+      "badge": false,
+      "status": "alpha_option_without_layer",
+      "evidence": "VertexAlpha=1 is stored, but this PyPxz_Ids shader has no UV T-layer samplers. The compiled alpha multiplies TBaseColorOp alpha only in the Tex permutation; no paint effect is established for this no-T-layer configuration. No badge.",
       "preview_only": false
     },
     {
@@ -12073,7 +12074,7 @@
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -12166,7 +12167,7 @@
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -12229,7 +12230,7 @@
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -12304,11 +12305,11 @@
       },
       "color0": true,
       "preview_alpha": false,
-      "preview_rgb": false,
+      "preview_rgb": true,
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -12532,11 +12533,11 @@
       },
       "color0": true,
       "preview_alpha": false,
-      "preview_rgb": false,
+      "preview_rgb": true,
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -12938,7 +12939,7 @@
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -12953,7 +12954,7 @@
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -12968,7 +12969,7 @@
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -14490,7 +14491,7 @@
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -14679,7 +14680,7 @@
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -16451,7 +16452,7 @@
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -16466,7 +16467,7 @@
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -16544,7 +16545,7 @@
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -16622,7 +16623,7 @@
       "channel": "RGB",
       "badge": true,
       "status": "rgb",
-      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. Alpha-only Toolbox controls do not edit RGB.",
+      "evidence": "MaterialLib Color0; compiled vertex shader consumes COLOR0.xyz and the pixel shader modulates colour. The Vertex Paint Toolbox edits RGB separately from alpha.",
       "preview_only": false
     },
     {
@@ -17178,7 +17179,7 @@
         "OnePassRefractDepth": 0
       },
       "color0": true,
-      "preview_alpha": false,
+      "preview_alpha": true,
       "preview_rgb": false,
       "channel": "Alpha",
       "badge": true,

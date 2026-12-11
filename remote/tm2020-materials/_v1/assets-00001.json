@@ -3362,7 +3362,7 @@
           "Evidence: Export readback inconclusive",
           "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: RGB (native channel; preview connection missing)"
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: RGB (preview connected; Toolbox 0.4.31)"
       }
     },
     {
@@ -3737,10 +3737,10 @@
     },
     {
       "path": "materials/bundle-0021.blend",
-      "size_in_bytes": 585692075,
-      "hash": "SHA256:73651c5ecdb3e6a9acdb0e72b1d1edd4d1d3c6abeb22e64dd7e072d2eea6bcd8",
+      "size_in_bytes": 585694260,
+      "hash": "SHA256:1e571dc8ffb6365ed186896c13f875a58430a13467b101f2b48a976cee665a68",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0021.73651c5ecdb3e6a9.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0021.1e571dc8ffb6365e.blend"
     }
   ]
 }

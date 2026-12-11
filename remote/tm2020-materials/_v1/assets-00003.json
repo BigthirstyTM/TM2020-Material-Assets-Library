@@ -741,7 +741,7 @@
           "Evidence: Export readback inconclusive",
           "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Transparent plus emission; black adds no light. Native soft-depth and exact game tonemapping remain approximate. | Vertex Tint Amount: 0 uses the original image, 1 multiplies by the Color attribute RGB; not the exact native vertex/depth formula. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: RGB (preview connected)"
+        "description": "Native binding established | Preview: Source texture | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Transparent plus emission; black adds no light. Native soft-depth and exact game tonemapping remain approximate. | Vertex Tint Amount: 0 uses the original image, 1 multiplies by the Color attribute RGB; not the exact native vertex/depth formula. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: RGB (preview connected; Toolbox 0.4.31)"
       }
     },
     {
@@ -770,7 +770,7 @@
           "Evidence: Historical file check",
           "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Native editor icon | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Template inputs can need an assigned source texture; Blender controls do not automatically become native game parameters. | Vertex paint: RGB (native channel; preview connection missing)"
+        "description": "Native binding established | Preview: Native editor icon | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Template inputs can need an assigned source texture; Blender controls do not automatically become native game parameters. | Vertex paint: RGB (preview connected; Toolbox 0.4.31)"
       }
     },
     {
@@ -799,7 +799,7 @@
           "Evidence: Historical file check",
           "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Native editor icon | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Template inputs can need an assigned source texture; Blender controls do not automatically become native game parameters. | Vertex paint: RGB (native channel; preview connection missing)"
+        "description": "Native binding established | Preview: Native editor icon | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Template inputs can need an assigned source texture; Blender controls do not automatically become native game parameters. | Vertex paint: RGB (preview connected; Toolbox 0.4.31)"
       }
     },
     {
@@ -1698,7 +1698,7 @@
           "Evidence: Export readback inconclusive",
           "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Transparent plus emission; black adds no light. Native soft-depth and exact game tonemapping remain approximate. | Vertex Tint Amount: 0 uses the original image, 1 multiplies by the Color attribute RGB; not the exact native vertex/depth formula. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: RGB (preview connected)"
+        "description": "Native binding established | Preview: Source texture | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Transparent plus emission; black adds no light. Native soft-depth and exact game tonemapping remain approximate. | Vertex Tint Amount: 0 uses the original image, 1 multiplies by the Color attribute RGB; not the exact native vertex/depth formula. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: RGB (preview connected; Toolbox 0.4.31)"
       }
     },
     {
@@ -1760,8 +1760,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-32ac797f59be5b57c3c104ca.55a5d4059a817b1e.webp",
-        "hash": "SHA256:55a5d4059a817b1efe57d1b0e0f7f65682cc80b803040d25e0f94eae07f179df"
+        "url": "thumbnails/mat-32ac797f59be5b57c3c104ca.a159fea73468752d.webp",
+        "hash": "SHA256:a159fea73468752d59c3bda8c497132b8219ea89fbce51d55bba12c44f80aa0d"
       },
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
@@ -1775,11 +1775,10 @@
           "Export: Native binding",
           "Usage: Projection",
           "Usage: Animation",
-          "Evidence: Historical file check",
-          "Vertex paint"
+          "Evidence: Historical file check"
         ],
         "author": "Ubisoft Nadeo (source textures)",
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Vertex paint: Alpha (native channel; preview connection missing)"
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
       }
     },
     {
@@ -2164,7 +2163,7 @@
           "Evidence: Historical file check",
           "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Native editor icon | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Template inputs can need an assigned source texture; Blender controls do not automatically become native game parameters. | Vertex paint: RGB (native channel; preview connection missing)"
+        "description": "Native binding established | Preview: Native editor icon | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Template inputs can need an assigned source texture; Blender controls do not automatically become native game parameters. | Vertex paint: RGB (preview connected; Toolbox 0.4.31)"
       }
     },
     {
@@ -2192,7 +2191,7 @@
           "Evidence: Export readback inconclusive",
           "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Default input texture | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Transparent plus emission; black adds no light. Native soft-depth and exact game tonemapping remain approximate. | Template inputs can need an assigned source texture; Blender controls do not automatically become native game parameters. | Vertex Tint Amount: 0 uses the original image, 1 multiplies by the Color attribute RGB; not the exact native vertex/depth formula. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: RGB (preview connected)"
+        "description": "Native binding established | Preview: Default input texture | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Transparent plus emission; black adds no light. Native soft-depth and exact game tonemapping remain approximate. | Template inputs can need an assigned source texture; Blender controls do not automatically become native game parameters. | Vertex Tint Amount: 0 uses the original image, 1 multiplies by the Color attribute RGB; not the exact native vertex/depth formula. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: RGB (preview connected; Toolbox 0.4.31)"
       }
     },
     {
@@ -2298,7 +2297,7 @@
           "Evidence: Historical file check",
           "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Native editor icon | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Template inputs can need an assigned source texture; Blender controls do not automatically become native game parameters. | Vertex paint: RGB (native channel; preview connection missing)"
+        "description": "Native binding established | Preview: Native editor icon | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Template inputs can need an assigned source texture; Blender controls do not automatically become native game parameters. | Vertex paint: RGB (preview connected; Toolbox 0.4.31)"
       }
     },
     {
@@ -3181,7 +3180,7 @@
           "Evidence: Export readback inconclusive",
           "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Rendered animation state | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Transparent plus emission; black adds no light. Native soft-depth and exact game tonemapping remain approximate. | Vertex Tint Amount: 0 uses the original image, 1 multiplies by the Color attribute RGB; not the exact native vertex/depth formula. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: RGB (preview connected)"
+        "description": "Native binding established | Preview: Rendered animation state | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Transparent plus emission; black adds no light. Native soft-depth and exact game tonemapping remain approximate. | Vertex Tint Amount: 0 uses the original image, 1 multiplies by the Color attribute RGB; not the exact native vertex/depth formula. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: RGB (preview connected; Toolbox 0.4.31)"
       }
     },
     {
@@ -3264,7 +3263,7 @@
           "Evidence: Historical file check",
           "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Native editor icon | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Template inputs can need an assigned source texture; Blender controls do not automatically become native game parameters. | Vertex paint: RGB (native channel; preview connection missing)"
+        "description": "Native binding established | Preview: Native editor icon | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Template inputs can need an assigned source texture; Blender controls do not automatically become native game parameters. | Vertex paint: RGB (preview connected; Toolbox 0.4.31)"
       }
     },
     {
@@ -3380,7 +3379,7 @@
           "Evidence: Historical file check",
           "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Native editor icon | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Template inputs can need an assigned source texture; Blender controls do not automatically become native game parameters. | Vertex paint: RGB (native channel; preview connection missing)"
+        "description": "Native binding established | Preview: Native editor icon | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Template inputs can need an assigned source texture; Blender controls do not automatically become native game parameters. | Vertex paint: RGB (preview connected; Toolbox 0.4.31)"
       }
     },
     {
@@ -3393,8 +3392,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-4d322fd6a62685bbd5ab1663.97b69508f87a10c3.webp",
-        "hash": "SHA256:97b69508f87a10c31db2c91e0b4ed79fa6f1b376491e4739f8b7b8a2e14f2bb1"
+        "url": "thumbnails/mat-4d322fd6a62685bbd5ab1663.9b4a3d6d3f96f2f3.webp",
+        "hash": "SHA256:9b4a3d6d3f96f2f3a1fda68a0e67d42f461f29af4b0270a18ac71548e59fcd9d"
       },
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
@@ -3408,11 +3407,10 @@
           "Export: Native binding",
           "Usage: Projection",
           "Usage: Animation",
-          "Evidence: Historical file check",
-          "Vertex paint"
+          "Evidence: Historical file check"
         ],
         "author": "Ubisoft Nadeo (source textures)",
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Vertex paint: Alpha (native channel; preview connection missing)"
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
       }
     },
     {
@@ -3489,7 +3487,7 @@
           "Evidence: Historical file check",
           "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Native editor icon | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Template inputs can need an assigned source texture; Blender controls do not automatically become native game parameters. | Vertex paint: RGB (native channel; preview connection missing)"
+        "description": "Native binding established | Preview: Native editor icon | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Template inputs can need an assigned source texture; Blender controls do not automatically become native game parameters. | Vertex paint: RGB (preview connected; Toolbox 0.4.31)"
       }
     },
     {
@@ -3975,17 +3973,17 @@
     },
     {
       "path": "materials/bundle-0039.blend",
-      "size_in_bytes": 8867535,
-      "hash": "SHA256:109c4d961e8d82eea573316e914c4710bf315b09f5f946d605335a6150e316c8",
+      "size_in_bytes": 8873671,
+      "hash": "SHA256:8af8f40b1cffe6ec3660ba94b3174bd1a6beae377f0ce828d0acf33aea79386a",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0039.109c4d961e8d82ee.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0039.8af8f40b1cffe6ec.blend"
     },
     {
       "path": "materials/bundle-0040.blend",
-      "size_in_bytes": 39219422,
-      "hash": "SHA256:2368da526bbd7a207798d9724fdf0720028d0c57cf28aa6d042fda4bd2bda9fa",
+      "size_in_bytes": 39219667,
+      "hash": "SHA256:30898eebe6690a89f94012505b52f347a15fdc880be06160a1ef5fc5932ac061",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0040.2368da526bbd7a20.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0040.30898eebe6690a89.blend"
     },
     {
       "path": "materials/bundle-0041.blend",
@@ -4031,10 +4029,10 @@
     },
     {
       "path": "materials/bundle-0047.blend",
-      "size_in_bytes": 4726332,
-      "hash": "SHA256:edab7605d3c51aebb24a8b5eab4a57132ebf2fe6e6f37641411331ce1a80e643",
+      "size_in_bytes": 4736411,
+      "hash": "SHA256:3d19da74d651510425ff2172ac7a1b5bac7a5700fbfe1d20800235e917463f5e",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0047.edab7605d3c51aeb.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0047.3d19da74d6515104.blend"
     },
     {
       "path": "materials/bundle-0048.blend",
@@ -4045,24 +4043,24 @@
     },
     {
       "path": "materials/bundle-0049.blend",
-      "size_in_bytes": 179365507,
-      "hash": "SHA256:82f42032f22f984186798c999a5df829ac8d8912f298a18476c878c5db75cbef",
+      "size_in_bytes": 179576763,
+      "hash": "SHA256:44eac7d71391f09541243154b1f56d4234a8beb9caad285b634a5c1db3b90e46",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0049.82f42032f22f9841.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0049.44eac7d71391f095.blend"
     },
     {
       "path": "materials/bundle-0050.blend",
-      "size_in_bytes": 3922439,
-      "hash": "SHA256:6ef2b7d01c216f4e984d4daeef16bbeb0e7b9ec6362be853741a8de09f5378e4",
+      "size_in_bytes": 3928094,
+      "hash": "SHA256:5128a68bb00396b0a57caf822a3dfb4a4a82e6d664d9b767d92342e295bffdcd",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0050.6ef2b7d01c216f4e.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0050.5128a68bb00396b0.blend"
     },
     {
       "path": "materials/bundle-0051.blend",
-      "size_in_bytes": 10874999,
-      "hash": "SHA256:b9c8f7af08f908e8ba6161e7f1e47ee637c7fe6af75801616cc54a47888a14f9",
+      "size_in_bytes": 10875342,
+      "hash": "SHA256:5f9aa0de3476acaf0a4ec5069c4bc3d651b101e9f16694f1525503510b5b8aed",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0051.b9c8f7af08f908e8.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0051.5f9aa0de3476acaf.blend"
     },
     {
       "path": "materials/bundle-0052.blend",
@@ -4073,10 +4071,10 @@
     },
     {
       "path": "materials/bundle-0053.blend",
-      "size_in_bytes": 3970596,
-      "hash": "SHA256:2768a894dddb6f8ca43bfd13e6789da4b42454948b0924d1f347bfcda5e3f452",
+      "size_in_bytes": 3982865,
+      "hash": "SHA256:c1df0d5dac8b5d4c2545a9f252b8839cfe409f5f3b6d37c2354374e31e684d44",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0053.2768a894dddb6f8c.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0053.c1df0d5dac8b5d4c.blend"
     }
   ]
 }
