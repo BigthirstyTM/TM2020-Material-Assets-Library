@@ -46,6 +46,8 @@ def main():
                 (out / rel).unlink()
         docs = out / 'docs'
         docs.mkdir(exist_ok=True)
+        for reviewed_doc in ['CHRAZ-DECEMBER-REVIEW.md', 'MATERIAL-ANIMATION-PREVIEW.md']:
+            shutil.copy2(ROOT / 'docs' / reviewed_doc, docs / reviewed_doc)
         for name in ('INSTALLATION.md', 'USAGE.md', 'BADGES.md', 'ASSET-TYPES.md', 'NATIVE-INPUTS.md', 'CREDITS.md', 'MAINTAINING.md', 'WATER-ANIMATION.md', 'SURFACE-PREVIEWS.md', 'SURFACE-SOURCES.md', 'SHADER-FIDELITY-PREVIEWS.md', 'SHADER-FIDELITY-REVIEW.md', 'DECO-ICE-PREVIEWS.md', 'CONCRETE-SHADER-CORRECTIONS.md', 'UPDATED-MATERIALS.md', 'MISSING-GAME-MATERIALS.md', 'PROJECTED-SURFACES.md', 'SOURCE-RESOLUTION.md', 'SHADER-RECONCILIATION.md', 'CATALOG-CLARITY.md', 'THUMBNAIL-STYLES.md', 'DYNA-MATERIALS.md', 'SHADER-FOLLOWUP.md', 'SHADER-FOLLOWUP-MATERIALS.md', 'TERRAIN-UV-LAYERS.md', 'VISTA-CANDIDATES.md', 'VISTA-MATERIAL-COVERAGE.md', 'VISTA-CATALOGS.md', 'VISTA-LOGO-MASKS.md', 'COLORPICKER-MATERIALS.md', 'LIBRARY-HYGIENE.md', 'STUDIO-LIGHTS.md'):
             shutil.copy2(ROOT / 'docs' / name, docs / name)
         if (ROOT / 'docs/images').is_dir():

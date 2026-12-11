@@ -74,6 +74,9 @@ def sanitize_current_data():
         if image.packed_file:image.filepath=clean(image.filepath)
         clean_packed_paths(image)
     for scene in bpy.data.scenes:
+        # Blender's fixed-size render path buffer can retain the old path past
+        # its new null terminator. Overwrite the whole buffer before shortening.
+        scene.render.filepath='/'*1023
         scene.render.filepath='//renders/'
 
 def normalize_material(material):
@@ -108,4 +111,13 @@ def filter_materiallib(text):
     for alias in WARP_ORIGINALS:
         assert not re.search(r'DMaterial\('+re.escape(alias)+r'\)',text)
         assert re.search(r'DMaterial\('+re.escape(alias)+r'_WithLightmap\)',text),alias
+    # These four native Deco materials are fully projected. Hill/Hill2 retain
+    # their authored UV decoration layer and must not enter this allowlist.
+    def projected_deco(match):
+        if match[1] in {e+'_Deco' for e in ('BlueBay','GreenCoast','RedIsland','WhiteShore')}:
+            return re.sub(r'^[ \t]*DUvLayer\s*\(\s*BaseMaterial\s*,\s*\d+\s*\)[ \t]*\n', '', match[0], flags=re.M)
+        return match[0]
+    text=re.sub(r'(?m)^[ \t]*DMaterial\(([^)]+)\).*?(?=^[ \t]*DMaterial\(|^[ \t]*DLibrary\(|\Z)',projected_deco,text,flags=re.S)
+    from materiallib_uv_indices import normalize
+    text, _ = normalize(text)
     return text,removed

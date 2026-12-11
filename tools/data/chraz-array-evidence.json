@@ -1,0 +1,452 @@
+[
+  {
+    "material": "TM_GreenCoast_Deco_asset",
+    "slot": "PyBaseColor",
+    "resource": "GreenCoast/Media/Texture/Grass_D.Texture.gbx",
+    "selector": "Grass",
+    "array": "GreenCoast/Media/Texture Array/Terrain_D.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Grass_D.dds",
+    "image": "Texture\\Image\\Grass_D.dds",
+    "parse_sha256": "5bf0bacb32cb8542dcc77f1733a9be1da5e1b816ace34e39d43f4a06027c417a"
+  },
+  {
+    "material": "TM_GreenCoast_Deco_asset",
+    "slot": "PyRoughMetal",
+    "resource": "GreenCoast/Media/Texture/Grass_R.Texture.gbx",
+    "selector": "Grass",
+    "array": "GreenCoast/Media/Texture Array/Terrain_R.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Grass_R.dds",
+    "image": "Texture\\Image\\Grass_R.dds",
+    "parse_sha256": "a122259958b51fc45ab7d884ac26df348ed817b8f882a1a4584529dcdb1845d9"
+  },
+  {
+    "material": "TM_GreenCoast_Deco_asset",
+    "slot": "PyNormal",
+    "resource": "GreenCoast/Media/Texture/Grass_N.Texture.Gbx",
+    "selector": "Grass",
+    "array": "GreenCoast/Media/Texture Array/Terrain_N.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Grass_N.dds",
+    "image": "Texture\\Image\\Grass_N.dds",
+    "parse_sha256": "7dba0ed9175ffabbad62d3647a16d4c09f8734151b06555cdf34eb64d7613e30"
+  },
+  {
+    "material": "TM_GreenCoast_Deco_asset",
+    "slot": "PyX2",
+    "resource": "GreenCoast/Media/Texture/Grass_X2.Texture.gbx",
+    "selector": "Grass",
+    "array": "GreenCoast/Media/Texture Array/Terrain_X2.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Grass_X2.dds",
+    "image": "Texture\\Image\\Grass_X2.dds",
+    "parse_sha256": "d648fbca688ec426e09d97b9e58a1fb6ebcf616544db6255ff8476d295379030"
+  },
+  {
+    "material": "TM_GreenCoast_Deco_asset",
+    "slot": "PxzBaseColor",
+    "resource": "GreenCoast/Media/Texture/Grass_D.Texture.gbx",
+    "selector": "Grass",
+    "array": "GreenCoast/Media/Texture Array/Terrain_D.TextureArray.Gbx",
+    "previous": "Texture\\Image\\GrassHill_D.dds",
+    "image": "Texture\\Image\\Grass_D.dds",
+    "parse_sha256": "5bf0bacb32cb8542dcc77f1733a9be1da5e1b816ace34e39d43f4a06027c417a"
+  },
+  {
+    "material": "TM_GreenCoast_Deco_asset",
+    "slot": "PxzRoughMetal",
+    "resource": "GreenCoast/Media/Texture/Grass_R.Texture.gbx",
+    "selector": "Grass",
+    "array": "GreenCoast/Media/Texture Array/Terrain_R.TextureArray.Gbx",
+    "previous": "Texture\\Image\\GrassHill_R.dds",
+    "image": "Texture\\Image\\Grass_R.dds",
+    "parse_sha256": "a122259958b51fc45ab7d884ac26df348ed817b8f882a1a4584529dcdb1845d9"
+  },
+  {
+    "material": "TM_GreenCoast_Deco_asset",
+    "slot": "PxzNormal",
+    "resource": "GreenCoast/Media/Texture/Grass_N.Texture.Gbx",
+    "selector": "Grass",
+    "array": "GreenCoast/Media/Texture Array/Terrain_N.TextureArray.Gbx",
+    "previous": "Texture\\Image\\GrassHill_N.dds",
+    "image": "Texture\\Image\\Grass_N.dds",
+    "parse_sha256": "7dba0ed9175ffabbad62d3647a16d4c09f8734151b06555cdf34eb64d7613e30"
+  },
+  {
+    "material": "TM_GreenCoast_DecoHill2_asset",
+    "slot": "PyBaseColor",
+    "resource": "GreenCoast/Media/Texture/Grass_D.Texture.gbx",
+    "selector": "Grass",
+    "array": "GreenCoast/Media/Texture Array/Terrain_D.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Lake_D.dds",
+    "image": "Texture\\Image\\Grass_D.dds",
+    "parse_sha256": "5bf0bacb32cb8542dcc77f1733a9be1da5e1b816ace34e39d43f4a06027c417a"
+  },
+  {
+    "material": "TM_GreenCoast_DecoHill2_asset",
+    "slot": "PyRoughMetal",
+    "resource": "GreenCoast/Media/Texture/Grass_R.Texture.gbx",
+    "selector": "Grass",
+    "array": "GreenCoast/Media/Texture Array/Terrain_R.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Lake_R.dds",
+    "image": "Texture\\Image\\Grass_R.dds",
+    "parse_sha256": "a122259958b51fc45ab7d884ac26df348ed817b8f882a1a4584529dcdb1845d9"
+  },
+  {
+    "material": "TM_GreenCoast_DecoHill2_asset",
+    "slot": "PyNormal",
+    "resource": "GreenCoast/Media/Texture/Grass_N.Texture.Gbx",
+    "selector": "Grass",
+    "array": "GreenCoast/Media/Texture Array/Terrain_N.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Lake_N.dds",
+    "image": "Texture\\Image\\Grass_N.dds",
+    "parse_sha256": "7dba0ed9175ffabbad62d3647a16d4c09f8734151b06555cdf34eb64d7613e30"
+  },
+  {
+    "material": "TM_GreenCoast_DecoHill2_asset",
+    "slot": "PyX2",
+    "resource": "GreenCoast/Media/Texture/Grass_X2.Texture.gbx",
+    "selector": "Grass",
+    "array": "GreenCoast/Media/Texture Array/Terrain_X2.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Grass_X2.dds",
+    "image": "Texture\\Image\\Grass_X2.dds",
+    "parse_sha256": "d648fbca688ec426e09d97b9e58a1fb6ebcf616544db6255ff8476d295379030"
+  },
+  {
+    "material": "TM_GreenCoast_DecoHill2_asset",
+    "slot": "PxzBaseColor",
+    "resource": "GreenCoast/Media/Texture/Grass_D.Texture.gbx",
+    "selector": "Grass",
+    "array": "GreenCoast/Media/Texture Array/Terrain_D.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Lake_D.dds",
+    "image": "Texture\\Image\\Grass_D.dds",
+    "parse_sha256": "5bf0bacb32cb8542dcc77f1733a9be1da5e1b816ace34e39d43f4a06027c417a"
+  },
+  {
+    "material": "TM_GreenCoast_DecoHill2_asset",
+    "slot": "PxzRoughMetal",
+    "resource": "GreenCoast/Media/Texture/Grass_R.Texture.gbx",
+    "selector": "Grass",
+    "array": "GreenCoast/Media/Texture Array/Terrain_R.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Lake_R.dds",
+    "image": "Texture\\Image\\Grass_R.dds",
+    "parse_sha256": "a122259958b51fc45ab7d884ac26df348ed817b8f882a1a4584529dcdb1845d9"
+  },
+  {
+    "material": "TM_GreenCoast_DecoHill2_asset",
+    "slot": "PxzNormal",
+    "resource": "GreenCoast/Media/Texture/Grass_N.Texture.Gbx",
+    "selector": "Grass",
+    "array": "GreenCoast/Media/Texture Array/Terrain_N.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Lake_N.dds",
+    "image": "Texture\\Image\\Grass_N.dds",
+    "parse_sha256": "7dba0ed9175ffabbad62d3647a16d4c09f8734151b06555cdf34eb64d7613e30"
+  },
+  {
+    "material": "TM_GreenCoast_DecoHill_asset",
+    "slot": "PyBaseColor",
+    "resource": "GreenCoast/Media/Texture/Grass_D.Texture.gbx",
+    "selector": "Grass",
+    "array": "GreenCoast/Media/Texture Array/Terrain_D.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Lake_D.dds",
+    "image": "Texture\\Image\\Grass_D.dds",
+    "parse_sha256": "5bf0bacb32cb8542dcc77f1733a9be1da5e1b816ace34e39d43f4a06027c417a"
+  },
+  {
+    "material": "TM_GreenCoast_DecoHill_asset",
+    "slot": "PyRoughMetal",
+    "resource": "GreenCoast/Media/Texture/Grass_R.Texture.gbx",
+    "selector": "Grass",
+    "array": "GreenCoast/Media/Texture Array/Terrain_R.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Lake_R.dds",
+    "image": "Texture\\Image\\Grass_R.dds",
+    "parse_sha256": "a122259958b51fc45ab7d884ac26df348ed817b8f882a1a4584529dcdb1845d9"
+  },
+  {
+    "material": "TM_GreenCoast_DecoHill_asset",
+    "slot": "PyNormal",
+    "resource": "GreenCoast/Media/Texture/Grass_N.Texture.Gbx",
+    "selector": "Grass",
+    "array": "GreenCoast/Media/Texture Array/Terrain_N.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Lake_N.dds",
+    "image": "Texture\\Image\\Grass_N.dds",
+    "parse_sha256": "7dba0ed9175ffabbad62d3647a16d4c09f8734151b06555cdf34eb64d7613e30"
+  },
+  {
+    "material": "TM_GreenCoast_DecoHill_asset",
+    "slot": "PyX2",
+    "resource": "GreenCoast/Media/Texture/Grass_X2.Texture.gbx",
+    "selector": "Grass",
+    "array": "GreenCoast/Media/Texture Array/Terrain_X2.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Grass_X2.dds",
+    "image": "Texture\\Image\\Grass_X2.dds",
+    "parse_sha256": "d648fbca688ec426e09d97b9e58a1fb6ebcf616544db6255ff8476d295379030"
+  },
+  {
+    "material": "TM_GreenCoast_DecoHill_asset",
+    "slot": "PxzBaseColor",
+    "resource": "GreenCoast/Media/Texture/Grass_D.Texture.gbx",
+    "selector": "Grass",
+    "array": "GreenCoast/Media/Texture Array/Terrain_D.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Lake_D.dds",
+    "image": "Texture\\Image\\Grass_D.dds",
+    "parse_sha256": "5bf0bacb32cb8542dcc77f1733a9be1da5e1b816ace34e39d43f4a06027c417a"
+  },
+  {
+    "material": "TM_GreenCoast_DecoHill_asset",
+    "slot": "PxzRoughMetal",
+    "resource": "GreenCoast/Media/Texture/Grass_R.Texture.gbx",
+    "selector": "Grass",
+    "array": "GreenCoast/Media/Texture Array/Terrain_R.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Lake_R.dds",
+    "image": "Texture\\Image\\Grass_R.dds",
+    "parse_sha256": "a122259958b51fc45ab7d884ac26df348ed817b8f882a1a4584529dcdb1845d9"
+  },
+  {
+    "material": "TM_GreenCoast_DecoHill_asset",
+    "slot": "PxzNormal",
+    "resource": "GreenCoast/Media/Texture/Grass_N.Texture.Gbx",
+    "selector": "Grass",
+    "array": "GreenCoast/Media/Texture Array/Terrain_N.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Lake_N.dds",
+    "image": "Texture\\Image\\Grass_N.dds",
+    "parse_sha256": "7dba0ed9175ffabbad62d3647a16d4c09f8734151b06555cdf34eb64d7613e30"
+  },
+  {
+    "material": "TM_RedIsland_Deco_asset",
+    "slot": "PyBaseColor",
+    "resource": "RedIsland/Media/Texture/Dirt_D.Texture.gbx",
+    "selector": "Dirt",
+    "array": "RedIsland/Media/Texture Array/Terrain_D.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Dirt_D.dds",
+    "image": "Texture\\Image\\Dirt_D.dds",
+    "parse_sha256": "babea2fcf008475c0cc3398ee4e90043362715ebba301c09e39a0ff7b35eed9b"
+  },
+  {
+    "material": "TM_RedIsland_Deco_asset",
+    "slot": "PyRoughMetal",
+    "resource": "RedIsland/Media/Texture/Dirt_R.Texture.gbx",
+    "selector": "Dirt",
+    "array": "RedIsland/Media/Texture Array/Terrain_R.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Dirt_R.dds",
+    "image": "Texture\\Image\\Dirt_R.dds",
+    "parse_sha256": "db2f45fb4014f661b2c0740d9a91ffaf250ea1193b1952a6e8d316a3ddfb2648"
+  },
+  {
+    "material": "TM_RedIsland_Deco_asset",
+    "slot": "PyNormal",
+    "resource": "RedIsland/Media/Texture/Dirt_N.Texture.Gbx",
+    "selector": "Dirt",
+    "array": "RedIsland/Media/Texture Array/Terrain_N.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Dirt_N.dds",
+    "image": "Texture\\Image\\Dirt_N.dds",
+    "parse_sha256": "5fb40a8c8a62a25ae2eab03d11741dac87458cf44e240639e3e8fe073a165284"
+  },
+  {
+    "material": "TM_RedIsland_Deco_asset",
+    "slot": "PyX2",
+    "resource": "RedIsland/Media/Texture/Dirt_X2.Texture.gbx",
+    "selector": "Dirt",
+    "array": "RedIsland/Media/Texture Array/Terrain_X2.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Dirt_X2.dds",
+    "image": "Texture\\Image\\Dirt_X2.dds",
+    "parse_sha256": "22aaa456e5057dd06ae4331e3c5d7fc1961c202cbadc1746cb516088f936b46d"
+  },
+  {
+    "material": "TM_RedIsland_Deco_asset",
+    "slot": "PyHx2",
+    "resource": "RedIsland/Media/Texture/Dirt_HX2.Texture.gbx",
+    "selector": "Dirt",
+    "array": "RedIsland/Media/Texture Array/Terrain_H2.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Dirt_HX2.dds",
+    "image": "Texture\\Image\\Dirt_HX2.dds",
+    "parse_sha256": "342faed0ae974f3620cf24c9f27c8d4bb3800d6d6b777520091f42bed5e51407"
+  },
+  {
+    "material": "TM_RedIsland_Deco_asset",
+    "slot": "PxzBaseColor",
+    "resource": "RedIsland/Media/Texture/DirtHill_D.Texture.gbx",
+    "selector": "DirtHill",
+    "array": "RedIsland/Media/Texture Array/Terrain_D.TextureArray.Gbx",
+    "previous": "Texture\\Image\\DirtHill_D.dds",
+    "image": "Texture\\Image\\DirtHill_D.dds",
+    "parse_sha256": "5df3eaa3ff8acf367de3c0b02146f90c08b947cb1a19d09cddb33c722c124ab9"
+  },
+  {
+    "material": "TM_RedIsland_Deco_asset",
+    "slot": "PxzRoughMetal",
+    "resource": "RedIsland/Media/Texture/DirtHill_R.Texture.gbx",
+    "selector": "DirtHill",
+    "array": "RedIsland/Media/Texture Array/Terrain_R.TextureArray.Gbx",
+    "previous": "Texture\\Image\\DirtHill_R.dds",
+    "image": "Texture\\Image\\DirtHill_R.dds",
+    "parse_sha256": "4d3fc45e0bc8d50634fb95de1617ac23935c1aa9371c009592f611675a94c720"
+  },
+  {
+    "material": "TM_RedIsland_Deco_asset",
+    "slot": "PxzNormal",
+    "resource": "RedIsland/Media/Texture/DirtHill_N.Texture.gbx",
+    "selector": "DirtHill",
+    "array": "RedIsland/Media/Texture Array/Terrain_N.TextureArray.Gbx",
+    "previous": "Texture\\Image\\DirtHill_N.dds",
+    "image": "Texture\\Image\\DirtHill_N.dds",
+    "parse_sha256": "3dd08d3000284add1b36fc92f685c14169ec9c122cc9437d5dab096b9e1018c7"
+  },
+  {
+    "material": "TM_RedIsland_DecoHill2_asset",
+    "slot": "PyBaseColor",
+    "resource": "RedIsland/Media/Texture/Dirt_D.Texture.gbx",
+    "selector": "Dirt",
+    "array": "RedIsland/Media/Texture Array/Terrain_D.TextureArray.Gbx",
+    "previous": "Texture\\Image\\DirtSoft_D.dds",
+    "image": "Texture\\Image\\Dirt_D.dds",
+    "parse_sha256": "babea2fcf008475c0cc3398ee4e90043362715ebba301c09e39a0ff7b35eed9b"
+  },
+  {
+    "material": "TM_RedIsland_DecoHill2_asset",
+    "slot": "PyRoughMetal",
+    "resource": "RedIsland/Media/Texture/Dirt_R.Texture.gbx",
+    "selector": "Dirt",
+    "array": "RedIsland/Media/Texture Array/Terrain_R.TextureArray.Gbx",
+    "previous": "Texture\\Image\\DirtSoft_R.dds",
+    "image": "Texture\\Image\\Dirt_R.dds",
+    "parse_sha256": "db2f45fb4014f661b2c0740d9a91ffaf250ea1193b1952a6e8d316a3ddfb2648"
+  },
+  {
+    "material": "TM_RedIsland_DecoHill2_asset",
+    "slot": "PyNormal",
+    "resource": "RedIsland/Media/Texture/Dirt_N.Texture.Gbx",
+    "selector": "Dirt",
+    "array": "RedIsland/Media/Texture Array/Terrain_N.TextureArray.Gbx",
+    "previous": "Texture\\Image\\DirtSoft_N.dds",
+    "image": "Texture\\Image\\Dirt_N.dds",
+    "parse_sha256": "5fb40a8c8a62a25ae2eab03d11741dac87458cf44e240639e3e8fe073a165284"
+  },
+  {
+    "material": "TM_RedIsland_DecoHill2_asset",
+    "slot": "PyX2",
+    "resource": "RedIsland/Media/Texture/Dirt_X2.Texture.gbx",
+    "selector": "Dirt",
+    "array": "RedIsland/Media/Texture Array/Terrain_X2.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Dirt_X2.dds",
+    "image": "Texture\\Image\\Dirt_X2.dds",
+    "parse_sha256": "22aaa456e5057dd06ae4331e3c5d7fc1961c202cbadc1746cb516088f936b46d"
+  },
+  {
+    "material": "TM_RedIsland_DecoHill2_asset",
+    "slot": "PyHx2",
+    "resource": "RedIsland/Media/Texture/Dirt_HX2.Texture.gbx",
+    "selector": "Dirt",
+    "array": "RedIsland/Media/Texture Array/Terrain_H2.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Dirt_HX2.dds",
+    "image": "Texture\\Image\\Dirt_HX2.dds",
+    "parse_sha256": "342faed0ae974f3620cf24c9f27c8d4bb3800d6d6b777520091f42bed5e51407"
+  },
+  {
+    "material": "TM_RedIsland_DecoHill2_asset",
+    "slot": "PxzBaseColor",
+    "resource": "RedIsland/Media/Texture/DirtHill_D.Texture.gbx",
+    "selector": "DirtHill",
+    "array": "RedIsland/Media/Texture Array/Terrain_D.TextureArray.Gbx",
+    "previous": "Texture\\Image\\DirtSoft_D.dds",
+    "image": "Texture\\Image\\DirtHill_D.dds",
+    "parse_sha256": "5df3eaa3ff8acf367de3c0b02146f90c08b947cb1a19d09cddb33c722c124ab9"
+  },
+  {
+    "material": "TM_RedIsland_DecoHill2_asset",
+    "slot": "PxzRoughMetal",
+    "resource": "RedIsland/Media/Texture/DirtHill_R.Texture.gbx",
+    "selector": "DirtHill",
+    "array": "RedIsland/Media/Texture Array/Terrain_R.TextureArray.Gbx",
+    "previous": "Texture\\Image\\DirtSoft_R.dds",
+    "image": "Texture\\Image\\DirtHill_R.dds",
+    "parse_sha256": "4d3fc45e0bc8d50634fb95de1617ac23935c1aa9371c009592f611675a94c720"
+  },
+  {
+    "material": "TM_RedIsland_DecoHill2_asset",
+    "slot": "PxzNormal",
+    "resource": "RedIsland/Media/Texture/DirtHill_N.Texture.gbx",
+    "selector": "DirtHill",
+    "array": "RedIsland/Media/Texture Array/Terrain_N.TextureArray.Gbx",
+    "previous": "Texture\\Image\\DirtSoft_N.dds",
+    "image": "Texture\\Image\\DirtHill_N.dds",
+    "parse_sha256": "3dd08d3000284add1b36fc92f685c14169ec9c122cc9437d5dab096b9e1018c7"
+  },
+  {
+    "material": "TM_RedIsland_DecoHill_asset",
+    "slot": "PyBaseColor",
+    "resource": "RedIsland/Media/Texture/Dirt_D.Texture.gbx",
+    "selector": "Dirt",
+    "array": "RedIsland/Media/Texture Array/Terrain_D.TextureArray.Gbx",
+    "previous": "Texture\\Image\\DirtSoft_D.dds",
+    "image": "Texture\\Image\\Dirt_D.dds",
+    "parse_sha256": "babea2fcf008475c0cc3398ee4e90043362715ebba301c09e39a0ff7b35eed9b"
+  },
+  {
+    "material": "TM_RedIsland_DecoHill_asset",
+    "slot": "PyRoughMetal",
+    "resource": "RedIsland/Media/Texture/Dirt_R.Texture.gbx",
+    "selector": "Dirt",
+    "array": "RedIsland/Media/Texture Array/Terrain_R.TextureArray.Gbx",
+    "previous": "Texture\\Image\\DirtSoft_R.dds",
+    "image": "Texture\\Image\\Dirt_R.dds",
+    "parse_sha256": "db2f45fb4014f661b2c0740d9a91ffaf250ea1193b1952a6e8d316a3ddfb2648"
+  },
+  {
+    "material": "TM_RedIsland_DecoHill_asset",
+    "slot": "PyNormal",
+    "resource": "RedIsland/Media/Texture/Dirt_N.Texture.Gbx",
+    "selector": "Dirt",
+    "array": "RedIsland/Media/Texture Array/Terrain_N.TextureArray.Gbx",
+    "previous": "Texture\\Image\\DirtSoft_N.dds",
+    "image": "Texture\\Image\\Dirt_N.dds",
+    "parse_sha256": "5fb40a8c8a62a25ae2eab03d11741dac87458cf44e240639e3e8fe073a165284"
+  },
+  {
+    "material": "TM_RedIsland_DecoHill_asset",
+    "slot": "PyX2",
+    "resource": "RedIsland/Media/Texture/Dirt_X2.Texture.gbx",
+    "selector": "Dirt",
+    "array": "RedIsland/Media/Texture Array/Terrain_X2.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Dirt_X2.dds",
+    "image": "Texture\\Image\\Dirt_X2.dds",
+    "parse_sha256": "22aaa456e5057dd06ae4331e3c5d7fc1961c202cbadc1746cb516088f936b46d"
+  },
+  {
+    "material": "TM_RedIsland_DecoHill_asset",
+    "slot": "PyHx2",
+    "resource": "RedIsland/Media/Texture/Dirt_HX2.Texture.gbx",
+    "selector": "Dirt",
+    "array": "RedIsland/Media/Texture Array/Terrain_H2.TextureArray.Gbx",
+    "previous": "Texture\\Image\\Dirt_HX2.dds",
+    "image": "Texture\\Image\\Dirt_HX2.dds",
+    "parse_sha256": "342faed0ae974f3620cf24c9f27c8d4bb3800d6d6b777520091f42bed5e51407"
+  },
+  {
+    "material": "TM_RedIsland_DecoHill_asset",
+    "slot": "PxzBaseColor",
+    "resource": "RedIsland/Media/Texture/DirtHill_D.Texture.gbx",
+    "selector": "DirtHill",
+    "array": "RedIsland/Media/Texture Array/Terrain_D.TextureArray.Gbx",
+    "previous": "Texture\\Image\\DirtSoft_D.dds",
+    "image": "Texture\\Image\\DirtHill_D.dds",
+    "parse_sha256": "5df3eaa3ff8acf367de3c0b02146f90c08b947cb1a19d09cddb33c722c124ab9"
+  },
+  {
+    "material": "TM_RedIsland_DecoHill_asset",
+    "slot": "PxzRoughMetal",
+    "resource": "RedIsland/Media/Texture/DirtHill_R.Texture.gbx",
+    "selector": "DirtHill",
+    "array": "RedIsland/Media/Texture Array/Terrain_R.TextureArray.Gbx",
+    "previous": "Texture\\Image\\DirtSoft_R.dds",
+    "image": "Texture\\Image\\DirtHill_R.dds",
+    "parse_sha256": "4d3fc45e0bc8d50634fb95de1617ac23935c1aa9371c009592f611675a94c720"
+  },
+  {
+    "material": "TM_RedIsland_DecoHill_asset",
+    "slot": "PxzNormal",
+    "resource": "RedIsland/Media/Texture/DirtHill_N.Texture.gbx",
+    "selector": "DirtHill",
+    "array": "RedIsland/Media/Texture Array/Terrain_N.TextureArray.Gbx",
+    "previous": "Texture\\Image\\DirtSoft_N.dds",
+    "image": "Texture\\Image\\DirtHill_N.dds",
+    "parse_sha256": "3dd08d3000284add1b36fc92f685c14169ec9c122cc9437d5dab096b9e1018c7"
+  }
+]

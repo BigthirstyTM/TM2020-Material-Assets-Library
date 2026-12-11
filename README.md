@@ -1,5 +1,8 @@
 Remote extension **1.0.9** updates all 20 World moods with measured native sun/moon lighting. Studio Lights **1.1.0** provides the same lighting for Material Preview, while TM Materials Toolbox **0.4.24** adds scene/collection palette scope and duplicate-material cleanup. [Lighting evidence, examples and limits](docs/MOOD-LIGHTING.md). Offline editions remain deferred at their previously published revision; the earlier library hygiene fixes are retained.
 
+Current correction release: **Materials Library 1.0.10**, **Materials Toolbox 0.4.27**, content revision **2026.12.11-native-material-review-1**. This corrects the four fully projected vista Deco MaterialLib UV declarations, the reviewed GreenCoast/RedIsland texture-array selections, and automatic playback on eleven gameplay state-selection materials. Chrono and TurboRoulette retain clock support. [English visual review and tester checklist](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/tester-review/) ? [source findings and limitations](docs/CHRAZ-DECEMBER-REVIEW.md). Refresh the remote listing, download affected assets and append fresh material copies; also download the updated MaterialLib for export. BlueBay's reported visual mismatch remains unresolved.
+
+
 # TM2020 Material Assets Library
 
 A material asset library for **Trackmania 2020**, designed for the **Blendermania V2 export workflow**. Browse materials in Blender's Asset Browser, apply them to your mesh, and export using their native game material links.

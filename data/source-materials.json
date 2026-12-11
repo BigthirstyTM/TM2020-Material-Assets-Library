@@ -709,12 +709,10 @@
       "preview_type": "Source texture",
       "usage": [
         "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
         "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md."
       ],
       "usage_tags": [
-        "Projection",
-        "Animation"
+        "Projection"
       ],
       "native_link": "BlueBay\\Media\\Modifier\\StadiumOnTerrain\\Deco",
       "catalog": "Trackmania2020/02 BlueBay/Materials/Terrain",
@@ -19291,12 +19289,10 @@
       "preview_type": "Source texture",
       "usage": [
         "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
         "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md."
       ],
       "usage_tags": [
-        "Projection",
-        "Animation"
+        "Projection"
       ],
       "native_link": "GreenCoast\\Media\\Modifier\\StadiumOnTerrain\\Deco",
       "catalog": "Trackmania2020/03 GreenCoast/Materials/Terrain",
@@ -22627,11 +22623,10 @@
       "preview_type": "Rendered animation state",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
       ],
       "usage_tags": [
-        "BaseMaterial UV",
-        "Animation"
+        "BaseMaterial UV"
       ],
       "native_link": "Stadium\\Media\\Modifier\\ItemObstacle\\ScreenPusherLevel0",
       "catalog": "Trackmania2020/01 Stadium/Materials/ITEMS OBSTACLES",
@@ -22665,11 +22660,10 @@
       "preview_type": "Rendered animation state",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
       ],
       "usage_tags": [
-        "BaseMaterial UV",
-        "Animation"
+        "BaseMaterial UV"
       ],
       "native_link": "Stadium\\Media\\Modifier\\ItemObstacle\\ScreenPusherLevel1",
       "catalog": "Trackmania2020/01 Stadium/Materials/ITEMS OBSTACLES",
@@ -22703,11 +22697,10 @@
       "preview_type": "Rendered animation state",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
       ],
       "usage_tags": [
-        "BaseMaterial UV",
-        "Animation"
+        "BaseMaterial UV"
       ],
       "native_link": "Stadium\\Media\\Modifier\\ItemObstacle\\ScreenPusherLevel2",
       "catalog": "Trackmania2020/01 Stadium/Materials/ITEMS OBSTACLES",
@@ -23017,11 +23010,10 @@
       "preview_type": "Rendered animation state",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
       ],
       "usage_tags": [
-        "BaseMaterial UV",
-        "Animation"
+        "BaseMaterial UV"
       ],
       "native_link": "Stadium\\Media\\Modifier\\ItemObstacleDiscontinuous\\ScreenPusherLevel0",
       "catalog": "Trackmania2020/01 Stadium/Materials/ITEMS OBSTACLES",
@@ -23055,11 +23047,10 @@
       "preview_type": "Rendered animation state",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
       ],
       "usage_tags": [
-        "BaseMaterial UV",
-        "Animation"
+        "BaseMaterial UV"
       ],
       "native_link": "Stadium\\Media\\Modifier\\ItemObstacleDiscontinuous\\ScreenPusherLevel1",
       "catalog": "Trackmania2020/01 Stadium/Materials/ITEMS OBSTACLES",
@@ -23093,11 +23084,10 @@
       "preview_type": "Rendered animation state",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
       ],
       "usage_tags": [
-        "BaseMaterial UV",
-        "Animation"
+        "BaseMaterial UV"
       ],
       "native_link": "Stadium\\Media\\Modifier\\ItemObstacleDiscontinuous\\ScreenPusherLevel2",
       "catalog": "Trackmania2020/01 Stadium/Materials/ITEMS OBSTACLES",
@@ -25890,11 +25880,10 @@
       "preview_type": "Rendered animation state",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
       ],
       "usage_tags": [
-        "BaseMaterial UV",
-        "Animation"
+        "BaseMaterial UV"
       ],
       "native_link": "Stadium\\Media\\Material\\RaceScreenStart",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -25928,11 +25917,10 @@
       "preview_type": "Rendered animation state",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
       ],
       "usage_tags": [
-        "BaseMaterial UV",
-        "Animation"
+        "BaseMaterial UV"
       ],
       "native_link": "Stadium\\Media\\Material\\RaceScreenStartMed",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -25966,11 +25954,10 @@
       "preview_type": "Rendered animation state",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
       ],
       "usage_tags": [
-        "BaseMaterial UV",
-        "Animation"
+        "BaseMaterial UV"
       ],
       "native_link": "Stadium\\Media\\Material\\RaceScreenStartSmall8m",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -26004,11 +25991,10 @@
       "preview_type": "Rendered animation state",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
       ],
       "usage_tags": [
-        "BaseMaterial UV",
-        "Animation"
+        "BaseMaterial UV"
       ],
       "native_link": "Stadium\\Media\\Material\\RaceScreenStartSmall",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -26761,12 +26747,10 @@
       "preview_type": "Source texture",
       "usage": [
         "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
         "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md."
       ],
       "usage_tags": [
-        "Projection",
-        "Animation"
+        "Projection"
       ],
       "native_link": "RedIsland\\Media\\Modifier\\StadiumOnTerrain\\Deco",
       "catalog": "Trackmania2020/04 RedIsland/Materials/Terrain",
@@ -29281,11 +29265,10 @@
       "preview_type": "Animation source frame",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
       ],
       "usage_tags": [
-        "BaseMaterial UV",
-        "Animation"
+        "BaseMaterial UV"
       ],
       "native_link": "Stadium\\Media\\Material\\ScreenPusher",
       "catalog": "Trackmania2020/01 Stadium/Materials/ITEMS OBSTACLES",
@@ -35484,12 +35467,10 @@
       "preview_type": "Source texture",
       "usage": [
         "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
         "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md."
       ],
       "usage_tags": [
-        "Projection",
-        "Animation"
+        "Projection"
       ],
       "native_link": "WhiteShore\\Media\\Modifier\\StadiumOnTerrain\\Deco",
       "catalog": "Trackmania2020/05 WhiteShore/Materials/Terrain",

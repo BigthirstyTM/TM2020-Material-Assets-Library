@@ -134,7 +134,7 @@ with bpy.data.libraries.load(LIBRARY, link=False) as (src, dst):
 for material in dst.materials:
     host.data.materials.append(material)
 a=toolbox.animation
-assert a.connect(bpy.context.scene)==3
+assert a.connect(bpy.context.scene)==2
 s=bpy.context.scene
 s.tm_preview_uv_anims=True
 s.tm_preview_use_timeline=False
@@ -152,8 +152,8 @@ assert abs(clock(pusher))<1e-4
 s.mtb_simulate_gameplay=True
 s.frame_set(2)
 bpy.context.view_layer.update()
-assert abs(clock(pusher)-2.5)<1e-4
-assert a.disconnect()==3
+assert abs(clock(pusher))<1e-4
+assert a.disconnect()==2
 assert before==[(x.name,x.path) for x in bpy.context.preferences.filepaths.asset_libraries]
 assert bpy.context.scene.world==world
 print('PUBLIC_SHARED_ANIMATION_CLOCK_PASSED')
@@ -193,7 +193,7 @@ if hasattr(toolbox, 'settings'):
     script.write_text(preamble + script.read_text(encoding='utf-8') + extra, encoding='utf-8')
     # Operator namespace is retained from the migrated helper.
     run('restart', ['--python-exit-code', '1', '--python', script])
-    return dict(native_install=True, enabled_after_restart=True, actual_sprite_generation=True, five_atlas_decodes=True, shared_material_clock=True, fixed_gameplay_default=True, explicit_gameplay_simulation=True)
+    return dict(native_install=True, enabled_after_restart=True, actual_sprite_generation=True, five_atlas_decodes=True, shared_material_clock=True, fixed_gameplay_default=True, state_selection_never_follows_clock=True)
 
 
 try:

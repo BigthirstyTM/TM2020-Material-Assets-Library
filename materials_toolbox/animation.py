@@ -6,6 +6,55 @@ from . import ui
 BACKUP = '_tm_toolbox_animation_backup'
 PREFIX = 'mtb_'
 EXPRESSIONS = {'(frame-1)*fps_base/fps', '(frame-1)*fps_base/max(fps,1)'}
+AUTOMATIC_INPUTS = {'RaceTime', 'TurboRoulette'}
+STATE_INPUTS = {'ChallengeStartLight5'}
+
+
+def freeze_state_clocks(material):
+    """Migrate our old state-selection preview clocks, including saved bridges."""
+    if material.get('tm_animation_input') not in STATE_INPUTS:
+        return 0
+    count = 0
+    for tree in trees(material):
+        if tree.library or not tree.animation_data:
+            continue
+        records = json.loads(tree.get(BACKUP, '[]'))
+        for fc in tree.animation_data.drivers:
+            driver = fc.driver
+            if driver.expression not in EXPRESSIONS and not any(v.name.startswith(PREFIX) for v in driver.variables):
+                continue
+            driver.expression = '0'
+            # Unused materials may not be evaluated by Blender's depsgraph.
+            # Store the fixed example value as well as correcting its driver.
+            owner_path, attribute = fc.data_path.rsplit('.', 1)
+            owner = tree.path_resolve(owner_path)
+            if isinstance(getattr(owner, attribute), (int, float)):
+                setattr(owner, attribute, 0)
+            for v in list(driver.variables):
+                if v.name.startswith(PREFIX):
+                    driver.variables.remove(v)
+            records = [record for record in records
+                       if (record['path'], record['index']) != (fc.data_path, fc.array_index)]
+            count += 1
+        if BACKUP in tree:
+            if records:
+                tree[BACKUP] = json.dumps(records)
+            else:
+                del tree[BACKUP]
+        tree.update_tag()
+    return count
+
+
+def automatic(material):
+    if material.get('tm_animation_input') in AUTOMATIC_INPUTS:
+        return True
+    if material.get('tm_animation_input'):
+        return False
+    # Water is an explicitly authored procedural preview. An empty native input
+    # alone is insufficient evidence that a material animates automatically.
+    return bool(material.get('tm_water_animation')) or any(
+        'water' in n.name.lower() and ('time' in n.name.lower() or 'seconds' in n.name.lower())
+        for t in trees(material) for n in t.nodes)
 
 
 def available(scene):
@@ -42,24 +91,18 @@ def connect(scene):
                  if slot.material and not slot.material.library}
     candidates = {}
     for material in materials:
-        # Presence is required: never infer an unknown material's gameplay semantics.
-        if 'tm_animation_input' not in material and not material.get('tm_water_animation'):
-            # Water clocks are recognizable by their dedicated node label below.
-            if not any('water' in n.name.lower() and ('time' in n.name.lower() or 'seconds' in n.name.lower()) for t in trees(material) for n in t.nodes):
-                continue
-        gameplay = bool(material.get('tm_animation_input', '')) and material.get('tm_animation_input') != 'RaceTime'
+        freeze_state_clocks(material)
+        if not automatic(material):
+            continue
         for tree in trees(material):
             if tree.library or not tree.animation_data:
                 continue
             for fc in tree.animation_data.drivers:
                 if fc.driver.expression in EXPRESSIONS:
                     key = (tree.as_pointer(), fc.data_path, fc.array_index)
-                    # Shared trees with conflicting semantics must be left untouched.
-                    if key in candidates and candidates[key][2] != gameplay:
-                        raise RuntimeError('Shared animation tree has conflicting gameplay inputs')
-                    candidates[key] = (tree, fc, gameplay)
+                    candidates[key] = (tree, fc)
     count = 0
-    for tree, fc, gameplay in candidates.values():
+    for tree, fc in candidates.values():
         driver = fc.driver
         if any(v.name.startswith(PREFIX) for v in driver.variables):
             continue
@@ -71,10 +114,6 @@ def connect(scene):
                            ('uv', 'tm_preview_uv_anims'), ('start', 'frame_start')]:
             variable(driver, name, path)
         clock = '((frame-mtb_start)*fps_base/max(fps,1) if mtb_sync else mtb_time/1000)'
-        if gameplay:
-            variable(driver, 'simulate', 'mtb_simulate_gameplay')
-            variable(driver, 'state', 'mtb_gameplay_time')
-            clock = f'({clock} if mtb_simulate else mtb_state)'
         driver.expression = f'({clock}) if mtb_uv else 0'
         tree.update_tag()
         count += 1
@@ -92,6 +131,9 @@ def connected_trees():
 
 
 def disconnect():
+    for material in bpy.data.materials:
+        if not material.library:
+            freeze_state_clocks(material)
     count = 0
     for tree in connected_trees():
         if tree.library:
@@ -175,12 +217,7 @@ class MTB_PT_animation(bpy.types.Panel):
                 body.prop(scene, 'tm_preview_time')
                 body.prop(scene, 'tm_preview_playing')
                 body.prop(scene, 'tm_preview_speed')
-        body = ui.section(layout, 'gameplay', 'Gameplay States', 'MOD_TIME')
-        if body:
-            body.prop(scene, 'mtb_simulate_gameplay')
-            if not scene.mtb_simulate_gameplay:
-                body.prop(scene, 'mtb_gameplay_time')
-            ui.markdown(body, '**Preview approximation** of gameplay timing.')
+        ui.note(layout, 'Pusher and start-light textures select gameplay states and do not follow this clock.', context)
 
 
 CLASSES = (MTB_OT_animation_connect, MTB_OT_animation_disconnect, MTB_PT_animation)
