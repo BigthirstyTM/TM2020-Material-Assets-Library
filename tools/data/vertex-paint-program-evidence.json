@@ -1,0 +1,45 @@
+{
+  "note": "Exact audited compiler outputs. COLOR lines are input signatures only. See the material guide for operations and native material options; a program family with multiple permutations does not by itself prove that every material enables that channel.",
+  "programs": [
+    {
+      "program": "Block_TAddModCV_v.hlsl.GpuCache.Gbx.00.asm.txt",
+      "sha256": "3f4d84fe06197fa46cf542c8aae17b8d372eacdfd56ffb3f5bc1c739ffc8f5bf",
+      "color_input_lines": [
+        "COLOR                    0   xyz         1     NONE   float   xyz"
+      ]
+    },
+    {
+      "program": "Block_TAddModCV_p.hlsl.GpuCache.Gbx.00.asm.txt",
+      "sha256": "12bdc75c5478ef1f14b770c073e26c724adcf8cd9330c850e92f4d72635f6eb4",
+      "color_input_lines": [
+        "COLOR                    0   xyz         1     NONE   float   xyz"
+      ]
+    },
+    {
+      "program": "Block_PyPxz_X2H2_Hue_v.hlsl.GpuCache.Gbx.00.asm.txt",
+      "sha256": "9d0b04a07edea326b47c0e63f2776eeb57cf9d486682ef2042dec7373da80abe",
+      "color_input_lines": [
+        "COLOR                    0   xyz         3     NONE   float   xyz"
+      ]
+    },
+    {
+      "program": "Block_PyPxz_X2H2_Hue_p.hlsl.GpuCache.Gbx.00.asm.txt",
+      "sha256": "c8e6137cf9ccf5f5f233b2f5d33057570f4df1f6341796ec8872a99148a607e2",
+      "color_input_lines": [
+        "COLOR                    2   xyz         7     NONE   float   xyz"
+      ]
+    },
+    {
+      "program": "Sea_v.hlsl.GpuCache.Gbx.00.asm.txt",
+      "sha256": "60dc63268f97659215d0b391bb8a8d17b8a66d1e2eeb2082e6b821e707ab479b",
+      "color_input_lines": [
+        "COLOR                    0   xyzw        1     NONE   float      w"
+      ]
+    },
+    {
+      "program": "Sea_p.hlsl.GpuCache.Gbx.00.asm.txt",
+      "sha256": "ba73fc904e9966e65bc4ba0be10f85fa4963b24c3266e4c4d8cf08e57d9fdf9d",
+      "color_input_lines": []
+    }
+  ]
+}

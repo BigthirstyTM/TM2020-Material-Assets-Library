@@ -46,5 +46,11 @@
     "name": "TM_DecalPaintSponsor4x1D_asset",
     "title": "Ingame colorpicker",
     "description": "The red paintbrush marks materials that support Trackmania's ingame item/block colorpicker. It colours the designated parts; available colours depend on the material. NoColorize variants are excluded."
+  },
+  {
+    "badge": "vertex_paint",
+    "name": "TM_DecoHill_asset",
+    "title": "Vertex paint",
+    "description": "The purple palette marks mesh vertex-paint support. The channel can be alpha, RGB or a technical water control. Search Vertex paint; consult the per-material guide for preview support."
   }
 ]

@@ -13,6 +13,7 @@ The small symbols on saved material thumbnails identify features.
 | Teal grid / arrow | World-projected material or projection adapter. |
 | Blue arrow / dashed wall | Invisible in game, with collision information recorded in the item files. |
 | Red paintbrush | Native ingame colorpicker palette binding. Only authored regions may change. See [all 86 materials and source evidence](COLORPICKER-MATERIALS.md). |
+| Purple painter palette | Mesh vertex paint (alpha, RGB or a documented technical channel). Search **Vertex paint**. See [per-material channels and preview support](VERTEX-PAINT-MATERIALS.md). |
 | Gold World mood | HDRI World asset and its lighting mood. |
 
 A feature badge is an identification aid, not a guarantee that Blender and the game render the effect identically or that every gameplay behaviour has been confirmed.
