@@ -3120,14 +3120,14 @@
         "catalog_id": "8d234412-69ec-4f4f-be3f-63986b0d241b",
         "tags": [
           "Effect: Timeline animation",
+          "Evidence: Historical file check",
+          "Export: Native binding",
           "Physics: MetalTrans",
           "Preview: Rendered animation state",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Usage: BaseMaterial UV"
         ],
-        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
       }
     },
     {
@@ -3147,14 +3147,14 @@
         "catalog_id": "8d234412-69ec-4f4f-be3f-63986b0d241b",
         "tags": [
           "Effect: Timeline animation",
+          "Evidence: Historical file check",
+          "Export: Native binding",
           "Physics: MetalTrans",
           "Preview: Rendered animation state",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Usage: BaseMaterial UV"
         ],
-        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
       }
     },
     {
@@ -3174,14 +3174,14 @@
         "catalog_id": "8d234412-69ec-4f4f-be3f-63986b0d241b",
         "tags": [
           "Effect: Timeline animation",
+          "Evidence: Historical file check",
+          "Export: Native binding",
           "Physics: MetalTrans",
           "Preview: Rendered animation state",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Usage: BaseMaterial UV"
         ],
-        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
       }
     },
     {
@@ -3201,14 +3201,14 @@
         "catalog_id": "8d234412-69ec-4f4f-be3f-63986b0d241b",
         "tags": [
           "Effect: Timeline animation",
+          "Evidence: Historical file check",
+          "Export: Native binding",
           "Physics: MetalTrans",
           "Preview: Rendered animation state",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Usage: BaseMaterial UV"
         ],
-        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
       }
     },
     {
@@ -3723,17 +3723,17 @@
       "meta": {
         "catalog_id": "88140e75-473a-545f-9237-7f51744ca682",
         "tags": [
-          "Native material variant",
           "Effect: Foliage / sprite growth",
           "Effect: World projection",
+          "Evidence: Historical file check",
+          "Export: Native binding",
+          "Native material variant",
           "Physics: Snow",
           "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: Projection",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Usage: Projection"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. |"
       }
     },
     {
@@ -4042,10 +4042,10 @@
     },
     {
       "path": "materials/bundle-0006.blend",
-      "size_in_bytes": 4594984,
-      "hash": "SHA256:020e3063d43d10b1242b2699b74159f394ac411c21c3877552351759c8b12955",
+      "size_in_bytes": 4595200,
+      "hash": "SHA256:c4a3cde3fca6bb81785b5ead1492a341d812d99d686b679575edbbb89a7fb99e",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0006.020e3063d43d10b1.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0006.c4a3cde3fca6bb81.blend"
     },
     {
       "path": "materials/bundle-0007.blend",
@@ -4056,10 +4056,10 @@
     },
     {
       "path": "materials/bundle-0008.blend",
-      "size_in_bytes": 416341405,
-      "hash": "SHA256:6e6c79eebc4833f6809f7256785223e35599cf0c4287afd45743c62aa1d90788",
+      "size_in_bytes": 416355238,
+      "hash": "SHA256:9df6696b871a6acbf59d43ca890b55128b5b2954acd0a4cf50ef057dca794a2c",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0008.6e6c79eebc4833f6.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0008.9df6696b871a6acb.blend"
     },
     {
       "path": "materials/bundle-0009.blend",

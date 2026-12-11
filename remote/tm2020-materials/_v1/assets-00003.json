@@ -332,14 +332,14 @@
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
         "tags": [
           "Effect: Timeline animation",
+          "Evidence: Historical file check",
+          "Export: Native binding",
           "Physics: Plastic",
           "Preview: Rendered animation state",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Usage: BaseMaterial UV"
         ],
-        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
       }
     },
     {
@@ -359,14 +359,14 @@
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
         "tags": [
           "Effect: Timeline animation",
+          "Evidence: Historical file check",
+          "Export: Native binding",
           "Physics: Plastic",
           "Preview: Rendered animation state",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Usage: BaseMaterial UV"
         ],
-        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
       }
     },
     {
@@ -386,14 +386,14 @@
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
         "tags": [
           "Effect: Timeline animation",
+          "Evidence: Historical file check",
+          "Export: Native binding",
           "Physics: Plastic",
           "Preview: Rendered animation state",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Usage: BaseMaterial UV"
         ],
-        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
       }
     },
     {
@@ -413,14 +413,14 @@
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
         "tags": [
           "Effect: Timeline animation",
+          "Evidence: Historical file check",
+          "Export: Native binding",
           "Physics: Plastic",
           "Preview: Rendered animation state",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Usage: BaseMaterial UV"
         ],
-        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
       }
     },
     {
@@ -440,14 +440,14 @@
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
         "tags": [
           "Effect: Timeline animation",
+          "Evidence: Historical file check",
+          "Export: Native binding",
           "Physics: Plastic",
           "Preview: Rendered animation state",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Usage: BaseMaterial UV"
         ],
-        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
       }
     },
     {
@@ -467,14 +467,14 @@
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
         "tags": [
           "Effect: Timeline animation",
+          "Evidence: Historical file check",
+          "Export: Native binding",
           "Physics: Plastic",
           "Preview: Rendered animation state",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Usage: BaseMaterial UV"
         ],
-        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
       }
     },
     {
@@ -521,14 +521,14 @@
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
         "tags": [
           "Effect: Timeline animation",
+          "Evidence: Historical file check",
+          "Export: Native binding",
           "Physics: Plastic",
           "Preview: Animation source frame",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Usage: BaseMaterial UV"
         ],
-        "description": "Native binding established | Preview: Animation source frame | Use a UV map named BaseMaterial. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Native binding established | Preview: Animation source frame | Use a UV map named BaseMaterial. | Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
       }
     },
     {
@@ -3934,10 +3934,10 @@
   "files": [
     {
       "path": "materials/bundle-0036.blend",
-      "size_in_bytes": 5043336,
-      "hash": "SHA256:729b5075de6c2ec210689919031d6c120b84f3a07acac1a493a9db9285d08657",
+      "size_in_bytes": 5043567,
+      "hash": "SHA256:6ba12ef3f12f01de84b48a794f528a5b8589da079f2ac2fc5805c4fd294ea866",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0036.729b5075de6c2ec2.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0036.6ba12ef3f12f01de.blend"
     },
     {
       "path": "materials/bundle-0037.blend",

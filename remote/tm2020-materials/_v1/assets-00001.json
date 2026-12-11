@@ -2304,17 +2304,17 @@
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
         "tags": [
-          "Native material variant",
           "Effect: Foliage / sprite growth",
           "Effect: World projection",
+          "Evidence: Historical file check",
+          "Export: Native binding",
+          "Native material variant",
           "Physics: Grass",
           "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: Projection",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Usage: Projection"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. |"
       }
     },
     {
@@ -2333,15 +2333,15 @@
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
         "tags": [
-          "Native material variant",
           "Effect: Foliage / sprite growth",
           "Effect: World projection",
+          "Evidence: Historical file check",
+          "Export: Native binding",
+          "Native material variant",
           "Physics: Grass",
           "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: Projection",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Usage: Projection"
         ],
         "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
       }
@@ -2362,15 +2362,15 @@
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
         "tags": [
-          "Native material variant",
           "Effect: Foliage / sprite growth",
           "Effect: World projection",
+          "Evidence: Historical file check",
+          "Export: Native binding",
+          "Native material variant",
           "Physics: Grass",
           "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: Projection",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Usage: Projection"
         ],
         "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
       }
@@ -3424,17 +3424,17 @@
       "meta": {
         "catalog_id": "f564fd12-ae40-52c4-a3eb-af99e4b3268a",
         "tags": [
-          "Native material variant",
           "Effect: Foliage / sprite growth",
           "Effect: World projection",
+          "Evidence: Historical file check",
+          "Export: Native binding",
+          "Native material variant",
           "Physics: Sand",
           "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: Projection",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Usage: Projection"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. |"
       }
     },
     {
@@ -3453,15 +3453,15 @@
       "meta": {
         "catalog_id": "f564fd12-ae40-52c4-a3eb-af99e4b3268a",
         "tags": [
-          "Native material variant",
           "Effect: Foliage / sprite growth",
           "Effect: World projection",
+          "Evidence: Historical file check",
+          "Export: Native binding",
+          "Native material variant",
           "Physics: Sand",
           "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: Projection",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Usage: Projection"
         ],
         "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
       }
@@ -3482,15 +3482,15 @@
       "meta": {
         "catalog_id": "f564fd12-ae40-52c4-a3eb-af99e4b3268a",
         "tags": [
-          "Native material variant",
           "Effect: Foliage / sprite growth",
           "Effect: World projection",
+          "Evidence: Historical file check",
+          "Export: Native binding",
+          "Native material variant",
           "Physics: Sand",
           "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: Projection",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Usage: Projection"
         ],
         "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
       }
@@ -3682,10 +3682,10 @@
     },
     {
       "path": "materials/bundle-0016.blend",
-      "size_in_bytes": 635962226,
-      "hash": "SHA256:64a4b42f30c7a76b75ddf9f305499cf6be5e8c6f304815b7983e76931c168a61",
+      "size_in_bytes": 626574458,
+      "hash": "SHA256:aed503bb6fb7533f5cb1b7b64720545dafab425dc105f51862f1ab150c0b742d",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0016.64a4b42f30c7a76b.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0016.aed503bb6fb7533f.blend"
     },
     {
       "path": "materials/bundle-0017.blend",
@@ -3717,10 +3717,10 @@
     },
     {
       "path": "materials/bundle-0021.blend",
-      "size_in_bytes": 606411648,
-      "hash": "SHA256:ee3663cb9a033a4e6af4ed6895ce42522b0e3135e1b8442b2e12e6a11984d0fe",
+      "size_in_bytes": 570307283,
+      "hash": "SHA256:b5c2beb3219d8f0432e259b5506bef7b0f516a0391515c935a9256e1f60c7150",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0021.ee3663cb9a033a4e.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0021.b5c2beb3219d8f04.blend"
     }
   ]
 }

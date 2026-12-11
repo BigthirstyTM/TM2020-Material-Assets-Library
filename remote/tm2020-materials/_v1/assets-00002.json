@@ -1489,17 +1489,17 @@
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
         "tags": [
-          "Native material variant",
           "Effect: Foliage / sprite growth",
           "Effect: World projection",
+          "Evidence: Historical file check",
+          "Export: Native binding",
+          "Native material variant",
           "Physics: Grass",
           "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: Projection",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Usage: Projection"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. |"
       }
     },
     {
@@ -3896,10 +3896,10 @@
   "files": [
     {
       "path": "materials/bundle-0021.blend",
-      "size_in_bytes": 606411648,
-      "hash": "SHA256:ee3663cb9a033a4e6af4ed6895ce42522b0e3135e1b8442b2e12e6a11984d0fe",
+      "size_in_bytes": 570307283,
+      "hash": "SHA256:b5c2beb3219d8f0432e259b5506bef7b0f516a0391515c935a9256e1f60c7150",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0021.ee3663cb9a033a4e.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0021.b5c2beb3219d8f04.blend"
     },
     {
       "path": "materials/bundle-0022.blend",
@@ -3945,10 +3945,10 @@
     },
     {
       "path": "materials/bundle-0028.blend",
-      "size_in_bytes": 92724037,
-      "hash": "SHA256:b832f62e6217e8b063f5a3fc3d910124efcf6d6769699c5ff6d50f5103277038",
+      "size_in_bytes": 92717362,
+      "hash": "SHA256:928ee75c2b7692118ad929ca3beef1c41a4cfb4f42b02c755df6594a7f7fb3e0",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0028.b832f62e6217e8b0.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0028.928ee75c2b769211.blend"
     },
     {
       "path": "materials/bundle-0029.blend",
@@ -4001,10 +4001,10 @@
     },
     {
       "path": "materials/bundle-0036.blend",
-      "size_in_bytes": 5043336,
-      "hash": "SHA256:729b5075de6c2ec210689919031d6c120b84f3a07acac1a493a9db9285d08657",
+      "size_in_bytes": 5043567,
+      "hash": "SHA256:6ba12ef3f12f01de84b48a794f528a5b8589da079f2ac2fc5805c4fd294ea866",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0036.729b5075de6c2ec2.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0036.6ba12ef3f12f01de.blend"
     }
   ]
 }
