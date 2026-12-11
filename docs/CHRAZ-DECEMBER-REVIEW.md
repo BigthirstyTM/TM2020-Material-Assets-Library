@@ -19,6 +19,8 @@ Toolbox 0.4.27 also migrates its recognized old state clocks and saved bridge co
 
 Publication targets: Materials Library 1.0.10 and Toolbox 0.4.27, content revision `2026.12.11-native-material-review-1`. The [English tester review](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/tester-review/) shows actual before/after renders and the testing checklist. Refresh Remote Listing and download the changed assets; replace existing scene copies explicitly. Download the updated MaterialLib separately for Blendermania export. A visual match for the BlueBay screenshot has not been established; its native Stadium overlay references are valid. In-game comparison remains necessary before claiming complete shader parity. Publishing the Toolbox alone would not update the separately distributed material library.
 
+Offline publication is deferred at the owner's request until the full library has been reviewed. Existing offline downloads are unchanged.
+
 ## UV destination slot audit
 
 All 1,344 current MaterialLib definitions were checked. Only the four Deco definitions had an invalid nonzero sole UV slot; they now declare `DUvLayer(Lightmap, 0)`. Fifty-five existing Lightmap-only definitions already used slot zero. Every nonempty UV list now starts at zero and is contiguous; mixed BaseMaterial/Lightmap definitions retain slots 0 and 1. The shared packaging filter normalizes material-local destination indices and regression tests cover single-layer, mixed, noncontiguous and duplicate-semantic cases. This is not a reason to remove a UV input solely because a material name looks projected.
