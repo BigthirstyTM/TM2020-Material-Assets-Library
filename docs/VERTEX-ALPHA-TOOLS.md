@@ -1,6 +1,6 @@
 # Vertex Alpha tools
 
-Materials Toolbox **0.4.29**, Blender 5.3 or newer.
+Materials Toolbox **0.4.30**, Blender 5.3 or newer.
 
 Open **N > TM Materials Toolbox > Vertex Alpha** with a mesh selected. The tools
 edit the mesh's actual `Color` alpha, which the exporter reads. RGB colours,
@@ -16,6 +16,8 @@ UV maps and other colour attributes are preserved.
 - **Whole object** changes all faces on the active object.
 - Drag **Alpha** from 0% to 100%, or use the **0% / 50% / 100%** presets.
 - **Invert** reverses alpha inside the chosen scope.
+- **Reset to original** restores alpha recorded before the first Toolbox edit,
+  using the current face scope. It preserves subsequent RGB changes.
 - Mixed alpha shows its range; the slider displays the mean and fills the chosen
   faces uniformly when moved. Use painting to retain a spatial gradient.
 
@@ -40,9 +42,36 @@ painting mesh colours. Use current library materials for the corrected previews.
 5. Click **Finish Painting** to return to Object Mode and restore the face
    selection and paint-mask settings recorded when this painting session began.
 
-The paint mask follows active material-slot changes and scope changes. Vertex
-alpha interpolates across the mesh, so more vertices allow finer transitions.
-The tools do not subdivide or otherwise change topology automatically.
+The paint mask follows active material-slot changes and scope changes. Enable
+**Show mesh edges** to inspect the paint mesh. Vertex Paint edits vertices, not
+texture pixels: a small brush in the middle of a four-corner plane may reach no
+vertices at all. Increase the brush radius or add vertices in Edit Mode before
+painting. More vertices allow finer transitions. The tools do not change topology
+automatically.
+
+On DecoHill materials, the texture mask also limits the effect. Projected grass
+outside the UV decoration mask stays visible at both alpha endpoints. Test a
+wood or stripe area to see the blend directly while remaining in Vertex Paint.
+Native viewport screenshots verify this live update; leaving Paint Mode is not
+required.
+
+## Reset to original
+
+The first Prepare, fill, slider or Paint action records the mesh's original alpha.
+This backup persists in the blend file and is not replaced by later edits.
+Reset follows Active material, Selected faces or Whole object, including mixed
+original values. RGB, UVs and other color layers are preserved.
+
+If `Color` did not originally exist, resetting all changed alpha removes the
+Toolbox-created layer when its RGB is also unchanged, restoring the native
+missing-layer behavior. If RGB has since been painted, the layer stays and only
+alpha is restored. An existing Point/Byte layer retains its prepared Corner/Float
+storage after alpha reset. Reset refuses changed topology rather than assigning
+original values to different vertices. Subdivide before starting the editing
+session when a finer mesh is needed.
+
+Edits made before upgrading to 0.4.30 have no recoverable original snapshot.
+For those objects, the first edit with this version records their current values.
 
 ## Automatic preparation and data preservation
 

@@ -220,6 +220,10 @@ if hasattr(toolbox, 'settings'):
   assert bpy.ops.tm_materials_toolbox.vertex_alpha_paint(action='ONE')=={'FINISHED'}
   assert bpy.context.tool_settings.vertex_paint.brush.blend=='ADD_ALPHA'
   assert bpy.ops.tm_materials_toolbox.vertex_alpha_paint(action='EXIT')=={'FINISHED'}
+  if hasattr(toolbox.vertex_alpha_tools, 'reset_original'):
+   assert bpy.ops.tm_materials_toolbox.vertex_alpha(action='RESET')=={'FINISHED'}
+   assert alpha_probe.data.color_attributes.get('Color') is None
+   print('PUBLIC_VERTEX_ALPHA_RESET_PASSED')
   bpy.data.objects.remove(alpha_probe,do_unlink=True)
   print('PUBLIC_VERTEX_ALPHA_TOOLS_PASSED')
  if hasattr(toolbox.workflow, 'consolidate'):

@@ -1,13 +1,16 @@
 ﻿"""Edit exportable Color alpha, with material-scoped native viewport painting."""
 import json
+import base64
+import zlib
 from pathlib import Path
 import bpy
 from bpy.app.handlers import persistent
 import numpy as np
-from . import ui, vertex_alpha
+from . import ui, vertex_alpha, uv
 
 PAINT_STATE = '_mtb_vertex_alpha_paint_state'
 BRUSH_TAG = 'mtb_vertex_alpha_brush'
+ORIGINAL = '_mtb_original_vertex_alpha_v1'
 _mask_owner = object()
 
 
@@ -110,6 +113,77 @@ def editable(obj):
         bpy.ops.object.mode_set(mode='OBJECT')
 
 
+def packed(values):
+    return base64.b64encode(zlib.compress(np.asarray(values, dtype='<f4').tobytes())).decode('ascii')
+
+
+def unpacked(value):
+    return np.frombuffer(zlib.decompress(base64.b64decode(value)), dtype='<f4')
+
+
+def remember_original(mesh):
+    if ORIGINAL in mesh:
+        return
+    layer = mesh.color_attributes.get('Color')
+    values = color_values(mesh, layer) if layer else None
+    previous = mesh.color_attributes.active_color
+    render = mesh.color_attributes.render_color_index
+    saved = dict(topology=uv.topology(mesh), created=layer is None,
+                 alpha=packed(values[:, 3] if values is not None else np.ones(len(mesh.loops))),
+                 active=previous.name if previous else None,
+                 render=mesh.color_attributes[render].name if render >= 0 and render < len(mesh.color_attributes) else None)
+    if layer is None:
+        rgb = color_values(mesh, previous)[:, :3] if previous else np.ones((len(mesh.loops), 3))
+        saved['rgb'] = packed(rgb)
+    mesh[ORIGINAL] = json.dumps(saved)
+
+
+def redraw_alpha(obj):
+    obj.data.update()
+    obj.update_tag(refresh={'DATA'})
+    vertex_alpha.sync_object(obj)
+    material_preview(bpy.context)
+    for area in bpy.context.screen.areas if bpy.context.screen else ():
+        if area.type == 'VIEW_3D':
+            area.tag_redraw()
+
+
+def reset_original(obj, scope):
+    editable(obj)
+    mesh = obj.data
+    saved = json.loads(mesh.get(ORIGINAL, '{}'))
+    if not saved:
+        raise ValueError('No original alpha recorded; it is saved before the first Toolbox edit')
+    if saved['topology'] != uv.topology(mesh):
+        raise ValueError('Mesh topology changed; original alpha cannot be mapped safely')
+    indices = corner_indices(mesh, face_indices(obj, scope))
+    if not len(indices):
+        raise ValueError('No faces in this scope')
+    alpha = unpacked(saved['alpha'])
+    if len(alpha) != len(mesh.loops):
+        raise ValueError('Original alpha does not match this mesh')
+    mesh, layer, indices = prepare(obj, scope)
+    values = color_values(mesh)
+    values[indices, 3] = alpha[indices]
+    layer.data.foreach_set('color', values.ravel())
+    # A missing Color attribute is meaningful to the native preview. Remove
+    # our temporary layer only when every alpha and RGB value is restored.
+    if saved['created'] and np.array_equal(values[:, 3], alpha) and np.array_equal(
+            values[:, :3], unpacked(saved['rgb']).reshape(-1, 3)):
+        resume = obj.mode == 'VERTEX_PAINT'
+        if resume:
+            bpy.ops.object.mode_set(mode='OBJECT')
+        mesh.color_attributes.remove(layer)
+        if saved['active'] and mesh.color_attributes.get(saved['active']):
+            mesh.color_attributes.active_color = mesh.color_attributes[saved['active']]
+        if saved['render'] and mesh.color_attributes.get(saved['render']):
+            mesh.color_attributes.render_color_index = mesh.color_attributes.find(saved['render'])
+        # Stay in Object Mode when no paintable canonical layer remains.
+        if PAINT_STATE in obj:
+            finish_paint(bpy.context)
+    redraw_alpha(obj)
+
+
 def prepare(obj, scope):
     editable(obj)
     faces = face_indices(obj, scope)
@@ -129,6 +203,7 @@ def prepare(obj, scope):
     if obj.data.users > 1 or not obj.data.is_editable:
         obj.data = obj.data.copy()
     mesh = obj.data
+    remember_original(mesh)
     layer = mesh.color_attributes.get('Color')
     if layer is None:
         previous = mesh.color_attributes.active_color
@@ -181,13 +256,7 @@ def write_alpha(obj, scope, value=None, invert=False):
     values = color_values(mesh)
     values[indices, 3] = 1 - values[indices, 3] if invert else value
     layer.data.foreach_set('color', values.ravel())
-    mesh.update()
-    obj.update_tag(refresh={'DATA'})
-    material_preview(bpy.context)
-    # The viewport shader updates from the same data that the exporter reads.
-    for area in bpy.context.screen.areas if bpy.context.screen else ():
-        if area.type == 'VIEW_3D':
-            area.tag_redraw()
+    redraw_alpha(obj)
 
 
 def scope_for(context):
@@ -215,9 +284,9 @@ def material_preview(context):
 class MTB_OT_vertex_alpha(bpy.types.Operator):
     bl_idname = 'tm_materials_toolbox.vertex_alpha'
     bl_label = 'Set Vertex Alpha'
-    bl_description = 'Write Color alpha on the chosen faces; preserve RGB and other mesh users'
+    bl_description = 'Edit or restore Color alpha on the chosen faces; preserve RGB and other mesh users'
     bl_options = {'REGISTER', 'UNDO'}
-    action: bpy.props.EnumProperty(items=[('PREPARE','Prepare',''),('SET','Set',''),('INVERT','Invert','')])
+    action: bpy.props.EnumProperty(items=[('PREPARE','Prepare',''),('SET','Set',''),('INVERT','Invert',''),('RESET','Reset to original','')])
     value: bpy.props.FloatProperty(default=1, min=0, max=1)
 
     @classmethod
@@ -226,7 +295,9 @@ class MTB_OT_vertex_alpha(bpy.types.Operator):
 
     def execute(self, context):
         try:
-            if self.action == 'PREPARE':
+            if self.action == 'RESET':
+                reset_original(context.object, scope_for(context))
+            elif self.action == 'PREPARE':
                 prepare(context.object, scope_for(context))
             else:
                 write_alpha(context.object, scope_for(context), self.value, self.action == 'INVERT')
@@ -388,12 +459,17 @@ class MTB_PT_vertex_alpha(bpy.types.Panel):
         row = editable_layout.row(align=True)
         row.operator(MTB_OT_vertex_alpha.bl_idname, text='Invert', icon='ARROW_LEFTRIGHT').action = 'INVERT'
         row.operator(MTB_OT_vertex_alpha.bl_idname, text='Prepare Color', icon='ADD').action = 'PREPARE'
+        row = editable_layout.row()
+        row.enabled = ORIGINAL in obj.data
+        row.operator(MTB_OT_vertex_alpha.bl_idname, text='Reset to original', icon='LOOP_BACK').action = 'RESET'
+        ui.note(editable_layout, 'Original alpha is recorded before the first Toolbox edit and saved with the mesh.', context)
         ui.note(editable_layout, 'Writes mesh alpha; preserves RGB. 0% / 100% show the blend endpoints.', context)
         editable_layout.separator()
         row = editable_layout.row(align=True)
         row.operator(MTB_OT_vertex_alpha_paint.bl_idname, text='Paint to 0%', icon='BRUSH_DATA').action = 'ZERO'
         row.operator(MTB_OT_vertex_alpha_paint.bl_idname, text='Paint to 100%', icon='BRUSH_DATA').action = 'ONE'
         if obj.mode == 'VERTEX_PAINT':
+            editable_layout.prop(context.space_data.overlay, 'show_paint_wire', text='Show mesh edges')
             paint = context.tool_settings.vertex_paint
             brush = paint.brush
             if brush and brush.get(BRUSH_TAG):
@@ -405,7 +481,9 @@ class MTB_PT_vertex_alpha(bpy.types.Panel):
         if obj.mode == 'VERTEX_PAINT' or PAINT_STATE in obj:
             editable_layout.operator(MTB_OT_vertex_alpha_paint.bl_idname, text='Finish Painting', icon='CHECKMARK').action = 'EXIT'
         editable_layout.operator(MTB_OT_vertex_alpha_paint.bl_idname, text='Material Preview', icon='SHADING_TEXTURE').action = 'PREVIEW'
-        ui.note(editable_layout, 'Paint on the surface. More vertices give finer alpha transitions.', context)
+        ui.note(editable_layout, 'Paint changes mesh vertices, not texture pixels. The brush must reach vertices; use more vertices or a larger radius for broad faces.', context)
+        if material and material.get('tm_deco_alpha_revision'):
+            ui.note(editable_layout, 'DecoHill: alpha blends the masked decoration. Projected grass outside that mask stays visible.', context)
         if context.scene.get('mtb_vertex_alpha_status'):
             ui.note(layout, context.scene['mtb_vertex_alpha_status'], context, icon='INFO')
 
