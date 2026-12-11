@@ -774,8 +774,8 @@
       "preview_type": "Source texture",
       "usage": [
         "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
-        "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md."
+        "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md.",
+        "DecoHill overlay weight = native T texture alpha times Color vertex alpha. Materials Toolbox 0.4.28 detects missing Color (native default 1); stored alpha 0 reveals projected terrain. See docs/DECOHILL-ALPHA-REVIEW.md."
       ],
       "usage_tags": [
         "Projection",
@@ -791,7 +791,7 @@
         "gameplay": "None"
       },
       "preview_only": false,
-      "thumbnail_style": "terrain-C",
+      "thumbnail_style": "native-layer-panel",
       "thumbnail_sprite_sources": [
         {
           "atlas_source": "BlueBay/Media/Texture/Image/Decals3D_D.dds",
@@ -832,8 +832,9 @@
           }
         }
       ],
-      "thumbnail_revision": "2026.11.26-terrain-insets-2",
-      "thumbnail_geometry": "Representative higher block and source sprites with ground shadow. Inset follows active UV decoration when enabled, otherwise projected-top colour; not the entire material stack."
+      "thumbnail_revision": "2026.12.11-native-decohill-alpha-1",
+      "thumbnail_geometry": "Lit 32 m panel with authored BaseMaterial UV 0..1; native T opacity and projected terrain; effect badges preserved.",
+      "preview_alpha_revision": "2026.12.11-native-decohill-alpha-1"
     },
     {
       "id": "mat-de31948b3602a6c9f5009e0e",
@@ -841,8 +842,8 @@
       "preview_type": "Source texture",
       "usage": [
         "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
-        "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md."
+        "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md.",
+        "DecoHill overlay weight = native T texture alpha times Color vertex alpha. Materials Toolbox 0.4.28 detects missing Color (native default 1); stored alpha 0 reveals projected terrain. See docs/DECOHILL-ALPHA-REVIEW.md."
       ],
       "usage_tags": [
         "Projection",
@@ -858,7 +859,7 @@
         "gameplay": "None"
       },
       "preview_only": false,
-      "thumbnail_style": "terrain-C",
+      "thumbnail_style": "native-layer-panel",
       "thumbnail_sprite_sources": [
         {
           "atlas_source": "BlueBay/Media/Texture/Image/Decals3D_D.dds",
@@ -899,8 +900,9 @@
           }
         }
       ],
-      "thumbnail_revision": "2026.11.26-terrain-insets-2",
-      "thumbnail_geometry": "Representative higher block and source sprites with ground shadow. Inset follows active UV decoration when enabled, otherwise projected-top colour; not the entire material stack."
+      "thumbnail_revision": "2026.12.11-native-decohill-alpha-1",
+      "thumbnail_geometry": "Lit 32 m panel with authored BaseMaterial UV 0..1; native T opacity and projected terrain; effect badges preserved.",
+      "preview_alpha_revision": "2026.12.11-native-decohill-alpha-1"
     },
     {
       "id": "mat-4d322fd6a62685bbd5ab1663",
@@ -6558,11 +6560,11 @@
       "usage": [
         "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
         "Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
         "Original requested icon retained; inspect Color vertex alpha and projected layers on the mesh.",
         "Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass.",
         "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md.",
-        "Projected preview uses independent native bitmap transforms and packed side-normal blending in surface-tangent frames. Angular lookup interpolation remains approximate. See PROJECTED-SURFACES.md."
+        "Projected preview uses independent native bitmap transforms and packed side-normal blending in surface-tangent frames. Angular lookup interpolation remains approximate. See PROJECTED-SURFACES.md.",
+        "DecoHill overlay weight = native T texture alpha times Color vertex alpha. Materials Toolbox 0.4.28 detects missing Color (native default 1); stored alpha 0 reveals projected terrain. See docs/DECOHILL-ALPHA-REVIEW.md."
       ],
       "usage_tags": [
         "Projection",
@@ -6579,8 +6581,8 @@
         "gameplay": "None"
       },
       "preview_only": false,
-      "thumbnail_style": "A",
-      "thumbnail_revision": "2026.11.25-thumbnail-aspect-3",
+      "thumbnail_style": "native-layer-panel",
+      "thumbnail_revision": "2026.12.11-native-decohill-alpha-1",
       "thumbnail_lighting": "Flat layered color/emission without studio shadows; normal and specular response excluded from icon only.",
       "thumbnail_aspect": {
         "ratio": 1.0,
@@ -6589,7 +6591,9 @@
         "image": "TM COLOR DecoHill2_D.dds",
         "reason": "recorded source texture"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "thumbnail_geometry": "Lit 32 m panel with authored BaseMaterial UV 0..1; native T opacity and projected terrain; effect badges preserved.",
+      "preview_alpha_revision": "2026.12.11-native-decohill-alpha-1"
     },
     {
       "id": "mat-109c7a5f6ada3d5c7626f340",
@@ -6598,11 +6602,11 @@
       "usage": [
         "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
         "Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
         "Original requested icon retained; inspect Color vertex alpha and projected layers on the mesh.",
         "Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass.",
         "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md.",
-        "Projected preview uses independent native bitmap transforms and packed side-normal blending in surface-tangent frames. Angular lookup interpolation remains approximate. See PROJECTED-SURFACES.md."
+        "Projected preview uses independent native bitmap transforms and packed side-normal blending in surface-tangent frames. Angular lookup interpolation remains approximate. See PROJECTED-SURFACES.md.",
+        "DecoHill overlay weight = native T texture alpha times Color vertex alpha. Materials Toolbox 0.4.28 detects missing Color (native default 1); stored alpha 0 reveals projected terrain. See docs/DECOHILL-ALPHA-REVIEW.md."
       ],
       "usage_tags": [
         "Projection",
@@ -6619,8 +6623,8 @@
         "gameplay": "None"
       },
       "preview_only": false,
-      "thumbnail_style": "A",
-      "thumbnail_revision": "2026.11.25-thumbnail-aspect-3",
+      "thumbnail_style": "native-layer-panel",
+      "thumbnail_revision": "2026.12.11-native-decohill-alpha-1",
       "thumbnail_lighting": "Flat layered color/emission without studio shadows; normal and specular response excluded from icon only.",
       "thumbnail_aspect": {
         "ratio": 1.0,
@@ -6629,7 +6633,9 @@
         "image": "TM COLOR DecoHill_D.dds",
         "reason": "recorded source texture"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "thumbnail_geometry": "Lit 32 m panel with authored BaseMaterial UV 0..1; native T opacity and projected terrain; effect badges preserved.",
+      "preview_alpha_revision": "2026.12.11-native-decohill-alpha-1"
     },
     {
       "id": "mat-0be4f54dbdfcbec8a4f1a8f6",
@@ -19354,8 +19360,8 @@
       "preview_type": "Source texture",
       "usage": [
         "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
-        "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md."
+        "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md.",
+        "DecoHill overlay weight = native T texture alpha times Color vertex alpha. Materials Toolbox 0.4.28 detects missing Color (native default 1); stored alpha 0 reveals projected terrain. See docs/DECOHILL-ALPHA-REVIEW.md."
       ],
       "usage_tags": [
         "Projection",
@@ -19371,7 +19377,7 @@
         "gameplay": "None"
       },
       "preview_only": false,
-      "thumbnail_style": "terrain-C",
+      "thumbnail_style": "native-layer-panel",
       "thumbnail_sprite_sources": [
         {
           "atlas_source": "GreenCoast/Media/Texture Decal/Image/Decals3D_D.dds",
@@ -19412,8 +19418,9 @@
           }
         }
       ],
-      "thumbnail_revision": "2026.11.26-terrain-insets-2",
-      "thumbnail_geometry": "Representative higher block and source sprites with ground shadow. Inset follows active UV decoration when enabled, otherwise projected-top colour; not the entire material stack."
+      "thumbnail_revision": "2026.12.11-native-decohill-alpha-1",
+      "thumbnail_geometry": "Lit 32 m panel with authored BaseMaterial UV 0..1; native T opacity and projected terrain; effect badges preserved.",
+      "preview_alpha_revision": "2026.12.11-native-decohill-alpha-1"
     },
     {
       "id": "mat-14b29775b1e024e6a7a2210b",
@@ -19421,8 +19428,8 @@
       "preview_type": "Source texture",
       "usage": [
         "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
-        "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md."
+        "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md.",
+        "DecoHill overlay weight = native T texture alpha times Color vertex alpha. Materials Toolbox 0.4.28 detects missing Color (native default 1); stored alpha 0 reveals projected terrain. See docs/DECOHILL-ALPHA-REVIEW.md."
       ],
       "usage_tags": [
         "Projection",
@@ -19438,7 +19445,7 @@
         "gameplay": "None"
       },
       "preview_only": false,
-      "thumbnail_style": "terrain-C",
+      "thumbnail_style": "native-layer-panel",
       "thumbnail_sprite_sources": [
         {
           "atlas_source": "GreenCoast/Media/Texture Decal/Image/Decals3D_D.dds",
@@ -19479,8 +19486,9 @@
           }
         }
       ],
-      "thumbnail_revision": "2026.11.26-terrain-insets-2",
-      "thumbnail_geometry": "Representative higher block and source sprites with ground shadow. Inset follows active UV decoration when enabled, otherwise projected-top colour; not the entire material stack."
+      "thumbnail_revision": "2026.12.11-native-decohill-alpha-1",
+      "thumbnail_geometry": "Lit 32 m panel with authored BaseMaterial UV 0..1; native T opacity and projected terrain; effect badges preserved.",
+      "preview_alpha_revision": "2026.12.11-native-decohill-alpha-1"
     },
     {
       "id": "mat-0e61f5bfb8d502482665a691",
@@ -24605,10 +24613,10 @@
       "usage": [
         "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
         "Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
         "Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass.",
         "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md.",
-        "Projected preview uses independent native bitmap transforms and packed side-normal blending in surface-tangent frames. Angular lookup interpolation remains approximate. See PROJECTED-SURFACES.md."
+        "Projected preview uses independent native bitmap transforms and packed side-normal blending in surface-tangent frames. Angular lookup interpolation remains approximate. See PROJECTED-SURFACES.md.",
+        "DecoHill overlay weight = native T texture alpha times Color vertex alpha. Materials Toolbox 0.4.28 detects missing Color (native default 1); stored alpha 0 reveals projected terrain. See docs/DECOHILL-ALPHA-REVIEW.md."
       ],
       "usage_tags": [
         "Projection",
@@ -24625,8 +24633,8 @@
         "gameplay": "None"
       },
       "preview_only": false,
-      "thumbnail_style": "A",
-      "thumbnail_revision": "2026.11.25-thumbnail-aspect-3",
+      "thumbnail_style": "native-layer-panel",
+      "thumbnail_revision": "2026.12.11-native-decohill-alpha-1",
       "thumbnail_lighting": "Flat layered color/emission without studio shadows; normal and specular response excluded from icon only.",
       "thumbnail_aspect": {
         "ratio": 1.0,
@@ -24635,7 +24643,9 @@
         "image": "TM COLOR DecoHillDirt2_D.dds",
         "reason": "recorded source texture"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "thumbnail_geometry": "Lit 32 m panel with authored BaseMaterial UV 0..1; native T opacity and projected terrain; effect badges preserved.",
+      "preview_alpha_revision": "2026.12.11-native-decohill-alpha-1"
     },
     {
       "id": "mat-704923591fc657297bb49939",
@@ -24644,10 +24654,10 @@
       "usage": [
         "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
         "Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
         "Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass.",
         "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md.",
-        "Projected preview uses independent native bitmap transforms and packed side-normal blending in surface-tangent frames. Angular lookup interpolation remains approximate. See PROJECTED-SURFACES.md."
+        "Projected preview uses independent native bitmap transforms and packed side-normal blending in surface-tangent frames. Angular lookup interpolation remains approximate. See PROJECTED-SURFACES.md.",
+        "DecoHill overlay weight = native T texture alpha times Color vertex alpha. Materials Toolbox 0.4.28 detects missing Color (native default 1); stored alpha 0 reveals projected terrain. See docs/DECOHILL-ALPHA-REVIEW.md."
       ],
       "usage_tags": [
         "Projection",
@@ -24664,8 +24674,8 @@
         "gameplay": "None"
       },
       "preview_only": false,
-      "thumbnail_style": "A",
-      "thumbnail_revision": "2026.11.25-thumbnail-aspect-3",
+      "thumbnail_style": "native-layer-panel",
+      "thumbnail_revision": "2026.12.11-native-decohill-alpha-1",
       "thumbnail_lighting": "Flat layered color/emission without studio shadows; normal and specular response excluded from icon only.",
       "thumbnail_aspect": {
         "ratio": 1.0,
@@ -24674,7 +24684,9 @@
         "image": "TM COLOR DecoHillDirt_D.dds",
         "reason": "recorded source texture"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "thumbnail_geometry": "Lit 32 m panel with authored BaseMaterial UV 0..1; native T opacity and projected terrain; effect badges preserved.",
+      "preview_alpha_revision": "2026.12.11-native-decohill-alpha-1"
     },
     {
       "id": "mat-a753600ca7d4602230f10c74",
@@ -25146,10 +25158,10 @@
       "usage": [
         "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
         "Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
         "Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass.",
         "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md.",
-        "Projected preview uses independent native bitmap transforms and packed side-normal blending in surface-tangent frames. Angular lookup interpolation remains approximate. See PROJECTED-SURFACES.md."
+        "Projected preview uses independent native bitmap transforms and packed side-normal blending in surface-tangent frames. Angular lookup interpolation remains approximate. See PROJECTED-SURFACES.md.",
+        "DecoHill overlay weight = native T texture alpha times Color vertex alpha. Materials Toolbox 0.4.28 detects missing Color (native default 1); stored alpha 0 reveals projected terrain. See docs/DECOHILL-ALPHA-REVIEW.md."
       ],
       "usage_tags": [
         "Projection",
@@ -25166,8 +25178,8 @@
         "gameplay": "None"
       },
       "preview_only": false,
-      "thumbnail_style": "A",
-      "thumbnail_revision": "2026.11.25-thumbnail-aspect-3",
+      "thumbnail_style": "native-layer-panel",
+      "thumbnail_revision": "2026.12.11-native-decohill-alpha-1",
       "thumbnail_lighting": "Flat layered color/emission without studio shadows; normal and specular response excluded from icon only.",
       "thumbnail_aspect": {
         "ratio": 1.0,
@@ -25176,7 +25188,9 @@
         "image": "TM COLOR DecoHillIce2_D.dds",
         "reason": "recorded source texture"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "thumbnail_geometry": "Lit 32 m panel with authored BaseMaterial UV 0..1; native T opacity and projected terrain; effect badges preserved.",
+      "preview_alpha_revision": "2026.12.11-native-decohill-alpha-1"
     },
     {
       "id": "mat-683e05a828c8554b64f34c1b",
@@ -25185,10 +25199,10 @@
       "usage": [
         "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
         "Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
         "Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass.",
         "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md.",
-        "Projected preview uses independent native bitmap transforms and packed side-normal blending in surface-tangent frames. Angular lookup interpolation remains approximate. See PROJECTED-SURFACES.md."
+        "Projected preview uses independent native bitmap transforms and packed side-normal blending in surface-tangent frames. Angular lookup interpolation remains approximate. See PROJECTED-SURFACES.md.",
+        "DecoHill overlay weight = native T texture alpha times Color vertex alpha. Materials Toolbox 0.4.28 detects missing Color (native default 1); stored alpha 0 reveals projected terrain. See docs/DECOHILL-ALPHA-REVIEW.md."
       ],
       "usage_tags": [
         "Projection",
@@ -25205,8 +25219,8 @@
         "gameplay": "None"
       },
       "preview_only": false,
-      "thumbnail_style": "A",
-      "thumbnail_revision": "2026.11.25-thumbnail-aspect-3",
+      "thumbnail_style": "native-layer-panel",
+      "thumbnail_revision": "2026.12.11-native-decohill-alpha-1",
       "thumbnail_lighting": "Flat layered color/emission without studio shadows; normal and specular response excluded from icon only.",
       "thumbnail_aspect": {
         "ratio": 1.0,
@@ -25215,7 +25229,9 @@
         "image": "TM COLOR DecoHillIce_D.dds",
         "reason": "recorded source texture"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "thumbnail_geometry": "Lit 32 m panel with authored BaseMaterial UV 0..1; native T opacity and projected terrain; effect badges preserved.",
+      "preview_alpha_revision": "2026.12.11-native-decohill-alpha-1"
     },
     {
       "id": "mat-8c4307da51ce2590903f6607",
@@ -26812,8 +26828,8 @@
       "preview_type": "Source texture",
       "usage": [
         "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
-        "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md."
+        "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md.",
+        "DecoHill overlay weight = native T texture alpha times Color vertex alpha. Materials Toolbox 0.4.28 detects missing Color (native default 1); stored alpha 0 reveals projected terrain. See docs/DECOHILL-ALPHA-REVIEW.md."
       ],
       "usage_tags": [
         "Projection",
@@ -26829,7 +26845,7 @@
         "gameplay": "None"
       },
       "preview_only": false,
-      "thumbnail_style": "terrain-C",
+      "thumbnail_style": "native-layer-panel",
       "thumbnail_sprite_sources": [
         {
           "atlas_source": "RedIsland/Media/Texture Decal/Image/Decals3D_D.dds",
@@ -26870,8 +26886,9 @@
           }
         }
       ],
-      "thumbnail_revision": "2026.11.26-terrain-insets-2",
-      "thumbnail_geometry": "Representative higher block and source sprites with ground shadow. Inset follows active UV decoration when enabled, otherwise projected-top colour; not the entire material stack."
+      "thumbnail_revision": "2026.12.11-native-decohill-alpha-1",
+      "thumbnail_geometry": "Lit 32 m panel with authored BaseMaterial UV 0..1; native T opacity and projected terrain; effect badges preserved.",
+      "preview_alpha_revision": "2026.12.11-native-decohill-alpha-1"
     },
     {
       "id": "mat-78cf2c81d6e25d05088d725d",
@@ -26879,8 +26896,8 @@
       "preview_type": "Source texture",
       "usage": [
         "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
-        "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md."
+        "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md.",
+        "DecoHill overlay weight = native T texture alpha times Color vertex alpha. Materials Toolbox 0.4.28 detects missing Color (native default 1); stored alpha 0 reveals projected terrain. See docs/DECOHILL-ALPHA-REVIEW.md."
       ],
       "usage_tags": [
         "Projection",
@@ -26896,7 +26913,7 @@
         "gameplay": "None"
       },
       "preview_only": false,
-      "thumbnail_style": "terrain-C",
+      "thumbnail_style": "native-layer-panel",
       "thumbnail_sprite_sources": [
         {
           "atlas_source": "RedIsland/Media/Texture Decal/Image/Decals3D_D.dds",
@@ -26937,8 +26954,9 @@
           }
         }
       ],
-      "thumbnail_revision": "2026.11.26-terrain-insets-2",
-      "thumbnail_geometry": "Representative higher block and source sprites with ground shadow. Inset follows active UV decoration when enabled, otherwise projected-top colour; not the entire material stack."
+      "thumbnail_revision": "2026.12.11-native-decohill-alpha-1",
+      "thumbnail_geometry": "Lit 32 m panel with authored BaseMaterial UV 0..1; native T opacity and projected terrain; effect badges preserved.",
+      "preview_alpha_revision": "2026.12.11-native-decohill-alpha-1"
     },
     {
       "id": "mat-1e3dcefce41cb580266fe24d",
@@ -35532,8 +35550,8 @@
       "preview_type": "Source texture",
       "usage": [
         "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
-        "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md."
+        "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md.",
+        "DecoHill overlay weight = native T texture alpha times Color vertex alpha. Materials Toolbox 0.4.28 detects missing Color (native default 1); stored alpha 0 reveals projected terrain. See docs/DECOHILL-ALPHA-REVIEW.md."
       ],
       "usage_tags": [
         "Projection",
@@ -35549,7 +35567,7 @@
         "gameplay": "None"
       },
       "preview_only": false,
-      "thumbnail_style": "terrain-C",
+      "thumbnail_style": "native-layer-panel",
       "thumbnail_sprite_sources": [
         {
           "atlas_source": "WhiteShore/Media/Texture/Image/DecalGrass_D.dds",
@@ -35590,8 +35608,9 @@
           }
         }
       ],
-      "thumbnail_revision": "2026.11.26-terrain-insets-2",
-      "thumbnail_geometry": "Representative higher block and source sprites with ground shadow. Inset follows active UV decoration when enabled, otherwise projected-top colour; not the entire material stack."
+      "thumbnail_revision": "2026.12.11-native-decohill-alpha-1",
+      "thumbnail_geometry": "Lit 32 m panel with authored BaseMaterial UV 0..1; native T opacity and projected terrain; effect badges preserved.",
+      "preview_alpha_revision": "2026.12.11-native-decohill-alpha-1"
     },
     {
       "id": "mat-195364fcc5a910d706fb5501",
@@ -35599,8 +35618,8 @@
       "preview_type": "Source texture",
       "usage": [
         "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
-        "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md."
+        "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md.",
+        "DecoHill overlay weight = native T texture alpha times Color vertex alpha. Materials Toolbox 0.4.28 detects missing Color (native default 1); stored alpha 0 reveals projected terrain. See docs/DECOHILL-ALPHA-REVIEW.md."
       ],
       "usage_tags": [
         "Projection",
@@ -35616,7 +35635,7 @@
         "gameplay": "None"
       },
       "preview_only": false,
-      "thumbnail_style": "terrain-C",
+      "thumbnail_style": "native-layer-panel",
       "thumbnail_sprite_sources": [
         {
           "atlas_source": "WhiteShore/Media/Texture/Image/DecalGrass_D.dds",
@@ -35657,8 +35676,9 @@
           }
         }
       ],
-      "thumbnail_revision": "2026.11.26-terrain-insets-2",
-      "thumbnail_geometry": "Representative higher block and source sprites with ground shadow. Inset follows active UV decoration when enabled, otherwise projected-top colour; not the entire material stack."
+      "thumbnail_revision": "2026.12.11-native-decohill-alpha-1",
+      "thumbnail_geometry": "Lit 32 m panel with authored BaseMaterial UV 0..1; native T opacity and projected terrain; effect badges preserved.",
+      "preview_alpha_revision": "2026.12.11-native-decohill-alpha-1"
     },
     {
       "id": "mat-566c81b5fde295261070219d",

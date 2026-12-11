@@ -36,3 +36,7 @@ Native `Tech3 Block PyPxz_Ids_Tex` descriptors bind terrain arrays and separate 
 The Blender adapter uses the original overlay images and native terrain-array layer names. It decodes overlay normal XY with the recovered 1.992188 scale and -0.992188 bias. Its tangent basis, normal interpolation, existing projection weighting, scale and terrain microdetail remain renderer approximations. Runtime lighting and baked shadows have not been independently revalidated in game for this refresh.
 
 Material thumbnails remain labelled source-image references with the existing effect symbols. Inspect the applied material or the example to see layer blending. No new customization letter badges are included.
+
+## December DecoHill correction
+
+The fourteen Hill/Hill2 materials now use automatic Color-alpha preview routing with Materials Toolbox 0.4.28. Missing Color means native alpha 1; stored alpha 0 reveals projected terrain. Three Hill2 DDS masks have been restored from the native game files. See [evidence and tester instructions](DECOHILL-ALPHA-REVIEW.md). Remote library only; offline editions remain unchanged.

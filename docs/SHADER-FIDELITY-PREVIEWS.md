@@ -56,3 +56,7 @@ Blender approximates the game's reflection/refraction render targets and foam li
 Material names, export links, gameplay/physics settings, asset identities, catalogues, saved thumbnails and existing effect badges are retained. No customization badges are added. ColorBlindness variants remain in **Complete → Preview only**: this preview update does not provide a new custom-texture export route.
 
 For decoded source evidence and remaining reconstruction limits, see [Shader fidelity review](SHADER-FIDELITY-REVIEW.md).
+
+## DecoHill native alpha correction
+
+[DecoHill alpha review](DECOHILL-ALPHA-REVIEW.md) supersedes older manual vertex-alpha instructions for the fourteen Hill/Hill2 variants. Use Toolbox 0.4.28 and freshly appended materials.

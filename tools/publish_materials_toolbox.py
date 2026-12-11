@@ -174,6 +174,37 @@ if hasattr(toolbox, 'settings'):
   assert settings.BACKUP not in material
   assert material.get('tm_asset_id')==asset_id
  print('PUBLIC_ALL_86_MASK_SETTINGS_PASSED')
+ if hasattr(toolbox, 'vertex_alpha'):
+  with bpy.data.libraries.load(LIBRARY,link=False) as (src,dst):
+   dst.materials=['TM_BlueBay_DecoHill2_asset']
+  reviewed=dst.materials[0]
+  assert reviewed['tm_deco_alpha_revision']==toolbox.vertex_alpha.REVISION
+  assert reviewed.node_tree.nodes['Deco native layer controls'].inputs['Automatic vertex alpha'].default_value==1
+  bpy.ops.mesh.primitive_plane_add(size=4)
+  probe=bpy.context.object;probe.data.materials.append(reviewed)
+  bpy.context.view_layer.update()
+  assert probe[toolbox.vertex_alpha.PROPERTY]==0
+  other=probe.data.color_attributes.new(name='Other',type='BYTE_COLOR',domain='POINT')
+  for item in other.data:item.color=(1,1,1,0)
+  probe.data.color_attributes.active_color=other
+  bpy.context.view_layer.update()
+  geo=toolbox.foliage.surfaces.surface(probe,bpy.context.evaluated_depsgraph_get(),{0},'WORLD')
+  assert all(corner is None for corner in geo[7])
+  color=probe.data.color_attributes.new(name='Color',type='FLOAT_COLOR',domain='CORNER')
+  probe.data.update();bpy.context.view_layer.update()
+  assert probe[toolbox.vertex_alpha.PROPERTY]==1
+  probe.data.color_attributes.remove(color);probe.data.update();bpy.context.view_layer.update()
+  assert probe[toolbox.vertex_alpha.PROPERTY]==0
+  import numpy as np
+  group=reviewed.node_tree.nodes['Deco native layer controls'];image=group.node_tree.nodes['Native TBaseColor - mesh UV only'].image
+  width,height=image.size;alpha=np.asarray(image.pixels[:]).reshape(height,width,4)[:,:,3]
+  sample=toolbox.foliage.surfaces.mask_for_material(reviewed,'WORLD')
+  for index,visible in [(np.argmin(alpha),True),(np.argmax(alpha),False)]:
+   y,x=divmod(int(index),width);u,v=(x+.5)/width,(y+.5)/height
+   assert sample(u,v,1)==visible
+   assert sample(u,v,0)
+  bpy.data.objects.remove(probe,do_unlink=True)
+  print('PUBLIC_NATIVE_DECOHILL_ALPHA_AND_FOLIAGE_MASK_PASSED')
  if hasattr(toolbox.workflow, 'consolidate'):
   # The animation section loaded local RoadTech already. Reuse the canonical
   # local material and add one equivalent duplicate to the same object.

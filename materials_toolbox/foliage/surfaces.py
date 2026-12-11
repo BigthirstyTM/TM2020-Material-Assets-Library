@@ -63,6 +63,10 @@ def mask_for_material(material, projection):
         if group and 'Use painted vertex alpha' in group.inputs:
             painted = group.inputs['Use painted vertex alpha'].default_value
             fallback = group.inputs['Fallback alpha'].default_value
+            # surface() supplies native default alpha 1 when Color is absent.
+            automatic = group.inputs.get('Automatic vertex alpha')
+            if automatic:
+                painted = painted * (1 - automatic.default_value) + automatic.default_value
             vertex_alpha = fallback * (1 - painted) + vertex_alpha * painted
         opacity *= vertex_alpha
         visibility = opacity if projection == 'UV' else 1.0 - opacity
@@ -97,7 +101,12 @@ def surface(obj, depsgraph, indices, projection):
         vertices = [evaluated.matrix_world @ v.co for v in mesh.vertices]
         uv = mesh.uv_layers.get('BaseMaterial') or mesh.uv_layers.active
         # Preserve per-corner alpha for interpolation at each candidate hit.
-        alpha = mesh.color_attributes.get('Color') or mesh.color_attributes.active_color
+        alpha = mesh.color_attributes.get('Color')
+        exact_color = any(obj.material_slots[i].material and
+                          obj.material_slots[i].material.get('tm_deco_alpha_revision')
+                          for i in indices)
+        if alpha is None and not exact_color:
+            alpha = mesh.color_attributes.active_color
         triangles, positions, world_triangles, normals, alphas, uv_triangles = [], [], [], [], [], []
         for triangle in mesh.loop_triangles:
             if triangle.material_index not in indices:

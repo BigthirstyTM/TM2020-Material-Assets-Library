@@ -1,0 +1,53 @@
+{
+  "revision": "2026.12.11-native-decohill-alpha-1",
+  "materials": [
+    "TM_BlueBay_DecoHill2_asset",
+    "TM_BlueBay_DecoHill_asset",
+    "TM_DecoHill2_asset",
+    "TM_DecoHill_asset",
+    "TM_GreenCoast_DecoHill2_asset",
+    "TM_GreenCoast_DecoHill_asset",
+    "TM_PlatformDirt_DecoHill2_asset",
+    "TM_PlatformDirt_DecoHill_asset",
+    "TM_PlatformIce_DecoHill2_asset",
+    "TM_PlatformIce_DecoHill_asset",
+    "TM_RedIsland_DecoHill2_asset",
+    "TM_RedIsland_DecoHill_asset",
+    "TM_WhiteShore_DecoHill2_asset",
+    "TM_WhiteShore_DecoHill_asset"
+  ],
+  "unique_images": 44,
+  "slot_uses": 142,
+  "repaired_textures": [
+    {
+      "source": "Stadium/Media/Texture/Image/DecoHill2_D.dds",
+      "sha256": "f2245c1e7207c6c3f528f5cc7aba4760570bc15b38241c904da43c6a4c58ab1b",
+      "previous_sha256": "9405adf91b527d2677fa8bb590c95ecaa1824976245a4a53a3031cade74d79e1",
+      "previous_format": "DXT1; alpha always 1",
+      "native_format": "DXT5; native opacity mask"
+    },
+    {
+      "source": "Stadium/Media/Texture/Image/DecoHillDirt2_D.dds",
+      "sha256": "a22133c5116149394a0299d561ef4a02ec7c44585357be1807d46a9f72ce79d2",
+      "previous_sha256": "26c7c2488bb259f0930bbe8bd799bf0eeffa4a7be43f76f6dea5966a5f410865",
+      "previous_format": "DXT1; alpha always 1",
+      "native_format": "DXT5; native opacity mask"
+    },
+    {
+      "source": "Stadium/Media/Texture/Image/DecoHillIce2_D.dds",
+      "sha256": "c25bf537bb67f7aa1dd2f6a5bae8901c3b626f8b7460c550666240ab98d01789",
+      "previous_sha256": "bc2038d7e0c358160bb7d853ec1eed3f418aee01962400ff351905c6b637d343",
+      "previous_format": "DXT1; alpha always 1",
+      "native_format": "DXT5; native opacity mask"
+    }
+  ],
+  "blend": "mix(projected_base, UV_overlay, T.alpha * Color.alpha)",
+  "missing_color_alpha": 1,
+  "export_readback": {
+    "Missing": "FFFFFFFF",
+    "Zero": "0088BBE0",
+    "Half": "7F88BBE0",
+    "One": "FF88BBE0"
+  },
+  "game_visual_match_verified": false
+}
