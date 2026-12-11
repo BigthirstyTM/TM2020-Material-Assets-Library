@@ -112,6 +112,14 @@ try:
  with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
   for rel,digest in pool.map(check_site,site_files):site_hashes[rel]=digest
  save(phase='verifying-native-install')
+ # Recreate the disposable installation profile on resume. The CLI refuses
+ # to install a package that is already current. Keep verified bundle caches.
+ profile_root=(out/'public-verification-profile').resolve()
+ assert profile_root.parent==out
+ for folder in ['config','repository','extensions','scripts','datafiles']:
+  target=(profile_root/folder).resolve()
+  assert target.parent==profile_root
+  if target.exists():shutil.rmtree(target)
  # A remote repository install is the same download/manifest path used after
  # Blender's native drag/drop prompts. No current user preferences are touched.
  blender('public-repo-add',['--command','extension','repo-add','--clear-all','--name','Trackmania Materials','--directory',out/'public-verification-profile/repository','--url',plan['repository_url'],'trackmania_materials_test'],factory=True)
