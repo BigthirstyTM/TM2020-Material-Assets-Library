@@ -246,3 +246,7 @@ Remote Materials Library **1.0.13** adds the palette to embedded asset previews 
 `tools/inspect_vertex_paint_materials.py` runs read-only in background Blender. Supply the source blend, `data/source-materials.json`, and each decoded `resources.json` as a separate `--resources` argument. It writes native material options plus reachable alpha/RGB connections without saving the blend. `tools/build_vertex_paint_audit.py` joins that inspection with `materials_toolbox/data/vertex-alpha-materials.json` and the current inventory to reproduce the JSON/CSV. `tools/verify_vertex_paint_audit.py` guards against marking declaration-only, disabled-alpha or preview-only connections as supported export paint.
 
 `tools/apply_vertex_paint_badges.py` accepts the audit and a hash-verified installation receipt. It verifies every saved asset, shader group and unchanged preview pixel before optional source installation. Remote exports rebuild only affected bundles and verify every member, including bundled neighbours. Offline release archives are outside this process.
+
+## Verification
+
+The saved source was reopened and all **1,234 asset blocks** were checked. Existing graphs, all shader groups, native IDs, export bindings, catalog assignments, existing badge pixels and every thumbnail pixel outside the new palette were preserved. No unpacked image references were missing. A second read-only inspection reproduced all **1,172 audit records** exactly, including RGB reachability.

@@ -78,5 +78,3 @@ if a.install:
         materials_only=873,complete=1172,preview_only=299,worlds=20,badges_added=len(targets),remote_changed=False,offline_packages_changed=False,verification=proof)
     (out/'installation.json').write_text(json.dumps(receipt,indent=2))
 print('VERTEXPAINT_BADGES_VERIFIED',len(targets),flush=True)
-
-
