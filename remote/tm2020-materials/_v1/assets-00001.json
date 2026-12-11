@@ -2097,8 +2097,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-148e25accfdd17bd415547ec.214d3983150fd609.webp",
-        "hash": "SHA256:214d3983150fd609859893a59e55f7111ebdd5e715954e76fccce2fa1b4868a6"
+        "url": "thumbnails/mat-148e25accfdd17bd415547ec.6e95d48c925b6fe2.webp",
+        "hash": "SHA256:6e95d48c925b6fe2a792b1a5a64eaf91dc8b9d3805447db6b39d6612356b550b"
       },
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
@@ -2111,9 +2111,10 @@
           "Export: Native binding",
           "Usage: Projection",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -2126,8 +2127,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-de31948b3602a6c9f5009e0e.db6ce29b6403a195.webp",
-        "hash": "SHA256:db6ce29b6403a195486c1f1e0b15fee9de6f041c396dcf2cad6a370271a58fd9"
+        "url": "thumbnails/mat-de31948b3602a6c9f5009e0e.aa6ba77f1883a8bc.webp",
+        "hash": "SHA256:aa6ba77f1883a8bcc2a006ae171d0ee97e7d8ff4323d70118305e0ac630182f3"
       },
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
@@ -2140,9 +2141,10 @@
           "Export: Native binding",
           "Usage: Projection",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -2155,8 +2157,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-8da978c212c94562d7083b30.eebb3100261d172c.webp",
-        "hash": "SHA256:eebb3100261d172c09658b78ee5f8d314ff7f8d2fe0a0921765374c051db38ca"
+        "url": "thumbnails/mat-8da978c212c94562d7083b30.bbf7252116a753c3.webp",
+        "hash": "SHA256:bbf7252116a753c395f84970d2b1d2ebcd703e271e28ff6eed3c1225a06d722e"
       },
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
@@ -2169,9 +2171,10 @@
           "Export: Native binding",
           "Usage: Projection",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. Vertex alpha: Color alpha 0 selects the projected base; alpha 1 adds the native UV overlay through its texture alpha."
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. Vertex alpha: Color alpha 0 selects the projected base; alpha 1 adds the native UV overlay through its texture alpha. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -2184,8 +2187,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-6875d6ee79d1c9a1c14f257e.619de5f081e82eed.webp",
-        "hash": "SHA256:619de5f081e82eed0789349ece81150825dc0bae24487bf44b9f674fa01f4fec"
+        "url": "thumbnails/mat-6875d6ee79d1c9a1c14f257e.913414e09345d0fc.webp",
+        "hash": "SHA256:913414e09345d0fcf6654fb6c3b729f3f443aa2351395b020272909828bea88d"
       },
       "meta": {
         "catalog_id": "48183039-150a-43d0-81be-3f3a4f0213b3",
@@ -2197,9 +2200,10 @@
           "Usage: Projection",
           "Usage: Vertex Color",
           "Usage: Animation",
-          "Evidence: Export readback inconclusive"
+          "Evidence: Export readback inconclusive",
+          "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Original requested icon retained; inspect Color vertex alpha and projected layers on the mesh. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass."
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Original requested icon retained; inspect Color vertex alpha and projected layers on the mesh. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -2212,8 +2216,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-109c7a5f6ada3d5c7626f340.2a9c8bc0085dc351.webp",
-        "hash": "SHA256:2a9c8bc0085dc351fb0ed368512983d6ad41d78d8b5283ec0fca831f10e2342b"
+        "url": "thumbnails/mat-109c7a5f6ada3d5c7626f340.3c118961285b901a.webp",
+        "hash": "SHA256:3c118961285b901a9ab38715a498c844d081a2f97bfe956c67845436a50add26"
       },
       "meta": {
         "catalog_id": "48183039-150a-43d0-81be-3f3a4f0213b3",
@@ -2225,9 +2229,10 @@
           "Usage: Projection",
           "Usage: Vertex Color",
           "Usage: Animation",
-          "Evidence: Export readback inconclusive"
+          "Evidence: Export readback inconclusive",
+          "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Original requested icon retained; inspect Color vertex alpha and projected layers on the mesh. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass."
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Original requested icon retained; inspect Color vertex alpha and projected layers on the mesh. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -2240,8 +2245,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-92756f7faf9d351a0c3631f6.cf7c20c48c7ec585.webp",
-        "hash": "SHA256:cf7c20c48c7ec585ae6e1809c82ec4eeb2b633c1a1e719ecb76e163545659c38"
+        "url": "thumbnails/mat-92756f7faf9d351a0c3631f6.1ce071be5410eb37.webp",
+        "hash": "SHA256:1ce071be5410eb37b3e1ec104d5d27453e210bc887bfa3e5dd7426027a44eee5"
       },
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
@@ -2254,9 +2259,10 @@
           "Export: Native binding",
           "Usage: Projection",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. Vertex alpha: Color alpha 0 selects the projected base; alpha 1 adds the native UV overlay through its texture alpha."
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. Vertex alpha: Color alpha 0 selects the projected base; alpha 1 adds the native UV overlay through its texture alpha. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -2269,8 +2275,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-e175b2586a2dc4191973299b.01e9bf4f0b95d38c.webp",
-        "hash": "SHA256:01e9bf4f0b95d38cb171b2262108bdfad4126b21320935ff74b9c28c52479583"
+        "url": "thumbnails/mat-e175b2586a2dc4191973299b.1cd4a66c8ea88533.webp",
+        "hash": "SHA256:1cd4a66c8ea88533ecfa8cc26df8f84c7569e61b02d3abde9d9c72d1d6938b82"
       },
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
@@ -2283,9 +2289,10 @@
           "Export: Native binding",
           "Usage: Projection",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. Vertex alpha: Color alpha 0 selects the projected base; alpha 1 adds the native UV overlay through its texture alpha."
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. Vertex alpha: Color alpha 0 selects the projected base; alpha 1 adds the native UV overlay through its texture alpha. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -2327,8 +2334,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-759680b85ec62fc093eccd10.3b37049d9da794c4.webp",
-        "hash": "SHA256:3b37049d9da794c49860ab30095b3ed58cc4dd474931591547ed50457c65e5cb"
+        "url": "thumbnails/mat-759680b85ec62fc093eccd10.f78e794299293dfe.webp",
+        "hash": "SHA256:f78e794299293dfe5ee6ba7ea413bcce03bdf0028c631d17189dcc6eb1e4828e"
       },
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
@@ -2341,9 +2348,10 @@
           "Physics: Grass",
           "Preview: Source texture",
           "Usage: Animation",
-          "Usage: Projection"
+          "Usage: Projection",
+          "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -2356,8 +2364,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-14b29775b1e024e6a7a2210b.9a7fa6c4ddca7b03.webp",
-        "hash": "SHA256:9a7fa6c4ddca7b03d3aa55ed5dadd70144b911dcde2171e8390938ee3e7d0829"
+        "url": "thumbnails/mat-14b29775b1e024e6a7a2210b.d576e08a4193d22c.webp",
+        "hash": "SHA256:d576e08a4193d22c0a0e9b90353abf961577da28f07c0766ea8c1ec6504854c0"
       },
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
@@ -2370,9 +2378,10 @@
           "Physics: Grass",
           "Preview: Source texture",
           "Usage: Animation",
-          "Usage: Projection"
+          "Usage: Projection",
+          "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -2417,8 +2426,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-9d76b946e607dfa4cff5d21b.3d925caafb383d75.webp",
-        "hash": "SHA256:3d925caafb383d7544363b0fe21c2baf0540a175b48b961b70fc869e21917c55"
+        "url": "thumbnails/mat-9d76b946e607dfa4cff5d21b.e7980e1fc888ee4b.webp",
+        "hash": "SHA256:e7980e1fc888ee4b627f00f69ac5c6c0420ee46f5ce8be7174c0ce7965b6950a"
       },
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
@@ -2431,9 +2440,10 @@
           "Export: Native binding",
           "Usage: Projection",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. Vertex alpha: Color alpha 0 selects the projected base; alpha 1 adds the native UV overlay through its texture alpha."
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. Vertex alpha: Color alpha 0 selects the projected base; alpha 1 adds the native UV overlay through its texture alpha. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -2475,8 +2485,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-8ccaaeadbf8b5fe1a9cccc7a.5c83e45674b801ac.webp",
-        "hash": "SHA256:5c83e45674b801acc39557469db29f3c0d33b8f994b74a2c7cbfeea099b0ef0e"
+        "url": "thumbnails/mat-8ccaaeadbf8b5fe1a9cccc7a.5338b35b412d51e7.webp",
+        "hash": "SHA256:5338b35b412d51e72aa37af6fa70f6bedca88bc54ecd21840070184aa13abba0"
       },
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
@@ -2489,9 +2499,10 @@
           "Export: Native binding",
           "Usage: Projection",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. Vertex alpha: Color alpha 0 selects the projected base; alpha 1 adds the native UV overlay through its texture alpha."
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. Vertex alpha: Color alpha 0 selects the projected base; alpha 1 adds the native UV overlay through its texture alpha. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -2504,8 +2515,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-f848d041e80822c6480934c3.ef1bbd6c6b28414e.webp",
-        "hash": "SHA256:ef1bbd6c6b28414e2d13c66057d15e8f9ee2d8fa26d498e2a8f24aeb4b741432"
+        "url": "thumbnails/mat-f848d041e80822c6480934c3.fe1ad07e7afe7407.webp",
+        "hash": "SHA256:fe1ad07e7afe74078e601228ce0a6e53b1f24543db3a81fc36634eef00c7a48c"
       },
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
@@ -2518,9 +2529,10 @@
           "Export: Native binding",
           "Usage: Projection",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -3335,8 +3347,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-8895c261ae1f861fa734a568.9691e28747cf40ca.webp",
-        "hash": "SHA256:9691e28747cf40cad7493ee719f55d3534991e46a7ab13836c16c3ca9051b1be"
+        "url": "thumbnails/mat-8895c261ae1f861fa734a568.d501add12d503ca6.webp",
+        "hash": "SHA256:d501add12d503ca6b76d3d6e6de1402a694508a18b7137f5494f25f4e48ac82a"
       },
       "meta": {
         "catalog_id": "e6a3d904-d2ba-4c54-bdbf-f106dae819fb",
@@ -3347,9 +3359,10 @@
           "Export: Native binding",
           "Usage: Projection",
           "Usage: Animation",
-          "Evidence: Export readback inconclusive"
+          "Evidence: Export readback inconclusive",
+          "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass."
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: RGB (native channel; preview connection missing)"
       }
     },
     {
@@ -3362,8 +3375,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-76f65b322ecb848c22ed59bd.309642534ed91e43.webp",
-        "hash": "SHA256:309642534ed91e433fc879270344d90f7a4981c2dd30ae0e1fa19d0f9ac4b777"
+        "url": "thumbnails/mat-76f65b322ecb848c22ed59bd.377ba8c9418aaeb7.webp",
+        "hash": "SHA256:377ba8c9418aaeb75e4fddb4415693291c74b4f185cbecef8a9f288766d4fdbf"
       },
       "meta": {
         "catalog_id": "e6a3d904-d2ba-4c54-bdbf-f106dae819fb",
@@ -3375,9 +3388,10 @@
           "Usage: Projection",
           "Usage: Vertex Color",
           "Usage: Animation",
-          "Evidence: Export readback inconclusive"
+          "Evidence: Export readback inconclusive",
+          "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass."
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -3390,8 +3404,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-704923591fc657297bb49939.3a03a2a291f91174.webp",
-        "hash": "SHA256:3a03a2a291f911745c5a06da093d2a79cbdf593f32a2f18c3a2f0cbc9a5de5ae"
+        "url": "thumbnails/mat-704923591fc657297bb49939.3b25194c353098d9.webp",
+        "hash": "SHA256:3b25194c353098d9dddc2eda0b5417766413c2e43e67053a471a2dc474a401a3"
       },
       "meta": {
         "catalog_id": "e6a3d904-d2ba-4c54-bdbf-f106dae819fb",
@@ -3403,9 +3417,10 @@
           "Usage: Projection",
           "Usage: Vertex Color",
           "Usage: Animation",
-          "Evidence: Export readback inconclusive"
+          "Evidence: Export readback inconclusive",
+          "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass."
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -3447,8 +3462,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-718ef8d273ef44ebb79d0c19.dee695fdc9a2795f.webp",
-        "hash": "SHA256:dee695fdc9a2795fc7ada8b964c77b19a81449bba34098dba08ad7f8ba993619"
+        "url": "thumbnails/mat-718ef8d273ef44ebb79d0c19.fa3c5f52cb3efb56.webp",
+        "hash": "SHA256:fa3c5f52cb3efb561d4832e34412b1233c668b301193d574019ed01f8444e8a8"
       },
       "meta": {
         "catalog_id": "f564fd12-ae40-52c4-a3eb-af99e4b3268a",
@@ -3461,9 +3476,10 @@
           "Physics: Sand",
           "Preview: Source texture",
           "Usage: Animation",
-          "Usage: Projection"
+          "Usage: Projection",
+          "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -3476,8 +3492,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-78cf2c81d6e25d05088d725d.afdf268e11752fa7.webp",
-        "hash": "SHA256:afdf268e11752fa73e46e52e7860b9601d81fff027e1cbd0efbd38025a916114"
+        "url": "thumbnails/mat-78cf2c81d6e25d05088d725d.f106aedfb76ecf01.webp",
+        "hash": "SHA256:f106aedfb76ecf017341d14a2f81219aac39960b9433b08d86888023165578a6"
       },
       "meta": {
         "catalog_id": "f564fd12-ae40-52c4-a3eb-af99e4b3268a",
@@ -3490,9 +3506,10 @@
           "Physics: Sand",
           "Preview: Source texture",
           "Usage: Animation",
-          "Usage: Projection"
+          "Usage: Projection",
+          "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -3505,8 +3522,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-8cb03483409f75268e5e96a8.bab1910df2f16cc9.webp",
-        "hash": "SHA256:bab1910df2f16cc946ea5939dd30dad745b9104cf6e21babca6a5c204c2fde12"
+        "url": "thumbnails/mat-8cb03483409f75268e5e96a8.96d4bdd5854c6502.webp",
+        "hash": "SHA256:96d4bdd5854c65023dfd46a17928cf8910123cba5586082ab57483c96572e676"
       },
       "meta": {
         "catalog_id": "f564fd12-ae40-52c4-a3eb-af99e4b3268a",
@@ -3519,9 +3536,10 @@
           "Export: Native binding",
           "Usage: Projection",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. Vertex alpha: Color alpha 0 selects the projected base; alpha 1 adds the native UV overlay through its texture alpha."
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. Vertex alpha: Color alpha 0 selects the projected base; alpha 1 adds the native UV overlay through its texture alpha. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -3534,8 +3552,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3ea9e19e62f7f16aacb0f4a1.8a721dde6c8b4541.webp",
-        "hash": "SHA256:8a721dde6c8b4541c7c3ad03040463cc78bfe43791cd387c16c76beb7df835b5"
+        "url": "thumbnails/mat-3ea9e19e62f7f16aacb0f4a1.aec273cba188accd.webp",
+        "hash": "SHA256:aec273cba188accdf6206bdbe547f43489ca9e096b239f74975ca47e519d0ac5"
       },
       "meta": {
         "catalog_id": "f564fd12-ae40-52c4-a3eb-af99e4b3268a",
@@ -3548,9 +3566,10 @@
           "Export: Native binding",
           "Usage: Projection",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. Vertex alpha: Color alpha 0 selects the projected base; alpha 1 adds the native UV overlay through its texture alpha."
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. Vertex alpha: Color alpha 0 selects the projected base; alpha 1 adds the native UV overlay through its texture alpha. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -3592,8 +3611,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-8b0d928d2bfb69045f674d00.96ffd0a71c267a66.webp",
-        "hash": "SHA256:96ffd0a71c267a661e50b52b333328243a2b530130f354da9fee275552a8cbaa"
+        "url": "thumbnails/mat-8b0d928d2bfb69045f674d00.a0af0609d0809407.webp",
+        "hash": "SHA256:a0af0609d0809407be3fb88bbba1421c4a8fc33a0969401212a683de910d3d99"
       },
       "meta": {
         "catalog_id": "f564fd12-ae40-52c4-a3eb-af99e4b3268a",
@@ -3606,9 +3625,10 @@
           "Export: Native binding",
           "Usage: Projection",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. Vertex alpha: Color alpha 0 selects the projected base; alpha 1 adds the native UV overlay through its texture alpha."
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. Vertex alpha: Color alpha 0 selects the projected base; alpha 1 adds the native UV overlay through its texture alpha. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -3682,10 +3702,10 @@
     },
     {
       "path": "materials/bundle-0016.blend",
-      "size_in_bytes": 636616555,
-      "hash": "SHA256:af53b6fc8b41bd4a0e094e28b6d5655b500ee1feda579b9bb83defe5684e91d6",
+      "size_in_bytes": 636765578,
+      "hash": "SHA256:66d65868ea83508ce1c2755e7368a46efbbe870246d6d3f04bd789f557c52bb3",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0016.af53b6fc8b41bd4a.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0016.66d65868ea83508c.blend"
     },
     {
       "path": "materials/bundle-0017.blend",
@@ -3717,10 +3737,10 @@
     },
     {
       "path": "materials/bundle-0021.blend",
-      "size_in_bytes": 585664532,
-      "hash": "SHA256:1818bdadfa709308412fafec44d70936482ff58ab10a856dd229b1b026eafb61",
+      "size_in_bytes": 585692075,
+      "hash": "SHA256:73651c5ecdb3e6a9acdb0e72b1d1edd4d1d3c6abeb22e64dd7e072d2eea6bcd8",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0021.1818bdadfa709308.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0021.73651c5ecdb3e6a9.blend"
     }
   ]
 }

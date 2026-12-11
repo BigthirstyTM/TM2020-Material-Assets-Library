@@ -994,8 +994,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-f64b68793a96493bb7c3d6f6.5560cb228f5e3ef7.webp",
-        "hash": "SHA256:5560cb228f5e3ef72c474cb8e55d063bddd57c36f28f5a7c3cc7525de2470d76"
+        "url": "thumbnails/mat-f64b68793a96493bb7c3d6f6.951317b134ecbe6e.webp",
+        "hash": "SHA256:951317b134ecbe6ec003e9dc5eb690b7477e5d1bd65146ad6cac49e61dd79dbc"
       },
       "meta": {
         "catalog_id": "f8e02114-07fa-42a2-a58c-350bb6b25694",
@@ -1007,9 +1007,10 @@
           "Usage: Vertex Color",
           "Usage: Animation",
           "Usage: Additive",
-          "Evidence: Export readback inconclusive"
+          "Evidence: Export readback inconclusive",
+          "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Source texture | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Transparent plus emission; black adds no light. Native soft-depth and exact game tonemapping remain approximate. | Vertex Tint Amount: 0 uses the original image, 1 multiplies by the Color attribute RGB; not the exact native vertex/depth formula. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass."
+        "description": "Native binding established | Preview: Source texture | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Transparent plus emission; black adds no light. Native soft-depth and exact game tonemapping remain approximate. | Vertex Tint Amount: 0 uses the original image, 1 multiplies by the Color attribute RGB; not the exact native vertex/depth formula. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: RGB (preview connected)"
       }
     },
     {
@@ -1071,8 +1072,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-f70b3d8cc4e94a624c33d255.5f53a9c50fd5128f.webp",
-        "hash": "SHA256:5f53a9c50fd5128fddb359313752824a46abe8b10ae80d25fb0def53432d4122"
+        "url": "thumbnails/mat-f70b3d8cc4e94a624c33d255.681f9a292622eeae.webp",
+        "hash": "SHA256:681f9a292622eeae65ed53dd75e48c6ae491d568d2d8bda28fa8b495667139c9"
       },
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
@@ -1086,10 +1087,11 @@
           "Export: Native binding",
           "Usage: Projection",
           "Usage: Animation",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Vertex paint"
         ],
         "author": "Ubisoft Nadeo (source textures)",
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Vertex paint: Alpha (native channel; preview connection missing)"
       }
     },
     {
@@ -1130,8 +1132,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-f859f1fe5c97285e14ad7e08.db47cf7a478ac169.webp",
-        "hash": "SHA256:db47cf7a478ac1693863428e88874b2ffe14725e5761ebcf0797cdc2fea6a483"
+        "url": "thumbnails/mat-f859f1fe5c97285e14ad7e08.e1e8b6d9b37b14ab.webp",
+        "hash": "SHA256:e1e8b6d9b37b14abaf3d8b1c633ac6061e9cda8b84b06f9d29227016ff45d1eb"
       },
       "meta": {
         "catalog_id": "2a0112fe-4670-4884-b463-b156ef68121d",
@@ -1143,9 +1145,10 @@
           "Usage: Projection",
           "Usage: Animation",
           "Usage: Customizable",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Vertex paint"
         ],
-        "description": "Native binding established | Preview: Native editor icon | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Template inputs can need an assigned source texture; Blender controls do not automatically become native game parameters."
+        "description": "Native binding established | Preview: Native editor icon | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Template inputs can need an assigned source texture; Blender controls do not automatically become native game parameters. | Vertex paint: RGB (native channel; preview connection missing)"
       }
     },
     {
@@ -2333,17 +2336,18 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-143e1b9fcd2a787a03da3443.b4350eb5fc1467aa.webp",
-        "hash": "SHA256:b4350eb5fc1467aa5ddd1b12f7c130bc224052189d6b088a599e9144eafae4e5"
+        "url": "thumbnails/mat-143e1b9fcd2a787a03da3443.0fd2102b6c7349e4.webp",
+        "hash": "SHA256:0fd2102b6c7349e408ca74cdd59dfa4121a6687a6ae2870ddbd95f4169813b14"
       },
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
         "tags": [
           "BlueBay",
           "Evidence: decoded shader",
-          "Game checked: vista fixture"
+          "Game checked: vista fixture",
+          "Vertex paint"
         ],
-        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: BlueBay/Media/Material/TransitionRocksToCliffPxz.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults."
+        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: BlueBay/Media/Material/TransitionRocksToCliffPxz.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -2356,17 +2360,18 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-1fc435c9aea1488d93cec0a1.6dd09773e0b5f097.webp",
-        "hash": "SHA256:6dd09773e0b5f097870e938dd2d69db20457a39096a6991b8313893cfbacb7ff"
+        "url": "thumbnails/mat-1fc435c9aea1488d93cec0a1.c2bcea457a1dd417.webp",
+        "hash": "SHA256:c2bcea457a1dd4178ebb66cefc5cad8d7479b261094db83933f4b52021a9dfe4"
       },
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
         "tags": [
           "BlueBay",
           "Evidence: decoded shader",
-          "Game checked: vista fixture"
+          "Game checked: vista fixture",
+          "Vertex paint"
         ],
-        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: BlueBay/Media/Material/TransitionRocksToRocksTop.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults."
+        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: BlueBay/Media/Material/TransitionRocksToRocksTop.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -2379,17 +2384,18 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-c45534758832a24eb5c13f81.0b9ad835e1410e8e.webp",
-        "hash": "SHA256:0b9ad835e1410e8eac4e4090027df2ed8cdbbd961c85c6040f674d7c4fedabfd"
+        "url": "thumbnails/mat-c45534758832a24eb5c13f81.46363fad41f2d431.webp",
+        "hash": "SHA256:46363fad41f2d43133c94a3f7aa4da2856ada569096d3118fad9c822e422d7ed"
       },
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
         "tags": [
           "BlueBay",
           "Evidence: decoded shader",
-          "Game checked: vista fixture"
+          "Game checked: vista fixture",
+          "Vertex paint"
         ],
-        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: BlueBay/Media/Material/TransitionRocksToSand.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults."
+        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: BlueBay/Media/Material/TransitionRocksToSand.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -2402,17 +2408,18 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-e7ec2fcf3df64e35e3e610d8.c1f1f9a0ff603cc8.webp",
-        "hash": "SHA256:c1f1f9a0ff603cc8f42fe925553a56de83e6a9e95df3c2dfae613da903d7beca"
+        "url": "thumbnails/mat-e7ec2fcf3df64e35e3e610d8.771b1cc824a80906.webp",
+        "hash": "SHA256:771b1cc824a809061bec23996f3d8cde2335dbac143449ce9680d9fb43dd2430"
       },
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
         "tags": [
           "BlueBay",
           "Evidence: decoded shader",
-          "Game checked: vista fixture"
+          "Game checked: vista fixture",
+          "Vertex paint"
         ],
-        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: BlueBay/Media/Material/TransitionRocksToSeaFloor.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults."
+        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: BlueBay/Media/Material/TransitionRocksToSeaFloor.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -2425,17 +2432,18 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-ecbb5488132af117c48186f0.24ab18befa9cdf5a.webp",
-        "hash": "SHA256:24ab18befa9cdf5aa9dfbc621e3da274f3fa4aff28c628b427e58e0b9ad1a989"
+        "url": "thumbnails/mat-ecbb5488132af117c48186f0.4050161177e3b706.webp",
+        "hash": "SHA256:4050161177e3b70619c7c3a8f1ea5cac09b2276f04ad64e9fd2a7078ce421f23"
       },
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
         "tags": [
           "BlueBay",
           "Evidence: decoded shader",
-          "Game checked: vista fixture"
+          "Game checked: vista fixture",
+          "Vertex paint"
         ],
-        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: BlueBay/Media/Material/TransitionToCliffPxz.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults."
+        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: BlueBay/Media/Material/TransitionToCliffPxz.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -2448,17 +2456,18 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-571f05aff81524e14e97c6c0.cdad5983be7c85b3.webp",
-        "hash": "SHA256:cdad5983be7c85b3aed1f5ccb399a8c26fcacb76c0cc83180af5a5c945065b18"
+        "url": "thumbnails/mat-571f05aff81524e14e97c6c0.2ac70d983d84fa8f.webp",
+        "hash": "SHA256:2ac70d983d84fa8fb3df036c7ff52c5adb90d40b82734dbd9b851e396a057750"
       },
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
         "tags": [
           "BlueBay",
           "Evidence: decoded shader",
-          "Game checked: vista fixture"
+          "Game checked: vista fixture",
+          "Vertex paint"
         ],
-        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: BlueBay/Media/Material/TransitionToSand.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults."
+        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: BlueBay/Media/Material/TransitionToSand.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -2471,17 +2480,18 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-83b512d8dd83496afb1af63b.b1298d2cda9eefe5.webp",
-        "hash": "SHA256:b1298d2cda9eefe5d07ced6e86dcfad6170ce47f2469ed1a555e123a9f1da4ed"
+        "url": "thumbnails/mat-83b512d8dd83496afb1af63b.df5b85db4a717de4.webp",
+        "hash": "SHA256:df5b85db4a717de45ebe6fc4ab2d680c16ee09d0e4bfe278545a87aa1a7c2206"
       },
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
         "tags": [
           "BlueBay",
           "Evidence: decoded shader",
-          "Game checked: vista fixture"
+          "Game checked: vista fixture",
+          "Vertex paint"
         ],
-        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: BlueBay/Media/Material/TransitionToSeaFloor.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults."
+        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: BlueBay/Media/Material/TransitionToSeaFloor.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -2494,17 +2504,18 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-34871bc26303a75246d91a25.0c9439c80efd3704.webp",
-        "hash": "SHA256:0c9439c80efd3704f9cb670419465543faa3f750c9a95e540db7d9793f6c6cb2"
+        "url": "thumbnails/mat-34871bc26303a75246d91a25.135f5805c7242f06.webp",
+        "hash": "SHA256:135f5805c7242f068fdabace58a8d46cda6b0aaf744eb8fc67c6052113521e98"
       },
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
         "tags": [
           "GreenCoast",
           "Evidence: decoded shader",
-          "Game checked: vista fixture"
+          "Game checked: vista fixture",
+          "Vertex paint"
         ],
-        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: GreenCoast/Media/Material/CliffTransition2ToCliff3.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults."
+        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: GreenCoast/Media/Material/CliffTransition2ToCliff3.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -2517,17 +2528,18 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-f8f20b5f539364fbe8cd83ac.062c6b878730dd27.webp",
-        "hash": "SHA256:062c6b878730dd279307d1faa60109f0bbd5bd358410c571452461f12153bb70"
+        "url": "thumbnails/mat-f8f20b5f539364fbe8cd83ac.684e865423188570.webp",
+        "hash": "SHA256:684e865423188570570a459ab8461415b380981d80c703a19f86fe8521370986"
       },
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
         "tags": [
           "GreenCoast",
           "Evidence: decoded shader",
-          "Game checked: vista fixture"
+          "Game checked: vista fixture",
+          "Vertex paint"
         ],
-        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: GreenCoast/Media/Material/CliffTransitionToCliff2.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults."
+        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: GreenCoast/Media/Material/CliffTransitionToCliff2.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -2634,17 +2646,18 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-cfebac2c992acb7dc3b53d18.4ef32e531a33402e.webp",
-        "hash": "SHA256:4ef32e531a33402e37c3a63fcaf0605c82d74e27f59397a21394d309126bd2be"
+        "url": "thumbnails/mat-cfebac2c992acb7dc3b53d18.2e12443990e73831.webp",
+        "hash": "SHA256:2e12443990e7383122aa9ecb7ed5de23ea350ff6d05fec5627c3d096fa1ce833"
       },
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
         "tags": [
           "GreenCoast",
           "Evidence: decoded shader",
-          "Game checked: vista fixture"
+          "Game checked: vista fixture",
+          "Vertex paint"
         ],
-        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: GreenCoast/Media/Material/LakeShoreToLake.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults."
+        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: GreenCoast/Media/Material/LakeShoreToLake.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -2985,17 +2998,18 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-89a47257852869826315ce4c.5247cf5e3da3e21b.webp",
-        "hash": "SHA256:5247cf5e3da3e21bfae19cc2aecf557b8730a1de5f9150d37b51ed76c109d801"
+        "url": "thumbnails/mat-89a47257852869826315ce4c.8be211485eff76c9.webp",
+        "hash": "SHA256:8be211485eff76c9c4e2d8d36b4c432a2ade3d61bbe1bb0946b7be7c2a557ce8"
       },
       "meta": {
         "catalog_id": "f564fd12-ae40-52c4-a3eb-af99e4b3268a",
         "tags": [
           "RedIsland",
           "Evidence: decoded shader",
-          "Game checked: vista fixture"
+          "Game checked: vista fixture",
+          "Vertex paint"
         ],
-        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: RedIsland/Media/Material/DetailsRocksToCliff2.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults."
+        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: RedIsland/Media/Material/DetailsRocksToCliff2.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -3008,17 +3022,18 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-163a920673af43976ae1e2a3.61ee7e4fba633aa9.webp",
-        "hash": "SHA256:61ee7e4fba633aa90ac786d201f40f7a358a9effbb520b4ef50d797752ce7c1d"
+        "url": "thumbnails/mat-163a920673af43976ae1e2a3.e5f0e7aa0116b8e5.webp",
+        "hash": "SHA256:e5f0e7aa0116b8e5d2d8647a7ae336a6718d6175f3e1422af5d6c1ec061a8258"
       },
       "meta": {
         "catalog_id": "f564fd12-ae40-52c4-a3eb-af99e4b3268a",
         "tags": [
           "RedIsland",
           "Evidence: decoded shader",
-          "Game checked: vista fixture"
+          "Game checked: vista fixture",
+          "Vertex paint"
         ],
-        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: RedIsland/Media/Material/RiverSideToLakeBottom.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults."
+        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: RedIsland/Media/Material/RiverSideToLakeBottom.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -3409,17 +3424,18 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-1653573528a9395ce699514b.1e3faf69d71bfb0f.webp",
-        "hash": "SHA256:1e3faf69d71bfb0fb9f19c8af73b4b4df82b2caf276b889c26a0dc279c3abd26"
+        "url": "thumbnails/mat-1653573528a9395ce699514b.328e63d950713e6f.webp",
+        "hash": "SHA256:328e63d950713e6f59d52e3ea97f4fb51f03e5467254c6256f34bf135cecb258"
       },
       "meta": {
         "catalog_id": "88140e75-473a-545f-9237-7f51744ca682",
         "tags": [
           "WhiteShore",
           "Evidence: decoded shader",
-          "Game checked: vista fixture"
+          "Game checked: vista fixture",
+          "Vertex paint"
         ],
-        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: WhiteShore/Media/Material/WaterShoreRockyToWaterBottom.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults."
+        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: WhiteShore/Media/Material/WaterShoreRockyToWaterBottom.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults. | Vertex paint: Alpha (preview connected)"
       }
     },
     {
@@ -3432,27 +3448,28 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-5b2ead6ea0318328a7f20923.836077c30512fa8f.webp",
-        "hash": "SHA256:836077c30512fa8f8cf5c25fd02ff344e2a040868e263e51995499e3b11606d2"
+        "url": "thumbnails/mat-5b2ead6ea0318328a7f20923.0fb84f1668a38d0a.webp",
+        "hash": "SHA256:0fb84f1668a38d0ad0b0ad4d6e2802e4b011fbbed33e78011dc99f6ee799620f"
       },
       "meta": {
         "catalog_id": "88140e75-473a-545f-9237-7f51744ca682",
         "tags": [
           "WhiteShore",
           "Evidence: decoded shader",
-          "Game checked: vista fixture"
+          "Game checked: vista fixture",
+          "Vertex paint"
         ],
-        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: WhiteShore/Media/Material/WaterShoreToWaterBottom.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults."
+        "description": "Native-linked vista material. Tested source + embedded item; visually confirmed by user. Source: WhiteShore/Media/Material/WaterShoreToWaterBottom.Material.Gbx. Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters. UV transition uses source texture alpha multiplied by Color vertex alpha. Missing Color attributes use Blender defaults. | Vertex paint: Alpha (preview connected)"
       }
     }
   ],
   "files": [
     {
       "path": "materials/bundle-0093.blend",
-      "size_in_bytes": 2939532,
-      "hash": "SHA256:a5e9c4217954397297ec810bbd863acda64b315e0fbf3c98a6e8867a61e5305f",
+      "size_in_bytes": 2941260,
+      "hash": "SHA256:48cba3a75cb3c11b1bb95f3c5cee4be24456ecad8e8fc23446511177ca459a2c",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0093.a5e9c42179543972.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0093.48cba3a75cb3c11b.blend"
     },
     {
       "path": "materials/bundle-0094.blend",
@@ -3463,17 +3480,17 @@
     },
     {
       "path": "materials/bundle-0095.blend",
-      "size_in_bytes": 36851674,
-      "hash": "SHA256:e866f0c62d921efbf47f1c1018f56ffc3c80a2f6d4fd158667881c3cf2ef1eef",
+      "size_in_bytes": 36867062,
+      "hash": "SHA256:60008316a557204afeb5ffc8a4120b4ca02f578b66ff233509bd8ec61b09ae54",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0095.e866f0c62d921efb.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0095.60008316a557204a.blend"
     },
     {
       "path": "materials/bundle-0096.blend",
-      "size_in_bytes": 4283748,
-      "hash": "SHA256:4673eb8a6991f38283edebcabca34e6e55fcb696354e39c4bff9523e8dc175ce",
+      "size_in_bytes": 4284479,
+      "hash": "SHA256:06de83266b3e395663e2f930e2e9b9118e070a6a67f093c6ffc7e5a460b9848d",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0096.4673eb8a6991f382.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0096.06de83266b3e3956.blend"
     },
     {
       "path": "materials/bundle-0097.blend",
@@ -3631,31 +3648,31 @@
     },
     {
       "path": "materials/bundle-0119.blend",
-      "size_in_bytes": 206699816,
-      "hash": "SHA256:9c63e7e72fc6b25e3749c6048c21d8a006fb47bf91998a1216aba70166347ad7",
+      "size_in_bytes": 206682461,
+      "hash": "SHA256:1a88682c8f76560c812c242570bfe2e750325e03597f8c38ea979d94cd6aafcd",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0119.9c63e7e72fc6b25e.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0119.1a88682c8f76560c.blend"
     },
     {
       "path": "materials/bundle-0120.blend",
-      "size_in_bytes": 213437207,
-      "hash": "SHA256:478a945736360eed552bed4c9b647d82370998f2d36617240e9b426c5f57d1db",
+      "size_in_bytes": 213445294,
+      "hash": "SHA256:f9e21441fb5d1a44f34291bdb3248ad1fef81d0e2158bda5de510d2c4a878889",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0120.478a945736360eed.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0120.f9e21441fb5d1a44.blend"
     },
     {
       "path": "materials/bundle-0121.blend",
-      "size_in_bytes": 321020050,
-      "hash": "SHA256:22c8ba12a8da38c61c36ed5b8bfebccec796bbfa8125dc7078a72863edcebab0",
+      "size_in_bytes": 321010075,
+      "hash": "SHA256:bf66c9060ee0e02739c317be44454efc1ca76afbb1cf7818254cce7a3b3bb09a",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0121.22c8ba12a8da38c6.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0121.bf66c9060ee0e027.blend"
     },
     {
       "path": "materials/bundle-0122.blend",
-      "size_in_bytes": 143672797,
-      "hash": "SHA256:7573409c761dc396d7d7cfc43d2f879d0e59d5df0b0e776acad7e798b064d20b",
+      "size_in_bytes": 143684192,
+      "hash": "SHA256:611997b67bad20d16fb3160d0e26b0d3d4087c37a8d4fea4bde0d6a08cd4bb84",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0122.7573409c761dc396.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0122.611997b67bad20d1.blend"
     }
   ]
 }
