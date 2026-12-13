@@ -120,6 +120,9 @@ for spec in specs:
   image_markup=f'<picture><source media="(prefers-reduced-motion: reduce)" srcset="{html.escape(poster)}"><img class="material-example" loading="lazy" src="{html.escape(animated)}" alt="{html.escape(label)} — animated Blender material preview"></picture>'
  samples.append(f'<figure>{image_markup}<figcaption><h3>{symbol_markup}{html.escape(spec["title"])}</h3><p>{html.escape(spec["description"])}</p><small>{html.escape(label)}</small></figcaption></figure>')
 
+ if spec['badge']=='vertex_paint':
+  samples[-1]=(Path(__file__).resolve().parents[1]/'docs/remote-vertex-paint-card.html').read_text(encoding='utf-8')
+
 # Keep the illustrated flipbook legend beside the vertex-paint example.
 source_docs=Path(__file__).resolve().parents[1]/'docs'
 samples.append((source_docs/'remote-flipbook-card.html').read_text(encoding='utf-8'))

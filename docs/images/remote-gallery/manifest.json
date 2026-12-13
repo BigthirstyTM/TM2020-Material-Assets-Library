@@ -18,5 +18,19 @@
     "source": "Blender 5.3 source-informed parallax material; camera oscillates +/-32 degrees over 8 seconds; square centre crop; +0.65 stop presentation exposure; website only",
     "exposure_stops": 0.65,
     "frame_duration_ms": 222
+  },
+  "TM_DecoHill_asset": {
+    "file": "vertex-paint.22c3e00dfee0.webp",
+    "sha256": "22c3e00dfee027a2623696e9da0b348c8e5dacd37563259a61d7be96559ecd67",
+    "poster": "vertex-paint-still.a4f8993fb6ab.webp",
+    "poster_sha256": "a4f8993fb6ab95495aa53aec97887efb0ab571ef78b60c75d2f903dd531fc013",
+    "source": "Actual DecoHill shader rendered with a spatially painted Color vertex-alpha attribute on a subdivided mesh; flat thumbnail shading; authored wood UV region; brush cursor added for presentation. Website only."
+  },
+  "TM_Chrono-00-00-01_asset": {
+    "file": "flipbook-chrono.58b383a79a53.webp",
+    "sha256": "58b383a79a53607ab7327f55de677af1cf7139fb098963ba4f2a350c9a9783c9",
+    "poster": "flipbook-chrono-still.e3e636004c7e.webp",
+    "poster_sha256": "e3e636004c7e6aa930ed5943a9182c9eaf73abb4f15bd6af765f496f75946e3f",
+    "source": "Actual Chrono material rendered with its existing TM Animated MulInside atlas at manual frames 0 through 9; only the light/screen UV frame changes; flat thumbnail shading. Website only."
   }
 }
