@@ -18,20 +18,13 @@
       "meta": {
         "catalog_id": "f564fd12-ae40-52c4-a3eb-af99e4b3268a",
         "tags": [
-          "Trackmania2020",
-          "RedIsland",
-          "Terrain",
-          "Effect: Foliage / sprite growth",
-          "Effect: World projection",
+          "Foliage",
           "Physics: Sand",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: Projection",
-          "Usage: Animation",
-          "Evidence: Historical file check"
+          "RedIsland",
+          "World projection"
         ],
         "author": "Ubisoft Nadeo (source textures)",
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Physics: Sand\nGameplay: None\nDecal: No\nSupports: Foliage, World projection\nMapping: World projection"
       }
     },
     {
@@ -50,18 +43,14 @@
       "meta": {
         "catalog_id": "f564fd12-ae40-52c4-a3eb-af99e4b3268a",
         "tags": [
-          "Native material variant",
-          "Effect: Foliage / sprite growth",
-          "Effect: World projection",
+          "Foliage",
           "Physics: Sand",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: Projection",
-          "Usage: Animation",
-          "Evidence: Historical file check",
-          "Vertex paint"
+          "RedIsland",
+          "Vertex paint",
+          "Vertex paint Alpha",
+          "World projection"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. Vertex alpha: Color alpha 0 selects the projected base; alpha 1 adds the native UV overlay through its texture alpha. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: Sand\nGameplay: None\nDecal: No\nSupports: Vertex paint (Alpha), Foliage, World projection\nMapping: World projection"
       }
     },
     {
@@ -80,17 +69,12 @@
       "meta": {
         "catalog_id": "f564fd12-ae40-52c4-a3eb-af99e4b3268a",
         "tags": [
-          "Native material variant",
-          "Effect: Foliage / sprite growth",
-          "Effect: World projection",
+          "Foliage",
           "Physics: Sand",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: Projection",
-          "Usage: Animation",
-          "Evidence: Historical file check"
+          "RedIsland",
+          "World projection"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Physics: Sand\nGameplay: None\nDecal: No\nSupports: Foliage, World projection\nMapping: World projection"
       }
     },
     {
@@ -109,18 +93,14 @@
       "meta": {
         "catalog_id": "f564fd12-ae40-52c4-a3eb-af99e4b3268a",
         "tags": [
-          "Native material variant",
-          "Effect: Foliage / sprite growth",
-          "Effect: World projection",
+          "Foliage",
           "Physics: Sand",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: Projection",
-          "Usage: Animation",
-          "Evidence: Historical file check",
-          "Vertex paint"
+          "RedIsland",
+          "Vertex paint",
+          "Vertex paint Alpha",
+          "World projection"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. Vertex alpha: Color alpha 0 selects the projected base; alpha 1 adds the native UV overlay through its texture alpha. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: Sand\nGameplay: None\nDecal: No\nSupports: Vertex paint (Alpha), Foliage, World projection\nMapping: World projection"
       }
     },
     {
@@ -139,17 +119,12 @@
       "meta": {
         "catalog_id": "f564fd12-ae40-52c4-a3eb-af99e4b3268a",
         "tags": [
-          "Native material variant",
-          "Effect: Foliage / sprite growth",
-          "Effect: World projection",
+          "Foliage",
           "Physics: Sand",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: Projection",
-          "Usage: Animation",
-          "Evidence: Historical file check"
+          "RedIsland",
+          "World projection"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Physics: Sand\nGameplay: None\nDecal: No\nSupports: Foliage, World projection\nMapping: World projection"
       }
     },
     {
@@ -168,14 +143,13 @@
       "meta": {
         "catalog_id": "2734ee5a-296e-460a-beb0-e32dacbe520c",
         "tags": [
+          "Decal",
           "Physics: NotCollidable",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Evidence: Export readback inconclusive",
-          "Vertex paint"
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha"
         ],
-        "description": "Native binding established | Preview: Decal contrast preview | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha)"
       }
     },
     {
@@ -195,11 +169,9 @@
         "catalog_id": "ad3c9cee-58b2-4c43-b8b5-f9afa5bd46d0",
         "tags": [
           "Physics: Green",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Evidence: Historical file check"
+          "Stadium"
         ],
-        "description": "Native binding established | Preview: Source texture | Material Preview or Rendered shows the Blender adapter; mesh/runtime inputs can differ in the game."
+        "description": "Physics: Green\nGameplay: None\nDecal: No"
       }
     },
     {
@@ -219,11 +191,9 @@
         "catalog_id": "35253e7c-8d09-4a3f-9c95-1a2cc4561be5",
         "tags": [
           "Physics: Plastic",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Evidence: Historical file check"
+          "Stadium"
         ],
-        "description": "Native binding established | Preview: Source texture | Material Preview or Rendered shows the Blender adapter; mesh/runtime inputs can differ in the game."
+        "description": "Physics: Plastic\nGameplay: None\nDecal: No"
       }
     },
     {
@@ -242,24 +212,11 @@
       "meta": {
         "catalog_id": "ecc154f6-fc08-5474-b5c8-104c5e5c5d7e",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "ShootMania",
-          "Effects",
-          "source_data_only",
-          "Collision shape present",
           "Physics: NotCollidable",
-          "Collision: NotCollidable",
-          "No surface observed",
-          "Group load cycle captured",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: UV Reference",
-          "Evidence: Historical file check"
+          "ShootMania"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial. | UV Reference Switch: 1 = source reference, 0 = original shader. Reference mode is not proof of native mapping."
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -278,25 +235,12 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "Runtime unverified",
-          "source_data_only",
-          "Collision shape present",
           "Physics: Concrete",
-          "Collision: present in file",
-          "Group load failure unresolved",
-          "Preview: Enlarged source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: UV Reference",
-          "Evidence: Historical file check",
-          "Evidence: Group load unresolved"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Enlarged source texture | Use a UV map named BaseMaterial. | UV Reference Switch: 1 = source reference, 0 = original shader. Reference mode is not proof of native mapping. | Associated historical load failure needs individual isolation; group evidence does not identify a culprit or prove this material unsafe."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -315,23 +259,12 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "Runtime unverified",
-          "source_texture_adapter",
-          "Collision shape present",
           "Physics: Concrete",
-          "Collision: present in file",
-          "Group load cycle captured",
-          "Preview: Enlarged source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Enlarged source texture | Use a UV map named BaseMaterial."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -350,24 +283,12 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "Runtime unverified",
-          "source_data_only",
-          "Collision shape present",
           "Physics: Concrete",
-          "Collision: present in file",
-          "Group load cycle captured",
-          "Preview: Enlarged source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: UV Reference",
-          "Evidence: Historical file check"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Enlarged source texture | Use a UV map named BaseMaterial. | UV Reference Switch: 1 = source reference, 0 = original shader. Reference mode is not proof of native mapping."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -386,23 +307,12 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "Runtime unverified",
-          "source_texture_adapter",
-          "Collision shape present",
           "Physics: Concrete",
-          "Collision: present in file",
-          "Group load cycle captured",
-          "Preview: Enlarged source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Enlarged source texture | Use a UV map named BaseMaterial."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -421,25 +331,13 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "source_data_only",
-          "Collision shape present",
+          "Invisible collision",
           "Physics: Concrete",
-          "Collision: present in file",
-          "No surface observed",
-          "Effect: Invisible in game / collision in file",
-          "Group load cycle captured",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: UV Reference",
-          "Evidence: Historical file check"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial. | UV Reference Switch: 1 = source reference, 0 = original shader. Reference mode is not proof of native mapping."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -458,24 +356,12 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "source_data_only",
-          "Collision shape present",
           "Physics: Concrete",
-          "Collision: present in file",
-          "Editor return limitation",
-          "Group load cycle captured",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: UV Reference",
-          "Evidence: Historical file check"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial. | UV Reference Switch: 1 = source reference, 0 = original shader. Reference mode is not proof of native mapping."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -494,25 +380,13 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "source_data_only",
-          "Collision shape present",
+          "Invisible collision",
           "Physics: Concrete",
-          "Collision: present in file",
-          "No surface observed",
-          "Effect: Invisible in game / collision in file",
-          "Group load cycle captured",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: UV Reference",
-          "Evidence: Historical file check"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial. | UV Reference Switch: 1 = source reference, 0 = original shader. Reference mode is not proof of native mapping."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -531,23 +405,12 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "Runtime unverified",
-          "source_texture_adapter",
-          "Collision shape present",
           "Physics: Concrete",
-          "Collision: present in file",
-          "Group load cycle captured",
-          "Preview: Enlarged source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Enlarged source texture | Use a UV map named BaseMaterial."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -566,24 +429,13 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "source_texture_adapter",
-          "Collision shape present",
+          "Invisible collision",
           "Physics: Concrete",
-          "Collision: present in file",
-          "No surface observed",
-          "Effect: Invisible in game / collision in file",
-          "Group load cycle captured",
-          "Preview: Enlarged source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Enlarged source texture | Use a UV map named BaseMaterial."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -602,24 +454,14 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "source_texture_adapter",
-          "Collision shape present",
+          "Decal",
+          "Invisible collision",
           "Physics: Concrete",
-          "Collision: present in file",
-          "No surface observed",
-          "Effect: Invisible in game / collision in file",
-          "Group load cycle captured",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Decal contrast preview | Use a UV map named BaseMaterial."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: Yes\nSupports: Invisible collision\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -638,24 +480,13 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "source_texture_adapter",
-          "Collision shape present",
+          "Invisible collision",
           "Physics: Concrete",
-          "Collision: present in file",
-          "No surface observed",
-          "Effect: Invisible in game / collision in file",
-          "Group load cycle captured",
-          "Preview: Enlarged source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Enlarged source texture | Use a UV map named BaseMaterial."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -674,24 +505,13 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "Runtime unverified",
-          "source_texture_adapter",
-          "Collision shape present",
+          "Decal",
           "Physics: Concrete",
-          "Collision: present in file",
-          "Group load failure unresolved",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check",
-          "Evidence: Group load unresolved"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Decal contrast preview | Use a UV map named BaseMaterial. | Associated historical load failure needs individual isolation; group evidence does not identify a culprit or prove this material unsafe."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -710,24 +530,12 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "Runtime unverified",
-          "source_data_only",
-          "Collision shape present",
           "Physics: Concrete",
-          "Collision: present in file",
-          "Group load cycle captured",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: UV Reference",
-          "Evidence: Historical file check"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial. | UV Reference Switch: 1 = source reference, 0 = original shader. Reference mode is not proof of native mapping."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -746,24 +554,12 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "Runtime unverified",
-          "source_data_only",
-          "Collision shape present",
           "Physics: Concrete",
-          "Collision: present in file",
-          "Group load cycle captured",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: UV Reference",
-          "Evidence: Historical file check"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial. | UV Reference Switch: 1 = source reference, 0 = original shader. Reference mode is not proof of native mapping."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -782,24 +578,12 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "Runtime unverified",
-          "source_data_only",
-          "Collision shape present",
           "Physics: Concrete",
-          "Collision: present in file",
-          "Group load cycle captured",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: UV Reference",
-          "Evidence: Historical file check"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial. | UV Reference Switch: 1 = source reference, 0 = original shader. Reference mode is not proof of native mapping."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -818,25 +602,12 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "Runtime unverified",
-          "source_data_only",
-          "Collision shape present",
           "Physics: Concrete",
-          "Collision: present in file",
-          "Group load failure unresolved",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: UV Reference",
-          "Evidence: Historical file check",
-          "Evidence: Group load unresolved"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial. | UV Reference Switch: 1 = source reference, 0 = original shader. Reference mode is not proof of native mapping. | Associated historical load failure needs individual isolation; group evidence does not identify a culprit or prove this material unsafe."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -855,25 +626,12 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "Runtime unverified",
-          "source_data_only",
-          "Collision shape present",
           "Physics: Concrete",
-          "Collision: present in file",
-          "Group load failure unresolved",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: UV Reference",
-          "Evidence: Historical file check",
-          "Evidence: Group load unresolved"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial. | UV Reference Switch: 1 = source reference, 0 = original shader. Reference mode is not proof of native mapping. | Associated historical load failure needs individual isolation; group evidence does not identify a culprit or prove this material unsafe."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -892,24 +650,12 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "Runtime unverified",
-          "source_texture_adapter",
-          "Collision shape present",
           "Physics: NotCollidable",
-          "Collision: NotCollidable",
-          "Group load failure unresolved",
-          "Preview: Enlarged source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check",
-          "Evidence: Group load unresolved"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Enlarged source texture | Use a UV map named BaseMaterial. | Associated historical load failure needs individual isolation; group evidence does not identify a culprit or prove this material unsafe."
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -928,24 +674,12 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "Runtime unverified",
-          "source_texture_adapter",
-          "Collision shape present",
           "Physics: NotCollidable",
-          "Collision: NotCollidable",
-          "Group load failure unresolved",
-          "Preview: Enlarged source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check",
-          "Evidence: Group load unresolved"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Enlarged source texture | Use a UV map named BaseMaterial. | Associated historical load failure needs individual isolation; group evidence does not identify a culprit or prove this material unsafe."
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -964,24 +698,13 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "Runtime unverified",
-          "source_texture_adapter",
-          "Collision shape present",
+          "Decal",
           "Physics: NotCollidable",
-          "Collision: NotCollidable",
-          "Group load failure unresolved",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check",
-          "Evidence: Group load unresolved"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Decal contrast preview | Use a UV map named BaseMaterial. | Associated historical load failure needs individual isolation; group evidence does not identify a culprit or prove this material unsafe."
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -1000,24 +723,12 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "Runtime unverified",
-          "source_texture_adapter",
-          "Collision shape present",
           "Physics: NotCollidable",
-          "Collision: NotCollidable",
-          "Group load failure unresolved",
-          "Preview: Enlarged source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check",
-          "Evidence: Group load unresolved"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Enlarged source texture | Use a UV map named BaseMaterial. | Associated historical load failure needs individual isolation; group evidence does not identify a culprit or prove this material unsafe."
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -1036,24 +747,12 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "Runtime unverified",
-          "source_texture_adapter",
-          "Collision shape present",
           "Physics: NotCollidable",
-          "Collision: NotCollidable",
-          "Group load failure unresolved",
-          "Preview: Enlarged source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check",
-          "Evidence: Group load unresolved"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Enlarged source texture | Use a UV map named BaseMaterial. | Associated historical load failure needs individual isolation; group evidence does not identify a culprit or prove this material unsafe."
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -1072,23 +771,13 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "Runtime unverified",
-          "source_texture_adapter",
-          "Collision shape present",
+          "Decal",
           "Physics: NotCollidable",
-          "Collision: NotCollidable",
-          "Group load cycle captured",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Decal contrast preview | Use a UV map named BaseMaterial."
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -1107,24 +796,12 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "Runtime unverified",
-          "source_texture_adapter",
-          "Collision shape present",
           "Physics: NotCollidable",
-          "Collision: NotCollidable",
-          "Group load failure unresolved",
-          "Preview: Enlarged source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check",
-          "Evidence: Group load unresolved"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Enlarged source texture | Use a UV map named BaseMaterial. | Associated historical load failure needs individual isolation; group evidence does not identify a culprit or prove this material unsafe."
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -1143,24 +820,12 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "Runtime unverified",
-          "source_texture_adapter",
-          "Collision shape present",
           "Physics: NotCollidable",
-          "Collision: NotCollidable",
-          "Group load failure unresolved",
-          "Preview: Enlarged source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check",
-          "Evidence: Group load unresolved"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Enlarged source texture | Use a UV map named BaseMaterial. | Associated historical load failure needs individual isolation; group evidence does not identify a culprit or prove this material unsafe."
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -1179,24 +844,13 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "Runtime unverified",
-          "source_texture_adapter",
-          "Collision shape present",
+          "Decal",
           "Physics: NotCollidable",
-          "Collision: NotCollidable",
-          "Group load failure unresolved",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check",
-          "Evidence: Group load unresolved"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Decal contrast preview | Use a UV map named BaseMaterial. | Associated historical load failure needs individual isolation; group evidence does not identify a culprit or prove this material unsafe."
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -1215,24 +869,12 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "Runtime unverified",
-          "source_texture_adapter",
-          "Collision shape present",
           "Physics: NotCollidable",
-          "Collision: NotCollidable",
-          "Group load failure unresolved",
-          "Preview: Enlarged source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check",
-          "Evidence: Group load unresolved"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Enlarged source texture | Use a UV map named BaseMaterial. | Associated historical load failure needs individual isolation; group evidence does not identify a culprit or prove this material unsafe."
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -1251,23 +893,11 @@
       "meta": {
         "catalog_id": "85b2bc68-dfa6-5c2a-b042-957667445f50",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Vehicles",
-          "Effects",
-          "source_texture_adapter",
-          "Collision shape present",
           "Physics: NotCollidable",
-          "Collision: NotCollidable",
-          "No surface observed",
-          "Group load cycle captured",
-          "Preview: Enlarged source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Vehicles"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Enlarged source texture | Use a UV map named BaseMaterial."
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -1286,24 +916,12 @@
       "meta": {
         "catalog_id": "85b2bc68-dfa6-5c2a-b042-957667445f50",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Vehicles",
-          "Effects",
-          "source_texture_adapter",
-          "Collision shape present",
+          "Invisible collision",
           "Physics: Metal",
-          "Collision: present in file",
-          "No surface observed",
-          "Effect: Invisible in game / collision in file",
-          "Group load cycle captured",
-          "Preview: Enlarged source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Vehicles"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Enlarged source texture | Use a UV map named BaseMaterial."
+        "description": "Physics: Metal\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -1322,23 +940,11 @@
       "meta": {
         "catalog_id": "85b2bc68-dfa6-5c2a-b042-957667445f50",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Vehicles",
-          "Effects",
-          "source_texture_adapter",
-          "Collision shape present",
           "Physics: NotCollidable",
-          "Collision: NotCollidable",
-          "No surface observed",
-          "Group load cycle captured",
-          "Preview: Enlarged source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Vehicles"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Enlarged source texture | Use a UV map named BaseMaterial."
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -1357,23 +963,11 @@
       "meta": {
         "catalog_id": "85b2bc68-dfa6-5c2a-b042-957667445f50",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Vehicles",
-          "Effects",
-          "source_texture_adapter",
-          "Collision shape present",
           "Physics: NotCollidable",
-          "Collision: NotCollidable",
-          "No surface observed",
-          "Group load cycle captured",
-          "Preview: Enlarged source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Vehicles"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Enlarged source texture | Use a UV map named BaseMaterial."
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -1392,14 +986,11 @@
       "meta": {
         "catalog_id": "4d7b1b72-66a9-436a-a1f7-66d95e9e4405",
         "tags": [
+          "Moving-group flipbook",
           "Physics: Metal",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check",
-          "Moving-group flipbook"
+          "Stadium"
         ],
-        "description": "Use a UV map named BaseMaterial. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
+        "description": "Physics: Metal\nGameplay: None\nDecal: No\nSupports: Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
       }
     },
     {
@@ -1418,13 +1009,11 @@
       "meta": {
         "catalog_id": "a3c30da4-78aa-4832-9a83-67cb8d175520",
         "tags": [
+          "Game colorpicker",
           "Physics: Asphalt",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Evidence: Historical file check",
-          "Game colorpicker"
+          "Stadium"
         ],
-        "description": "Native binding established | Preview: Source texture | Material Preview or Rendered shows the Blender adapter; mesh/runtime inputs can differ in the game."
+        "description": "Physics: Asphalt\nGameplay: None\nDecal: No\nSupports: Game colorpicker"
       }
     },
     {
@@ -1443,13 +1032,11 @@
       "meta": {
         "catalog_id": "e6a3d904-d2ba-4c54-bdbf-f106dae819fb",
         "tags": [
+          "Game colorpicker",
           "Physics: Asphalt",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Evidence: Historical file check",
-          "Game colorpicker"
+          "Stadium"
         ],
-        "description": "Native binding established | Preview: Source texture | Material Preview or Rendered shows the Blender adapter; mesh/runtime inputs can differ in the game."
+        "description": "Physics: Asphalt\nGameplay: None\nDecal: No\nSupports: Game colorpicker"
       }
     },
     {
@@ -1468,13 +1055,11 @@
       "meta": {
         "catalog_id": "db205d75-6140-445d-9450-f26dc19d8c04",
         "tags": [
+          "Game colorpicker",
           "Physics: Asphalt",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Evidence: Historical file check",
-          "Game colorpicker"
+          "Stadium"
         ],
-        "description": "Native binding established | Preview: Source texture | Material Preview or Rendered shows the Blender adapter; mesh/runtime inputs can differ in the game."
+        "description": "Physics: Asphalt\nGameplay: None\nDecal: No\nSupports: Game colorpicker"
       }
     },
     {
@@ -1493,17 +1078,12 @@
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
         "tags": [
-          "Effect: Foliage / sprite growth",
-          "Effect: World projection",
-          "Evidence: Historical file check",
-          "Export: Native binding",
-          "Native material variant",
+          "BlueBay",
+          "Foliage",
           "Physics: Grass",
-          "Preview: Source texture",
-          "Usage: Animation",
-          "Usage: Projection"
+          "World projection"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. |"
+        "description": "Physics: Grass\nGameplay: None\nDecal: No\nSupports: Foliage, World projection\nMapping: World projection"
       }
     },
     {
@@ -1522,20 +1102,13 @@
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
         "tags": [
-          "Trackmania2020",
           "BlueBay",
-          "Terrain",
-          "Effect: Foliage / sprite growth",
-          "Effect: World projection",
+          "Foliage",
           "Physics: Grass",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: Projection",
-          "Usage: Animation",
-          "Evidence: Historical file check"
+          "World projection"
         ],
         "author": "Ubisoft Nadeo (source textures)",
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Physics: Grass\nGameplay: None\nDecal: No\nSupports: Foliage, World projection\nMapping: World projection"
       }
     },
     {
@@ -1554,16 +1127,11 @@
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
         "tags": [
-          "Trackmania2020",
           "BlueBay",
-          "Terrain",
-          "Physics: Rock",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Evidence: Historical file check"
+          "Physics: Rock"
         ],
         "author": "Ubisoft Nadeo (source textures)",
-        "description": "Native binding established | Preview: Source texture | Material Preview or Rendered shows the Blender adapter; mesh/runtime inputs can differ in the game."
+        "description": "Physics: Rock\nGameplay: None\nDecal: No"
       }
     },
     {
@@ -1582,18 +1150,14 @@
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
         "tags": [
-          "Native material variant",
-          "Effect: Foliage / sprite growth",
-          "Effect: World projection",
+          "BlueBay",
+          "Foliage",
           "Physics: Rock",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: Projection",
-          "Usage: Animation",
-          "Evidence: Historical file check",
-          "Vertex paint"
+          "Vertex paint",
+          "Vertex paint Alpha",
+          "World projection"
         ],
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. Vertex alpha: Color alpha 0 selects the projected base; alpha 1 adds the native UV overlay through its texture alpha. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: Rock\nGameplay: None\nDecal: No\nSupports: Vertex paint (Alpha), Foliage, World projection\nMapping: World projection"
       }
     },
     {
@@ -1612,19 +1176,12 @@
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
         "tags": [
-          "Trackmania2020",
           "BlueBay",
-          "Terrain",
-          "Effect: World projection",
           "Physics: Sand",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: Projection",
-          "Usage: Animation",
-          "Evidence: Historical file check"
+          "World projection"
         ],
         "author": "Ubisoft Nadeo (source textures)",
-        "description": "Native binding established | Preview: Source texture | Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "description": "Physics: Sand\nGameplay: None\nDecal: No\nSupports: World projection\nMapping: World projection"
       }
     },
     {
@@ -1643,14 +1200,13 @@
       "meta": {
         "catalog_id": "5e4ece86-df41-4317-bba3-60976325c806",
         "tags": [
+          "Decal",
           "Physics: NotCollidable",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Evidence: Export readback inconclusive",
-          "Vertex paint"
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha"
         ],
-        "description": "Native binding established | Preview: Decal contrast preview | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha)"
       }
     },
     {
@@ -1669,14 +1225,13 @@
       "meta": {
         "catalog_id": "5e4ece86-df41-4317-bba3-60976325c806",
         "tags": [
+          "Decal",
           "Physics: NotCollidable",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Evidence: Export readback inconclusive",
-          "Vertex paint"
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha"
         ],
-        "description": "Native binding established | Preview: Decal contrast preview | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha)"
       }
     },
     {
@@ -1695,15 +1250,11 @@
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
         "tags": [
-          "Native material variant",
-          "Effect: Water (runtime unresolved)",
+          "BlueBay",
           "Physics: Water",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Water"
         ],
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial."
+        "description": "Physics: Water\nGameplay: None\nDecal: No\nSupports: Water\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -1722,17 +1273,13 @@
       "meta": {
         "catalog_id": "71f0d2bc-80d1-4a13-bdf8-139489ae9cbe",
         "tags": [
-          "Effect: Timeline animation",
+          "Animation",
           "Physics: NotCollidable",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Usage: Animation",
-          "Usage: Additive",
-          "Evidence: Export readback inconclusive",
-          "Vertex paint"
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint RGB"
         ],
-        "description": "Native binding established | Preview: Source texture | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Transparent plus emission; black adds no light. Native soft-depth and exact game tonemapping remain approximate. | Vertex Tint Amount: 0 uses the original image, 1 multiplies by the Color attribute RGB; not the exact native vertex/depth formula. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: RGB (preview connected; Toolbox 0.4.31)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nSupports: Vertex paint (RGB), Animation"
       }
     },
     {
@@ -1751,14 +1298,11 @@
       "meta": {
         "catalog_id": "c898c0c9-c108-480d-9c15-582f8d769eb9",
         "tags": [
+          "Game colorpicker",
           "Physics: Concrete",
-          "Preview: Default input texture",
-          "Export: Native binding",
-          "Usage: Customizable",
-          "Evidence: Historical file check",
-          "Game colorpicker"
+          "Stadium"
         ],
-        "description": "Native binding established | Preview: Default input texture | Template inputs can need an assigned source texture; Blender controls do not automatically become native game parameters."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Game colorpicker"
       }
     },
     {
@@ -1777,25 +1321,11 @@
       "meta": {
         "catalog_id": "4bb60e62-bf7b-5b67-adb7-d8960481f982",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
           "Effects",
-          "Effects.001",
-          "Runtime unverified",
-          "source_data_only",
-          "Collision shape present",
-          "Physics: Dirt",
-          "Collision-only source",
-          "Collision: present in file",
-          "Collision-only export under review",
-          "Preview: Collision function symbol",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: Collision helper",
-          "Evidence: Historical file check"
+          "Physics: Dirt"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Collision function symbol | Use a UV map named BaseMaterial. | A visible helper/checker is for editing; native invisibility and collision evidence are separate."
+        "description": "Physics: Dirt\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -1814,25 +1344,12 @@
       "meta": {
         "catalog_id": "4bb60e62-bf7b-5b67-adb7-d8960481f982",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
           "Effects",
-          "Effects.001",
-          "Runtime unverified",
-          "source_data_only",
-          "Collision shape present",
-          "Physics: TechMagnetic",
-          "Collision-only source",
-          "Collision: present in file",
-          "Collision-only export under review",
-          "Preview: Collision function symbol",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: Collision helper",
-          "Evidence: Historical file check"
+          "Gameplay: Turbo",
+          "Physics: TechMagnetic"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Collision function symbol | Use a UV map named BaseMaterial. | A visible helper/checker is for editing; native invisibility and collision evidence are separate."
+        "description": "Physics: TechMagnetic\nGameplay: Turbo\nDecal: No\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -1851,24 +1368,11 @@
       "meta": {
         "catalog_id": "4bb60e62-bf7b-5b67-adb7-d8960481f982",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
           "Effects",
-          "Effects.001",
-          "Runtime unverified",
-          "source_data_only",
-          "Collision shape present",
-          "Physics: NotCollidable",
-          "Collision: NotCollidable",
-          "Group load cycle captured",
-          "Preview: Runtime input symbol",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: Collision helper",
-          "Evidence: Historical file check"
+          "Physics: NotCollidable"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Runtime input symbol | Use a UV map named BaseMaterial. | A visible helper/checker is for editing; native invisibility and collision evidence are separate."
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -1887,24 +1391,12 @@
       "meta": {
         "catalog_id": "348d8324-ad24-5ed7-abbb-01b24bcd0459",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
           "Garage",
-          "UI and compositing",
-          "source_texture_adapter",
-          "Collision shape present",
-          "Physics: Concrete",
-          "Collision: present in file",
-          "Effect: Invisible in game / collision in file",
-          "No surface observed",
-          "Group load cycle captured",
-          "Preview: Enlarged source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Invisible collision",
+          "Physics: Concrete"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Enlarged source texture | Use a UV map named BaseMaterial."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -1923,25 +1415,12 @@
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
+          "Invisible collision",
           "Menu",
-          "UI and compositing",
-          "source_data_only",
-          "Collision shape present",
-          "Physics: Concrete",
-          "Collision: present in file",
-          "Effect: Invisible in game / collision in file",
-          "No surface observed",
-          "Group load cycle captured",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: UV Reference",
-          "Evidence: Historical file check"
+          "Physics: Concrete"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial. | UV Reference Switch: 1 = source reference, 0 = original shader. Reference mode is not proof of native mapping."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -1960,25 +1439,12 @@
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
+          "Invisible collision",
           "Menu",
-          "UI and compositing",
-          "source_data_only",
-          "Collision shape present",
-          "Physics: Concrete",
-          "Collision: present in file",
-          "Effect: Invisible in game / collision in file",
-          "No surface observed",
-          "Group load cycle captured",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: UV Reference",
-          "Evidence: Historical file check"
+          "Physics: Concrete"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial. | UV Reference Switch: 1 = source reference, 0 = original shader. Reference mode is not proof of native mapping."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -1997,25 +1463,12 @@
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
+          "Invisible collision",
           "Menu",
-          "UI and compositing",
-          "source_data_only",
-          "Collision shape present",
-          "Physics: Concrete",
-          "Collision: present in file",
-          "Effect: Invisible in game / collision in file",
-          "No surface observed",
-          "Group load cycle captured",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: UV Reference",
-          "Evidence: Historical file check"
+          "Physics: Concrete"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial. | UV Reference Switch: 1 = source reference, 0 = original shader. Reference mode is not proof of native mapping."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2034,24 +1487,12 @@
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
+          "Invisible collision",
           "Menu",
-          "UI and compositing",
-          "source_data_only",
-          "Collision shape present",
-          "Physics: Concrete",
-          "Collision: present in file",
-          "Effect: Invisible in game / collision in file",
-          "No surface observed",
-          "Group load cycle captured",
-          "Preview: Technical source view",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Physics: Concrete"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Technical source view | Use a UV map named BaseMaterial."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2070,23 +1511,12 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "Runtime unverified",
-          "source_data_only",
-          "Collision shape present",
           "Physics: Concrete",
-          "Collision: present in file",
-          "Group load cycle captured",
-          "Preview: Runtime input symbol",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Runtime input symbol | Use a UV map named BaseMaterial."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -2105,24 +1535,14 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "source_data_only",
-          "Collision shape present",
+          "Decal",
+          "Invisible collision",
           "Physics: Concrete",
-          "Collision: present in file",
-          "No surface observed",
-          "Effect: Invisible in game / collision in file",
-          "Group load cycle captured",
-          "Preview: Technical source view",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Technical source view | Use a UV map named BaseMaterial."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: Yes\nSupports: Invisible collision\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -2141,23 +1561,12 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "source_texture_adapter",
-          "Collision shape present",
           "Physics: Concrete",
-          "Collision: present in file",
-          "Editor return limitation",
-          "Group load cycle captured",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -2176,24 +1585,12 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "source_data_only",
-          "Collision shape present",
           "Physics: Concrete",
-          "Collision: present in file",
-          "Visible in Stadium",
-          "Group load cycle captured",
-          "Preview: Enlarged source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: UV Reference",
-          "Evidence: Historical file check"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Enlarged source texture | Use a UV map named BaseMaterial. | UV Reference Switch: 1 = source reference, 0 = original shader. Reference mode is not proof of native mapping."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -2212,23 +1609,13 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "source_data_only",
-          "Collision shape present",
+          "Decal",
           "Physics: Concrete",
-          "Collision: present in file",
-          "Visible in Stadium",
-          "Group load cycle captured",
-          "Preview: Technical source view",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Technical source view | Use a UV map named BaseMaterial."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -2247,23 +1634,12 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "Runtime unverified",
-          "source_data_only",
-          "Collision shape present",
           "Physics: Concrete",
-          "Collision: present in file",
-          "Group load cycle captured",
-          "Preview: Technical source view",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Technical source view | Use a UV map named BaseMaterial."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -2282,24 +1658,13 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "source_data_only",
-          "Collision shape present",
+          "Invisible collision",
           "Physics: Concrete",
-          "Collision: present in file",
-          "No surface observed",
-          "Effect: Invisible in game / collision in file",
-          "Group load cycle captured",
-          "Preview: Runtime input symbol",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Runtime input symbol | Use a UV map named BaseMaterial."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -2318,24 +1683,13 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "source_texture_adapter",
-          "Collision shape present",
+          "Invisible collision",
           "Physics: Concrete",
-          "Collision: present in file",
-          "No surface observed",
-          "Effect: Invisible in game / collision in file",
-          "Group load cycle captured",
-          "Preview: Enlarged source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Enlarged source texture | Use a UV map named BaseMaterial."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -2354,24 +1708,13 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Techno3",
-          "Shader templates",
-          "Runtime unverified",
-          "source_texture_adapter",
-          "Collision shape present",
+          "Decal",
           "Physics: Concrete",
-          "Collision: present in file",
-          "Group load failure unresolved",
-          "Preview: Enlarged source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check",
-          "Evidence: Group load unresolved"
+          "Shader template",
+          "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Enlarged source texture | Use a UV map named BaseMaterial. | Associated historical load failure needs individual isolation; group evidence does not identify a culprit or prove this material unsafe."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -2390,25 +1733,13 @@
       "meta": {
         "catalog_id": "85b2bc68-dfa6-5c2a-b042-957667445f50",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Vehicles",
-          "Effects",
-          "source_data_only",
-          "Collision shape present",
+          "Decal",
+          "Invisible collision",
           "Physics: Concrete",
-          "Collision: present in file",
-          "No surface observed",
-          "Effect: Invisible in game / collision in file",
-          "Group load cycle captured",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: UV Reference",
-          "Evidence: Historical file check"
+          "Vehicles"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial. | UV Reference Switch: 1 = source reference, 0 = original shader. Reference mode is not proof of native mapping."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: Yes\nSupports: Invisible collision\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2427,15 +1758,11 @@
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
         "tags": [
-          "Native material variant",
-          "Effect: Water (runtime unresolved)",
+          "GreenCoast",
           "Physics: Water",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Water"
         ],
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial."
+        "description": "Physics: Water\nGameplay: None\nDecal: No\nSupports: Water\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2454,13 +1781,11 @@
       "meta": {
         "catalog_id": "62304975-1188-4046-9b79-97d2804e1e8a",
         "tags": [
+          "Decal",
           "Physics: ResonantMetal",
-          "Preview: Rendered Blender procedural shader",
-          "Export: Native binding",
-          "Usage: Collision helper",
-          "Evidence: Historical file check"
+          "Stadium"
         ],
-        "description": "Native binding established | Preview: Rendered Blender procedural shader | A visible helper/checker is for editing; native invisibility and collision evidence are separate."
+        "description": "Physics: ResonantMetal\nGameplay: None\nDecal: Yes"
       }
     },
     {
@@ -2479,13 +1804,11 @@
       "meta": {
         "catalog_id": "62304975-1188-4046-9b79-97d2804e1e8a",
         "tags": [
+          "Decal",
           "Physics: RoadSynthetic",
-          "Preview: Rendered Blender procedural shader",
-          "Export: Native binding",
-          "Usage: Collision helper",
-          "Evidence: Historical file check"
+          "Stadium"
         ],
-        "description": "Native binding established | Preview: Rendered Blender procedural shader | A visible helper/checker is for editing; native invisibility and collision evidence are separate."
+        "description": "Physics: RoadSynthetic\nGameplay: None\nDecal: Yes"
       }
     },
     {
@@ -2504,13 +1827,11 @@
       "meta": {
         "catalog_id": "62304975-1188-4046-9b79-97d2804e1e8a",
         "tags": [
+          "Decal",
           "Physics: Rubber",
-          "Preview: Rendered Blender procedural shader",
-          "Export: Native binding",
-          "Usage: Collision helper",
-          "Evidence: Historical file check"
+          "Stadium"
         ],
-        "description": "Native binding established | Preview: Rendered Blender procedural shader | A visible helper/checker is for editing; native invisibility and collision evidence are separate."
+        "description": "Physics: Rubber\nGameplay: None\nDecal: Yes"
       }
     },
     {
@@ -2529,13 +1850,11 @@
       "meta": {
         "catalog_id": "b3363c3c-bbe9-4ca1-8c69-4f5a5c8d77ed",
         "tags": [
+          "Game colorpicker",
           "Physics: Metal",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Evidence: Historical file check",
-          "Game colorpicker"
+          "Stadium"
         ],
-        "description": "Native binding established | Preview: Source texture | Material Preview or Rendered shows the Blender adapter; mesh/runtime inputs can differ in the game."
+        "description": "Physics: Metal\nGameplay: None\nDecal: No\nSupports: Game colorpicker"
       }
     },
     {
@@ -2555,11 +1874,9 @@
         "catalog_id": "b3363c3c-bbe9-4ca1-8c69-4f5a5c8d77ed",
         "tags": [
           "Physics: Metal",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Evidence: Historical file check"
+          "Stadium"
         ],
-        "description": "Native binding established | Preview: Source texture | Material Preview or Rendered shows the Blender adapter; mesh/runtime inputs can differ in the game."
+        "description": "Physics: Metal\nGameplay: None\nDecal: No"
       }
     },
     {
@@ -2578,17 +1895,13 @@
       "meta": {
         "catalog_id": "8d234412-69ec-4f4f-be3f-63986b0d241b",
         "tags": [
-          "Effect: Timeline animation",
+          "Animation",
           "Physics: NotCollidable",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Usage: Animation",
-          "Usage: Additive",
-          "Evidence: Export readback inconclusive",
-          "Vertex paint"
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint RGB"
         ],
-        "description": "Native binding established | Preview: Source texture | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Transparent plus emission; black adds no light. Native soft-depth and exact game tonemapping remain approximate. | Vertex Tint Amount: 0 uses the original image, 1 multiplies by the Color attribute RGB; not the exact native vertex/depth formula. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: RGB (preview connected; Toolbox 0.4.31)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nSupports: Vertex paint (RGB), Animation"
       }
     },
     {
@@ -2607,15 +1920,11 @@
       "meta": {
         "catalog_id": "f564fd12-ae40-52c4-a3eb-af99e4b3268a",
         "tags": [
-          "Native material variant",
-          "Effect: Water (runtime unresolved)",
           "Physics: Water",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "RedIsland",
+          "Water"
         ],
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial."
+        "description": "Physics: Water\nGameplay: None\nDecal: No\nSupports: Water\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2634,15 +1943,11 @@
       "meta": {
         "catalog_id": "ff553561-7969-4278-819b-889ed54cdc44",
         "tags": [
-          "Effect: Timeline animation",
+          "Animation",
           "Physics: NotCollidable",
-          "Preview: Rendered animation state",
-          "Export: Native binding",
-          "Usage: Animation",
-          "Usage: Additive",
-          "Evidence: Export readback inconclusive"
+          "Stadium"
         ],
-        "description": "Native binding established | Preview: Rendered animation state | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Transparent plus emission; black adds no light. Native soft-depth and exact game tonemapping remain approximate. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass."
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nSupports: Animation"
       }
     },
     {
@@ -2661,15 +1966,13 @@
       "meta": {
         "catalog_id": "48183039-150a-43d0-81be-3f3a4f0213b3",
         "tags": [
-          "Effect: Water (runtime unresolved)",
           "Physics: NotCollidable",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Export readback inconclusive",
-          "Vertex paint"
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha",
+          "Water"
         ],
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Water normal alpha (preview connected; Toolbox 0.4.31)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nSupports: Vertex paint (Alpha), Water\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2688,15 +1991,11 @@
       "meta": {
         "catalog_id": "88140e75-473a-545f-9237-7f51744ca682",
         "tags": [
-          "Native material variant",
-          "Effect: Water (runtime unresolved)",
           "Physics: Water",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Water",
+          "WhiteShore"
         ],
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial."
+        "description": "Physics: Water\nGameplay: None\nDecal: No\nSupports: Water\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2716,11 +2015,9 @@
         "catalog_id": "b3363c3c-bbe9-4ca1-8c69-4f5a5c8d77ed",
         "tags": [
           "Physics: Metal",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Evidence: Historical file check"
+          "Stadium"
         ],
-        "description": "Native binding established | Preview: Source texture | Material Preview or Rendered shows the Blender adapter; mesh/runtime inputs can differ in the game."
+        "description": "Physics: Metal\nGameplay: None\nDecal: No"
       }
     },
     {
@@ -2740,12 +2037,9 @@
         "catalog_id": "b3363c3c-bbe9-4ca1-8c69-4f5a5c8d77ed",
         "tags": [
           "Physics: Metal",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Stadium"
         ],
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial."
+        "description": "Physics: Metal\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2764,14 +2058,11 @@
       "meta": {
         "catalog_id": "b3363c3c-bbe9-4ca1-8c69-4f5a5c8d77ed",
         "tags": [
+          "Moving-group flipbook",
           "Physics: Metal",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check",
-          "Moving-group flipbook"
+          "Stadium"
         ],
-        "description": "Use a UV map named BaseMaterial. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
+        "description": "Physics: Metal\nGameplay: None\nDecal: No\nSupports: Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
       }
     },
     {
@@ -2790,14 +2081,11 @@
       "meta": {
         "catalog_id": "b3363c3c-bbe9-4ca1-8c69-4f5a5c8d77ed",
         "tags": [
+          "Moving-group flipbook",
           "Physics: Metal",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check",
-          "Moving-group flipbook"
+          "Stadium"
         ],
-        "description": "Use a UV map named BaseMaterial. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
+        "description": "Physics: Metal\nGameplay: None\nDecal: No\nSupports: Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
       }
     },
     {
@@ -2817,11 +2105,9 @@
         "catalog_id": "f8e02114-07fa-42a2-a58c-350bb6b25694",
         "tags": [
           "Physics: Wood",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Evidence: Historical file check"
+          "Stadium"
         ],
-        "description": "Native binding established | Preview: Source texture | Material Preview or Rendered shows the Blender adapter; mesh/runtime inputs can differ in the game."
+        "description": "Physics: Wood\nGameplay: None\nDecal: No"
       }
     },
     {
@@ -2840,13 +2126,11 @@
       "meta": {
         "catalog_id": "f8e02114-07fa-42a2-a58c-350bb6b25694",
         "tags": [
+          "Game colorpicker",
           "Physics: Wood",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Evidence: Historical file check",
-          "Game colorpicker"
+          "Stadium"
         ],
-        "description": "Native binding established | Preview: Source texture | Material Preview or Rendered shows the Blender adapter; mesh/runtime inputs can differ in the game."
+        "description": "Physics: Wood\nGameplay: None\nDecal: No\nSupports: Game colorpicker"
       }
     },
     {
@@ -2865,14 +2149,11 @@
       "meta": {
         "catalog_id": "9b5c4bbf-1819-4a6c-9720-7259a115772f",
         "tags": [
+          "Moving-group flipbook",
           "Physics: Metal",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check",
-          "Moving-group flipbook"
+          "Stadium256"
         ],
-        "description": "Use a UV map named BaseMaterial. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
+        "description": "Physics: Metal\nGameplay: None\nDecal: No\nSupports: Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
       }
     },
     {
@@ -2892,11 +2173,9 @@
         "catalog_id": "9b5c4bbf-1819-4a6c-9720-7259a115772f",
         "tags": [
           "Physics: Metal",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Evidence: Historical file check"
+          "Stadium256"
         ],
-        "description": "Native binding established | Preview: Source texture | Material Preview or Rendered shows the Blender adapter; mesh/runtime inputs can differ in the game."
+        "description": "Physics: Metal\nGameplay: None\nDecal: No"
       }
     },
     {
@@ -2916,12 +2195,9 @@
         "catalog_id": "9b5c4bbf-1819-4a6c-9720-7259a115772f",
         "tags": [
           "Physics: Metal",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Stadium256"
         ],
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial."
+        "description": "Physics: Metal\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2941,12 +2217,9 @@
         "catalog_id": "9b5c4bbf-1819-4a6c-9720-7259a115772f",
         "tags": [
           "Physics: Metal",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Stadium256"
         ],
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial."
+        "description": "Physics: Metal\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2965,13 +2238,11 @@
       "meta": {
         "catalog_id": "102a5d56-8bfe-4677-9e2e-397814704e5a",
         "tags": [
+          "Game colorpicker",
           "Physics: MetalTrans",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Evidence: Historical file check",
-          "Game colorpicker"
+          "Stadium"
         ],
-        "description": "Native binding established | Preview: Source texture | Material Preview or Rendered shows the Blender adapter; mesh/runtime inputs can differ in the game."
+        "description": "Physics: MetalTrans\nGameplay: None\nDecal: No\nSupports: Game colorpicker"
       }
     },
     {
@@ -2990,14 +2261,13 @@
       "meta": {
         "catalog_id": "c2747340-c0e8-4238-897b-f166201bb492",
         "tags": [
+          "Decal",
           "Physics: NotCollidable",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Evidence: Export readback inconclusive",
-          "Vertex paint"
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha"
         ],
-        "description": "Native binding established | Preview: Decal contrast preview | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha)"
       }
     },
     {
@@ -3016,14 +2286,13 @@
       "meta": {
         "catalog_id": "c2747340-c0e8-4238-897b-f166201bb492",
         "tags": [
+          "Decal",
           "Physics: NotCollidable",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Evidence: Export readback inconclusive",
-          "Vertex paint"
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha"
         ],
-        "description": "Native binding established | Preview: Decal contrast preview | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha)"
       }
     },
     {
@@ -3042,15 +2311,14 @@
       "meta": {
         "catalog_id": "c2747340-c0e8-4238-897b-f166201bb492",
         "tags": [
-          "Physics: NotCollidable",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Evidence: Export readback inconclusive",
+          "Decal",
           "Game colorpicker",
-          "Vertex paint"
+          "Physics: NotCollidable",
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha"
         ],
-        "description": "Native binding established | Preview: Decal contrast preview | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha), Game colorpicker"
       }
     },
     {
@@ -3069,15 +2337,14 @@
       "meta": {
         "catalog_id": "c2747340-c0e8-4238-897b-f166201bb492",
         "tags": [
-          "Physics: NotCollidable",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Evidence: Export readback inconclusive",
+          "Decal",
           "Game colorpicker",
-          "Vertex paint"
+          "Physics: NotCollidable",
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha"
         ],
-        "description": "Native binding established | Preview: Decal contrast preview | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha), Game colorpicker"
       }
     },
     {
@@ -3096,15 +2363,14 @@
       "meta": {
         "catalog_id": "c2747340-c0e8-4238-897b-f166201bb492",
         "tags": [
-          "Physics: NotCollidable",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Evidence: Export readback inconclusive",
+          "Decal",
           "Game colorpicker",
-          "Vertex paint"
+          "Physics: NotCollidable",
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha"
         ],
-        "description": "Native binding established | Preview: Decal contrast preview | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha), Game colorpicker"
       }
     },
     {
@@ -3123,15 +2389,14 @@
       "meta": {
         "catalog_id": "c2747340-c0e8-4238-897b-f166201bb492",
         "tags": [
-          "Physics: NotCollidable",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Evidence: Export readback inconclusive",
+          "Decal",
           "Game colorpicker",
-          "Vertex paint"
+          "Physics: NotCollidable",
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha"
         ],
-        "description": "Native binding established | Preview: Decal contrast preview | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha), Game colorpicker"
       }
     },
     {
@@ -3150,14 +2415,13 @@
       "meta": {
         "catalog_id": "c2747340-c0e8-4238-897b-f166201bb492",
         "tags": [
+          "Decal",
           "Physics: NotCollidable",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Evidence: Export readback inconclusive",
-          "Vertex paint"
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha"
         ],
-        "description": "Native binding established | Preview: Decal contrast preview | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha)"
       }
     },
     {
@@ -3176,14 +2440,13 @@
       "meta": {
         "catalog_id": "c2747340-c0e8-4238-897b-f166201bb492",
         "tags": [
+          "Decal",
           "Physics: NotCollidable",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Evidence: Export readback inconclusive",
-          "Vertex paint"
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha"
         ],
-        "description": "Native binding established | Preview: Decal contrast preview | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha)"
       }
     },
     {
@@ -3202,14 +2465,13 @@
       "meta": {
         "catalog_id": "c2747340-c0e8-4238-897b-f166201bb492",
         "tags": [
+          "Decal",
           "Physics: NotCollidable",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Evidence: Export readback inconclusive",
-          "Vertex paint"
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha"
         ],
-        "description": "Native binding established | Preview: Decal contrast preview | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha)"
       }
     },
     {
@@ -3228,14 +2490,13 @@
       "meta": {
         "catalog_id": "c2747340-c0e8-4238-897b-f166201bb492",
         "tags": [
+          "Decal",
           "Physics: NotCollidable",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Evidence: Export readback inconclusive",
-          "Vertex paint"
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha"
         ],
-        "description": "Native binding established | Preview: Decal contrast preview | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha)"
       }
     },
     {
@@ -3254,14 +2515,13 @@
       "meta": {
         "catalog_id": "c2747340-c0e8-4238-897b-f166201bb492",
         "tags": [
+          "Decal",
           "Physics: NotCollidable",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Evidence: Export readback inconclusive",
-          "Vertex paint"
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha"
         ],
-        "description": "Native binding established | Preview: Decal contrast preview | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha)"
       }
     },
     {
@@ -3280,14 +2540,13 @@
       "meta": {
         "catalog_id": "c2747340-c0e8-4238-897b-f166201bb492",
         "tags": [
+          "Decal",
           "Physics: NotCollidable",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Evidence: Export readback inconclusive",
-          "Vertex paint"
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha"
         ],
-        "description": "Native binding established | Preview: Decal contrast preview | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha)"
       }
     },
     {
@@ -3306,15 +2565,14 @@
       "meta": {
         "catalog_id": "c2747340-c0e8-4238-897b-f166201bb492",
         "tags": [
-          "Physics: NotCollidable",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Evidence: Export readback inconclusive",
+          "Decal",
           "Game colorpicker",
-          "Vertex paint"
+          "Physics: NotCollidable",
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha"
         ],
-        "description": "Native binding established | Preview: Decal contrast preview | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha), Game colorpicker"
       }
     },
     {
@@ -3333,15 +2591,14 @@
       "meta": {
         "catalog_id": "c2747340-c0e8-4238-897b-f166201bb492",
         "tags": [
-          "Physics: NotCollidable",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Evidence: Export readback inconclusive",
+          "Decal",
           "Game colorpicker",
-          "Vertex paint"
+          "Physics: NotCollidable",
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha"
         ],
-        "description": "Native binding established | Preview: Decal contrast preview | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha), Game colorpicker"
       }
     },
     {
@@ -3360,15 +2617,14 @@
       "meta": {
         "catalog_id": "c2747340-c0e8-4238-897b-f166201bb492",
         "tags": [
-          "Physics: NotCollidable",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Evidence: Export readback inconclusive",
+          "Decal",
           "Game colorpicker",
-          "Vertex paint"
+          "Physics: NotCollidable",
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha"
         ],
-        "description": "Native binding established | Preview: Decal contrast preview | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha), Game colorpicker"
       }
     },
     {
@@ -3387,15 +2643,14 @@
       "meta": {
         "catalog_id": "c2747340-c0e8-4238-897b-f166201bb492",
         "tags": [
-          "Physics: NotCollidable",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Evidence: Export readback inconclusive",
+          "Decal",
           "Game colorpicker",
-          "Vertex paint"
+          "Physics: NotCollidable",
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha"
         ],
-        "description": "Native binding established | Preview: Decal contrast preview | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha), Game colorpicker"
       }
     },
     {
@@ -3414,15 +2669,14 @@
       "meta": {
         "catalog_id": "c2747340-c0e8-4238-897b-f166201bb492",
         "tags": [
-          "Physics: NotCollidable",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Evidence: Export readback inconclusive",
+          "Decal",
           "Game colorpicker",
-          "Vertex paint"
+          "Physics: NotCollidable",
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha"
         ],
-        "description": "Native binding established | Preview: Decal contrast preview | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha), Game colorpicker"
       }
     },
     {
@@ -3441,14 +2695,13 @@
       "meta": {
         "catalog_id": "c2747340-c0e8-4238-897b-f166201bb492",
         "tags": [
+          "Decal",
           "Physics: NotCollidable",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Evidence: Export readback inconclusive",
-          "Vertex paint"
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha"
         ],
-        "description": "Native binding established | Preview: Decal contrast preview | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha)"
       }
     },
     {
@@ -3467,14 +2720,13 @@
       "meta": {
         "catalog_id": "c2747340-c0e8-4238-897b-f166201bb492",
         "tags": [
+          "Decal",
           "Physics: NotCollidable",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Evidence: Export readback inconclusive",
-          "Vertex paint"
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha"
         ],
-        "description": "Native binding established | Preview: Decal contrast preview | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha)"
       }
     },
     {
@@ -3493,14 +2745,13 @@
       "meta": {
         "catalog_id": "c2747340-c0e8-4238-897b-f166201bb492",
         "tags": [
+          "Decal",
           "Physics: NotCollidable",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Evidence: Export readback inconclusive",
-          "Vertex paint"
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha"
         ],
-        "description": "Native binding established | Preview: Decal contrast preview | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha)"
       }
     },
     {
@@ -3519,14 +2770,13 @@
       "meta": {
         "catalog_id": "c2747340-c0e8-4238-897b-f166201bb492",
         "tags": [
+          "Decal",
           "Physics: NotCollidable",
-          "Preview: Decal contrast preview",
-          "Export: Native binding",
-          "Usage: Vertex Color",
-          "Evidence: Export readback inconclusive",
-          "Vertex paint"
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha"
         ],
-        "description": "Native binding established | Preview: Decal contrast preview | Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass. | Vertex paint: Alpha (preview connected)"
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha)"
       }
     },
     {
@@ -3545,16 +2795,12 @@
       "meta": {
         "catalog_id": "8d234412-69ec-4f4f-be3f-63986b0d241b",
         "tags": [
-          "Effect: Timeline animation",
+          "Animation",
+          "Moving-group flipbook",
           "Physics: NotCollidable",
-          "Preview: Composed material / clock position",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: Animation",
-          "Evidence: Historical file check",
-          "Moving-group flipbook"
+          "Stadium"
         ],
-        "description": "Use a UV map named BaseMaterial. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nSupports: Animation, Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
       }
     },
     {
@@ -3573,16 +2819,12 @@
       "meta": {
         "catalog_id": "8d234412-69ec-4f4f-be3f-63986b0d241b",
         "tags": [
-          "Effect: Timeline animation",
+          "Animation",
+          "Moving-group flipbook",
           "Physics: NotCollidable",
-          "Preview: Composed material / clock position",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: Animation",
-          "Evidence: Historical file check",
-          "Moving-group flipbook"
+          "Stadium"
         ],
-        "description": "Use a UV map named BaseMaterial. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nSupports: Animation, Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
       }
     },
     {
@@ -3601,16 +2843,12 @@
       "meta": {
         "catalog_id": "8d234412-69ec-4f4f-be3f-63986b0d241b",
         "tags": [
-          "Effect: Timeline animation",
+          "Animation",
+          "Moving-group flipbook",
           "Physics: NotCollidable",
-          "Preview: Composed material / clock position",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: Animation",
-          "Evidence: Historical file check",
-          "Moving-group flipbook"
+          "Stadium"
         ],
-        "description": "Use a UV map named BaseMaterial. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nSupports: Animation, Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
       }
     },
     {
@@ -3629,16 +2867,12 @@
       "meta": {
         "catalog_id": "8d234412-69ec-4f4f-be3f-63986b0d241b",
         "tags": [
-          "Effect: Timeline animation",
+          "Animation",
+          "Moving-group flipbook",
           "Physics: NotCollidable",
-          "Preview: Composed material / clock position",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: Animation",
-          "Evidence: Historical file check",
-          "Moving-group flipbook"
+          "Stadium"
         ],
-        "description": "Use a UV map named BaseMaterial. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nSupports: Animation, Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
       }
     },
     {
@@ -3657,16 +2891,12 @@
       "meta": {
         "catalog_id": "8d234412-69ec-4f4f-be3f-63986b0d241b",
         "tags": [
-          "Effect: Timeline animation",
+          "Animation",
+          "Moving-group flipbook",
           "Physics: NotCollidable",
-          "Preview: Composed material / clock position",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: Animation",
-          "Evidence: Historical file check",
-          "Moving-group flipbook"
+          "Stadium"
         ],
-        "description": "Use a UV map named BaseMaterial. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nSupports: Animation, Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
       }
     },
     {
@@ -3685,16 +2915,12 @@
       "meta": {
         "catalog_id": "8d234412-69ec-4f4f-be3f-63986b0d241b",
         "tags": [
-          "Effect: Timeline animation",
+          "Animation",
+          "Moving-group flipbook",
           "Physics: NotCollidable",
-          "Preview: Composed material / clock position",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: Animation",
-          "Evidence: Historical file check",
-          "Moving-group flipbook"
+          "Stadium"
         ],
-        "description": "Use a UV map named BaseMaterial. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nSupports: Animation, Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
       }
     },
     {
@@ -3713,16 +2939,12 @@
       "meta": {
         "catalog_id": "8d234412-69ec-4f4f-be3f-63986b0d241b",
         "tags": [
-          "Effect: Timeline animation",
+          "Animation",
+          "Moving-group flipbook",
           "Physics: NotCollidable",
-          "Preview: Composed material / clock position",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: Animation",
-          "Evidence: Historical file check",
-          "Moving-group flipbook"
+          "Stadium"
         ],
-        "description": "Use a UV map named BaseMaterial. | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nSupports: Animation, Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
       }
     },
     {
@@ -3741,14 +2963,11 @@
       "meta": {
         "catalog_id": "8d234412-69ec-4f4f-be3f-63986b0d241b",
         "tags": [
+          "Moving-group flipbook",
           "Physics: NotCollidable",
-          "Preview: Composed material",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check",
-          "Moving-group flipbook"
+          "Stadium"
         ],
-        "description": "Use a UV map named BaseMaterial. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
+        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nSupports: Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
       }
     },
     {
@@ -3767,25 +2986,11 @@
       "meta": {
         "catalog_id": "4bb60e62-bf7b-5b67-adb7-d8960481f982",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
           "Effects",
-          "Effects.001",
-          "Runtime unverified",
-          "source_data_only",
-          "Collision shape present",
-          "Physics: SlidingWood",
-          "Collision-only source",
-          "Collision: present in file",
-          "Collision-only export under review",
-          "Preview: Collision function symbol",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: Collision helper",
-          "Evidence: Historical file check"
+          "Physics: SlidingWood"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Collision function symbol | Use a UV map named BaseMaterial. | A visible helper/checker is for editing; native invisibility and collision evidence are separate."
+        "description": "Physics: SlidingWood\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -3804,25 +3009,11 @@
       "meta": {
         "catalog_id": "4bb60e62-bf7b-5b67-adb7-d8960481f982",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
           "Effects",
-          "Effects.001",
-          "Runtime unverified",
-          "source_data_only",
-          "Collision shape present",
-          "Physics: Tech",
-          "Collision-only source",
-          "Collision: present in file",
-          "Collision-only export under review",
-          "Preview: Collision function symbol",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: Collision helper",
-          "Evidence: Historical file check"
+          "Physics: Tech"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Collision function symbol | Use a UV map named BaseMaterial. | A visible helper/checker is for editing; native invisibility and collision evidence are separate."
+        "description": "Physics: Tech\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -3841,25 +3032,11 @@
       "meta": {
         "catalog_id": "4bb60e62-bf7b-5b67-adb7-d8960481f982",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
           "Effects",
-          "Effects.001",
-          "Runtime unverified",
-          "source_data_only",
-          "Collision shape present",
-          "Physics: TechMagnetic",
-          "Collision-only source",
-          "Collision: present in file",
-          "Collision-only export under review",
-          "Preview: Collision function symbol",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Usage: Collision helper",
-          "Evidence: Historical file check"
+          "Physics: TechMagnetic"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Collision function symbol | Use a UV map named BaseMaterial. | A visible helper/checker is for editing; native invisibility and collision evidence are separate."
+        "description": "Physics: TechMagnetic\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -3878,24 +3055,12 @@
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
+          "Invisible collision",
           "Menu",
-          "UI and compositing",
-          "source_data_only",
-          "Collision shape present",
-          "Physics: Concrete",
-          "Collision: present in file",
-          "Effect: Invisible in game / collision in file",
-          "No surface observed",
-          "Group load cycle captured",
-          "Preview: Runtime input symbol",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Physics: Concrete"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Runtime input symbol | Use a UV map named BaseMaterial."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -3914,139 +3079,127 @@
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
+          "Invisible collision",
           "Menu",
-          "UI and compositing",
-          "source_data_only",
-          "Collision shape present",
-          "Physics: Concrete",
-          "Collision: present in file",
-          "Effect: Invisible in game / collision in file",
-          "No surface observed",
-          "Group load cycle captured",
-          "Preview: Runtime input symbol",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Physics: Concrete"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Runtime input symbol | Use a UV map named BaseMaterial."
+        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV"
       }
     }
   ],
   "files": [
     {
       "path": "materials/bundle-0021.blend",
-      "size_in_bytes": 585149854,
-      "hash": "SHA256:0705fd0c59eb0f590cf89983f4fc48348342cc1d1f622dcf0c5d1e06963c9b4e",
+      "size_in_bytes": 585176357,
+      "hash": "SHA256:da6786a9e4880c43bf4099ea6fe86990209463e24c0a816b49a1e4e8acf9cb06",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0021.0705fd0c59eb0f59.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0021.da6786a9e4880c43.blend"
     },
     {
       "path": "materials/bundle-0022.blend",
-      "size_in_bytes": 460029,
-      "hash": "SHA256:94d24e13370691d37132e49165f094de3cb1de23ecdc124008c0f9bed6b1ee21",
+      "size_in_bytes": 459981,
+      "hash": "SHA256:007bfe7e8c636ea6a9c84fbbe382f33321795613e9df215d2c8f0d7e94281a25",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0022.94d24e13370691d3.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0022.007bfe7e8c636ea6.blend"
     },
     {
       "path": "materials/bundle-0023.blend",
-      "size_in_bytes": 29425175,
-      "hash": "SHA256:3d456e789bfb62d4bf56238983c18ff829bb22cc4ce9cd67533e7cbb7c3ca5b6",
+      "size_in_bytes": 29424699,
+      "hash": "SHA256:d3e21e8a1d692080ef3e378779590c195782004b19e20c6b5e5a276fc16dd614",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0023.3d456e789bfb62d4.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0023.d3e21e8a1d692080.blend"
     },
     {
       "path": "materials/bundle-0024.blend",
-      "size_in_bytes": 902944,
-      "hash": "SHA256:a5e7e2ba060d831a38ba5eb4ec56237fc33c996bb6e8ae0974c32b0076c0704d",
+      "size_in_bytes": 903030,
+      "hash": "SHA256:ba749cad42620dc2fd4d409d8bc607e160031e5d908b0fe636fe5943b677ef3d",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0024.a5e7e2ba060d831a.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0024.ba749cad42620dc2.blend"
     },
     {
       "path": "materials/bundle-0025.blend",
-      "size_in_bytes": 1062685,
-      "hash": "SHA256:87d3882629807a93d3f0ba04b47c7a269169625e32739d7d29e2d3838d6c581d",
+      "size_in_bytes": 1057051,
+      "hash": "SHA256:81572df5ee588219ce386b99eb5c7bb6a5d0570c9de38b1bdd9311f61beeab76",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0025.87d3882629807a93.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0025.81572df5ee588219.blend"
     },
     {
       "path": "materials/bundle-0026.blend",
-      "size_in_bytes": 316774,
-      "hash": "SHA256:4107f8ab1ca9410af9f6017a3d437bb044e508adb03de817ef806e4f83e2da97",
+      "size_in_bytes": 316808,
+      "hash": "SHA256:e86aedc76150a99cdb84724afd61e32f2743d47c7b3e55925a141802b0018190",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0026.4107f8ab1ca9410a.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0026.e86aedc76150a99c.blend"
     },
     {
       "path": "materials/bundle-0027.blend",
-      "size_in_bytes": 588423,
-      "hash": "SHA256:6cb2f3da315b0e553faa61759629e1d86fc40be8d1b0dc3f55557906a8916fe7",
+      "size_in_bytes": 588153,
+      "hash": "SHA256:02ec6c64738164b3329916e25df7482ce1ecad0134625b9cd0cf429b770df203",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0027.6cb2f3da315b0e55.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0027.02ec6c64738164b3.blend"
     },
     {
       "path": "materials/bundle-0028.blend",
-      "size_in_bytes": 93344872,
-      "hash": "SHA256:90a2c3533a80e29c402939ccf468881feb5271e47720bf0e50af11cbc1ed9944",
+      "size_in_bytes": 93348829,
+      "hash": "SHA256:413be85b9dccd9a41a04d511cf0837b51d92d9cea828f00b2a647169bbe7013f",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0028.90a2c3533a80e29c.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0028.413be85b9dccd9a4.blend"
     },
     {
       "path": "materials/bundle-0029.blend",
-      "size_in_bytes": 511501,
-      "hash": "SHA256:17fbd55badb157521983832e77ed43cf1e8cf69c66ca63fe8ed44866c6c5758c",
+      "size_in_bytes": 511172,
+      "hash": "SHA256:aebf2f2f5ba569591cf2f75b4c378f26f70ae745cd96d23b618a3dc6b99ff1ce",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0029.17fbd55badb15752.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0029.aebf2f2f5ba56959.blend"
     },
     {
       "path": "materials/bundle-0030.blend",
-      "size_in_bytes": 4627173,
-      "hash": "SHA256:d803108fa70d06774b303180d30d13a10ef878bd08274ee6f7837409854fa0bb",
+      "size_in_bytes": 4623651,
+      "hash": "SHA256:f721f2c22994e8b109ce4ce9321649eb8bc40f3e9a0bfbc7ab05b002ef64f458",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0030.d803108fa70d0677.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0030.f721f2c22994e8b1.blend"
     },
     {
       "path": "materials/bundle-0031.blend",
-      "size_in_bytes": 928872,
-      "hash": "SHA256:dca9e331134af1afa759557f2577fe13082741945e4bf59222cf9c6fe0fdeda2",
+      "size_in_bytes": 928634,
+      "hash": "SHA256:3a4273c4e5b69b7b47fb524d245260ac46f1144d8c20cf3264022916700bf9d3",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0031.dca9e331134af1af.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0031.3a4273c4e5b69b7b.blend"
     },
     {
       "path": "materials/bundle-0032.blend",
-      "size_in_bytes": 6656228,
-      "hash": "SHA256:c10dc26e09aaed3b0d5c2de9ed7070ccb0e32e839bc514f84f818bb5927084e9",
+      "size_in_bytes": 6655914,
+      "hash": "SHA256:f5136407eeddcb2fc5293537e40f054120af4804ab0209e81630d4affd93cf8d",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0032.c10dc26e09aaed3b.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0032.f5136407eeddcb2f.blend"
     },
     {
       "path": "materials/bundle-0033.blend",
-      "size_in_bytes": 2124624,
-      "hash": "SHA256:a621c7580704e300402b4f6fb0b4476f8e5556b51abb066cd81a76ab3fba5179",
+      "size_in_bytes": 2124154,
+      "hash": "SHA256:6a19ca1dd45684b0d2075d5530455c5770c77ae557a222ef5a246759e012ef18",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0033.a621c7580704e300.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0033.6a19ca1dd45684b0.blend"
     },
     {
       "path": "materials/bundle-0034.blend",
-      "size_in_bytes": 2625864,
-      "hash": "SHA256:628a4af9c6e7bc0d066398481f3a0fb6a46b36d93a8860a951077fb0e76607e2",
+      "size_in_bytes": 2626838,
+      "hash": "SHA256:61bdb650cc4205020ef97f59ecc7219840b309866940993fd293c1e6cf536982",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0034.628a4af9c6e7bc0d.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0034.61bdb650cc420502.blend"
     },
     {
       "path": "materials/bundle-0035.blend",
-      "size_in_bytes": 1980981,
-      "hash": "SHA256:fe4dc07f38ee9e131e5c79a7af7ba43f5df7cedbb1b8161afd7e0a1b93e612aa",
+      "size_in_bytes": 1981603,
+      "hash": "SHA256:ff51dc1409835f40e22790ea8c4e492a2f9770ffbc8b0ad386c7defa4bfe0194",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0035.fe4dc07f38ee9e13.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0035.ff51dc1409835f40.blend"
     },
     {
       "path": "materials/bundle-0036.blend",
-      "size_in_bytes": 5009373,
-      "hash": "SHA256:c0bed876c868e4277da843ffef2971702a4dc5ed7dffc5108af1390cd6a2be99",
+      "size_in_bytes": 5006360,
+      "hash": "SHA256:71144df050cfeae0af1afa298c8efe987b9a69311c7c011ecad768e5cbc54108",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0036.c0bed876c868e427.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0036.71144df050cfeae0.blend"
     }
   ]
 }
