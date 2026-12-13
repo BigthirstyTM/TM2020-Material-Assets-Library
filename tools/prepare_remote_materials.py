@@ -183,3 +183,7 @@ The complete collection is approximately {total/1e9:.2f} GB when every material 
 ''',encoding='utf-8')
 write(out/'plan.json',dict(repo=repo,tag=tag,title=name+' — Asset Library Extension for Blender 5.3',pages_branch='remote-library',pages_url=base,library_url=remote_url,extension_id=extension_id,extension_name=zip_name,library_name=name,version=version,source_revision=build['revision'],source_sha256=build['source_sha256'],file_count=len(rows),supplemental_file_count=1,hdri_download=hdri_name,retire_superseded_private_assets=(version=='1.0.8'),asset_count=asset_count,worlds=[r['name'] for r in worlds],materials=[r['name'] for r in build['materials']],assets=payloads,total_bytes=total,drag_url=drag_url,repository_url=base+'extensions/index.json',source_export=str(root)))
 print('FULL_REMOTE_SITE_PREPARED',len(payloads),total,flush=True)
+
+# Always use the same search terms as the material asset metadata.
+from site_badge_search import decorate
+p=site/'index.html';p.write_text(decorate(p.read_text(encoding='utf-8')),encoding='utf-8')

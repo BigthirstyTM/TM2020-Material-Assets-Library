@@ -3,19 +3,19 @@
 The small symbols on saved material thumbnails identify features.
 [View material and HDRI examples on the installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/#badges-heading).
 
-| Badge | Meaning |
-| --- | --- |
-| Green foliage / grass | Foliage or sprite-growth family. Some entries are preview references only. |
-| Blue waves | Water material family. |
-| Purple layered rectangles | Screen depth or parallax. |
-| Orange/red flag | Cloth or flag feature. |
-| Amber play symbol | Animation, animated UVs or an image atlas. |
-| Pink filmstrip | Verified native moving-group flipbook capability on the light/screen image. Requires a configured moving-group texture animation; does not imply automatic playback. Search **Moving-group flipbook**. [Scope and exclusions](PERFORMANCE-AND-FLIPBOOKS.md). |
-| Teal grid / arrow | World-projected material or projection adapter. |
-| Blue arrow / dashed wall | Invisible in game, with collision information recorded in the item files. |
-| Red paintbrush | Native ingame colorpicker palette binding. Only authored regions may change. See [all 86 materials and source evidence](COLORPICKER-MATERIALS.md). |
-| Purple painter palette | Mesh vertex paint (alpha, RGB or a documented technical channel). Search **Vertex paint**. See [per-material channels and preview support](VERTEX-PAINT-MATERIALS.md). |
-| Gold World mood | HDRI World asset and its lighting mood. |
+| Badge | Search filter | Meaning |
+| --- | --- | --- |
+| Foliage / sprites | **Foliage** | Vegetation or sprite-growth layers. |
+| Water | **Water** | Water material family. |
+| Parallax / depth | **Parallax** | Depth layers shift with the viewing angle. |
+| Cloth / flag | **Flag** | Cloth or flag feature; some assets are preview only. This preview-only flag asset is absent from the online library. |
+| Animation | **Animation** | Animated UVs, image atlas or time-driven material. |
+| Moving-group flipbook | **Moving-group flipbook** | The light/screen image supports a configured moving-group texture animation. |
+| World projection | **World projection** | Some texture layers follow world position or surface direction. |
+| Invisible / collision | **Invisible collision** | Invisible or collision-related material family; physics is listed separately. |
+| Ingame colorpicker | **Game colorpicker** | The game colorpicker colors the material's authored regions. |
+| Vertex paint | **Vertex paint** | Mesh color attributes control alpha, RGB or a technical channel. |
+| HDRI World / mood | **HDRI World Mood** | Scene lighting and background presets. |
 
 A feature badge is an identification aid, not a guarantee that Blender and the game render the effect identically or that every gameplay behaviour has been confirmed.
 
@@ -24,3 +24,8 @@ A feature badge is an identification aid, not a guarantee that Blender and the g
 The repository's README badges show edition material counts and the Blender authoring version.
 
 The local [A/B/C thumbnail styles](THUMBNAIL-STYLES.md) retain all existing badge symbols. In the latest local source, ordinary and CustomMod tiles retain source image/frame proportions. They use flat layered color/emission, with composed previews for emissive sign/light families. Vegetation retains tiles with representative source sprites standing on top, and non-Mod Custom materials use spheres with enlarged detail. Animation-state footers identify the selected final frame or clock digit time step. Published ZIPs may contain an earlier thumbnail revision; see THUMBNAIL-STYLES.md. Preview vegetation identifies the source family; it does not imply generated vegetation on your object or prove runtime compatibility.
+
+
+Search in the Asset Browser with the filter shown above. Filters apply within the selected library and catalog. Vertex paint also supports **Vertex paint Alpha** and **Vertex paint RGB**. Alpha and RGB affect authored layers or regions differently per material; the palette badge does not promise the same layer-reveal effect everywhere.
+
+Material tooltips now list Physics, Gameplay, Decal, Supports and relevant mapping/animation instructions. Investigation and test records remain in the detailed documentation. Refresh the online listing for new tags and tooltips; re-download fresh assets for updated saved metadata. Existing scene copies and offline ZIPs are not replaced.

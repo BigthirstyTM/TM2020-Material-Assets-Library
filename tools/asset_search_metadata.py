@@ -1,0 +1,81 @@
+"""User-facing asset descriptions and exact badge-search tags; no Blender dependency."""
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+BADGES = json.loads((ROOT / 'data/badge-search-tags.json').read_text(encoding='utf-8'))
+BADGE_TAGS = {r['badge']: r['tag'] for r in BADGES['badges']}
+
+
+def metadata(name, props, inventory, kind='MATERIAL'):
+    if kind == 'WORLD':
+        label = name.removeprefix('TM_').removesuffix('_world').replace('_', ' ')
+        return {'description': 'Type: HDRI World\nPreset: ' + label + '\nUse: Scene lighting and background',
+                'tags': sorted({BADGE_TAGS['world_mood'], *label.split()})}
+    badges = json.loads(props.get('tm_asset_effect_badges', '[]'))
+    unknown = set(badges) - set(BADGE_TAGS)
+    if unknown:
+        raise ValueError(('Unmapped badge', name, unknown))
+    tags = {BADGE_TAGS[b] for b in badges}
+    collision = inventory.get('collision') or {}
+    effective = inventory.get('effective') or {}
+    # Effective export overrides take precedence over the original source shader.
+    physics = collision.get('physics')
+    gameplay = collision.get('gameplay')
+    if effective.get('type') != 'Custom':
+        physics = physics or props.get('tm_collision_source_physics') or props.get('tm_source_physics')
+        gameplay = gameplay or props.get('tm_collision_source_gameplay') or props.get('tm_source_gameplay')
+    physics = physics or 'Not specified'
+    gameplay = gameplay or 'None'
+    lines = ['Physics: ' + physics, 'Gameplay: ' + gameplay]
+    tags.add('Physics: ' + physics)
+    if gameplay != 'None':
+        tags.add('Gameplay: ' + gameplay)
+    native = (inventory.get('native_link') or '').replace('\\', '/')
+    shader = props.get('tm_exact_shader_resource', '')
+    native_name = native.rsplit('/', 1)[-1]
+    decal = 'decal' in native_name.lower() or 'decal' in shader.lower()
+    lines.append('Decal: ' + ('Yes' if decal else 'No' if native or shader else 'Not specified'))
+    if decal:
+        tags.add('Decal')
+    supports = []
+    if 'vertex_paint' in badges:
+        channel = str(props.get('tm_vertex_paint_channels', '')).strip()
+        if not channel:
+            raise ValueError(('Vertex paint badge without a documented channel', name))
+        technical = 'water' in channel.lower() or 'technical' in channel.lower()
+        if 'alpha' in channel.lower():
+            tags.add('Vertex paint Alpha')
+        if 'rgb' in channel.lower():
+            tags.add('Vertex paint RGB')
+        if technical:
+            tags.add('Vertex paint Technical')
+        supports.append('Vertex paint (' + channel + ')')
+    for badge in badges:
+        if badge != 'vertex_paint':
+            supports.append(BADGE_TAGS[badge])
+    if supports:
+        lines.append('Supports: ' + ', '.join(supports))
+    usage = inventory.get('usage_tags') or []
+    if 'world_projection' in badges:
+        lines.append('Mapping: World projection' + (' + BaseMaterial UV' if 'BaseMaterial UV' in usage else ''))
+    elif 'BaseMaterial UV' in usage:
+        lines.append('Mapping: BaseMaterial UV')
+    if effective.get('frames'):
+        lines.append('Animation: ' + str(effective['frames']) + ' frames / ' + str(effective['period']) + ' s')
+    if 'flipbook' in badges:
+        lines.append('Flipbook: Light/screen image; configure moving-group animation')
+    if effective.get('type') == 'Custom':
+        lines.append('Export: Custom ' + effective['model'] + '; current Blendermania required')
+        tags.add('Custom ' + effective['model'])
+    if name.endswith('ParticleExhaustCenter_asset'):
+        lines.append('Effect: Static glow; no particle emitter or billboarding')
+    if inventory.get('preview_only'):
+        lines.append('Availability: Preview only')
+        tags.add('Preview only')
+    if '/Shader templates' in inventory.get('catalog', ''):
+        lines.append('Type: Shader template')
+        tags.add('Shader template')
+    if native:
+        tags.add(native.split('/', 1)[0])
+    return {'description': '\n'.join(lines), 'tags': sorted(tags)}

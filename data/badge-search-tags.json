@@ -1,0 +1,75 @@
+{
+  "badges": [
+    {
+      "badge": "foliage",
+      "tag": "Foliage",
+      "title": "Foliage / sprites",
+      "description": "Vegetation or sprite-growth layers."
+    },
+    {
+      "badge": "water",
+      "tag": "Water",
+      "title": "Water",
+      "description": "Water material family."
+    },
+    {
+      "badge": "parallax",
+      "tag": "Parallax",
+      "title": "Parallax / depth",
+      "description": "Depth layers shift with the viewing angle."
+    },
+    {
+      "badge": "cloth",
+      "tag": "Flag",
+      "title": "Cloth / flag",
+      "description": "Cloth or flag feature; some assets are preview only."
+    },
+    {
+      "badge": "animation",
+      "tag": "Animation",
+      "title": "Animation",
+      "description": "Animated UVs, image atlas or time-driven material."
+    },
+    {
+      "badge": "flipbook",
+      "tag": "Moving-group flipbook",
+      "title": "Moving-group flipbook",
+      "description": "The light/screen image supports a configured moving-group texture animation."
+    },
+    {
+      "badge": "world_projection",
+      "tag": "World projection",
+      "title": "World projection",
+      "description": "Some texture layers follow world position or surface direction."
+    },
+    {
+      "badge": "invisible_collision",
+      "tag": "Invisible collision",
+      "title": "Invisible / collision",
+      "description": "Invisible or collision-related material family; physics is listed separately."
+    },
+    {
+      "badge": "color_picker",
+      "tag": "Game colorpicker",
+      "title": "Ingame colorpicker",
+      "description": "The game colorpicker colors the material's authored regions."
+    },
+    {
+      "badge": "vertex_paint",
+      "tag": "Vertex paint",
+      "title": "Vertex paint",
+      "description": "Mesh color attributes control alpha, RGB or a technical channel."
+    },
+    {
+      "badge": "world_mood",
+      "tag": "HDRI World Mood",
+      "title": "HDRI World / mood",
+      "description": "Scene lighting and background presets."
+    }
+  ],
+  "vertex_channel_tags": {
+    "Alpha": "Vertex paint Alpha",
+    "RGB": "Vertex paint RGB",
+    "Technical": "Vertex paint Technical"
+  }
+}
