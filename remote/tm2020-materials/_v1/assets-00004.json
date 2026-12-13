@@ -2745,24 +2745,25 @@
       "meta": {
         "catalog_id": "85b2bc68-dfa6-5c2a-b042-957667445f50",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Vehicles",
-          "Effects",
-          "Runtime unverified",
-          "source_texture_adapter",
           "Collision shape present",
-          "Physics: NotCollidable",
           "Collision: NotCollidable",
-          "Group load failure unresolved",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
+          "Effects",
+          "Evidence: Group load unresolved",
           "Evidence: Historical file check",
-          "Evidence: Group load unresolved"
+          "Experimental",
+          "Export: Native binding",
+          "Group load failure unresolved",
+          "Physics: NotCollidable",
+          "Preview: Source texture",
+          "Runtime unverified",
+          "Static TIAdd",
+          "Trackmania2020",
+          "Usage: BaseMaterial UV",
+          "Vehicles",
+          "source_texture_adapter"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial. | Associated historical load failure needs individual isolation; group evidence does not identify a culprit or prove this material unsafe."
+        "description": "Use BaseMaterial UVs. | Static TIAdd adaptation using the original game image and a 64-frame 16x4 flipbook (0.5 seconds). | Requires Blendermania custom-material export support. Re-download, append a fresh material and re-export existing items. | ExhaustFlame2 adaptation confirmed by user to survive editor use; Boost/Nitro share the same native shader/function but need individual runtime visual confirmation."
       }
     },
     {
@@ -4153,10 +4154,10 @@
     },
     {
       "path": "materials/bundle-0063.blend",
-      "size_in_bytes": 6431267,
-      "hash": "SHA256:612898955c194bd67d51fa1201644a6b98f040877750b54566eaa07cc17469d8",
+      "size_in_bytes": 6437736,
+      "hash": "SHA256:708dc4f5cc41fac83f31f4c37f988da043955cd0a3f85f150c9e33d156f7e9f9",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0063.612898955c194bd6.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0063.708dc4f5cc41fac8.blend"
     },
     {
       "path": "materials/bundle-0064.blend",

@@ -4232,10 +4232,10 @@
     },
     {
       "path": "materials/bundle-0093.blend",
-      "size_in_bytes": 2951286,
-      "hash": "SHA256:41bbaa30853f5e8adf9b7c1f035ba5692133c881bb809bf559672ecd63345e70",
+      "size_in_bytes": 2954342,
+      "hash": "SHA256:9ebd2bc6730a5138cd7349b316c58d5236723164087204421fbdef214830a8c2",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0093.41bbaa30853f5e8a.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0093.9ebd2bc6730a5138.blend"
     }
   ]
 }
