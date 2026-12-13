@@ -12,8 +12,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-874aaadd954b21dbf825b5fb.7ca4ffc589f150ac.webp",
-        "hash": "SHA256:7ca4ffc589f150ac8ed9a98bb6cb506e4d7e8c4e62f25b88832f846a927046cf"
+        "url": "thumbnails/mat-874aaadd954b21dbf825b5fb.cf6cf90729f88b06.webp",
+        "hash": "SHA256:cf6cf90729f88b0630374c3a9f222a1e5d2ec0308f694211f7e2bce1fc4fb045"
       },
       "meta": {
         "catalog_id": "8e4925e7-117b-41e6-b4de-35cbb23097ff",
@@ -22,9 +22,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -37,8 +38,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3c0b55c51d98078606eac4e1.a411a8897de22195.webp",
-        "hash": "SHA256:a411a8897de22195b1a56bc1f2a0198270981f8fcdcfcbd837687dc67ac488bc"
+        "url": "thumbnails/mat-3c0b55c51d98078606eac4e1.282e92fc10e3309c.webp",
+        "hash": "SHA256:282e92fc10e3309c8c5ac82ee0fbeed2dc6d5f685b817c1b0dca3abc488ea47a"
       },
       "meta": {
         "catalog_id": "230e8191-891e-40a7-90e1-f7f5362ac3a9",
@@ -47,9 +48,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -62,8 +64,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-07c7d9f22cbfda8bb2b53f4a.f3c6c52728f56164.webp",
-        "hash": "SHA256:f3c6c52728f56164604fc84f81ccff89b2c689b50f3f21721223692b2bbbe034"
+        "url": "thumbnails/mat-07c7d9f22cbfda8bb2b53f4a.d4814d3a8a4be158.webp",
+        "hash": "SHA256:d4814d3a8a4be158ff1651a1caedbf37d8ee6471354532d541bdcd357a6e91f5"
       },
       "meta": {
         "catalog_id": "c898c0c9-c108-480d-9c15-582f8d769eb9",
@@ -87,8 +89,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-0be4f54dbdfcbec8a4f1a8f6.c588430639ea5b8d.webp",
-        "hash": "SHA256:c588430639ea5b8d82ac7c06b260ae2210651973bfc4d8826b06684f78500e89"
+        "url": "thumbnails/mat-0be4f54dbdfcbec8a4f1a8f6.b55251842d2804e3.webp",
+        "hash": "SHA256:b55251842d2804e31b489d638ff63fb6f49882cdc0b92c036d857053591ffb30"
       },
       "meta": {
         "catalog_id": "35253e7c-8d09-4a3f-9c95-1a2cc4561be5",
@@ -111,8 +113,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-0923c58f68c557859f4cd530.29ee942e9c64bd1a.webp",
-        "hash": "SHA256:29ee942e9c64bd1aa309441bec0e1062ce66d46fb2a9ad4ee4c12ae1c9e04a51"
+        "url": "thumbnails/mat-0923c58f68c557859f4cd530.0a20b197432af1d9.webp",
+        "hash": "SHA256:0a20b197432af1d96999541f4e9982c6367b43034df3a7b21b19887de3d05f6f"
       },
       "meta": {
         "catalog_id": "348d8324-ad24-5ed7-abbb-01b24bcd0459",
@@ -147,8 +149,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-0b12cca90e33f7de44be6082.82b1a4d68f9abd67.webp",
-        "hash": "SHA256:82b1a4d68f9abd678957868a907521b95a831b703f276b7f0a50abc5495966ae"
+        "url": "thumbnails/mat-0b12cca90e33f7de44be6082.2a23ed0768db4132.webp",
+        "hash": "SHA256:2a23ed0768db4132d3af032f125e60909ad8d38dfe1992a1a8fd659eb6999971"
       },
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
@@ -184,8 +186,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-0bcbfad7311b13434cc359d4.d995f149571c50c1.webp",
-        "hash": "SHA256:d995f149571c50c180e2feaf4ab5fcee41bd2104928c5fc3c9d7aaa4b858d36b"
+        "url": "thumbnails/mat-0bcbfad7311b13434cc359d4.d1dd5d0fd2e212c0.webp",
+        "hash": "SHA256:d1dd5d0fd2e212c041d15619412f8b323b193851383882a34adc916d1ce97b4e"
       },
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
@@ -221,8 +223,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-080f1e220f758b9082c626b8.8b16c164459b4d39.webp",
-        "hash": "SHA256:8b16c164459b4d39deae9d4132bc2e2120792e522dd3ccc4fbd1a0ce6fb8d5d6"
+        "url": "thumbnails/mat-080f1e220f758b9082c626b8.8da37031cb1f751e.webp",
+        "hash": "SHA256:8da37031cb1f751e4e5184571fbadefbceff4141f486d114b621defef6973088"
       },
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
@@ -258,8 +260,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-0bea2bdb0444c61f4cbac615.d0df2cfffc3dab9b.webp",
-        "hash": "SHA256:d0df2cfffc3dab9bf5ec99b12bdc44fc14e91397e096bc0dc3a287ed1d8d23b4"
+        "url": "thumbnails/mat-0bea2bdb0444c61f4cbac615.6840ebed467b1552.webp",
+        "hash": "SHA256:6840ebed467b155241c4eced3721279e1e0ac5b8a45e5f98de260cae6a774806"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -293,8 +295,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-0c03e35e3ace6177268dd952.ad47c6dd585f18dc.webp",
-        "hash": "SHA256:ad47c6dd585f18dc52157473ca4170e67c0ebd6f7fa629abbcb487df5314530c"
+        "url": "thumbnails/mat-0c03e35e3ace6177268dd952.ccc31b6a19a66b90.webp",
+        "hash": "SHA256:ccc31b6a19a66b90c00e1613f0d6a6ed21d99734a508bf1298d6b168271d0bba"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -328,8 +330,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-b7909136d0df536c158186dd.128f4db2bbe327ee.webp",
-        "hash": "SHA256:128f4db2bbe327ee3b6f353d65d52eb20f40cb88266145092a8e994e4547be75"
+        "url": "thumbnails/mat-b7909136d0df536c158186dd.a44d29b4135f4c41.webp",
+        "hash": "SHA256:a44d29b4135f4c41603b66e300e19d55d84099ed52970f54629120a88ad98ab4"
       },
       "meta": {
         "catalog_id": "587c9897-7576-4a57-9a9b-ca30b6567ea2",
@@ -338,9 +340,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -353,8 +356,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-c674d97d18919854a964dd0a.19d33c848bd4e3a7.webp",
-        "hash": "SHA256:19d33c848bd4e3a799a2451d02b6af62d583dbbca4daa210e650c2c0cbed43f9"
+        "url": "thumbnails/mat-c674d97d18919854a964dd0a.ad5f2521217a1c6e.webp",
+        "hash": "SHA256:ad5f2521217a1c6edcdc005bd4efc7c3af4d6e3ae6ad3c1875777778fa515404"
       },
       "meta": {
         "catalog_id": "b3363c3c-bbe9-4ca1-8c69-4f5a5c8d77ed",
@@ -363,9 +366,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -378,8 +382,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-f4b672807398d29fba09ec67.46461c8d4a8cbd22.webp",
-        "hash": "SHA256:46461c8d4a8cbd22c7ff7994db888198a65a743792c2d4f5fd9b5d71f0f67193"
+        "url": "thumbnails/mat-f4b672807398d29fba09ec67.84779e48d545e660.webp",
+        "hash": "SHA256:84779e48d545e6601513d81597606c008e9c30c8b347667792179e9bec0db6e1"
       },
       "meta": {
         "catalog_id": "b3363c3c-bbe9-4ca1-8c69-4f5a5c8d77ed",
@@ -388,9 +392,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -403,8 +408,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-12e8e95d8c58db89eb577822.30f6773bca9ef23e.webp",
-        "hash": "SHA256:30f6773bca9ef23e60195ce46c8c46aae85e890112173a91939701ec5a955582"
+        "url": "thumbnails/mat-12e8e95d8c58db89eb577822.846a5d586b5b252e.webp",
+        "hash": "SHA256:846a5d586b5b252ee2862f495f573297d84b89fe10a8a75851dcbfc370cde9ba"
       },
       "meta": {
         "catalog_id": "b3363c3c-bbe9-4ca1-8c69-4f5a5c8d77ed",
@@ -413,9 +418,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -428,8 +434,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-0bda486f8b8182528a64012e.f20e2ece3ca428bc.webp",
-        "hash": "SHA256:f20e2ece3ca428bc55f85bd30d347b1993909e41802ac6edaedbc4c8bb71282f"
+        "url": "thumbnails/mat-0bda486f8b8182528a64012e.16fc9ac05be6bd8c.webp",
+        "hash": "SHA256:16fc9ac05be6bd8c596e70ecb39dc12ee032de054ce766b9da0a57a7a057e0ac"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -453,8 +459,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-235002a1a5bcd9ab0772e99d.740abad6bf62d8a8.webp",
-        "hash": "SHA256:740abad6bf62d8a82f9ebf91d75af7e0b916b26b8e3a5b58d2eadf6da27f7e3e"
+        "url": "thumbnails/mat-235002a1a5bcd9ab0772e99d.739a4790663888d6.webp",
+        "hash": "SHA256:739a4790663888d68ed439a48d1dc7ee7f807d08a2b4ffe0a1b5030e9bc87fd5"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -478,8 +484,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-340ec9e0c0ed1872d9ed2b5b.9c5e798cd6224e35.webp",
-        "hash": "SHA256:9c5e798cd6224e35dad5e0729909c163a05c0954a49a8362f3af82ee6f08700c"
+        "url": "thumbnails/mat-340ec9e0c0ed1872d9ed2b5b.786f39e4d6bc3de4.webp",
+        "hash": "SHA256:786f39e4d6bc3de4be326ea2fb10294fd202baa282a32cd3bbadac795ab221a3"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -503,8 +509,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-1cbea0874652114225f6edda.ed6a3c2954d6a067.webp",
-        "hash": "SHA256:ed6a3c2954d6a067fe85becb888c9048a4ef66f797921655191c4b50515de725"
+        "url": "thumbnails/mat-1cbea0874652114225f6edda.2c008c6dc305ca8a.webp",
+        "hash": "SHA256:2c008c6dc305ca8a9a24a9c51375647be1cb68b077f36bf93fd7b7b0239dd0f0"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -528,8 +534,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-d6ac4efadf06be57085a4a3a.f56536ed9567b623.webp",
-        "hash": "SHA256:f56536ed9567b623c6c513cf4f7dd10a4d49ccf65a5e45355e405e74a9a4272b"
+        "url": "thumbnails/mat-d6ac4efadf06be57085a4a3a.78e7ee194de98e74.webp",
+        "hash": "SHA256:78e7ee194de98e7476318aad75310c3ada2f3f2d3c0f2fe79e4ec28d79ba2ba2"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -553,8 +559,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-c67f25af6b083847d41ce4d4.3a8995fd1dd88bc2.webp",
-        "hash": "SHA256:3a8995fd1dd88bc204a853feb01a86dcb01d36bed0a1e4eca22b9541673c39d1"
+        "url": "thumbnails/mat-c67f25af6b083847d41ce4d4.8e56a823f01fcc74.webp",
+        "hash": "SHA256:8e56a823f01fcc74b40a4b323da5410c76d65c1b910a0ce6190ff46ca2870d73"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -578,8 +584,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-abaeb9f8519cc5a69d6835f4.f122290ceae16d85.webp",
-        "hash": "SHA256:f122290ceae16d850568d1a27e2fb74062f8ace92f856a272b3f3afb40fe918b"
+        "url": "thumbnails/mat-abaeb9f8519cc5a69d6835f4.58a3bb64b01e8f79.webp",
+        "hash": "SHA256:58a3bb64b01e8f794aeab5e69b509ace7b49dfce801018344ef114ca02e8e9dd"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -603,8 +609,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-acfdd9a77370e30f36ae2250.ce27051835df5827.webp",
-        "hash": "SHA256:ce27051835df58279f694c8e4ea418834b35f2774deb1105a831bc10fb2bd4c2"
+        "url": "thumbnails/mat-acfdd9a77370e30f36ae2250.4e515470fab33502.webp",
+        "hash": "SHA256:4e515470fab335026cb15a49b54f32ed3ad4f859b1e43f808357143bb7d033c6"
       },
       "meta": {
         "catalog_id": "b3363c3c-bbe9-4ca1-8c69-4f5a5c8d77ed",
@@ -613,9 +619,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -628,8 +635,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-76270885607998a9dc1d4e51.11a1c16d97dcd9fe.webp",
-        "hash": "SHA256:11a1c16d97dcd9fe1a307aecc60371365037ed35a33c10225872c94d6eccfbe2"
+        "url": "thumbnails/mat-76270885607998a9dc1d4e51.da1f3d88c56f8db3.webp",
+        "hash": "SHA256:da1f3d88c56f8db3c67698a2652706b1fd6413a34569322830e34aa153259814"
       },
       "meta": {
         "catalog_id": "b7057da1-1e69-47a7-89cd-653dc7b624ef",
@@ -638,9 +645,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -653,8 +661,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-09c56e043312c8ccad44dd4f.dcb4a18d82ba5117.webp",
-        "hash": "SHA256:dcb4a18d82ba51179a2bb831b71ed1274cf01e52cb75d136a630c9e9cba9c09b"
+        "url": "thumbnails/mat-09c56e043312c8ccad44dd4f.7cb2b78ee990fc44.webp",
+        "hash": "SHA256:7cb2b78ee990fc44433e186a4ad13a3eaed2081470ec0c4e14a1003992242e51"
       },
       "meta": {
         "catalog_id": "9984b186-0ceb-4096-bc5f-e64cbb67af38",
@@ -663,9 +671,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -678,8 +687,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-b5d0eda46e1a629201ff4b99.5b7d47b1fd7a4888.webp",
-        "hash": "SHA256:5b7d47b1fd7a48882e80f3a077e7af33f0d23830684a398eab10f068f1480ae3"
+        "url": "thumbnails/mat-b5d0eda46e1a629201ff4b99.5bdb41736f7dd726.webp",
+        "hash": "SHA256:5bdb41736f7dd726ff96eb272c5c11a9e671dbcda6ece159e0a46f24e1e17725"
       },
       "meta": {
         "catalog_id": "d75f5499-8e89-48f1-80b1-11b8815b9fc0",
@@ -688,9 +697,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -703,8 +713,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-09e5db65a215ec02bbdc6510.56b71ea1467cc335.webp",
-        "hash": "SHA256:56b71ea1467cc335557812af66646547fb9bf05579aea325b1341add90effbcd"
+        "url": "thumbnails/mat-09e5db65a215ec02bbdc6510.c3a7ccc4ccd2a466.webp",
+        "hash": "SHA256:c3a7ccc4ccd2a466d58c617ee6d78a4ea2e24b667af558ebad6e4792e9e197a4"
       },
       "meta": {
         "catalog_id": "4d7b1b72-66a9-436a-a1f7-66d95e9e4405",
@@ -727,8 +737,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-2a89391c1ea5a36da4375401.c241ee4cb41f038d.webp",
-        "hash": "SHA256:c241ee4cb41f038d42ebcb1451bf014b07f46038961bf3da89ef8d6b47c7c340"
+        "url": "thumbnails/mat-2a89391c1ea5a36da4375401.7f26b6a58c2afc5f.webp",
+        "hash": "SHA256:7f26b6a58c2afc5f39ad84ebfd4868e681a0d0717c900706564502ffdf13637d"
       },
       "meta": {
         "catalog_id": "efa07461-5d12-4af2-80d4-4ed7f7d88011",
@@ -737,9 +747,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -752,8 +763,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-8083b99c0dee951cf252c151.41f6d2658ee7d927.webp",
-        "hash": "SHA256:41f6d2658ee7d92716485edb5ef8329177b90c4d18552800318a5407cf8c17ae"
+        "url": "thumbnails/mat-8083b99c0dee951cf252c151.8e24a6183d597488.webp",
+        "hash": "SHA256:8e24a6183d597488605e6c4438dee6af237714c8a9183693488998db06760d11"
       },
       "meta": {
         "catalog_id": "354585b8-04d0-4c39-9999-ad4d50b77ec8",
@@ -762,9 +773,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -777,8 +789,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-95261e209c93b1e9d40ebbb0.458ceb8d7a9658c0.webp",
-        "hash": "SHA256:458ceb8d7a9658c03b8d7832d18e9498b404d9bb00e9153e4f25c25cd8d3f1f3"
+        "url": "thumbnails/mat-95261e209c93b1e9d40ebbb0.953fbacbbce45764.webp",
+        "hash": "SHA256:953fbacbbce45764f7c87d8587c858d7106e2b6e2c062f4964d55834d66e35c7"
       },
       "meta": {
         "catalog_id": "08ddeeb2-21b1-4a0b-bc64-b39995f39aa5",
@@ -787,9 +799,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -802,8 +815,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-2cb110ab4d614be857d2e63c.b92cc97c1ad2adee.webp",
-        "hash": "SHA256:b92cc97c1ad2adee98aeed5e679c13beaad3aa2a157a995e4f3327b4aab67b0a"
+        "url": "thumbnails/mat-2cb110ab4d614be857d2e63c.648a65f3231508f3.webp",
+        "hash": "SHA256:648a65f3231508f3ab297fa6efdd26b8dbc384454a3257d74c262746dfd9037b"
       },
       "meta": {
         "catalog_id": "08ddeeb2-21b1-4a0b-bc64-b39995f39aa5",
@@ -812,9 +825,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -827,8 +841,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-1a18fe0b8d9524de6993221c.0e6ece45e3fad3d6.webp",
-        "hash": "SHA256:0e6ece45e3fad3d648224c3a1b7ccf9953b91a8576053d61f0cee201f2c5a41c"
+        "url": "thumbnails/mat-1a18fe0b8d9524de6993221c.5629e6293188ee8c.webp",
+        "hash": "SHA256:5629e6293188ee8c638844d8a6be791caccd2d02d7e012076093e485cc1462aa"
       },
       "meta": {
         "catalog_id": "9bd83e6d-203d-413a-a012-47bc975b7882",
@@ -837,9 +851,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -852,8 +867,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-e0fa62c7d6176cec720a1588.fa2eb1c7a8716fe9.webp",
-        "hash": "SHA256:fa2eb1c7a8716fe98bf090db3fe2d98caf227a0a0f91ffa09a3f2363ee878c97"
+        "url": "thumbnails/mat-e0fa62c7d6176cec720a1588.eef2aeef9df3aec2.webp",
+        "hash": "SHA256:eef2aeef9df3aec2c302a2c65cfcd7227a2ddfa8ae054c14b08344bcde869784"
       },
       "meta": {
         "catalog_id": "a3c30da4-78aa-4832-9a83-67cb8d175520",
@@ -877,8 +892,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-a753600ca7d4602230f10c74.54c6997d879aefc0.webp",
-        "hash": "SHA256:54c6997d879aefc0b91ced7b6973351938d98319a3cd5b9ceb2fb6da60c574f5"
+        "url": "thumbnails/mat-a753600ca7d4602230f10c74.a64e6a217341b99d.webp",
+        "hash": "SHA256:a64e6a217341b99d2e28a6a4d747e874ce093c1222f21c4248dfb9b51f1d4795"
       },
       "meta": {
         "catalog_id": "e6a3d904-d2ba-4c54-bdbf-f106dae819fb",
@@ -902,8 +917,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-99ecef63aa2a99b8cee29e82.93fb61e94b902549.webp",
-        "hash": "SHA256:93fb61e94b902549eda3f4e5ee8444775858c3cdc5b268379db1af993a92c885"
+        "url": "thumbnails/mat-99ecef63aa2a99b8cee29e82.428e58502251ee00.webp",
+        "hash": "SHA256:428e58502251ee000e6e722a1ddc217ba27c781d32c143c3c206d6766bc21b05"
       },
       "meta": {
         "catalog_id": "ad3c9cee-58b2-4c43-b8b5-f9afa5bd46d0",
@@ -927,8 +942,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-8c4307da51ce2590903f6607.922f009375af365f.webp",
-        "hash": "SHA256:922f009375af365fa7084bb8770cd614689e3a5dd430f64dec2f1d10f61eccd1"
+        "url": "thumbnails/mat-8c4307da51ce2590903f6607.5d250dabb344ebc3.webp",
+        "hash": "SHA256:5d250dabb344ebc3cf55a571b50f6609fa028e7f06759ee068c0860498ec8d0f"
       },
       "meta": {
         "catalog_id": "db205d75-6140-445d-9450-f26dc19d8c04",
@@ -953,8 +968,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-09530893cb13d569e0eeccea.98a7436347602ecb.webp",
-        "hash": "SHA256:98a7436347602ecb799a94762b94464934b0dc8852acb7b37fd4b31e28de28f0"
+        "url": "thumbnails/mat-09530893cb13d569e0eeccea.c4e77ed17830c567.webp",
+        "hash": "SHA256:c4e77ed17830c5671adf24c7f064d46eb4353151b48065dc4ee193507bd54300"
       },
       "meta": {
         "catalog_id": "db205d75-6140-445d-9450-f26dc19d8c04",
@@ -978,8 +993,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-65414f0ae32fe5d13300666d.2b536df22fd3e9a0.webp",
-        "hash": "SHA256:2b536df22fd3e9a0fef7ec4f1b3ce193687a52b0d9adb568177a4bf2ba2b9a57"
+        "url": "thumbnails/mat-65414f0ae32fe5d13300666d.b46db2ebcbc96fc4.webp",
+        "hash": "SHA256:b46db2ebcbc96fc46bbe1b081cd85be3f2b0edfdab213a5eda877f534e053d57"
       },
       "meta": {
         "catalog_id": "a3c30da4-78aa-4832-9a83-67cb8d175520",
@@ -1004,8 +1019,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-0b2bd0b880379079d2a42a56.69fc248b700bc4ee.webp",
-        "hash": "SHA256:69fc248b700bc4eecd5c34c67c6c7748331f72d7eccea47de3349f85bc4b2b0f"
+        "url": "thumbnails/mat-0b2bd0b880379079d2a42a56.2eb9478c524d8873.webp",
+        "hash": "SHA256:2eb9478c524d887391cb1b494811b1e6c9edc605f3b142f34f0c0244b5a6bab1"
       },
       "meta": {
         "catalog_id": "4e5fb21a-52f7-5a19-95cc-3e89edd3cf06",
@@ -1033,8 +1048,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-0b3894d1d813efb64b53d557.0973a5e5d9672b8e.webp",
-        "hash": "SHA256:0973a5e5d9672b8eec935342c66e825e2702da28840d9b40a453007e1ba74116"
+        "url": "thumbnails/mat-0b3894d1d813efb64b53d557.5ff687dd12c03c4d.webp",
+        "hash": "SHA256:5ff687dd12c03c4d1ae29458cfaa7e3e7e773440f8c7467d8180dc65ffe7a1d8"
       },
       "meta": {
         "catalog_id": "9b5c4bbf-1819-4a6c-9720-7259a115772f",
@@ -1057,8 +1072,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-169533b1b2926e5cc7c6d28b.3e8927d00a4f60bc.webp",
-        "hash": "SHA256:3e8927d00a4f60bcf57e5eeee5c3ae1f44385d504ba3b052e4dc8fa43081d068"
+        "url": "thumbnails/mat-169533b1b2926e5cc7c6d28b.552b3e06aa72b690.webp",
+        "hash": "SHA256:552b3e06aa72b6901071bb512d6f21476fef16c18929e1898542ab7db9a8f55b"
       },
       "meta": {
         "catalog_id": "c898c0c9-c108-480d-9c15-582f8d769eb9",
@@ -1082,8 +1097,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-bab002673738f9013c013796.5b81cc38c541332f.webp",
-        "hash": "SHA256:5b81cc38c541332ff9618bd2c02ed1f0db8a54729230cc5c3cd85b5ada876b0c"
+        "url": "thumbnails/mat-bab002673738f9013c013796.c1bd362180dd18c8.webp",
+        "hash": "SHA256:c1bd362180dd18c81812d634f7a3d1e0893897994734058088bf36ffc8fdbbbe"
       },
       "meta": {
         "catalog_id": "175d3500-221f-5153-8c83-3028335cb559",
@@ -1118,8 +1133,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-0c0f12d06951501ce5adec0f.89df0d6f4e720cfd.webp",
-        "hash": "SHA256:89df0d6f4e720cfd3287ea9ba762cf6b8f9c29653f3ac2bb86fcd81874634104"
+        "url": "thumbnails/mat-0c0f12d06951501ce5adec0f.9e7a8ad51ef2ad0b.webp",
+        "hash": "SHA256:9e7a8ad51ef2ad0bf8596cf682d39717ecdcc9460e674b250c0200e0771d1970"
       },
       "meta": {
         "catalog_id": "4bb60e62-bf7b-5b67-adb7-d8960481f982",
@@ -1155,8 +1170,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-12ee440640b6cdc863a1eeaa.50a6285ded5f3314.webp",
-        "hash": "SHA256:50a6285ded5f3314a13679a3505d53fa64236ed22a3b3640e981b87d6a7fd74f"
+        "url": "thumbnails/mat-12ee440640b6cdc863a1eeaa.e616529cf3b9b75c.webp",
+        "hash": "SHA256:e616529cf3b9b75cb81c3d059f6d789b9839ced920028d3c8f1608dcbf3e28c9"
       },
       "meta": {
         "catalog_id": "4bb60e62-bf7b-5b67-adb7-d8960481f982",
@@ -1190,8 +1205,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-174de52829fb80c3b4df6900.c5ce193052cd74d3.webp",
-        "hash": "SHA256:c5ce193052cd74d30f1c421fd06d519c9530d8579d254766fb7a6edc0df48ab4"
+        "url": "thumbnails/mat-174de52829fb80c3b4df6900.b1ebe14443cbbab2.webp",
+        "hash": "SHA256:b1ebe14443cbbab2a91a60811ff30ede8cf60c1ca71bf11d223e5ba61432a0f0"
       },
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
@@ -1227,8 +1242,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-1694aa02b176ca2441acc183.9375c88444b89246.webp",
-        "hash": "SHA256:9375c88444b89246037bf9e655af451cecc5ae6e2b62e42da8ce518f20b01f9a"
+        "url": "thumbnails/mat-1694aa02b176ca2441acc183.2070cf5f212e64bf.webp",
+        "hash": "SHA256:2070cf5f212e64bf156b89b0a23b5c163df6b7ec07dd4977e382f23f64077c0b"
       },
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
@@ -1264,8 +1279,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-0eb600d6ce3ace892f07aa9f.ed468019f10b41b7.webp",
-        "hash": "SHA256:ed468019f10b41b71d35104b450b785a837c32e2d24f699fbc6fa0cbc9d8b590"
+        "url": "thumbnails/mat-0eb600d6ce3ace892f07aa9f.e96dee43829bca02.webp",
+        "hash": "SHA256:e96dee43829bca023c0d45e4c7279093e3b162fd2f9585de29b1d0967df9d9eb"
       },
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
@@ -1301,8 +1316,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-11dd53a283b1de19616c11ca.8b16c164459b4d39.webp",
-        "hash": "SHA256:8b16c164459b4d39deae9d4132bc2e2120792e522dd3ccc4fbd1a0ce6fb8d5d6"
+        "url": "thumbnails/mat-11dd53a283b1de19616c11ca.8da37031cb1f751e.webp",
+        "hash": "SHA256:8da37031cb1f751e4e5184571fbadefbceff4141f486d114b621defef6973088"
       },
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
@@ -1338,8 +1353,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-10167ab653474ff6feb69c63.1536352a94d266e3.webp",
-        "hash": "SHA256:1536352a94d266e3d7232bd670345d10d877b6f54a83e303d55c50d57c03d4c3"
+        "url": "thumbnails/mat-10167ab653474ff6feb69c63.8a04af2d221e4d45.webp",
+        "hash": "SHA256:8a04af2d221e4d452ed47cb5030e6cf113e78ff870be07eedcd321f62f807a78"
       },
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
@@ -1375,8 +1390,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-1a7b18a5afb193248c1db9c9.c5e519db7e3009eb.webp",
-        "hash": "SHA256:c5e519db7e3009eb414f55cf961cb7d26f2f0fb58564b5818508aea454623fef"
+        "url": "thumbnails/mat-1a7b18a5afb193248c1db9c9.1636ce486576b2a6.webp",
+        "hash": "SHA256:1636ce486576b2a61ca9779a705541bdd7564c7b096f4404af5940724368dc8a"
       },
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
@@ -1412,8 +1427,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-137bbf9c0ef893aab2d97f3c.9ec467a517b9a414.webp",
-        "hash": "SHA256:9ec467a517b9a414474f8e60872131eba7cbbaab9338f45ff8184a2a2ef863b0"
+        "url": "thumbnails/mat-137bbf9c0ef893aab2d97f3c.1d1e7ed9b2956543.webp",
+        "hash": "SHA256:1d1e7ed9b29565437c85dbc7f5ddadfddf78db60a47a76c983664644436d8c83"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -1448,8 +1463,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-184161f2902cef282e08f50a.a7b527c21b4b130d.webp",
-        "hash": "SHA256:a7b527c21b4b130d0dfb21e5828d8c7211134972b6d00997ce1734963dba6dd5"
+        "url": "thumbnails/mat-184161f2902cef282e08f50a.e9d6103a623d07a7.webp",
+        "hash": "SHA256:e9d6103a623d07a7de55ff3c312fd84c2c60605711904f509626c19bf6e5c34e"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -1484,8 +1499,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-0e9fce4899e2290a897ab3db.a7b527c21b4b130d.webp",
-        "hash": "SHA256:a7b527c21b4b130d0dfb21e5828d8c7211134972b6d00997ce1734963dba6dd5"
+        "url": "thumbnails/mat-0e9fce4899e2290a897ab3db.e9d6103a623d07a7.webp",
+        "hash": "SHA256:e9d6103a623d07a7de55ff3c312fd84c2c60605711904f509626c19bf6e5c34e"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -1520,8 +1535,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-1216d9b42583017ce0344490.751d2d325493fc24.webp",
-        "hash": "SHA256:751d2d325493fc241a0dc2496be4f5ec72778e56677b097b5cdfbea51b2249fd"
+        "url": "thumbnails/mat-1216d9b42583017ce0344490.bb6ae8e3c037749c.webp",
+        "hash": "SHA256:bb6ae8e3c037749c3e0c205ed3319090ac31ed02b317ad7e656e61379c1644d9"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -1556,8 +1571,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-0e1d742c8de9f2d4a0c9b350.c7ab5e7fd4bb30c2.webp",
-        "hash": "SHA256:c7ab5e7fd4bb30c231b4a4ff206eb85848f0934b273c42439f9b71cda96ddcd9"
+        "url": "thumbnails/mat-0e1d742c8de9f2d4a0c9b350.226cf213540f9017.webp",
+        "hash": "SHA256:226cf213540f9017d4395c8be2ffa34d72ed58c5a5f8ea7c5f7578f5817f0a58"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -1592,8 +1607,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-151bbc89ea7b1739d9f14f2d.b8710efdd4579f41.webp",
-        "hash": "SHA256:b8710efdd4579f41b96cdbd72c86442292d336f5b6f560b2574827f5169106c9"
+        "url": "thumbnails/mat-151bbc89ea7b1739d9f14f2d.2407bf6e470ff25a.webp",
+        "hash": "SHA256:2407bf6e470ff25a18812f2cc590b5b51f6a524f2232025f3a22d479ebfc96f3"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -1629,8 +1644,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-1160ea6b0dbc140ee702a8cb.00797819796388b7.webp",
-        "hash": "SHA256:00797819796388b7f3e8d46f80ac84c8d3e2e6d1f3795627628dfa9f5a4c07d3"
+        "url": "thumbnails/mat-1160ea6b0dbc140ee702a8cb.7c7dc12d68437db9.webp",
+        "hash": "SHA256:7c7dc12d68437db9ef4037bbd03ec6fae579d38349f4517d2a8c36336d65341c"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -1664,8 +1679,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-16e8dccd349408e0170dfeda.a8530535ea089832.webp",
-        "hash": "SHA256:a8530535ea0898323232987efe4c0c03a140160c307a6989c5120b991fb1963b"
+        "url": "thumbnails/mat-16e8dccd349408e0170dfeda.f822dbffa1ed71ec.webp",
+        "hash": "SHA256:f822dbffa1ed71ec4f60a65595e8e988320948871c6c779211b4ad69c0b338fd"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -1701,8 +1716,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-5a5b450b9eaec96fddc3515b.b8710efdd4579f41.webp",
-        "hash": "SHA256:b8710efdd4579f41b96cdbd72c86442292d336f5b6f560b2574827f5169106c9"
+        "url": "thumbnails/mat-5a5b450b9eaec96fddc3515b.2407bf6e470ff25a.webp",
+        "hash": "SHA256:2407bf6e470ff25a18812f2cc590b5b51f6a524f2232025f3a22d479ebfc96f3"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -1738,8 +1753,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-101cedf219ee6604ce31fdc4.00797819796388b7.webp",
-        "hash": "SHA256:00797819796388b7f3e8d46f80ac84c8d3e2e6d1f3795627628dfa9f5a4c07d3"
+        "url": "thumbnails/mat-101cedf219ee6604ce31fdc4.7c7dc12d68437db9.webp",
+        "hash": "SHA256:7c7dc12d68437db9ef4037bbd03ec6fae579d38349f4517d2a8c36336d65341c"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -1774,8 +1789,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-16030909497991fbbb64a9d8.d9f2f066ddd20a5d.webp",
-        "hash": "SHA256:d9f2f066ddd20a5dc2a3ff1e8da668ea5704e94abdd89dfaae1a234df04b3992"
+        "url": "thumbnails/mat-16030909497991fbbb64a9d8.60646e73cc025daa.webp",
+        "hash": "SHA256:60646e73cc025daa3111c907b956cac7d84d0b081ee4dade3bf95731ca3a7565"
       },
       "meta": {
         "catalog_id": "85b2bc68-dfa6-5c2a-b042-957667445f50",
@@ -1811,8 +1826,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-1a439f52fbf6e4e557545ba0.fe9ae4de633655a8.webp",
-        "hash": "SHA256:fe9ae4de633655a8963149c2c5836785bfd4ead686e2595a562444a95fa72fe5"
+        "url": "thumbnails/mat-1a439f52fbf6e4e557545ba0.d5d5484a223e643b.webp",
+        "hash": "SHA256:d5d5484a223e643b43efcb179b77878c3dfab972611a1948701b33f3f9864971"
       },
       "meta": {
         "catalog_id": "85b2bc68-dfa6-5c2a-b042-957667445f50",
@@ -1846,8 +1861,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-10f76b749579ace5d150f7bc.b881dd297a9ddd6e.webp",
-        "hash": "SHA256:b881dd297a9ddd6ed1efa193d362c99ed0d27c9568d2b2b0a8a6a547e61f0caa"
+        "url": "thumbnails/mat-10f76b749579ace5d150f7bc.1210f361786aea50.webp",
+        "hash": "SHA256:1210f361786aea505501f63ce22537224d4b66aae5a347c203f5dffcb039e330"
       },
       "meta": {
         "catalog_id": "85b2bc68-dfa6-5c2a-b042-957667445f50",
@@ -1881,8 +1896,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-1ac0fc59aeb033960dc9e480.918c3f0034211880.webp",
-        "hash": "SHA256:918c3f0034211880436b32297d92c99204132ef382e8fb0fb04aeaf5e7ea9965"
+        "url": "thumbnails/mat-1ac0fc59aeb033960dc9e480.4b71fffb360f2afb.webp",
+        "hash": "SHA256:4b71fffb360f2afbdb83dcc6cc1408a919382e633a80e1c36b9d085fe4cb0c30"
       },
       "meta": {
         "catalog_id": "62304975-1188-4046-9b79-97d2804e1e8a",
@@ -1906,8 +1921,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-788bfdedfdcd98423ed3c068.0c6e3cc84706a2dd.webp",
-        "hash": "SHA256:0c6e3cc84706a2dd14ee6b1ffd7b10399b0bdb4eed5dbe314ce9b48fbc4a2472"
+        "url": "thumbnails/mat-788bfdedfdcd98423ed3c068.9ddd255130d22062.webp",
+        "hash": "SHA256:9ddd255130d22062cbac07665f022d3992330fe1a2beacb529fe5c74e3348445"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -1930,8 +1945,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-dc4cdbfd4b1c92f2680aa0d1.f9c41f16f46fb3c5.webp",
-        "hash": "SHA256:f9c41f16f46fb3c552a59669b149febeffd08ffb9c634d4b8f9262b7d6e05ec2"
+        "url": "thumbnails/mat-dc4cdbfd4b1c92f2680aa0d1.ddbf11cdf8478386.webp",
+        "hash": "SHA256:ddbf11cdf8478386d0b914cff3c90b7ea93a919268e3f751de8e9447f0eb231c"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -1954,8 +1969,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-444fa8437acca124fbf7dc8c.dc11450f9a8b2724.webp",
-        "hash": "SHA256:dc11450f9a8b27240cfc54f07d7a480dab7f8e03201534f92cd86beaf0bb8c29"
+        "url": "thumbnails/mat-444fa8437acca124fbf7dc8c.904d0b69f4bbf5ed.webp",
+        "hash": "SHA256:904d0b69f4bbf5edfc0ebfa4a29e63ae66a698644afb316127960f3d04904263"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -1978,8 +1993,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-5376eee416a08077f9fd6224.f09cb17931a95ad8.webp",
-        "hash": "SHA256:f09cb17931a95ad881952f0ab935f642b9443b227d66f4452746fbab367bc071"
+        "url": "thumbnails/mat-5376eee416a08077f9fd6224.305347f828c97a70.webp",
+        "hash": "SHA256:305347f828c97a701cb22e7aa3c763a9684d4401dad89faa6912a7149222b284"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -2002,8 +2017,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-7a527ca8c6fbfd21734231e0.64f74e4799a4e873.webp",
-        "hash": "SHA256:64f74e4799a4e873e407ce3c8d7e72260dbfca28c9ab8886e0f76ff1c3ce5f32"
+        "url": "thumbnails/mat-7a527ca8c6fbfd21734231e0.b036160a17e06049.webp",
+        "hash": "SHA256:b036160a17e06049f2ae34b572ab53b18bcc209dbe28d38b4ac58ca01e9af837"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -2026,8 +2041,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-13511269f31c103ca0b2729c.c8af3b0a90a9e74b.webp",
-        "hash": "SHA256:c8af3b0a90a9e74b803b28056a51d5629c1d813c00bbbe6f3335b99b0c1e9c89"
+        "url": "thumbnails/mat-13511269f31c103ca0b2729c.1392414fda7ff857.webp",
+        "hash": "SHA256:1392414fda7ff8577bcf4b7a2e3127a6006232960adfaf0d74996b7b24a2b4a0"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -2050,8 +2065,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-9e5784ee3aa4ddf4a689c00d.7248520ba7999cc1.webp",
-        "hash": "SHA256:7248520ba7999cc1c9c624bec38e8fc1eb0a9481c174d77822907015052cf007"
+        "url": "thumbnails/mat-9e5784ee3aa4ddf4a689c00d.551aa95bd58936d7.webp",
+        "hash": "SHA256:551aa95bd58936d75472382568217b87f31a42965d995e16c448c2a0d223b24c"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -2074,8 +2089,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-0d7af80d01e2d0f900e27fc3.3deae748be80fa44.webp",
-        "hash": "SHA256:3deae748be80fa44affb6e2d30667ddae0e4d4509a401bff551afa32e76a2ffa"
+        "url": "thumbnails/mat-0d7af80d01e2d0f900e27fc3.f1652d5906a4c7d8.webp",
+        "hash": "SHA256:f1652d5906a4c7d81f21fd5930daa09345596c45b63e22eeed4f9799c1d67db4"
       },
       "meta": {
         "catalog_id": "35253e7c-8d09-4a3f-9c95-1a2cc4561be5",
@@ -2098,8 +2113,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-148e25accfdd17bd415547ec.6e95d48c925b6fe2.webp",
-        "hash": "SHA256:6e95d48c925b6fe2a792b1a5a64eaf91dc8b9d3805447db6b39d6612356b550b"
+        "url": "thumbnails/mat-148e25accfdd17bd415547ec.36d079a83d094a43.webp",
+        "hash": "SHA256:36d079a83d094a436ef7ca23292fe59bbc555090a3ad196c798de88f1453510e"
       },
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
@@ -2128,8 +2143,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-de31948b3602a6c9f5009e0e.aa6ba77f1883a8bc.webp",
-        "hash": "SHA256:aa6ba77f1883a8bcc2a006ae171d0ee97e7d8ff4323d70118305e0ac630182f3"
+        "url": "thumbnails/mat-de31948b3602a6c9f5009e0e.88315fb9bf570bb8.webp",
+        "hash": "SHA256:88315fb9bf570bb811bc66304ee3df05ce3639863be2399b67565f4cf67e9bde"
       },
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
@@ -2158,8 +2173,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-8da978c212c94562d7083b30.bbf7252116a753c3.webp",
-        "hash": "SHA256:bbf7252116a753c395f84970d2b1d2ebcd703e271e28ff6eed3c1225a06d722e"
+        "url": "thumbnails/mat-8da978c212c94562d7083b30.9c08f0b60cb39a77.webp",
+        "hash": "SHA256:9c08f0b60cb39a77e7cdc0cb174112f03144c81905536f33ba4c11cba0db6ecf"
       },
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
@@ -2188,8 +2203,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-6875d6ee79d1c9a1c14f257e.913414e09345d0fc.webp",
-        "hash": "SHA256:913414e09345d0fcf6654fb6c3b729f3f443aa2351395b020272909828bea88d"
+        "url": "thumbnails/mat-6875d6ee79d1c9a1c14f257e.6eb57b326942984b.webp",
+        "hash": "SHA256:6eb57b326942984b79066490ce6a2a7aad1490cc53f2d0c37111ab815ca4ec59"
       },
       "meta": {
         "catalog_id": "48183039-150a-43d0-81be-3f3a4f0213b3",
@@ -2217,8 +2232,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-109c7a5f6ada3d5c7626f340.3c118961285b901a.webp",
-        "hash": "SHA256:3c118961285b901a9ab38715a498c844d081a2f97bfe956c67845436a50add26"
+        "url": "thumbnails/mat-109c7a5f6ada3d5c7626f340.aee22b34d9deb76a.webp",
+        "hash": "SHA256:aee22b34d9deb76a66d800e60a86c153c7973cd0d0c3eec57599869c9fa6035b"
       },
       "meta": {
         "catalog_id": "48183039-150a-43d0-81be-3f3a4f0213b3",
@@ -2246,8 +2261,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-92756f7faf9d351a0c3631f6.1ce071be5410eb37.webp",
-        "hash": "SHA256:1ce071be5410eb37b3e1ec104d5d27453e210bc887bfa3e5dd7426027a44eee5"
+        "url": "thumbnails/mat-92756f7faf9d351a0c3631f6.a9e989dcf83f7938.webp",
+        "hash": "SHA256:a9e989dcf83f7938c714bba6462bc7d9aad03161d8d58e6c9a5b97c9cf2ad1ce"
       },
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
@@ -2276,8 +2291,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-e175b2586a2dc4191973299b.1cd4a66c8ea88533.webp",
-        "hash": "SHA256:1cd4a66c8ea88533ecfa8cc26df8f84c7569e61b02d3abde9d9c72d1d6938b82"
+        "url": "thumbnails/mat-e175b2586a2dc4191973299b.2302a5c57b2f6a62.webp",
+        "hash": "SHA256:2302a5c57b2f6a62333c9f4b41a39d0ee40b1f1e427693c79aa3e8a6d3fd6220"
       },
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
@@ -2306,8 +2321,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-604f6311d8e295da06d2db67.cd5c8ab9f636acf1.webp",
-        "hash": "SHA256:cd5c8ab9f636acf1014ac698b5808db930bbad2d0b7802cc20c3acf38e9eed61"
+        "url": "thumbnails/mat-604f6311d8e295da06d2db67.487d1f7a6d5eb197.webp",
+        "hash": "SHA256:487d1f7a6d5eb19780744ad18c68a861e596b1add4205a30ce65010c46237c24"
       },
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
@@ -2335,8 +2350,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-759680b85ec62fc093eccd10.f78e794299293dfe.webp",
-        "hash": "SHA256:f78e794299293dfe5ee6ba7ea413bcce03bdf0028c631d17189dcc6eb1e4828e"
+        "url": "thumbnails/mat-759680b85ec62fc093eccd10.039a0bceada10b7b.webp",
+        "hash": "SHA256:039a0bceada10b7ba27acd63370b4e3cdb644dabc5c0a4c3b8d86c0bb57ac347"
       },
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
@@ -2365,8 +2380,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-14b29775b1e024e6a7a2210b.d576e08a4193d22c.webp",
-        "hash": "SHA256:d576e08a4193d22c0a0e9b90353abf961577da28f07c0766ea8c1ec6504854c0"
+        "url": "thumbnails/mat-14b29775b1e024e6a7a2210b.88315fb9bf570bb8.webp",
+        "hash": "SHA256:88315fb9bf570bb811bc66304ee3df05ce3639863be2399b67565f4cf67e9bde"
       },
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
@@ -2395,8 +2410,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-0e61f5bfb8d502482665a691.3d229ac363814aaf.webp",
-        "hash": "SHA256:3d229ac363814aaf007a7318cb01cead9fce26a78bd06517cb42ecd8225a09d5"
+        "url": "thumbnails/mat-0e61f5bfb8d502482665a691.dbc3e1df2072af34.webp",
+        "hash": "SHA256:dbc3e1df2072af3404d515d6d7177b6dcc9e7c52fefbd22d8b1a01ae2d16ac43"
       },
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
@@ -2427,8 +2442,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-9d76b946e607dfa4cff5d21b.e7980e1fc888ee4b.webp",
-        "hash": "SHA256:e7980e1fc888ee4b627f00f69ac5c6c0420ee46f5ce8be7174c0ce7965b6950a"
+        "url": "thumbnails/mat-9d76b946e607dfa4cff5d21b.5c9c9044308dd31d.webp",
+        "hash": "SHA256:5c9c9044308dd31d902b4723cfe57538ce13b2060ce2da177cce8b082126c504"
       },
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
@@ -2457,8 +2472,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-e51cbd226b8ab0bcf83ff2c6.ce0d2ed64cd40008.webp",
-        "hash": "SHA256:ce0d2ed64cd40008dee0f01342dad909e958e991f679370e097050e4f2c4eb1b"
+        "url": "thumbnails/mat-e51cbd226b8ab0bcf83ff2c6.0fdc87b86699049e.webp",
+        "hash": "SHA256:0fdc87b86699049e2b42222acc112487037cbb653841ace10e1dbbcf37eb1ce1"
       },
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
@@ -2486,8 +2501,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-8ccaaeadbf8b5fe1a9cccc7a.5338b35b412d51e7.webp",
-        "hash": "SHA256:5338b35b412d51e72aa37af6fa70f6bedca88bc54ecd21840070184aa13abba0"
+        "url": "thumbnails/mat-8ccaaeadbf8b5fe1a9cccc7a.3147a62209f13e61.webp",
+        "hash": "SHA256:3147a62209f13e611b210345990d8776f2e22f58e1b2b503ca46ab9e9697bafe"
       },
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
@@ -2516,8 +2531,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-f848d041e80822c6480934c3.fe1ad07e7afe7407.webp",
-        "hash": "SHA256:fe1ad07e7afe74078e601228ce0a6e53b1f24543db3a81fc36634eef00c7a48c"
+        "url": "thumbnails/mat-f848d041e80822c6480934c3.7ea92d4f380f3b74.webp",
+        "hash": "SHA256:7ea92d4f380f3b74a622607eb435201fbaa22793565b3e17b258cad58ea9c849"
       },
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
@@ -2546,8 +2561,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-bcfcbfd4c66d0d0f52db9ae1.dd3ffbe2e4ea62b1.webp",
-        "hash": "SHA256:dd3ffbe2e4ea62b126ffd862e8de42f300703ecf204c733aa2aefd279d361273"
+        "url": "thumbnails/mat-bcfcbfd4c66d0d0f52db9ae1.ee74c4e75a9b527d.webp",
+        "hash": "SHA256:ee74c4e75a9b527d50cfddcb21f9278f38ae70f49c5507cd54289d4032535508"
       },
       "meta": {
         "catalog_id": "4e5fb21a-52f7-5a19-95cc-3e89edd3cf06",
@@ -2576,8 +2591,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-0e6830e0c851093e33d06754.7dfcf305c8f00655.webp",
-        "hash": "SHA256:7dfcf305c8f00655059fd237c6bae83287e97fc8a1903aff33b05084f6afbfc1"
+        "url": "thumbnails/mat-0e6830e0c851093e33d06754.9730eb4286a4097f.webp",
+        "hash": "SHA256:9730eb4286a4097f31b125f5b243276698cb6e9541328d7c513e22cdb8a9731d"
       },
       "meta": {
         "catalog_id": "102a5d56-8bfe-4677-9e2e-397814704e5a",
@@ -2600,8 +2615,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-9b19492d86552f6d15ace5c0.7dfcf305c8f00655.webp",
-        "hash": "SHA256:7dfcf305c8f00655059fd237c6bae83287e97fc8a1903aff33b05084f6afbfc1"
+        "url": "thumbnails/mat-9b19492d86552f6d15ace5c0.9730eb4286a4097f.webp",
+        "hash": "SHA256:9730eb4286a4097f31b125f5b243276698cb6e9541328d7c513e22cdb8a9731d"
       },
       "meta": {
         "catalog_id": "102a5d56-8bfe-4677-9e2e-397814704e5a",
@@ -2624,8 +2639,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-0f293ff668ca33f4706f76ea.8c5ae7bb3796c4ec.webp",
-        "hash": "SHA256:8c5ae7bb3796c4ec8d8998f840a9eea0530f86073bbee31d2f2bee1400f36dad"
+        "url": "thumbnails/mat-0f293ff668ca33f4706f76ea.0567c76f4eaed111.webp",
+        "hash": "SHA256:0567c76f4eaed111e65fa27c01c314bf0990a7cf42313268151bb61bd964ee1f"
       },
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
@@ -2655,8 +2670,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-b6c340c08ba6b1c9bb6504a7.ecb49239344ea789.webp",
-        "hash": "SHA256:ecb49239344ea7891fc249989ebfaab6ba665d21303296b19965ce5cacb49fb2"
+        "url": "thumbnails/mat-b6c340c08ba6b1c9bb6504a7.e8dce6fcefd45af6.webp",
+        "hash": "SHA256:e8dce6fcefd45af635542acdd7e041d2d5330000c01d4ff7eeb4c60fc3b1581b"
       },
       "meta": {
         "catalog_id": "c20b9637-5eb4-4300-be59-ff8c113d9c53",
@@ -2665,9 +2680,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -2680,8 +2696,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-b4ddd3852f6b103dc9faefd3.8c8fd123f76f40d9.webp",
-        "hash": "SHA256:8c8fd123f76f40d941311c6a0bbb4af19d2ee5a78d9ebcf4216e47e3822b19ce"
+        "url": "thumbnails/mat-b4ddd3852f6b103dc9faefd3.4ca81ae40291c3df.webp",
+        "hash": "SHA256:4ca81ae40291c3df078549401a17f5e08fc9d670cdd1b597fc50cd64b93666bb"
       },
       "meta": {
         "catalog_id": "c20b9637-5eb4-4300-be59-ff8c113d9c53",
@@ -2690,9 +2706,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -2705,8 +2722,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-9891ae82947c74623f8f98e2.c0192ca68733310a.webp",
-        "hash": "SHA256:c0192ca68733310aaf4bbb12895dd500384c3cce4e0fc8ea5334b084f927a465"
+        "url": "thumbnails/mat-9891ae82947c74623f8f98e2.0197c9b34efc804c.webp",
+        "hash": "SHA256:0197c9b34efc804cbfc34d65023ea5b1ad49bfb58ad443a19cf71d1e308e9424"
       },
       "meta": {
         "catalog_id": "c20b9637-5eb4-4300-be59-ff8c113d9c53",
@@ -2715,9 +2732,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -2730,8 +2748,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-85e695bbe4791fb7b54bbffc.12b028cf882e961d.webp",
-        "hash": "SHA256:12b028cf882e961dd89bea2083292f499dd34cc511a9fa1b0275cbd6b34d5c4d"
+        "url": "thumbnails/mat-85e695bbe4791fb7b54bbffc.e9f5092bb7791801.webp",
+        "hash": "SHA256:e9f5092bb7791801018ff351d2d80eec1e668244ebc496eb67d7d2bd9dc1f70d"
       },
       "meta": {
         "catalog_id": "c20b9637-5eb4-4300-be59-ff8c113d9c53",
@@ -2740,9 +2758,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -2755,8 +2774,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-6f6e608d5becb7b478a202bd.595e8edb3b0284ce.webp",
-        "hash": "SHA256:595e8edb3b0284cefa4c5bf9f372393f8926de1fc2766ef85db3da7caabe81ba"
+        "url": "thumbnails/mat-6f6e608d5becb7b478a202bd.87808fbc7611fe8e.webp",
+        "hash": "SHA256:87808fbc7611fe8e530a506e3e184688f015076c65a28ce3967303a80ddbfc37"
       },
       "meta": {
         "catalog_id": "c20b9637-5eb4-4300-be59-ff8c113d9c53",
@@ -2765,9 +2784,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -2780,8 +2800,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-14a9f3b5521489d3817b1bfc.e31a87a32934c9b8.webp",
-        "hash": "SHA256:e31a87a32934c9b85169067fe50190a3dcff8aa45194c337a1d42f802a9765b5"
+        "url": "thumbnails/mat-14a9f3b5521489d3817b1bfc.f31063c179e0a7f9.webp",
+        "hash": "SHA256:f31063c179e0a7f9b19ec0ae9170a24293982d91e9b7fda3172967440452ee67"
       },
       "meta": {
         "catalog_id": "2abd51ba-0011-4338-be47-3a23e13a5254",
@@ -2790,9 +2810,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -2805,8 +2826,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-5a3e46ed69c4cf14781c4701.298bd08f1a9cccff.webp",
-        "hash": "SHA256:298bd08f1a9cccffa230d097518ce80f916da6df018c9ea953a5c16b925c1b86"
+        "url": "thumbnails/mat-5a3e46ed69c4cf14781c4701.fd2f19b35b6e77c4.webp",
+        "hash": "SHA256:fd2f19b35b6e77c481e824392576bd1771477a7fced1d463f5fbcf364146e577"
       },
       "meta": {
         "catalog_id": "102a5d56-8bfe-4677-9e2e-397814704e5a",
@@ -2815,9 +2836,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -2830,8 +2852,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-b719e3d5b45d9c76ab67a07d.8098912fa90c1422.webp",
-        "hash": "SHA256:8098912fa90c1422192b9a8dc061cb122ee401103299c8296dd00527ccbd0ef9"
+        "url": "thumbnails/mat-b719e3d5b45d9c76ab67a07d.6e0640a418f491a7.webp",
+        "hash": "SHA256:6e0640a418f491a780f4733fd190a1a0823c353ad4126910c3fbeb57a267cfc9"
       },
       "meta": {
         "catalog_id": "f8e02114-07fa-42a2-a58c-350bb6b25694",
@@ -2840,9 +2862,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -2855,8 +2878,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-1b0808143f1e1b98c45293b8.3dc3632e8ef2b04d.webp",
-        "hash": "SHA256:3dc3632e8ef2b04d4143892c10627f756ad503146ecedb9819c638ce35ea6c79"
+        "url": "thumbnails/mat-1b0808143f1e1b98c45293b8.a0a31b1d82244ed4.webp",
+        "hash": "SHA256:a0a31b1d82244ed48759ed33b9a392a4c0e5fbdffcb4d94e9d10ad77a9c327de"
       },
       "meta": {
         "catalog_id": "f8e02114-07fa-42a2-a58c-350bb6b25694",
@@ -2865,9 +2888,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -2880,8 +2904,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-230b9c37d23d6fe33163e0f7.1c9084a465ef2586.webp",
-        "hash": "SHA256:1c9084a465ef25861ce36ca6f3b0dab7d2e9459b071f4c8af7a4b55ea8b445a4"
+        "url": "thumbnails/mat-230b9c37d23d6fe33163e0f7.9f9cb086e875b16a.webp",
+        "hash": "SHA256:9f9cb086e875b16aacaaea8937516c9eee1854dd7c024d597659744a822824f1"
       },
       "meta": {
         "catalog_id": "4d7b1b72-66a9-436a-a1f7-66d95e9e4405",
@@ -2892,9 +2916,10 @@
           "Export: Native binding",
           "Usage: BaseMaterial UV",
           "Usage: Parallax",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed material | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Orbit the view in Material Preview/Rendered to see depth; silhouette stays flat."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Orbit the view in Material Preview/Rendered to see depth; silhouette stays flat. | Native refract ratio and double-refraction controls applied to internal parallax layers. See docs/SURFACE-PREVIEWS.md. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -2907,8 +2932,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-d9ef2a03f3aa7f1524b25421.53264fd913e69ff7.webp",
-        "hash": "SHA256:53264fd913e69ff79a9dbe23d28d3ca25435b28265ce837916fb782b8decf524"
+        "url": "thumbnails/mat-d9ef2a03f3aa7f1524b25421.192dcab566ea4dd3.webp",
+        "hash": "SHA256:192dcab566ea4dd342ba6f327e8f7e75704f8953b9d43fb15912aafd91ca7f2e"
       },
       "meta": {
         "catalog_id": "4d7b1b72-66a9-436a-a1f7-66d95e9e4405",
@@ -2934,8 +2959,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-71a9ebb0095e6ff8dc0eb92d.856270e499f351d4.webp",
-        "hash": "SHA256:856270e499f351d44dd2e75896be11224fd5277939c2b4651369c779e36e98b5"
+        "url": "thumbnails/mat-71a9ebb0095e6ff8dc0eb92d.35c96084d4dd3635.webp",
+        "hash": "SHA256:35c96084d4dd363528c92b8cfdf57105137993f13f9486400b00e264bd710846"
       },
       "meta": {
         "catalog_id": "4d7b1b72-66a9-436a-a1f7-66d95e9e4405",
@@ -2959,8 +2984,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-eae6f718fa66c1076fcd8064.f96b387fb73500d7.webp",
-        "hash": "SHA256:f96b387fb73500d7d72c5d79fe30da9067ace7bc69a4eb909d80e0a7ed761d34"
+        "url": "thumbnails/mat-eae6f718fa66c1076fcd8064.f3dfbbdf8314333d.webp",
+        "hash": "SHA256:f3dfbbdf8314333d568f2621327b1a367a9ba0c20237c7a47add8a62839bc030"
       },
       "meta": {
         "catalog_id": "c20b9637-5eb4-4300-be59-ff8c113d9c53",
@@ -2972,9 +2997,10 @@
           "Export: Native binding",
           "Usage: BaseMaterial UV",
           "Usage: Parallax",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed material | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Orbit the view in Material Preview/Rendered to see depth; silhouette stays flat."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Orbit the view in Material Preview/Rendered to see depth; silhouette stays flat. | Native refract ratio and double-refraction controls applied to internal parallax layers. See docs/SURFACE-PREVIEWS.md. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -2987,8 +3013,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-c9679f12f8c8c56ecfbeb433.01f519e443e9a56f.webp",
-        "hash": "SHA256:01f519e443e9a56f1d7c25aaa8e81a53700253866d027c5eab91081bdba216c3"
+        "url": "thumbnails/mat-c9679f12f8c8c56ecfbeb433.5b6a966ede3f61c6.webp",
+        "hash": "SHA256:5b6a966ede3f61c688b3a9487e068f19a02cceff3d4df3d5b0c39a32a0c1c464"
       },
       "meta": {
         "catalog_id": "c20b9637-5eb4-4300-be59-ff8c113d9c53",
@@ -3000,9 +3026,10 @@
           "Export: Native binding",
           "Usage: BaseMaterial UV",
           "Usage: Parallax",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed material | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Orbit the view in Material Preview/Rendered to see depth; silhouette stays flat."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Orbit the view in Material Preview/Rendered to see depth; silhouette stays flat. | Native refract ratio and double-refraction controls applied to internal parallax layers. See docs/SURFACE-PREVIEWS.md. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -3015,8 +3042,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-2487ef19215d3426669490d5.f96b387fb73500d7.webp",
-        "hash": "SHA256:f96b387fb73500d7d72c5d79fe30da9067ace7bc69a4eb909d80e0a7ed761d34"
+        "url": "thumbnails/mat-2487ef19215d3426669490d5.f3dfbbdf8314333d.webp",
+        "hash": "SHA256:f3dfbbdf8314333d568f2621327b1a367a9ba0c20237c7a47add8a62839bc030"
       },
       "meta": {
         "catalog_id": "9b5c4bbf-1819-4a6c-9720-7259a115772f",
@@ -3027,9 +3054,10 @@
           "Export: Native binding",
           "Usage: BaseMaterial UV",
           "Usage: Parallax",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed material | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Orbit the view in Material Preview/Rendered to see depth; silhouette stays flat."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Orbit the view in Material Preview/Rendered to see depth; silhouette stays flat. | Native refract ratio and double-refraction controls applied to internal parallax layers. See docs/SURFACE-PREVIEWS.md. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -3042,8 +3070,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-9d2c19ca8ac3b7c1f86154b8.1e1542545e166a27.webp",
-        "hash": "SHA256:1e1542545e166a271cd7b6ea1304c47bd2616d198255784be0c4ec34847c4f0c"
+        "url": "thumbnails/mat-9d2c19ca8ac3b7c1f86154b8.d91257d51da88012.webp",
+        "hash": "SHA256:d91257d51da88012236bf510ab9922e3aa6c92a6cda4fe4ae173ce7fc9275f1b"
       },
       "meta": {
         "catalog_id": "9b5c4bbf-1819-4a6c-9720-7259a115772f",
@@ -3054,9 +3082,10 @@
           "Export: Native binding",
           "Usage: BaseMaterial UV",
           "Usage: Parallax",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed material | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Orbit the view in Material Preview/Rendered to see depth; silhouette stays flat."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Orbit the view in Material Preview/Rendered to see depth; silhouette stays flat. | Native refract ratio and double-refraction controls applied to internal parallax layers. See docs/SURFACE-PREVIEWS.md. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -3069,8 +3098,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-7243b281d8a7cf3fe9336de9.1e1542545e166a27.webp",
-        "hash": "SHA256:1e1542545e166a271cd7b6ea1304c47bd2616d198255784be0c4ec34847c4f0c"
+        "url": "thumbnails/mat-7243b281d8a7cf3fe9336de9.d91257d51da88012.webp",
+        "hash": "SHA256:d91257d51da88012236bf510ab9922e3aa6c92a6cda4fe4ae173ce7fc9275f1b"
       },
       "meta": {
         "catalog_id": "9b5c4bbf-1819-4a6c-9720-7259a115772f",
@@ -3081,9 +3110,10 @@
           "Export: Native binding",
           "Usage: BaseMaterial UV",
           "Usage: Parallax",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed material | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Orbit the view in Material Preview/Rendered to see depth; silhouette stays flat."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Orbit the view in Material Preview/Rendered to see depth; silhouette stays flat. | Native refract ratio and double-refraction controls applied to internal parallax layers. See docs/SURFACE-PREVIEWS.md. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -3096,8 +3126,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-38b25cc861b5019584f6eab0.932cae399072f8e0.webp",
-        "hash": "SHA256:932cae399072f8e09a658eb00b6bee71273296068bffd22f04331c355d02a9eb"
+        "url": "thumbnails/mat-38b25cc861b5019584f6eab0.0d92563f2cce47d9.webp",
+        "hash": "SHA256:0d92563f2cce47d96fab638dfb60232b54d3c210be081f9b4cf79525363008b9"
       },
       "meta": {
         "catalog_id": "9b5c4bbf-1819-4a6c-9720-7259a115772f",
@@ -3108,9 +3138,10 @@
           "Export: Native binding",
           "Usage: BaseMaterial UV",
           "Usage: Parallax",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed material | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Orbit the view in Material Preview/Rendered to see depth; silhouette stays flat."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Orbit the view in Material Preview/Rendered to see depth; silhouette stays flat. | Native refract ratio and double-refraction controls applied to internal parallax layers. See docs/SURFACE-PREVIEWS.md. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -3123,8 +3154,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-bcde24e7c3f9aeb157036631.8204da9d6afe4db8.webp",
-        "hash": "SHA256:8204da9d6afe4db895c064ab4f3d16e06813be65c30397557edaf24944757858"
+        "url": "thumbnails/mat-bcde24e7c3f9aeb157036631.e1d0bf7b44737664.webp",
+        "hash": "SHA256:e1d0bf7b44737664c0686f2d4974c3ff089b7459c3557a30e04124573610de08"
       },
       "meta": {
         "catalog_id": "9b5c4bbf-1819-4a6c-9720-7259a115772f",
@@ -3133,9 +3164,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -3148,8 +3180,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-29559ac00922abb1e673d410.5b553a7b0ca3ff85.webp",
-        "hash": "SHA256:5b553a7b0ca3ff85cde75d1af9a6fb0bd8c08c8b7aa68f3fef9c219e1b530cbb"
+        "url": "thumbnails/mat-29559ac00922abb1e673d410.727719ce8536ed98.webp",
+        "hash": "SHA256:727719ce8536ed98ac79c2a34a754534845b4e1fa067a744d85418c20566486f"
       },
       "meta": {
         "catalog_id": "9b5c4bbf-1819-4a6c-9720-7259a115772f",
@@ -3158,9 +3190,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -3173,8 +3206,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-f0f5ea3b0a5fa8fabb4e4f5e.c0192ca68733310a.webp",
-        "hash": "SHA256:c0192ca68733310aaf4bbb12895dd500384c3cce4e0fc8ea5334b084f927a465"
+        "url": "thumbnails/mat-f0f5ea3b0a5fa8fabb4e4f5e.0197c9b34efc804c.webp",
+        "hash": "SHA256:0197c9b34efc804cbfc34d65023ea5b1ad49bfb58ad443a19cf71d1e308e9424"
       },
       "meta": {
         "catalog_id": "9b5c4bbf-1819-4a6c-9720-7259a115772f",
@@ -3183,9 +3216,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -3198,8 +3232,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-5cf14dd5cd646cc6df7e555b.7c3f80f81525ad88.webp",
-        "hash": "SHA256:7c3f80f81525ad8831bc5b5cb9b53b533f3457b8f148795ba41790644c1de3bb"
+        "url": "thumbnails/mat-5cf14dd5cd646cc6df7e555b.cf6874db110494f2.webp",
+        "hash": "SHA256:cf6874db110494f2807403abaa923884df6f61149ea11ce5b8b0c33c669016a8"
       },
       "meta": {
         "catalog_id": "9b5c4bbf-1819-4a6c-9720-7259a115772f",
@@ -3208,9 +3242,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -3223,8 +3258,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-99fc0baae00deeb1c01aae04.787fd8e9e93fe581.webp",
-        "hash": "SHA256:787fd8e9e93fe581e9a6f137ab64b1bdf2e7a31c5fb1dce4a83103d3faef8233"
+        "url": "thumbnails/mat-99fc0baae00deeb1c01aae04.a10f57279b697bf7.webp",
+        "hash": "SHA256:a10f57279b697bf7798b74e78cb5c6c2db4a524a0017255d85e0fd4c5395ce56"
       },
       "meta": {
         "catalog_id": "9b5c4bbf-1819-4a6c-9720-7259a115772f",
@@ -3233,9 +3268,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -3248,8 +3284,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-ce3f77eeb6616e79cb10b80e.2bbdb5d41959042c.webp",
-        "hash": "SHA256:2bbdb5d41959042c17f4a54121a42ba99153d798d4272d5d13ce4ef05929e285"
+        "url": "thumbnails/mat-ce3f77eeb6616e79cb10b80e.cb9cf90591104248.webp",
+        "hash": "SHA256:cb9cf9059110424893d67141c334457b248d247c7559cdfe1e2845767adbb8c3"
       },
       "meta": {
         "catalog_id": "9b5c4bbf-1819-4a6c-9720-7259a115772f",
@@ -3258,9 +3294,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -3273,8 +3310,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-1359c02a473bb1fa99c4b6d1.0e6c6c5f5f221f10.webp",
-        "hash": "SHA256:0e6c6c5f5f221f1088eb87966af69d22977b77105cb664a52813d2af4a4216d7"
+        "url": "thumbnails/mat-1359c02a473bb1fa99c4b6d1.8dc69aa05284ff0c.webp",
+        "hash": "SHA256:8dc69aa05284ff0ceae44289bfc5f7fc39d51f1c012ddbb705cfb1cda93503e4"
       },
       "meta": {
         "catalog_id": "9b5c4bbf-1819-4a6c-9720-7259a115772f",
@@ -3283,9 +3320,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -3298,8 +3336,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-c39a9685be6b797641e4cb73.ed81f6af6a4e5e54.webp",
-        "hash": "SHA256:ed81f6af6a4e5e543afeac80c6cff7bd6b955a0aeda944f7efe5eb914d182e65"
+        "url": "thumbnails/mat-c39a9685be6b797641e4cb73.1a62e825cd4a9067.webp",
+        "hash": "SHA256:1a62e825cd4a90671580e8ec203e0faaab8d117d485371e2916f00c9680c344f"
       },
       "meta": {
         "catalog_id": "9b5c4bbf-1819-4a6c-9720-7259a115772f",
@@ -3308,9 +3346,10 @@
           "Preview: Composed screen",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Composed screen | Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "description": "Use a UV map named BaseMaterial. | Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -3323,8 +3362,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-13ec559f653961c9c9d83204.68f498ea5eab1612.webp",
-        "hash": "SHA256:68f498ea5eab1612d32916a79cbe1bc1130ca5c213109b3ffe730f1eab196b75"
+        "url": "thumbnails/mat-13ec559f653961c9c9d83204.6de5bbcf7c3c0a51.webp",
+        "hash": "SHA256:6de5bbcf7c3c0a5113e2f7d0dc6bd980c76c37701afad9ad80dde0bcd1541930"
       },
       "meta": {
         "catalog_id": "7a45ddc6-5b7c-4240-950f-25733c2c0e73",
@@ -3348,8 +3387,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-8895c261ae1f861fa734a568.d501add12d503ca6.webp",
-        "hash": "SHA256:d501add12d503ca6b76d3d6e6de1402a694508a18b7137f5494f25f4e48ac82a"
+        "url": "thumbnails/mat-8895c261ae1f861fa734a568.b287991727e2ccb6.webp",
+        "hash": "SHA256:b287991727e2ccb6f981019680420b506a9c71423376e2f91b50fcebfb61ff7c"
       },
       "meta": {
         "catalog_id": "e6a3d904-d2ba-4c54-bdbf-f106dae819fb",
@@ -3376,8 +3415,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-76f65b322ecb848c22ed59bd.377ba8c9418aaeb7.webp",
-        "hash": "SHA256:377ba8c9418aaeb75e4fddb4415693291c74b4f185cbecef8a9f288766d4fdbf"
+        "url": "thumbnails/mat-76f65b322ecb848c22ed59bd.0002c52f03dc1c37.webp",
+        "hash": "SHA256:0002c52f03dc1c3779e46b27025894e764e10dc9a9d5d35a293ffb9ac24d5871"
       },
       "meta": {
         "catalog_id": "e6a3d904-d2ba-4c54-bdbf-f106dae819fb",
@@ -3405,8 +3444,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-704923591fc657297bb49939.3b25194c353098d9.webp",
-        "hash": "SHA256:3b25194c353098d9dddc2eda0b5417766413c2e43e67053a471a2dc474a401a3"
+        "url": "thumbnails/mat-704923591fc657297bb49939.032ab723cbff1ad4.webp",
+        "hash": "SHA256:032ab723cbff1ad43c63d5acb6572346d9a2749d8a7685a862ebdd7e61575878"
       },
       "meta": {
         "catalog_id": "e6a3d904-d2ba-4c54-bdbf-f106dae819fb",
@@ -3434,8 +3473,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-1f979799a5f1558c9d2791a7.e005039716896d89.webp",
-        "hash": "SHA256:e005039716896d89b53005538a2c1b7fb2c078cfd0adc8dc81044314c4569323"
+        "url": "thumbnails/mat-1f979799a5f1558c9d2791a7.5322b858ad661b71.webp",
+        "hash": "SHA256:5322b858ad661b7112ab686e983fdc10112d029c0dacbbfa4f8e51328d9f33b5"
       },
       "meta": {
         "catalog_id": "f564fd12-ae40-52c4-a3eb-af99e4b3268a",
@@ -3463,8 +3502,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-718ef8d273ef44ebb79d0c19.fa3c5f52cb3efb56.webp",
-        "hash": "SHA256:fa3c5f52cb3efb561d4832e34412b1233c668b301193d574019ed01f8444e8a8"
+        "url": "thumbnails/mat-718ef8d273ef44ebb79d0c19.a68a620ad5400690.webp",
+        "hash": "SHA256:a68a620ad54006901ec48ef41aca907791a9a45a3c3b65dec6cd8f81c2780855"
       },
       "meta": {
         "catalog_id": "f564fd12-ae40-52c4-a3eb-af99e4b3268a",
@@ -3493,8 +3532,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-78cf2c81d6e25d05088d725d.f106aedfb76ecf01.webp",
-        "hash": "SHA256:f106aedfb76ecf017341d14a2f81219aac39960b9433b08d86888023165578a6"
+        "url": "thumbnails/mat-78cf2c81d6e25d05088d725d.a2334f52940819de.webp",
+        "hash": "SHA256:a2334f52940819deda1f1e108580597d889a6fa18d1f8f513bac6890fd5d602c"
       },
       "meta": {
         "catalog_id": "f564fd12-ae40-52c4-a3eb-af99e4b3268a",
@@ -3523,8 +3562,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-8cb03483409f75268e5e96a8.96d4bdd5854c6502.webp",
-        "hash": "SHA256:96d4bdd5854c65023dfd46a17928cf8910123cba5586082ab57483c96572e676"
+        "url": "thumbnails/mat-8cb03483409f75268e5e96a8.45e23971021d813f.webp",
+        "hash": "SHA256:45e23971021d813f6062d5c55291776d581cc3a9b2be40542ff4cf503a9d54b5"
       },
       "meta": {
         "catalog_id": "f564fd12-ae40-52c4-a3eb-af99e4b3268a",
@@ -3553,8 +3592,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3ea9e19e62f7f16aacb0f4a1.aec273cba188accd.webp",
-        "hash": "SHA256:aec273cba188accdf6206bdbe547f43489ca9e096b239f74975ca47e519d0ac5"
+        "url": "thumbnails/mat-3ea9e19e62f7f16aacb0f4a1.93ca7729e9bca235.webp",
+        "hash": "SHA256:93ca7729e9bca235d45c0b271bc94f811edadf1f24589effceebf0c2decc7e21"
       },
       "meta": {
         "catalog_id": "f564fd12-ae40-52c4-a3eb-af99e4b3268a",
@@ -3583,8 +3622,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-15127e5bc13c99a89e472483.463c35faa4b5f69f.webp",
-        "hash": "SHA256:463c35faa4b5f69fc933fdae572e998e9b6efb11b09fec3407abfa37683fc9bb"
+        "url": "thumbnails/mat-15127e5bc13c99a89e472483.2ba113775b2b0626.webp",
+        "hash": "SHA256:2ba113775b2b0626c77fa38cd1c1adb59283b1420895ef275316e035a6737f30"
       },
       "meta": {
         "catalog_id": "f564fd12-ae40-52c4-a3eb-af99e4b3268a",
@@ -3612,8 +3651,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-8b0d928d2bfb69045f674d00.a0af0609d0809407.webp",
-        "hash": "SHA256:a0af0609d0809407be3fb88bbba1421c4a8fc33a0969401212a683de910d3d99"
+        "url": "thumbnails/mat-8b0d928d2bfb69045f674d00.e079678e7ff4b78f.webp",
+        "hash": "SHA256:e079678e7ff4b78f06851628c7459ef15fb54b52ddb614cdb4c6fa86355ef746"
       },
       "meta": {
         "catalog_id": "f564fd12-ae40-52c4-a3eb-af99e4b3268a",
@@ -3642,8 +3681,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-1aa8713dc71b8bfe33af375d.9351e0f0434ab70f.webp",
-        "hash": "SHA256:9351e0f0434ab70f1f61b1ae8dfe95b79610d4dd10f0489259f6a07ccd6da269"
+        "url": "thumbnails/mat-1aa8713dc71b8bfe33af375d.9553790a58a80087.webp",
+        "hash": "SHA256:9553790a58a80087605b4b31338c289dcf48f2e10dc05041bfbc4266fffdaf61"
       },
       "meta": {
         "catalog_id": "f564fd12-ae40-52c4-a3eb-af99e4b3268a",
@@ -3668,24 +3707,24 @@
   "files": [
     {
       "path": "materials/bundle-0011.blend",
-      "size_in_bytes": 5895633,
-      "hash": "SHA256:d73abaefa21f2b23d87f1bee35e1113efb60f8878a7469669880317b74722a5d",
+      "size_in_bytes": 5849159,
+      "hash": "SHA256:b3eac9107474dc6762c244dfea88270c68409a6694b6aeac334b7765fa7de109",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0011.d73abaefa21f2b23.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0011.b3eac9107474dc67.blend"
     },
     {
       "path": "materials/bundle-0012.blend",
-      "size_in_bytes": 104927554,
-      "hash": "SHA256:b4e64e39b42ebb946625d94c2b6bd4579bd735dd5851ac359e733e5f100ce3ee",
+      "size_in_bytes": 102285586,
+      "hash": "SHA256:fe73cfa52de3603d880e471acea55d9b531d413afd25d3dc6baa8194610deb88",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0012.b4e64e39b42ebb94.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0012.fe73cfa52de3603d.blend"
     },
     {
       "path": "materials/bundle-0013.blend",
-      "size_in_bytes": 8386384,
-      "hash": "SHA256:68576b4d88f4d1cc72c42bd56f9549ea4810143dca8b0522a8eed420060e07d8",
+      "size_in_bytes": 8383417,
+      "hash": "SHA256:d6f42bc26d5b0cfa1774adb7257b10c25f6523c9e4f449841f535cdded3c8118",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0013.68576b4d88f4d1cc.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0013.d6f42bc26d5b0cfa.blend"
     },
     {
       "path": "materials/bundle-0014.blend",
@@ -3696,17 +3735,17 @@
     },
     {
       "path": "materials/bundle-0015.blend",
-      "size_in_bytes": 5220015,
-      "hash": "SHA256:06d457d16b4468d9867fde8129d71b461c4e0acf7f60040ee586f4b1be509c32",
+      "size_in_bytes": 5219104,
+      "hash": "SHA256:9543a66b4685ade01b2a667df6d049ee142e115a206dd41a1eeb5998c760c9a6",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0015.06d457d16b4468d9.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0015.9543a66b4685ade0.blend"
     },
     {
       "path": "materials/bundle-0016.blend",
-      "size_in_bytes": 636765578,
-      "hash": "SHA256:66d65868ea83508ce1c2755e7368a46efbbe870246d6d3f04bd789f557c52bb3",
+      "size_in_bytes": 635905947,
+      "hash": "SHA256:69ffa4ae2a8c898c47dfaf5da0386266503fed08f55c4b5f2ec6c8fb87775d30",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0016.66d65868ea83508c.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0016.69ffa4ae2a8c898c.blend"
     },
     {
       "path": "materials/bundle-0017.blend",
@@ -3717,31 +3756,31 @@
     },
     {
       "path": "materials/bundle-0018.blend",
-      "size_in_bytes": 40083875,
-      "hash": "SHA256:463759dd3446f07c04b6c145b5d3a30fc97e47868d112f7a08d0ac1eaa1fbe59",
+      "size_in_bytes": 40057828,
+      "hash": "SHA256:de14ce3b7a97b5d35a923c29679c3c24dd4439f7a84ed7a7b08a4392be46ab26",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0018.463759dd3446f07c.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0018.de14ce3b7a97b5d3.blend"
     },
     {
       "path": "materials/bundle-0019.blend",
-      "size_in_bytes": 9593233,
-      "hash": "SHA256:5a46196c8cb22da9e97d195164f669336896d1dbb5576b621fb28856f41c4e3e",
+      "size_in_bytes": 9535022,
+      "hash": "SHA256:eaded43262aafd2f32b72864ff20d2c84b5dae122b2951508778f12172c30ba3",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0019.5a46196c8cb22da9.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0019.eaded43262aafd2f.blend"
     },
     {
       "path": "materials/bundle-0020.blend",
-      "size_in_bytes": 107455,
-      "hash": "SHA256:f84c952f97435d947bf184b91f3b625a927740f7c5d5b6621515cf61423f3a77",
+      "size_in_bytes": 107405,
+      "hash": "SHA256:94d3e3b4d40b932fd298f9aa1ce867fe4a8f4e8b9009f5cd24e24401147bac4a",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0020.f84c952f97435d94.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0020.94d3e3b4d40b932f.blend"
     },
     {
       "path": "materials/bundle-0021.blend",
-      "size_in_bytes": 585694260,
-      "hash": "SHA256:1e571dc8ffb6365ed186896c13f875a58430a13467b101f2b48a976cee665a68",
+      "size_in_bytes": 585149854,
+      "hash": "SHA256:0705fd0c59eb0f590cf89983f4fc48348342cc1d1f622dcf0c5d1e06963c9b4e",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0021.1e571dc8ffb6365e.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0021.0705fd0c59eb0f59.blend"
     }
   ]
 }

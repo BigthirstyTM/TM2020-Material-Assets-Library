@@ -12,8 +12,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-27de1f2c4ef2814787200350.a891241cdc3727df.webp",
-        "hash": "SHA256:a891241cdc3727df8712281154d8f7a6488fbf02c9464cafe6b8fb8f039e31a1"
+        "url": "thumbnails/mat-27de1f2c4ef2814787200350.deb5b9b1a8649f9d.webp",
+        "hash": "SHA256:deb5b9b1a8649f9dc9dcb4dd024b77d6bb42b0da79c47e7abd544053a9ee08f0"
       },
       "meta": {
         "catalog_id": "ecc154f6-fc08-5474-b5c8-104c5e5c5d7e",
@@ -47,8 +47,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-2f9fe073c49e07e49426dc49.6e676273857fd160.webp",
-        "hash": "SHA256:6e676273857fd16010099e249d158e0cbddd85a3aac6da355bcaefab37f74c87"
+        "url": "thumbnails/mat-2f9fe073c49e07e49426dc49.65965ff53d7b8fb7.webp",
+        "hash": "SHA256:65965ff53d7b8fb7627a836764eda7328fc4d1f31d8bc9a506143652697b56fc"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -82,8 +82,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-2ddf3ba8fa538e29cbdee9d4.710dc8b00b5dca82.webp",
-        "hash": "SHA256:710dc8b00b5dca822d1c26ee839940f83a8c1c0a57de557f1e0a9247b139f5b0"
+        "url": "thumbnails/mat-2ddf3ba8fa538e29cbdee9d4.2a565dd80e2b2666.webp",
+        "hash": "SHA256:2a565dd80e2b26662912b603562bd71880a14cfc9a807b73873f5c6499b3a67e"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -117,8 +117,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-2b4fe1b94ff1c1e48bb6a180.00797819796388b7.webp",
-        "hash": "SHA256:00797819796388b7f3e8d46f80ac84c8d3e2e6d1f3795627628dfa9f5a4c07d3"
+        "url": "thumbnails/mat-2b4fe1b94ff1c1e48bb6a180.7c7dc12d68437db9.webp",
+        "hash": "SHA256:7c7dc12d68437db9ef4037bbd03ec6fae579d38349f4517d2a8c36336d65341c"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -153,8 +153,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-2a14464295243891cc01e924.1fa59eef8761089e.webp",
-        "hash": "SHA256:1fa59eef8761089e25266ea2b33e26271d6f578a9df80c1300267871cc7cf237"
+        "url": "thumbnails/mat-2a14464295243891cc01e924.d22491bf0eeaad6c.webp",
+        "hash": "SHA256:d22491bf0eeaad6c3677ee6432c7b2c8a6a279d6196f3b416e26cfeaa327abc0"
       },
       "meta": {
         "catalog_id": "85b2bc68-dfa6-5c2a-b042-957667445f50",
@@ -188,8 +188,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-2f826c756f6d062865a23209.d02f850b151b36d2.webp",
-        "hash": "SHA256:d02f850b151b36d2d114389073ddc2c889f73b34561702b2f8ef1727d9096494"
+        "url": "thumbnails/mat-2f826c756f6d062865a23209.12398edb54622b9f.webp",
+        "hash": "SHA256:12398edb54622b9fa6e2b4d8a2775ed65a459be9b1505fa95f94b0c5f70ba650"
       },
       "meta": {
         "catalog_id": "85b2bc68-dfa6-5c2a-b042-957667445f50",
@@ -224,8 +224,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-2b971b5b314d35f6b89075e5.82e7cb0c98ebe587.webp",
-        "hash": "SHA256:82e7cb0c98ebe587739db4fdfedd7427e2629754670bb2ae8f56900f82fed494"
+        "url": "thumbnails/mat-2b971b5b314d35f6b89075e5.96b742e412cc9ede.webp",
+        "hash": "SHA256:96b742e412cc9edeb3612452b238580872f76fcda1e4ce4f073dea0483270605"
       },
       "meta": {
         "catalog_id": "102a5d56-8bfe-4677-9e2e-397814704e5a",
@@ -250,8 +250,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-2a6c2a7991d7eedec9338b09.751ae739763d07fd.webp",
-        "hash": "SHA256:751ae739763d07fde3f8fc4bc1cc8e7f7bdcde15bdf68db3df4e02db6566d7e7"
+        "url": "thumbnails/mat-2a6c2a7991d7eedec9338b09.5035b4591df61108.webp",
+        "hash": "SHA256:5035b4591df61108f3d56945e959bb1a20eaba9666bc71441718a2efded7f569"
       },
       "meta": {
         "catalog_id": "48183039-150a-43d0-81be-3f3a4f0213b3",
@@ -278,8 +278,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-2ea6c3127c7aa3f4dcc1b8f7.f3a966edb3138b6e.webp",
-        "hash": "SHA256:f3a966edb3138b6ed0d994e253a8a02c2a545f95ab9b091829da3453c1ad66da"
+        "url": "thumbnails/mat-2ea6c3127c7aa3f4dcc1b8f7.f6e20adcc095b3c2.webp",
+        "hash": "SHA256:f6e20adcc095b3c205e32f6cde85725aa4fd364e5ea5fd3d3c2eec4be62e4a07"
       },
       "meta": {
         "catalog_id": "62304975-1188-4046-9b79-97d2804e1e8a",
@@ -303,8 +303,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-2968db89148446169ccd5989.38917b47ac365d24.webp",
-        "hash": "SHA256:38917b47ac365d24b265e4750c52246caea89a5a49916320c4951f32dd36fc91"
+        "url": "thumbnails/mat-2968db89148446169ccd5989.d6548ca2701319d8.webp",
+        "hash": "SHA256:d6548ca2701319d8f9f1e978d93b5cd9cff32662df4132e3ec7bf13c9306aea2"
       },
       "meta": {
         "catalog_id": "254de6ab-2949-4182-ba46-e0953417c425",
@@ -327,8 +327,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3c95d44512e05ca542c13422.e4c83424d1619824.webp",
-        "hash": "SHA256:e4c83424d161982470468d9bf22b7af83d6834cbdeddabb88c9812d9a84db8d7"
+        "url": "thumbnails/mat-3c95d44512e05ca542c13422.b0e2af0cbe687676.webp",
+        "hash": "SHA256:b0e2af0cbe687676167e0ff909f9763d16cb723301889cb316e55270873a550e"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -339,9 +339,10 @@
           "Physics: Plastic",
           "Preview: Rendered animation state",
           "Usage: Animation",
-          "Usage: BaseMaterial UV"
+          "Usage: BaseMaterial UV",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
+        "description": "Use a UV map named BaseMaterial. | Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -354,8 +355,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-e2ace8a9d9c2d4e1a7d3aea3.2dd311d627c32ffa.webp",
-        "hash": "SHA256:2dd311d627c32ffa8160c1c1b0b5f256ab2a79a86d9fe21b487c04089346bcc9"
+        "url": "thumbnails/mat-e2ace8a9d9c2d4e1a7d3aea3.cbb232a1e65afff3.webp",
+        "hash": "SHA256:cbb232a1e65afff307b254835c82efbb6bb91f6b1213739db8626f9921416b14"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -366,9 +367,10 @@
           "Physics: Plastic",
           "Preview: Rendered animation state",
           "Usage: Animation",
-          "Usage: BaseMaterial UV"
+          "Usage: BaseMaterial UV",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
+        "description": "Use a UV map named BaseMaterial. | Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -381,8 +383,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-2f47abde915a417d6a76f0f1.2e9ddf4bf452617f.webp",
-        "hash": "SHA256:2e9ddf4bf452617f11bf9bc8b51d2a495c2af3809cf50cdaa4ed7890e32d52b1"
+        "url": "thumbnails/mat-2f47abde915a417d6a76f0f1.70896622d2cc1694.webp",
+        "hash": "SHA256:70896622d2cc169488010320de02a39eb95762747e87f1da88124bd40293e75f"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -393,9 +395,10 @@
           "Physics: Plastic",
           "Preview: Rendered animation state",
           "Usage: Animation",
-          "Usage: BaseMaterial UV"
+          "Usage: BaseMaterial UV",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
+        "description": "Use a UV map named BaseMaterial. | Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -408,8 +411,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-d8501245623f300315645951.28092509d2b5021f.webp",
-        "hash": "SHA256:28092509d2b5021fa40987c002b3ddf9ff1e466d9abdf5848140c4c690142d98"
+        "url": "thumbnails/mat-d8501245623f300315645951.61874f9f81763726.webp",
+        "hash": "SHA256:61874f9f81763726524afa7d14e190734e0ef4a64a19a85b343a227c5f410634"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -420,9 +423,10 @@
           "Physics: Plastic",
           "Preview: Rendered animation state",
           "Usage: Animation",
-          "Usage: BaseMaterial UV"
+          "Usage: BaseMaterial UV",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
+        "description": "Use a UV map named BaseMaterial. | Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -435,8 +439,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3d27cb552d09db4aee6398ba.4d6d8462a20ff5de.webp",
-        "hash": "SHA256:4d6d8462a20ff5def2d0a72c948f050820cc6478796c6044e5a54bdbda5a5c86"
+        "url": "thumbnails/mat-3d27cb552d09db4aee6398ba.56834d24c288ec7c.webp",
+        "hash": "SHA256:56834d24c288ec7c898a4f798fd53d346298f5762fc66d77a1c2c77cc455bd57"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -447,9 +451,10 @@
           "Physics: Plastic",
           "Preview: Rendered animation state",
           "Usage: Animation",
-          "Usage: BaseMaterial UV"
+          "Usage: BaseMaterial UV",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
+        "description": "Use a UV map named BaseMaterial. | Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -462,8 +467,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-d1a5ba69519fcbb861dbca0a.a99b2fc46303d0e6.webp",
-        "hash": "SHA256:a99b2fc46303d0e602c443c680af505749ebf83ddbd40a56e799c515e5b3c9ce"
+        "url": "thumbnails/mat-d1a5ba69519fcbb861dbca0a.3d3f9f48fc5e22d1.webp",
+        "hash": "SHA256:3d3f9f48fc5e22d1f372d02135d4aaf05cf8962dbd437e4e8f5074a09a92da3e"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -474,9 +479,10 @@
           "Physics: Plastic",
           "Preview: Rendered animation state",
           "Usage: Animation",
-          "Usage: BaseMaterial UV"
+          "Usage: BaseMaterial UV",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Rendered animation state | Use a UV map named BaseMaterial. | Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
+        "description": "Use a UV map named BaseMaterial. | Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -489,8 +495,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-2fd97fc0fdab1746a2253fb7.8a1703869e21afd7.webp",
-        "hash": "SHA256:8a1703869e21afd71102338705ebacaba7bae57c422f0d9dea1ed53c9032ce00"
+        "url": "thumbnails/mat-2fd97fc0fdab1746a2253fb7.d2a7a167dce18298.webp",
+        "hash": "SHA256:d2a7a167dce18298a75ef884c08adb88d94c24199c251667a90b9157f4d7ee95"
       },
       "meta": {
         "catalog_id": "9984b186-0ceb-4096-bc5f-e64cbb67af38",
@@ -516,8 +522,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-d76471d123bd50ebcc78bec7.b23dbf99ac50cdb0.webp",
-        "hash": "SHA256:b23dbf99ac50cdb0f28fdec7874ac4946ae23c1c40b851ed87309bd0fa09f716"
+        "url": "thumbnails/mat-d76471d123bd50ebcc78bec7.c596566554df16a3.webp",
+        "hash": "SHA256:c596566554df16a325f0654029fdc53789b1d820a1920d98f7f818a9efe9ab2d"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -543,8 +549,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-2d2ef3babfcf2b408ce20183.1493077d3c34d38d.webp",
-        "hash": "SHA256:1493077d3c34d38debc4b670df28fb7a660f4e39cff595ff5bebbdd0cadd2fa7"
+        "url": "thumbnails/mat-2d2ef3babfcf2b408ce20183.a1a8033e45d137fd.webp",
+        "hash": "SHA256:a1a8033e45d137fdfd0582377b7e3fd80e865a55b07c173565ce8e0e69855f67"
       },
       "meta": {
         "catalog_id": "4d7b1b72-66a9-436a-a1f7-66d95e9e4405",
@@ -567,8 +573,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-2cdcc142fb45ef1c796e3685.0061855dc1229de1.webp",
-        "hash": "SHA256:0061855dc1229de1ce1b966dcd59ec8c39b7c8174ddfc88826725c68d0bb29a4"
+        "url": "thumbnails/mat-2cdcc142fb45ef1c796e3685.c66c6b7842c8f450.webp",
+        "hash": "SHA256:c66c6b7842c8f4501e130c529e2083ff515ac0a0371842b3033e2f188e0286af"
       },
       "meta": {
         "catalog_id": "35253e7c-8d09-4a3f-9c95-1a2cc4561be5",
@@ -592,8 +598,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3138ca7ffe45af8435f89f59.14c66be12861caae.webp",
-        "hash": "SHA256:14c66be12861caaea3842857ddb8aec72d218aa0f89fa718a84f35416dc0f829"
+        "url": "thumbnails/mat-3138ca7ffe45af8435f89f59.672e758e795a7946.webp",
+        "hash": "SHA256:672e758e795a79460bba3430960b588c50b757d583e282123f7b547064b16dc6"
       },
       "meta": {
         "catalog_id": "4e5fb21a-52f7-5a19-95cc-3e89edd3cf06",
@@ -622,8 +628,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-a0a0d2bfd41f7717c6d9d781.757204a3c59159bf.webp",
-        "hash": "SHA256:757204a3c59159bf09a9efdf5ec4aff3bf2534e9a5fc2a90ae51d629c50a7c4f"
+        "url": "thumbnails/mat-a0a0d2bfd41f7717c6d9d781.2d6e9013a6a40f6d.webp",
+        "hash": "SHA256:2d6e9013a6a40f6d3b2ee5eaed4320268826bce3b3f62d41f1cf0e22c40e77c4"
       },
       "meta": {
         "catalog_id": "35253e7c-8d09-4a3f-9c95-1a2cc4561be5",
@@ -648,8 +654,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-d0a7e51841d7e88660997420.36dff29366507838.webp",
-        "hash": "SHA256:36dff293665078389f9b7929c0473b982cff6aa172544d66742572883d7dd116"
+        "url": "thumbnails/mat-d0a7e51841d7e88660997420.8d054df367cb42a8.webp",
+        "hash": "SHA256:8d054df367cb42a886b91ac57e7e6044ba779468eb7ca40a97dcce74d5c08174"
       },
       "meta": {
         "catalog_id": "35253e7c-8d09-4a3f-9c95-1a2cc4561be5",
@@ -674,8 +680,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-49d971c08f92b39124ae2ffb.5c773e795019c893.webp",
-        "hash": "SHA256:5c773e795019c8935f26751ba3cc6aa5722daa5944b4c5594595e4729917ca90"
+        "url": "thumbnails/mat-49d971c08f92b39124ae2ffb.d771df309b387556.webp",
+        "hash": "SHA256:d771df309b387556d0ee61d20eeec0e8a92e2cf75b0a7cd1d4d981aa3f8e026d"
       },
       "meta": {
         "catalog_id": "102a5d56-8bfe-4677-9e2e-397814704e5a",
@@ -701,8 +707,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-2da1d024b246f32afa7117c7.f56eddb98740eca2.webp",
-        "hash": "SHA256:f56eddb98740eca2f5d6bee3ffae05edc8ceeaeb1b200ad13fea4597aabcbb8e"
+        "url": "thumbnails/mat-2da1d024b246f32afa7117c7.d73e9ee437b3d3bb.webp",
+        "hash": "SHA256:d73e9ee437b3d3bb202ee5b3b566383976ab57b20a8932f36207fa4ad45a299c"
       },
       "meta": {
         "catalog_id": "102a5d56-8bfe-4677-9e2e-397814704e5a",
@@ -725,8 +731,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3ade15f9755c96da4392806c.7daf0f5e7c6e70f0.webp",
-        "hash": "SHA256:7daf0f5e7c6e70f05aace6240565a0e556524a2d16300cb555220ba85bfae159"
+        "url": "thumbnails/mat-3ade15f9755c96da4392806c.845652d835e640e8.webp",
+        "hash": "SHA256:845652d835e640e888d9e1bc971274a02a35e33c01bb4e7535659ae66f9a7111"
       },
       "meta": {
         "catalog_id": "230e8191-891e-40a7-90e1-f7f5362ac3a9",
@@ -754,8 +760,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3480cddeac73e639d04c470d.fe5b6239cdc05bc1.webp",
-        "hash": "SHA256:fe5b6239cdc05bc1c72cba0800b743549d3400c37f37faac1bda1d5eba79a805"
+        "url": "thumbnails/mat-3480cddeac73e639d04c470d.21a47d133fb6e45f.webp",
+        "hash": "SHA256:21a47d133fb6e45fb7c89a401977433ee1172293b271aaae10a788762f1580a2"
       },
       "meta": {
         "catalog_id": "2a0112fe-4670-4884-b463-b156ef68121d",
@@ -783,8 +789,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-402c7192e64d4d6f853dec4e.c2536205242887d7.webp",
-        "hash": "SHA256:c2536205242887d7152ebaf682237f1821ebc9cb32929bfb2630fed68b40aabc"
+        "url": "thumbnails/mat-402c7192e64d4d6f853dec4e.461f256954756a27.webp",
+        "hash": "SHA256:461f256954756a27efcc159cf57090c1154b2bb86832fb3e278c3f195f25834d"
       },
       "meta": {
         "catalog_id": "2a0112fe-4670-4884-b463-b156ef68121d",
@@ -812,8 +818,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-355c7b7f93201f1fb9ede58b.1f81b6d4a1877531.webp",
-        "hash": "SHA256:1f81b6d4a18775316404d1b3e19b01981a9064d72c81012a50bc325b07f87f59"
+        "url": "thumbnails/mat-355c7b7f93201f1fb9ede58b.d8f1238ddd291ed0.webp",
+        "hash": "SHA256:d8f1238ddd291ed04a76129a8d9e9e8c7b509f907e1f8f29cb7cba1eb994da53"
       },
       "meta": {
         "catalog_id": "c898c0c9-c108-480d-9c15-582f8d769eb9",
@@ -838,8 +844,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-40639c21c27a4111dca63581.045d39fbdaf6f34b.webp",
-        "hash": "SHA256:045d39fbdaf6f34bb7dc666f38c72e89aa677d82dded5c600e75bee49b2bc4c4"
+        "url": "thumbnails/mat-40639c21c27a4111dca63581.876ed43f911b5bbd.webp",
+        "hash": "SHA256:876ed43f911b5bbd86127ddd9f28f7ee59ee207e3a34bd734a1ace1c40fd2be3"
       },
       "meta": {
         "catalog_id": "4bb60e62-bf7b-5b67-adb7-d8960481f982",
@@ -875,8 +881,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-40135939b22192d7398bd216.73bd6ad8e8fca142.webp",
-        "hash": "SHA256:73bd6ad8e8fca142615d62cad96b656838875de50488605b7b815547465cb4a5"
+        "url": "thumbnails/mat-40135939b22192d7398bd216.4dda7fb1aaabc4c5.webp",
+        "hash": "SHA256:4dda7fb1aaabc4c526b453a1685f6ab9f2d3826a320912b8707ee5696e6bd4dc"
       },
       "meta": {
         "catalog_id": "4bb60e62-bf7b-5b67-adb7-d8960481f982",
@@ -912,8 +918,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-34265262c4cb657ce9e5d127.3e60a5266680feb4.webp",
-        "hash": "SHA256:3e60a5266680feb453a515c4f4ffac77a40dd28d343be833a4eb8d23130f6e4f"
+        "url": "thumbnails/mat-34265262c4cb657ce9e5d127.43fd262e7526657b.webp",
+        "hash": "SHA256:43fd262e7526657b84b928a0d2c9589aa3f0e343cc7dd8c63af6c61c9f6f2f0c"
       },
       "meta": {
         "catalog_id": "4bb60e62-bf7b-5b67-adb7-d8960481f982",
@@ -949,8 +955,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3833022a4ab3c72288d42219.0332a7154ed2553b.webp",
-        "hash": "SHA256:0332a7154ed2553b343a44fecc307a89d2edbe73da15edf259a228855e7e182b"
+        "url": "thumbnails/mat-3833022a4ab3c72288d42219.b23b0c7399a25a70.webp",
+        "hash": "SHA256:b23b0c7399a25a70b7a51d2d7a0c4f43d5ffa70c2551bf66d0b654a94c656cb6"
       },
       "meta": {
         "catalog_id": "348d8324-ad24-5ed7-abbb-01b24bcd0459",
@@ -985,8 +991,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3874f5cf126b9cea3ff8bb62.238b1502bbabf7ec.webp",
-        "hash": "SHA256:238b1502bbabf7ec62d712c7f247778535f410fdef549e6451984d73d03ad2ae"
+        "url": "thumbnails/mat-3874f5cf126b9cea3ff8bb62.41fd49e71fe0bb2d.webp",
+        "hash": "SHA256:41fd49e71fe0bb2d4099d11d4b7b7c94771054a20a3e6960a0aa9c5abf5e1695"
       },
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
@@ -1022,8 +1028,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3b5053c81c84fd1153030cf1.63f5bda2ba08a994.webp",
-        "hash": "SHA256:63f5bda2ba08a994c530a532b06fc1dbebe67b24176c4eb78e45b4ffe5471cac"
+        "url": "thumbnails/mat-3b5053c81c84fd1153030cf1.623f435845df4380.webp",
+        "hash": "SHA256:623f435845df4380a50db680b0340a6d8fada2450246691a6fedb3b9d8900a8f"
       },
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
@@ -1059,8 +1065,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3eb1a439c42fbd436e12d45b.13d9ecfeba94e083.webp",
-        "hash": "SHA256:13d9ecfeba94e0839f77c1b506a8e64c97c96dd8c500a73f64e2567f3a4c91a6"
+        "url": "thumbnails/mat-3eb1a439c42fbd436e12d45b.39fc52b83c5b9282.webp",
+        "hash": "SHA256:39fc52b83c5b9282aafbd24c75e9534a4c3a81f99335206cb97774ba62cc6557"
       },
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
@@ -1096,8 +1102,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-40389b9731a946a1ec0c5ac7.032632befee37bfe.webp",
-        "hash": "SHA256:032632befee37bfe54cb0f9944a34dd14aca9c869dafc12fefe387a404c3af59"
+        "url": "thumbnails/mat-40389b9731a946a1ec0c5ac7.0feb3c673d6b5908.webp",
+        "hash": "SHA256:0feb3c673d6b59086964b59b4ae8de8fea93c5b5612a0a879b140d6beea35778"
       },
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
@@ -1133,8 +1139,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3f6d0a7887e0338db0eae348.644856e037a38a08.webp",
-        "hash": "SHA256:644856e037a38a08f70576700deeb24405382e608c6a9403f60a3b3d4629c725"
+        "url": "thumbnails/mat-3f6d0a7887e0338db0eae348.240263ce85785bac.webp",
+        "hash": "SHA256:240263ce85785baceb5b123b8d2ef36f0179863dce3261cf780a87d18561b7bd"
       },
       "meta": {
         "catalog_id": "530e02d5-9982-56e7-a2af-27a9d382b2d8",
@@ -1169,8 +1175,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3d9468e8df3bcbe25f91a16c.9b30090e1569535b.webp",
-        "hash": "SHA256:9b30090e1569535bf311a3633dfb172b46d5dcc0b31f939422087e61f2c743c6"
+        "url": "thumbnails/mat-3d9468e8df3bcbe25f91a16c.7c1035733b80bb46.webp",
+        "hash": "SHA256:7c1035733b80bb466d85d65ca19006088cbdd2b5b626d12aef99ebaa5f142091"
       },
       "meta": {
         "catalog_id": "ecc154f6-fc08-5474-b5c8-104c5e5c5d7e",
@@ -1205,8 +1211,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3c4d9a8acf4efe88d5904b06.00797819796388b7.webp",
-        "hash": "SHA256:00797819796388b7f3e8d46f80ac84c8d3e2e6d1f3795627628dfa9f5a4c07d3"
+        "url": "thumbnails/mat-3c4d9a8acf4efe88d5904b06.7c7dc12d68437db9.webp",
+        "hash": "SHA256:7c7dc12d68437db9ef4037bbd03ec6fae579d38349f4517d2a8c36336d65341c"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -1241,8 +1247,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-334f90cffcffbb77cc501d24.4be931acc56ec05f.webp",
-        "hash": "SHA256:4be931acc56ec05f440c14531767692c18f1b35c2108b45ad76e482fb115627d"
+        "url": "thumbnails/mat-334f90cffcffbb77cc501d24.fd12259689faf90c.webp",
+        "hash": "SHA256:fd12259689faf90cbf0fe7bf53d133eb350269b816899281f5c618f13c6fe538"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -1276,8 +1282,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-38fd9306cc58ea96049e9452.a7b527c21b4b130d.webp",
-        "hash": "SHA256:a7b527c21b4b130d0dfb21e5828d8c7211134972b6d00997ce1734963dba6dd5"
+        "url": "thumbnails/mat-38fd9306cc58ea96049e9452.e9d6103a623d07a7.webp",
+        "hash": "SHA256:e9d6103a623d07a7de55ff3c312fd84c2c60605711904f509626c19bf6e5c34e"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -1312,8 +1318,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3e6f9e3510862d9b6e847f88.00797819796388b7.webp",
-        "hash": "SHA256:00797819796388b7f3e8d46f80ac84c8d3e2e6d1f3795627628dfa9f5a4c07d3"
+        "url": "thumbnails/mat-3e6f9e3510862d9b6e847f88.7c7dc12d68437db9.webp",
+        "hash": "SHA256:7c7dc12d68437db9ef4037bbd03ec6fae579d38349f4517d2a8c36336d65341c"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -1347,8 +1353,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-36412904f089381cfaf677ed.02ed57cba5f9137a.webp",
-        "hash": "SHA256:02ed57cba5f9137a66a5ac633a7d3843aa0397747224d150c9d9d5a164d7f867"
+        "url": "thumbnails/mat-36412904f089381cfaf677ed.e8c7869393a90c68.webp",
+        "hash": "SHA256:e8c7869393a90c68256c481bc0c9506a74b7fa8592b65446615cc4294476d81a"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -1383,8 +1389,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3f487abcbb85fda90b9d5586.f9a594258cabdbab.webp",
-        "hash": "SHA256:f9a594258cabdbab3a17d837d8ca5568b85ff2bc781b7e39ad7842994732d225"
+        "url": "thumbnails/mat-3f487abcbb85fda90b9d5586.0074eae34c5852e2.webp",
+        "hash": "SHA256:0074eae34c5852e2f6599b9fdc704754085cf5ab8d6071fc68bafa90a04a0de0"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -1418,8 +1424,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3897e7669f27642df2e1aae6.6d7fc8a9bf70b6a1.webp",
-        "hash": "SHA256:6d7fc8a9bf70b6a17510038c7246d5d70045a2c8201d2f789912380fcfe67505"
+        "url": "thumbnails/mat-3897e7669f27642df2e1aae6.8a9113fd24040763.webp",
+        "hash": "SHA256:8a9113fd24040763a45cbb0b5dc53c563cd9f2b34c65f662c134ca2b43a47bd8"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -1454,8 +1460,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-308ace9ea6e4c04dbfce7fb4.00797819796388b7.webp",
-        "hash": "SHA256:00797819796388b7f3e8d46f80ac84c8d3e2e6d1f3795627628dfa9f5a4c07d3"
+        "url": "thumbnails/mat-308ace9ea6e4c04dbfce7fb4.7c7dc12d68437db9.webp",
+        "hash": "SHA256:7c7dc12d68437db9ef4037bbd03ec6fae579d38349f4517d2a8c36336d65341c"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -1489,8 +1495,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3d7b0595864c2fe1137fee83.78e77442329d561f.webp",
-        "hash": "SHA256:78e77442329d561f368ae072c2209d3bdb9dac85115cc87bc4dd4452c4c95315"
+        "url": "thumbnails/mat-3d7b0595864c2fe1137fee83.37915b415b085f52.webp",
+        "hash": "SHA256:37915b415b085f52f4723b72dbd82836f00e4d483bdc282965f52873760c5053"
       },
       "meta": {
         "catalog_id": "85b2bc68-dfa6-5c2a-b042-957667445f50",
@@ -1525,8 +1531,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3b92000c0446132e4757c84e.58afa0c7f5deea11.webp",
-        "hash": "SHA256:58afa0c7f5deea1127485baeaa165a6b0b0cf9eaf4d766992d3d48f947774e83"
+        "url": "thumbnails/mat-3b92000c0446132e4757c84e.03ed8a6a09b6681d.webp",
+        "hash": "SHA256:03ed8a6a09b6681da8fd1f27006d08ad08001924c3e714748bdc538f7dc30382"
       },
       "meta": {
         "catalog_id": "587c9897-7576-4a57-9a9b-ca30b6567ea2",
@@ -1552,8 +1558,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-397d9e6c79463093d09f82fd.0e7b00266c32bd86.webp",
-        "hash": "SHA256:0e7b00266c32bd8654dea925b6922c9c3a64a27d0e7b2f6f5943e51cf2b380ea"
+        "url": "thumbnails/mat-397d9e6c79463093d09f82fd.1263f3c7bb2ba030.webp",
+        "hash": "SHA256:1263f3c7bb2ba030b0acef5673bc43070b185d74376ea098dea65b27969d4eec"
       },
       "meta": {
         "catalog_id": "4d7b1b72-66a9-436a-a1f7-66d95e9e4405",
@@ -1576,8 +1582,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-31218162ea89c51646e10694.be692fb255efb5fc.webp",
-        "hash": "SHA256:be692fb255efb5fc248d59f69740e83d4409b2354e7cdc2910da3a683959ef62"
+        "url": "thumbnails/mat-31218162ea89c51646e10694.8aa35594a623c3f3.webp",
+        "hash": "SHA256:8aa35594a623c3f3436dc4be47335883e8fec495618a76559f8aaac945b1a632"
       },
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
@@ -1604,8 +1610,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3359934aea7c3dffe67feec2.939dd2aee846665a.webp",
-        "hash": "SHA256:939dd2aee846665a3b3db291c4186c66e8db477a40ab5cfc7b778280c7fea13d"
+        "url": "thumbnails/mat-3359934aea7c3dffe67feec2.c1295133fff10a9e.webp",
+        "hash": "SHA256:c1295133fff10a9e15082d008d0f5ee6344b1bfa602f88267da690063cbfd29e"
       },
       "meta": {
         "catalog_id": "1b35be5a-e4fc-5f8d-92b8-755b7ca2f3e6",
@@ -1632,8 +1638,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-343be6b0211e14475387fe91.177c2e7cca0fbdef.webp",
-        "hash": "SHA256:177c2e7cca0fbdef8498aff22902a75a06e5df4abe8cffbb12f9cd40f302b177"
+        "url": "thumbnails/mat-343be6b0211e14475387fe91.46bffd97e7683871.webp",
+        "hash": "SHA256:46bffd97e768387132f76e2afe147c38cad4bea1faab8b8d35f5008291388bc2"
       },
       "meta": {
         "catalog_id": "62304975-1188-4046-9b79-97d2804e1e8a",
@@ -1657,8 +1663,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3c4d9681877c5b9304c16757.94bbf82d2ac7d7be.webp",
-        "hash": "SHA256:94bbf82d2ac7d7beae71ba239f2ccc36b255d47c94c2637ac552b43c7a4da94d"
+        "url": "thumbnails/mat-3c4d9681877c5b9304c16757.96b92ad83a2ae0e4.webp",
+        "hash": "SHA256:96b92ad83a2ae0e46362a0809f8155b5c0492af3964ecb1689f74ba5840c18a8"
       },
       "meta": {
         "catalog_id": "62304975-1188-4046-9b79-97d2804e1e8a",
@@ -1682,8 +1688,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-39bc3051cb099aca45d273ce.9fc46ed040824b41.webp",
-        "hash": "SHA256:9fc46ed040824b41477795fb17b10d49a1aeddfc3f1aad40f6aa492935c8134f"
+        "url": "thumbnails/mat-39bc3051cb099aca45d273ce.af17d377e86e2c96.webp",
+        "hash": "SHA256:af17d377e86e2c96c057abbc04e19fdfaad45d49baffbeaaea2fcb07a4160d57"
       },
       "meta": {
         "catalog_id": "8d234412-69ec-4f4f-be3f-63986b0d241b",
@@ -1711,8 +1717,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3bad592e96434e5f21e6ed54.99be41e5be79442b.webp",
-        "hash": "SHA256:99be41e5be79442bf501cc13fe747a5eea8ebc458df67b90d9e4e24ced2b7820"
+        "url": "thumbnails/mat-3bad592e96434e5f21e6ed54.f8f5d54fc1a89e13.webp",
+        "hash": "SHA256:f8f5d54fc1a89e1347de99d2ddfd6649e0fcec3446e747a14882c7b12d466223"
       },
       "meta": {
         "catalog_id": "4d7b1b72-66a9-436a-a1f7-66d95e9e4405",
@@ -1735,8 +1741,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3dd993e985d8a0afdbfb023a.4fcb6c65372432e5.webp",
-        "hash": "SHA256:4fcb6c65372432e573fe3d35a8bf82695733d68c9a554b1baad456ff9fd6ff2b"
+        "url": "thumbnails/mat-3dd993e985d8a0afdbfb023a.444ddc9175330048.webp",
+        "hash": "SHA256:444ddc9175330048b8a28a67a8d291dd575cbdde0059a2b2d8d2602d22e585c3"
       },
       "meta": {
         "catalog_id": "f8e02114-07fa-42a2-a58c-350bb6b25694",
@@ -1745,9 +1751,10 @@
           "Preview: Source texture",
           "Export: Native binding",
           "Usage: BaseMaterial UV",
-          "Evidence: Historical file check"
+          "Evidence: Historical file check",
+          "Moving-group flipbook"
         ],
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial."
+        "description": "Use a UV map named BaseMaterial. | Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       }
     },
     {
@@ -1760,8 +1767,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-32ac797f59be5b57c3c104ca.a159fea73468752d.webp",
-        "hash": "SHA256:a159fea73468752d59c3bda8c497132b8219ea89fbce51d55bba12c44f80aa0d"
+        "url": "thumbnails/mat-32ac797f59be5b57c3c104ca.7c1afe12a8b33758.webp",
+        "hash": "SHA256:7c1afe12a8b3375857490b401d0ae01a2443a1e9d761cb1be838ae1b6205b6dc"
       },
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
@@ -1791,8 +1798,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-8e2092a8d4a024da8ce5b0ea.dfed301d97be4574.webp",
-        "hash": "SHA256:dfed301d97be4574e273a2bb31f71fdd510a72de6e8fb6c50e802916d7289f38"
+        "url": "thumbnails/mat-8e2092a8d4a024da8ce5b0ea.5ba0cffb5815a3b0.webp",
+        "hash": "SHA256:5ba0cffb5815a3b082749bdb4ebb676a23704692ea4d2cb2b16db5beab4c647e"
       },
       "meta": {
         "catalog_id": "f8e02114-07fa-42a2-a58c-350bb6b25694",
@@ -1818,8 +1825,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-342bcc787dfaf9fbb2757403.dfed301d97be4574.webp",
-        "hash": "SHA256:dfed301d97be4574e273a2bb31f71fdd510a72de6e8fb6c50e802916d7289f38"
+        "url": "thumbnails/mat-342bcc787dfaf9fbb2757403.5ba0cffb5815a3b0.webp",
+        "hash": "SHA256:5ba0cffb5815a3b082749bdb4ebb676a23704692ea4d2cb2b16db5beab4c647e"
       },
       "meta": {
         "catalog_id": "ad3c9cee-58b2-4c43-b8b5-f9afa5bd46d0",
@@ -1845,8 +1852,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-d7deabd231e74a604d335481.47dadddef9a3ae19.webp",
-        "hash": "SHA256:47dadddef9a3ae1995c0a938e73a630c8d5a7892301470de0b58b3a9fbcd9810"
+        "url": "thumbnails/mat-d7deabd231e74a604d335481.a714b21306d37120.webp",
+        "hash": "SHA256:a714b21306d371207696059ac45631274441e06cb75d0d0d64de38cc8ff1484d"
       },
       "meta": {
         "catalog_id": "ad3c9cee-58b2-4c43-b8b5-f9afa5bd46d0",
@@ -1872,8 +1879,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-35c0873ef94078e5a37b0385.30123341e665d524.webp",
-        "hash": "SHA256:30123341e665d5242cadfa7497ffea40a42c32f034010f99639591606aa5bccf"
+        "url": "thumbnails/mat-35c0873ef94078e5a37b0385.ba6061372810b862.webp",
+        "hash": "SHA256:ba6061372810b86202c6be889df8a86feeaec56edc59815513b9e20726092f36"
       },
       "meta": {
         "catalog_id": "886267fc-3c5a-5a9e-a769-cf28a12c71af",
@@ -1903,8 +1910,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3628e92aace330fd4cce5a44.a581cd69e24fea5c.webp",
-        "hash": "SHA256:a581cd69e24fea5c18d7c17c6111252259dfa1aa0903e582571384c835e5d827"
+        "url": "thumbnails/mat-3628e92aace330fd4cce5a44.e8fe78133f4ca35c.webp",
+        "hash": "SHA256:e8fe78133f4ca35cd6bcc25f5c24406f1c4bb3c7fb3e1e91ea3b34ba11a645f1"
       },
       "meta": {
         "catalog_id": "b3363c3c-bbe9-4ca1-8c69-4f5a5c8d77ed",
@@ -1928,8 +1935,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-39ec243219134e35c6cad7e1.6c6fc1663a4445df.webp",
-        "hash": "SHA256:6c6fc1663a4445df6bc80cc0ba128463eec1d346d998c3f93013a26f1294f8d9"
+        "url": "thumbnails/mat-39ec243219134e35c6cad7e1.27979b1ff3c7a5a3.webp",
+        "hash": "SHA256:27979b1ff3c7a5a3e3cd1b93e908395c6f5f41d7c88143252a1fe08fcb498941"
       },
       "meta": {
         "catalog_id": "2734ee5a-296e-460a-beb0-e32dacbe520c",
@@ -1955,8 +1962,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3c587bb25c52d7d02724ea34.547f8238f2343464.webp",
-        "hash": "SHA256:547f8238f2343464f6d483c7d410f0163c957fa282cb028c1406da9f771b241b"
+        "url": "thumbnails/mat-3c587bb25c52d7d02724ea34.af37f5834686607d.webp",
+        "hash": "SHA256:af37f5834686607df9df5fa50d4978fa878051e6850e5f6f7bf7ccc85160275a"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -1979,8 +1986,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-7cb1d14d8bbb511a9b75b403.9edef926760025c1.webp",
-        "hash": "SHA256:9edef926760025c12ba60615d4cba4112a18f0d54f4a21cef8828750ae845fd4"
+        "url": "thumbnails/mat-7cb1d14d8bbb511a9b75b403.2a72fcb99ab19b4d.webp",
+        "hash": "SHA256:2a72fcb99ab19b4da7d859b00276de56fc13cde9bc6d41e62406048525384e08"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -2003,8 +2010,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3c3770b40769b94f501f7908.6920b499d5e2be37.webp",
-        "hash": "SHA256:6920b499d5e2be376269576212e63f21b13587c2a91ef162d6c2006f71b573bc"
+        "url": "thumbnails/mat-3c3770b40769b94f501f7908.05418f1029c68cf3.webp",
+        "hash": "SHA256:05418f1029c68cf3e4ee279e63ed5bfc94e38c4555cbf98600a32d3dc5eb97c6"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -2027,8 +2034,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-f031a09be61d4375110b8ae1.cc39bd41c1a6b048.webp",
-        "hash": "SHA256:cc39bd41c1a6b0489028345e9ff6ba4dbb63885cc2395aa766748a5c0478f52e"
+        "url": "thumbnails/mat-f031a09be61d4375110b8ae1.8dcdb66e0a9069e9.webp",
+        "hash": "SHA256:8dcdb66e0a9069e999e769150d1eea30de969b116be11889c46cafb39a36780d"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -2051,8 +2058,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3c793cdb1379d747e4937758.79c0520b06518a98.webp",
-        "hash": "SHA256:79c0520b06518a984d1cbd2e3f2d781bc4aec5b998ec571d0bda9027763df0cf"
+        "url": "thumbnails/mat-3c793cdb1379d747e4937758.d187e6175451a29c.webp",
+        "hash": "SHA256:d187e6175451a29c719c636bb220fcd79bf753dc9c92b1499f56747b0969dd98"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -2075,8 +2082,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-da7b42263e27b06b6b05aa70.056a57832ba4854b.webp",
-        "hash": "SHA256:056a57832ba4854bdbd4c4efae55cf34713997d094d65468ba25da3bf6e6e951"
+        "url": "thumbnails/mat-da7b42263e27b06b6b05aa70.8b094014163d3e1e.webp",
+        "hash": "SHA256:8b094014163d3e1e8f90863e40fb3ba43a20288e63ec33553112743c4cfe7a4f"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -2099,8 +2106,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-d3cd0f67fd88762016405e5e.9443685c90ac1916.webp",
-        "hash": "SHA256:9443685c90ac1916b59248a5c3698bb01b5ea7590d776a4d0ccf29b9d8af8940"
+        "url": "thumbnails/mat-d3cd0f67fd88762016405e5e.a0f0a9a2eff4bbec.webp",
+        "hash": "SHA256:a0f0a9a2eff4bbece5744c47af4f9805702b259128ca3aec8f4e8e6542f441fe"
       },
       "meta": {
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
@@ -2123,8 +2130,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3f6768057abaea83724ce4cf.b2bc03b60a4f0d94.webp",
-        "hash": "SHA256:b2bc03b60a4f0d94d5b8a941604c802f1b319ed6c6656f17e1e6493b0ffdadeb"
+        "url": "thumbnails/mat-3f6768057abaea83724ce4cf.f5303af887722023.webp",
+        "hash": "SHA256:f5303af88772202313ca99852b07eeea7b436ea5a84cf0408adf4b7d714f551a"
       },
       "meta": {
         "catalog_id": "9b5c4bbf-1819-4a6c-9720-7259a115772f",
@@ -2147,8 +2154,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-439a485eb324816f180c7b33.28897ddfae11b03b.webp",
-        "hash": "SHA256:28897ddfae11b03b6ab2489e5fbdf2571594974ae6e629c564c6c149bbb9efe4"
+        "url": "thumbnails/mat-439a485eb324816f180c7b33.17071239422bb513.webp",
+        "hash": "SHA256:17071239422bb5136c737486a5cfebfc0a4c7e6667a71263cc3f478ba1d96741"
       },
       "meta": {
         "catalog_id": "2a0112fe-4670-4884-b463-b156ef68121d",
@@ -2176,8 +2183,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-49494caf592975316dcaf283.112a3473c8df6466.webp",
-        "hash": "SHA256:112a3473c8df6466a70bebcd5f125a7fb93ed73e77ea0929207d61f053a98815"
+        "url": "thumbnails/mat-49494caf592975316dcaf283.590b5b9434dec8b5.webp",
+        "hash": "SHA256:590b5b9434dec8b5ff3ea741527987b0d5dfdcdcd703dfb57b993697f4b692c9"
       },
       "meta": {
         "catalog_id": "c898c0c9-c108-480d-9c15-582f8d769eb9",
@@ -2204,8 +2211,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-4bf7435d478be48ff7a1603f.6a06a5ac947d4eda.webp",
-        "hash": "SHA256:6a06a5ac947d4eda39af5fadce2eb5b179c4039a569534c28207090a10ab85d0"
+        "url": "thumbnails/mat-4bf7435d478be48ff7a1603f.5dd3cffca699b629.webp",
+        "hash": "SHA256:5dd3cffca699b629ff0caf898c2a314b276d02ca03c1759baaf7335ff77403d5"
       },
       "meta": {
         "catalog_id": "c898c0c9-c108-480d-9c15-582f8d769eb9",
@@ -2231,8 +2238,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-41cf4f2ec03c5d9075603139.60c3b17d46ee06c6.webp",
-        "hash": "SHA256:60c3b17d46ee06c674354c78bb10f280e876e216b6d8eb842898aa0633527dac"
+        "url": "thumbnails/mat-41cf4f2ec03c5d9075603139.824e71535c1b7849.webp",
+        "hash": "SHA256:824e71535c1b7849e91ee3eeb6474e7f2ca8874ca3565b58722bc7979dafd471"
       },
       "meta": {
         "catalog_id": "c898c0c9-c108-480d-9c15-582f8d769eb9",
@@ -2256,8 +2263,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-41b90b179250123572f87dfb.3e8927d00a4f60bc.webp",
-        "hash": "SHA256:3e8927d00a4f60bcf57e5eeee5c3ae1f44385d504ba3b052e4dc8fa43081d068"
+        "url": "thumbnails/mat-41b90b179250123572f87dfb.552b3e06aa72b690.webp",
+        "hash": "SHA256:552b3e06aa72b6901071bb512d6f21476fef16c18929e1898542ab7db9a8f55b"
       },
       "meta": {
         "catalog_id": "c898c0c9-c108-480d-9c15-582f8d769eb9",
@@ -2281,8 +2288,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-440c9a719a27ca6e4ceeef63.a32dd52ab253fcf8.webp",
-        "hash": "SHA256:a32dd52ab253fcf82b998e482bb276011064725fafcdcc4580983bc8a7249d1f"
+        "url": "thumbnails/mat-440c9a719a27ca6e4ceeef63.2e21c2aa5c546936.webp",
+        "hash": "SHA256:2e21c2aa5c5469369610f0826ec0c14666c8bad2be07d8a9614e5df9ebd4b38e"
       },
       "meta": {
         "catalog_id": "2a0112fe-4670-4884-b463-b156ef68121d",
@@ -2310,8 +2317,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-5071be1da9838e53ae360021.35c79086316114eb.webp",
-        "hash": "SHA256:35c79086316114eb8392b3878d44c46535de8ced9b90c74bf4bb9d658fd5a301"
+        "url": "thumbnails/mat-5071be1da9838e53ae360021.59206fda1ad61d46.webp",
+        "hash": "SHA256:59206fda1ad61d46d33145cd7f4f6e2d30522330450d13bd44f704fc354ed630"
       },
       "meta": {
         "catalog_id": "4bb60e62-bf7b-5b67-adb7-d8960481f982",
@@ -2347,8 +2354,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-484957b0b089ed71d8671f3e.6ff9546e49ef6dd5.webp",
-        "hash": "SHA256:6ff9546e49ef6dd5b642f03084b74dd9c7251dfeac73886c36728efe24fa078d"
+        "url": "thumbnails/mat-484957b0b089ed71d8671f3e.24a5cbc4d6d6050c.webp",
+        "hash": "SHA256:24a5cbc4d6d6050c7b750af1a1b7bbd91a7a5a632e9103ecbabbd31554533e30"
       },
       "meta": {
         "catalog_id": "4bb60e62-bf7b-5b67-adb7-d8960481f982",
@@ -2384,8 +2391,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-53e4b5b49f2db9d28dc5e7fc.3972fddc87a5386b.webp",
-        "hash": "SHA256:3972fddc87a5386be5b3d8a388e5cb6009873596678455561fac26e6d8bd22a2"
+        "url": "thumbnails/mat-53e4b5b49f2db9d28dc5e7fc.043eabb757d4694d.webp",
+        "hash": "SHA256:043eabb757d4694d324821a6e495625b28331d7cba31917c7fda00de7ed22590"
       },
       "meta": {
         "catalog_id": "4bb60e62-bf7b-5b67-adb7-d8960481f982",
@@ -2421,8 +2428,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-431be4a03050d13664628b08.736a384e5dffa57e.webp",
-        "hash": "SHA256:736a384e5dffa57e08c1689c0c79f6783d5c51e2d592b1894e29456c8cebabd3"
+        "url": "thumbnails/mat-431be4a03050d13664628b08.848c066ff0c6496f.webp",
+        "hash": "SHA256:848c066ff0c6496f356d6176f96f4f5771d57f8bbff4f690c28449df96f7ac66"
       },
       "meta": {
         "catalog_id": "4bb60e62-bf7b-5b67-adb7-d8960481f982",
@@ -2458,8 +2465,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-44bf5c43e90ec9209f7357ac.00797819796388b7.webp",
-        "hash": "SHA256:00797819796388b7f3e8d46f80ac84c8d3e2e6d1f3795627628dfa9f5a4c07d3"
+        "url": "thumbnails/mat-44bf5c43e90ec9209f7357ac.7c7dc12d68437db9.webp",
+        "hash": "SHA256:7c7dc12d68437db9ef4037bbd03ec6fae579d38349f4517d2a8c36336d65341c"
       },
       "meta": {
         "catalog_id": "4bb60e62-bf7b-5b67-adb7-d8960481f982",
@@ -2493,8 +2500,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-4a35f5bcc58985dbf6016beb.02bf6e8d059dc894.webp",
-        "hash": "SHA256:02bf6e8d059dc89476241bd847b7c02f1998ac8b657b6f6ee35b9afc390a4fe8"
+        "url": "thumbnails/mat-4a35f5bcc58985dbf6016beb.47888083145c7899.webp",
+        "hash": "SHA256:47888083145c78992787daccb75add264f7858704ed197efdb52160adaf7e234"
       },
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
@@ -2530,8 +2537,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-48e75a7f149452cacd418ba5.f637fc2fbc1eb3ee.webp",
-        "hash": "SHA256:f637fc2fbc1eb3ee17be9737ad098b6816a2690b1c37921db822c40cdf47e00d"
+        "url": "thumbnails/mat-48e75a7f149452cacd418ba5.7292332c7442482b.webp",
+        "hash": "SHA256:7292332c7442482b6d6c60359485084d5de7be67aba611ff7e790c9adcca8064"
       },
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
@@ -2567,8 +2574,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-4127f297d852eef1149f2756.2662178d50bf378b.webp",
-        "hash": "SHA256:2662178d50bf378b7efe5ea9c07c69d5acac4231132029f8d97850972a6de443"
+        "url": "thumbnails/mat-4127f297d852eef1149f2756.85d1c0b054ddf951.webp",
+        "hash": "SHA256:85d1c0b054ddf951c5e43f4243f26d241da3e00d3d05258ab18658e8d74bb170"
       },
       "meta": {
         "catalog_id": "530e02d5-9982-56e7-a2af-27a9d382b2d8",
@@ -2603,8 +2610,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-4c6e58d05e056ddb18acbcc8.97e84fc28db08753.webp",
-        "hash": "SHA256:97e84fc28db087533502d3ae382f9f37e3bac4b6acaa21539cf664ce77627c50"
+        "url": "thumbnails/mat-4c6e58d05e056ddb18acbcc8.13b258e45963c42b.webp",
+        "hash": "SHA256:13b258e45963c42ba9ccc094f29568619cd5bc4cb99be518b5d4b91d38eada73"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -2638,8 +2645,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-5063ffd721b3a8031700f9d7.00797819796388b7.webp",
-        "hash": "SHA256:00797819796388b7f3e8d46f80ac84c8d3e2e6d1f3795627628dfa9f5a4c07d3"
+        "url": "thumbnails/mat-5063ffd721b3a8031700f9d7.7c7dc12d68437db9.webp",
+        "hash": "SHA256:7c7dc12d68437db9ef4037bbd03ec6fae579d38349f4517d2a8c36336d65341c"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -2673,8 +2680,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-427272fc5118e5988b32c899.ad47c6dd585f18dc.webp",
-        "hash": "SHA256:ad47c6dd585f18dc52157473ca4170e67c0ebd6f7fa629abbcb487df5314530c"
+        "url": "thumbnails/mat-427272fc5118e5988b32c899.ccc31b6a19a66b90.webp",
+        "hash": "SHA256:ccc31b6a19a66b90c00e1613f0d6a6ed21d99734a508bf1298d6b168271d0bba"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -2708,8 +2715,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-46cc2ad9121ee4c3b9d8a018.ad47c6dd585f18dc.webp",
-        "hash": "SHA256:ad47c6dd585f18dc52157473ca4170e67c0ebd6f7fa629abbcb487df5314530c"
+        "url": "thumbnails/mat-46cc2ad9121ee4c3b9d8a018.ccc31b6a19a66b90.webp",
+        "hash": "SHA256:ccc31b6a19a66b90c00e1613f0d6a6ed21d99734a508bf1298d6b168271d0bba"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -2743,8 +2750,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-44ca72825c7e4124b2610570.73f3abe8360c2587.webp",
-        "hash": "SHA256:73f3abe8360c25874bbf7b4f1eb5d5788a9a1de2566e557dc3f160972af580d8"
+        "url": "thumbnails/mat-44ca72825c7e4124b2610570.6d0612279e045fa8.webp",
+        "hash": "SHA256:6d0612279e045fa83640aa7c1234a24b09478e55a489990b3bd05099d077b8bd"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -2779,8 +2786,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-48c3f9e1aa52c15f9f8a774d.ad47c6dd585f18dc.webp",
-        "hash": "SHA256:ad47c6dd585f18dc52157473ca4170e67c0ebd6f7fa629abbcb487df5314530c"
+        "url": "thumbnails/mat-48c3f9e1aa52c15f9f8a774d.ccc31b6a19a66b90.webp",
+        "hash": "SHA256:ccc31b6a19a66b90c00e1613f0d6a6ed21d99734a508bf1298d6b168271d0bba"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -2815,8 +2822,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-4a6a24ba44314cfc65e26bef.7803f2e27b6319f8.webp",
-        "hash": "SHA256:7803f2e27b6319f8a01b78f08d17bf063e44b968084207f02fe76e34101b155b"
+        "url": "thumbnails/mat-4a6a24ba44314cfc65e26bef.bd023cd6841f4739.webp",
+        "hash": "SHA256:bd023cd6841f4739750dbcf7d535cb552893c5a7444e9f81c4f9eaaab4e87087"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -2851,8 +2858,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-4968538eb8183443d58bcc32.a7b527c21b4b130d.webp",
-        "hash": "SHA256:a7b527c21b4b130d0dfb21e5828d8c7211134972b6d00997ce1734963dba6dd5"
+        "url": "thumbnails/mat-4968538eb8183443d58bcc32.e9d6103a623d07a7.webp",
+        "hash": "SHA256:e9d6103a623d07a7de55ff3c312fd84c2c60605711904f509626c19bf6e5c34e"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -2887,8 +2894,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-4a3ab22bb27214a49fa0ec81.95085216ee01fc8e.webp",
-        "hash": "SHA256:95085216ee01fc8e0751992f1ce9d338c1e123c78f9293856ae8b1a3eedcbd01"
+        "url": "thumbnails/mat-4a3ab22bb27214a49fa0ec81.01c25137cac3f454.webp",
+        "hash": "SHA256:01c25137cac3f45476e27809f68fd02a5f8b9edeb50e18481983f66e9257058b"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -2923,8 +2930,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-4cccf0e62380936273458dec.6ca6abc740e3175b.webp",
-        "hash": "SHA256:6ca6abc740e3175b8a9025162a11a3e1f5bb1e58f733a46ed9e725bb49d4983c"
+        "url": "thumbnails/mat-4cccf0e62380936273458dec.b4ce11f9f9d3bb6b.webp",
+        "hash": "SHA256:b4ce11f9f9d3bb6bf9e78804ba13817dbe71140febd2935a31195bb3a20bdcfb"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -2959,8 +2966,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-526bd57668416e67459be5a1.00797819796388b7.webp",
-        "hash": "SHA256:00797819796388b7f3e8d46f80ac84c8d3e2e6d1f3795627628dfa9f5a4c07d3"
+        "url": "thumbnails/mat-526bd57668416e67459be5a1.7c7dc12d68437db9.webp",
+        "hash": "SHA256:7c7dc12d68437db9ef4037bbd03ec6fae579d38349f4517d2a8c36336d65341c"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -2994,8 +3001,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-42685c9b5b68c6592adf85a1.00797819796388b7.webp",
-        "hash": "SHA256:00797819796388b7f3e8d46f80ac84c8d3e2e6d1f3795627628dfa9f5a4c07d3"
+        "url": "thumbnails/mat-42685c9b5b68c6592adf85a1.7c7dc12d68437db9.webp",
+        "hash": "SHA256:7c7dc12d68437db9ef4037bbd03ec6fae579d38349f4517d2a8c36336d65341c"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -3029,8 +3036,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-504104576a7602caefcb5470.b6051fe04fdd6597.webp",
-        "hash": "SHA256:b6051fe04fdd65973ea5500822d55b36db9f3be0b8aea9835ea741f7e930b27a"
+        "url": "thumbnails/mat-504104576a7602caefcb5470.af9d094cfc57c528.webp",
+        "hash": "SHA256:af9d094cfc57c5284a2e944f73e2f65868aefe422eb8290c2673629aecf3f435"
       },
       "meta": {
         "catalog_id": "85b2bc68-dfa6-5c2a-b042-957667445f50",
@@ -3064,8 +3071,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-5069c4770b34c64e577ceb4b.cf2fde9d1a067dbe.webp",
-        "hash": "SHA256:cf2fde9d1a067dbe68af9d7951a23614bfc950c9f6d11a06f071999b416eb4e6"
+        "url": "thumbnails/mat-5069c4770b34c64e577ceb4b.b217034ab982194f.webp",
+        "hash": "SHA256:b217034ab982194f7ac4e861d8069691be180ae7b5759e522940137087b4cec4"
       },
       "meta": {
         "catalog_id": "b3363c3c-bbe9-4ca1-8c69-4f5a5c8d77ed",
@@ -3089,8 +3096,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-a318e5102322347410d2b7ee.e83540048cf9bd0d.webp",
-        "hash": "SHA256:e83540048cf9bd0d9f8ebd88c97274ae197ea67e61be985ab9015ae4f551412e"
+        "url": "thumbnails/mat-a318e5102322347410d2b7ee.f0045cd0d0164c9e.webp",
+        "hash": "SHA256:f0045cd0d0164c9e543b84876ac37e370f26930c84c54d36f8af4c8312c0bad5"
       },
       "meta": {
         "catalog_id": "b3363c3c-bbe9-4ca1-8c69-4f5a5c8d77ed",
@@ -3114,8 +3121,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-bbf538c62726518daaac7e39.60008ccab0763ffc.webp",
-        "hash": "SHA256:60008ccab0763ffce58db8b4d5ed04f9be87c26382a56c6a21933d49bf35f695"
+        "url": "thumbnails/mat-bbf538c62726518daaac7e39.b2b62be93c19ff95.webp",
+        "hash": "SHA256:b2b62be93c19ff95d900de8e54bc3abd873ba0ecd25f2a51d7fccdf94c2cd627"
       },
       "meta": {
         "catalog_id": "b3363c3c-bbe9-4ca1-8c69-4f5a5c8d77ed",
@@ -3139,8 +3146,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-7f9bc8454f99c85e78ca9148.769f956c74eccccb.webp",
-        "hash": "SHA256:769f956c74eccccbc4799dc5847017240d76d77557aa57958fa024c82b474422"
+        "url": "thumbnails/mat-7f9bc8454f99c85e78ca9148.2b027fa3d0f3fbfb.webp",
+        "hash": "SHA256:2b027fa3d0f3fbfb8baafb4d931ba56dc11bcf30354f85fe89806c3eb3dcda99"
       },
       "meta": {
         "catalog_id": "b3363c3c-bbe9-4ca1-8c69-4f5a5c8d77ed",
@@ -3164,8 +3171,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-4d7b2345cca1efefed5a2155.f3d21a1c0bcf9f43.webp",
-        "hash": "SHA256:f3d21a1c0bcf9f43a7a79d7a2603b2fd3b848dd67480b0c82d08744b746167c7"
+        "url": "thumbnails/mat-4d7b2345cca1efefed5a2155.eb4f6bf80d4f49ed.webp",
+        "hash": "SHA256:eb4f6bf80d4f49ede8d56f8e3456740cc9d094150a72ae5b9a9ef0f25282c951"
       },
       "meta": {
         "catalog_id": "ff553561-7969-4278-819b-889ed54cdc44",
@@ -3193,8 +3200,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-4487ade51817299a0b355e76.84d6e62fdff1de26.webp",
-        "hash": "SHA256:84d6e62fdff1de262c5efd827be06c30dd5dc2a5eeda3870b30477fcfcaa7d29"
+        "url": "thumbnails/mat-4487ade51817299a0b355e76.9648cb0fae2fa7d5.webp",
+        "hash": "SHA256:9648cb0fae2fa7d5915090d78b47b7a370c0d974d6240e43d95a8b99f4c93776"
       },
       "meta": {
         "catalog_id": "e6a3d904-d2ba-4c54-bdbf-f106dae819fb",
@@ -3220,8 +3227,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-5c2a57aa804ded8556127ef2.bb9ccf1999402f66.webp",
-        "hash": "SHA256:bb9ccf1999402f66d45f7f93873f995731c6deab417c60963d259e790f23f259"
+        "url": "thumbnails/mat-5c2a57aa804ded8556127ef2.7f2c7089d20a6b6f.webp",
+        "hash": "SHA256:7f2c7089d20a6b6f4cf646fbbb2644a26abd29ed4373b91c96d9d8f01b990ffc"
       },
       "meta": {
         "catalog_id": "e6a3d904-d2ba-4c54-bdbf-f106dae819fb",
@@ -3247,8 +3254,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-490ddfa9a101c1ff839f5802.a7d57fcabac5c04c.webp",
-        "hash": "SHA256:a7d57fcabac5c04cd69a82ff202f6d8aac0665d371525fb6fa68308669d18348"
+        "url": "thumbnails/mat-490ddfa9a101c1ff839f5802.43a6579b9f06af94.webp",
+        "hash": "SHA256:43a6579b9f06af9491f17ed5024a215db907f04b00998040ab760179806254ad"
       },
       "meta": {
         "catalog_id": "2a0112fe-4670-4884-b463-b156ef68121d",
@@ -3276,8 +3283,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-b40b003c52ad27bff2f9c8ef.1dc3d58f7f24104c.webp",
-        "hash": "SHA256:1dc3d58f7f24104cad1e48d09c73ce66308879a99315178acf4801ee3a9d61e1"
+        "url": "thumbnails/mat-b40b003c52ad27bff2f9c8ef.e4cd2871db59c9d8.webp",
+        "hash": "SHA256:e4cd2871db59c9d81f14518957732df88d337efdcf12df66183a0afa5a52ecf8"
       },
       "meta": {
         "catalog_id": "e6a3d904-d2ba-4c54-bdbf-f106dae819fb",
@@ -3303,8 +3310,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-e3c336f1c1d17e24d34831d4.2e6760c6d6db6c40.webp",
-        "hash": "SHA256:2e6760c6d6db6c404b0a2812515db3327f1f252640f3aba0f34c7ed3f8238aad"
+        "url": "thumbnails/mat-e3c336f1c1d17e24d34831d4.b60cd5d190a2120f.webp",
+        "hash": "SHA256:b60cd5d190a2120f21e93cf3ef5fa655769bb120ce27fde33b30687315f2f2aa"
       },
       "meta": {
         "catalog_id": "a3c30da4-78aa-4832-9a83-67cb8d175520",
@@ -3333,8 +3340,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-e982e263af99d9cc212b18bb.2e6760c6d6db6c40.webp",
-        "hash": "SHA256:2e6760c6d6db6c404b0a2812515db3327f1f252640f3aba0f34c7ed3f8238aad"
+        "url": "thumbnails/mat-e982e263af99d9cc212b18bb.b60cd5d190a2120f.webp",
+        "hash": "SHA256:b60cd5d190a2120f21e93cf3ef5fa655769bb120ce27fde33b30687315f2f2aa"
       },
       "meta": {
         "catalog_id": "a3c30da4-78aa-4832-9a83-67cb8d175520",
@@ -3363,8 +3370,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-4a7f0ffe1f27d3403a3dd454.84941adf755023d3.webp",
-        "hash": "SHA256:84941adf755023d394d19d7e00e0bdecaf0d031bbe59bb382183c0064fa5e1c1"
+        "url": "thumbnails/mat-4a7f0ffe1f27d3403a3dd454.fac335ae6bf8d658.webp",
+        "hash": "SHA256:fac335ae6bf8d6582a884aa731e9d74ae83122fe6544e376774ea55026acd4ed"
       },
       "meta": {
         "catalog_id": "2a0112fe-4670-4884-b463-b156ef68121d",
@@ -3392,8 +3399,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-4d322fd6a62685bbd5ab1663.9b4a3d6d3f96f2f3.webp",
-        "hash": "SHA256:9b4a3d6d3f96f2f3a1fda68a0e67d42f461f29af4b0270a18ac71548e59fcd9d"
+        "url": "thumbnails/mat-4d322fd6a62685bbd5ab1663.7d3e2458b42e4c9d.webp",
+        "hash": "SHA256:7d3e2458b42e4c9d2903989de76e93cf3e85b07857705729d35b8dda99caccd8"
       },
       "meta": {
         "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
@@ -3423,8 +3430,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-b63543ae322612172e45a167.e0318532503d440d.webp",
-        "hash": "SHA256:e0318532503d440d7c6afadf892745dde716bbaaf87bd7ffcc9e4575b759dd3d"
+        "url": "thumbnails/mat-b63543ae322612172e45a167.8f670c0e615c7692.webp",
+        "hash": "SHA256:8f670c0e615c76923996097b6aacf8da3e0329ef76369f7392a43b5363bf09bb"
       },
       "meta": {
         "catalog_id": "9b5c4bbf-1819-4a6c-9720-7259a115772f",
@@ -3447,8 +3454,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-51396a384d89b5d27a66a2b0.e0318532503d440d.webp",
-        "hash": "SHA256:e0318532503d440d7c6afadf892745dde716bbaaf87bd7ffcc9e4575b759dd3d"
+        "url": "thumbnails/mat-51396a384d89b5d27a66a2b0.8f670c0e615c7692.webp",
+        "hash": "SHA256:8f670c0e615c76923996097b6aacf8da3e0329ef76369f7392a43b5363bf09bb"
       },
       "meta": {
         "catalog_id": "9b5c4bbf-1819-4a6c-9720-7259a115772f",
@@ -3471,8 +3478,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-5c1eea0f23bba6151051b3af.7a9547f6de1ac21f.webp",
-        "hash": "SHA256:7a9547f6de1ac21f1b32be9fe34525ef1758709f509ac119448a2261d193cc07"
+        "url": "thumbnails/mat-5c1eea0f23bba6151051b3af.25b07f4c71cc8226.webp",
+        "hash": "SHA256:25b07f4c71cc82262b80ba2413a847c16ee20f8b4e20e2c14cb38c02c8f40e7e"
       },
       "meta": {
         "catalog_id": "2a0112fe-4670-4884-b463-b156ef68121d",
@@ -3500,8 +3507,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-5ed4f3bda82bdb619ba9516c.eb8d367dd51b9dd6.webp",
-        "hash": "SHA256:eb8d367dd51b9dd609fe0fb299761393fa06056c112b8d0c3cd27b059d6cacb0"
+        "url": "thumbnails/mat-5ed4f3bda82bdb619ba9516c.6e21c5b80ec0d712.webp",
+        "hash": "SHA256:6e21c5b80ec0d712e36a8be6fc96c87a66e6fff444fc3ae1a155ddec295b0c0d"
       },
       "meta": {
         "catalog_id": "2734ee5a-296e-460a-beb0-e32dacbe520c",
@@ -3527,8 +3534,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-59e2496cb35e1485e2a0a936.d78e6d96f5d16754.webp",
-        "hash": "SHA256:d78e6d96f5d16754f56e363480e0378122cd2dddd8344ece8598ce0bb110285a"
+        "url": "thumbnails/mat-59e2496cb35e1485e2a0a936.f1c80d874a445360.webp",
+        "hash": "SHA256:f1c80d874a4453606c08b5de0bce0780f387e46ecc17929a872289934907bfe7"
       },
       "meta": {
         "catalog_id": "4bb60e62-bf7b-5b67-adb7-d8960481f982",
@@ -3562,8 +3569,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-8839e6259ad381c97b3d824d.daf0c73b747613f9.webp",
-        "hash": "SHA256:daf0c73b747613f9f6c9d875c3e08f5a2ff47f3db3c3439d1d84b36c1bac4339"
+        "url": "thumbnails/mat-8839e6259ad381c97b3d824d.7789f3c26a6900cf.webp",
+        "hash": "SHA256:7789f3c26a6900cfcd79b73e46ff3ec2d84baf90592bd1d6cd60d44976138456"
       },
       "meta": {
         "catalog_id": "348d8324-ad24-5ed7-abbb-01b24bcd0459",
@@ -3598,8 +3605,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-5c9fd096fd028ac2d6d4e0dc.d2cbb226cdddc3c0.webp",
-        "hash": "SHA256:d2cbb226cdddc3c07c0adc53f6740452427d0adbc31a793fd49baee50e095570"
+        "url": "thumbnails/mat-5c9fd096fd028ac2d6d4e0dc.1b6394360b51bd6a.webp",
+        "hash": "SHA256:1b6394360b51bd6a45360e3c8eb0751bb7f75a5c3df1b6a28ad24c7357bac224"
       },
       "meta": {
         "catalog_id": "348d8324-ad24-5ed7-abbb-01b24bcd0459",
@@ -3634,8 +3641,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-56abf116109171f9fe1d1bef.b4d552f23623388d.webp",
-        "hash": "SHA256:b4d552f23623388dbeb651f3c5f8a512286cf7973c6e0f052b104916a72c88e3"
+        "url": "thumbnails/mat-56abf116109171f9fe1d1bef.2d8c3fd649ad3e3d.webp",
+        "hash": "SHA256:2d8c3fd649ad3e3df74729c321d68bc2360531d01da667327aaccfb98e6950fd"
       },
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
@@ -3670,8 +3677,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-6146bcb718c6aee800f543c6.11ddc13492e09225.webp",
-        "hash": "SHA256:11ddc13492e09225729b8bb4a586106f5dd9eed8fbf47af7ce641476955098f5"
+        "url": "thumbnails/mat-6146bcb718c6aee800f543c6.64530a4acb3abca6.webp",
+        "hash": "SHA256:64530a4acb3abca6073f283d31551c2350af5a735378e63c505bb09548d01d9d"
       },
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
@@ -3706,8 +3713,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-c462da77fc05f4c13b1b0394.d2cbb226cdddc3c0.webp",
-        "hash": "SHA256:d2cbb226cdddc3c07c0adc53f6740452427d0adbc31a793fd49baee50e095570"
+        "url": "thumbnails/mat-c462da77fc05f4c13b1b0394.1b6394360b51bd6a.webp",
+        "hash": "SHA256:1b6394360b51bd6a45360e3c8eb0751bb7f75a5c3df1b6a28ad24c7357bac224"
       },
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
@@ -3742,8 +3749,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-784c0b6369a4e52817ac0d1c.daf0c73b747613f9.webp",
-        "hash": "SHA256:daf0c73b747613f9f6c9d875c3e08f5a2ff47f3db3c3439d1d84b36c1bac4339"
+        "url": "thumbnails/mat-784c0b6369a4e52817ac0d1c.7789f3c26a6900cf.webp",
+        "hash": "SHA256:7789f3c26a6900cfcd79b73e46ff3ec2d84baf90592bd1d6cd60d44976138456"
       },
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
@@ -3778,8 +3785,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-5dd558f82910cb69c02b5eb3.03d12d2e80445b05.webp",
-        "hash": "SHA256:03d12d2e80445b05357b55b1dbd12d0d98069819d8858824497f5fe1e7826404"
+        "url": "thumbnails/mat-5dd558f82910cb69c02b5eb3.36a3d6d277214144.webp",
+        "hash": "SHA256:36a3d6d277214144af137e639d15556c1d248969880b43512aee1e1c99c3c836"
       },
       "meta": {
         "catalog_id": "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac",
@@ -3815,8 +3822,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-582c7e2f157138d6438ce1a3.6e676273857fd160.webp",
-        "hash": "SHA256:6e676273857fd16010099e249d158e0cbddd85a3aac6da355bcaefab37f74c87"
+        "url": "thumbnails/mat-582c7e2f157138d6438ce1a3.65965ff53d7b8fb7.webp",
+        "hash": "SHA256:65965ff53d7b8fb7627a836764eda7328fc4d1f31d8bc9a506143652697b56fc"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -3850,8 +3857,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-5c06e93a91cd426dca9dab95.6c4a8db853c85aa3.webp",
-        "hash": "SHA256:6c4a8db853c85aa3cf2f6dbe46fe5dc90befc47c12d7c3fee644285075c5fd45"
+        "url": "thumbnails/mat-5c06e93a91cd426dca9dab95.56ca540ede8eb8eb.webp",
+        "hash": "SHA256:56ca540ede8eb8eb920e01f5c87fc59869eb799a354b2abc79295000da26eb07"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -3886,8 +3893,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-555a2c6f6f8ffaba12ef8917.0631cf87d2304f6e.webp",
-        "hash": "SHA256:0631cf87d2304f6e9200c29a490e0a12eb84e2f29b208cc81fc2451af1f9be7b"
+        "url": "thumbnails/mat-555a2c6f6f8ffaba12ef8917.0fc14bfc4059c7f0.webp",
+        "hash": "SHA256:0fc14bfc4059c7f0ba3a608644436ceb63f32dce3ac29cfb427cea1cacd51cef"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -3922,8 +3929,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-5507a53def5b11e79d76f0b6.fa819acc77b9a28d.webp",
-        "hash": "SHA256:fa819acc77b9a28d5883d8ac02e4d3e75a03642f8b7523a63ae8ac88a8ed87df"
+        "url": "thumbnails/mat-5507a53def5b11e79d76f0b6.ff85b91adac1a5e3.webp",
+        "hash": "SHA256:ff85b91adac1a5e328902fd0246a7300a8c415425ddf0c43f42050bd436e445b"
       },
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
@@ -3952,52 +3959,52 @@
   "files": [
     {
       "path": "materials/bundle-0036.blend",
-      "size_in_bytes": 5043607,
-      "hash": "SHA256:7c053e8b2d28a48daf6b91df1570283ca03ca73d730d30cff03171e18112e6c7",
+      "size_in_bytes": 5009373,
+      "hash": "SHA256:c0bed876c868e4277da843ffef2971702a4dc5ed7dffc5108af1390cd6a2be99",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0036.7c053e8b2d28a48d.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0036.c0bed876c868e427.blend"
     },
     {
       "path": "materials/bundle-0037.blend",
-      "size_in_bytes": 3272234,
-      "hash": "SHA256:c9a0a94b7947c9c9f8ff82a0bc1b30650df8d9f0d683b34458884d53fc5b3131",
+      "size_in_bytes": 3269758,
+      "hash": "SHA256:fafec5a53952663d8545d81f09f301fc5c3a018df0472ca46b77f24ff9bb2756",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0037.c9a0a94b7947c9c9.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0037.fafec5a53952663d.blend"
     },
     {
       "path": "materials/bundle-0038.blend",
-      "size_in_bytes": 9160906,
-      "hash": "SHA256:6094b6a3c61ebe5ed495a146e024c5963270c44689035a35b05e9024c871928e",
+      "size_in_bytes": 9129286,
+      "hash": "SHA256:350e2f003c884d9d0e6b9e30a9b29767a423426d657e105c98bad047d4e526e1",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0038.6094b6a3c61ebe5e.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0038.350e2f003c884d9d.blend"
     },
     {
       "path": "materials/bundle-0039.blend",
-      "size_in_bytes": 8873671,
-      "hash": "SHA256:8af8f40b1cffe6ec3660ba94b3174bd1a6beae377f0ce828d0acf33aea79386a",
+      "size_in_bytes": 8782905,
+      "hash": "SHA256:dad0e06d7334ffc0c42203a13a4236e85c607bd653f3a020e647c3c8d08c5cd0",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0039.8af8f40b1cffe6ec.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0039.dad0e06d7334ffc0.blend"
     },
     {
       "path": "materials/bundle-0040.blend",
-      "size_in_bytes": 39219667,
-      "hash": "SHA256:30898eebe6690a89f94012505b52f347a15fdc880be06160a1ef5fc5932ac061",
+      "size_in_bytes": 39198504,
+      "hash": "SHA256:8797d2ded83752901b6dcfdaa2f1fa5f85a85e80899b008d2be4f82827542ca9",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0040.30898eebe6690a89.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0040.8797d2ded8375290.blend"
     },
     {
       "path": "materials/bundle-0041.blend",
-      "size_in_bytes": 31317811,
-      "hash": "SHA256:35ca6128887cad0c69225aa2215821082227dec565b4c7846393289c5bcd8695",
+      "size_in_bytes": 31258778,
+      "hash": "SHA256:b5c057a49fdfd3497cae7e99e0497b3bf26cbdb267bb07fdaafba88e17a77a64",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0041.35ca6128887cad0c.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0041.b5c057a49fdfd349.blend"
     },
     {
       "path": "materials/bundle-0042.blend",
-      "size_in_bytes": 29522656,
-      "hash": "SHA256:38fb7e15b020e230abe96f86d3b340df937933930fb4c5cc72036135c8e900ac",
+      "size_in_bytes": 29478083,
+      "hash": "SHA256:c581a9bf47a8c67332c67edbf8eff887d27ffbfc16ab7202c0974b0f513f7703",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0042.38fb7e15b020e230.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0042.c581a9bf47a8c673.blend"
     },
     {
       "path": "materials/bundle-0043.blend",
@@ -4029,38 +4036,38 @@
     },
     {
       "path": "materials/bundle-0047.blend",
-      "size_in_bytes": 4736411,
-      "hash": "SHA256:3d19da74d651510425ff2172ac7a1b5bac7a5700fbfe1d20800235e917463f5e",
+      "size_in_bytes": 4645513,
+      "hash": "SHA256:b101c92cc40648d65f230b27294f2981c7d915203321c94fa490983def8f811d",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0047.3d19da74d6515104.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0047.b101c92cc40648d6.blend"
     },
     {
       "path": "materials/bundle-0048.blend",
-      "size_in_bytes": 11856559,
-      "hash": "SHA256:d8e294162a21654247c1e8f2ccf18486c81b5363a2c4ec1894a8fbae436c809d",
+      "size_in_bytes": 11893124,
+      "hash": "SHA256:6914d0e0b0e40d7e852d807400c90ddd420b028dd9e413997b205d68e11ab06b",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0048.d8e294162a216542.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0048.6914d0e0b0e40d7e.blend"
     },
     {
       "path": "materials/bundle-0049.blend",
-      "size_in_bytes": 179576763,
-      "hash": "SHA256:44eac7d71391f09541243154b1f56d4234a8beb9caad285b634a5c1db3b90e46",
+      "size_in_bytes": 157684769,
+      "hash": "SHA256:93c3ad5352885930e6262e3ac0620041350eb5ababaee9253e3a6039c3f2492f",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0049.44eac7d71391f095.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0049.93c3ad5352885930.blend"
     },
     {
       "path": "materials/bundle-0050.blend",
-      "size_in_bytes": 3928094,
-      "hash": "SHA256:5128a68bb00396b0a57caf822a3dfb4a4a82e6d664d9b767d92342e295bffdcd",
+      "size_in_bytes": 3879503,
+      "hash": "SHA256:2e2e9def715b35bd0096eb99a9a6114c006667c01d398f763380cce333db78d2",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0050.5128a68bb00396b0.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0050.2e2e9def715b35bd.blend"
     },
     {
       "path": "materials/bundle-0051.blend",
-      "size_in_bytes": 10875342,
-      "hash": "SHA256:5f9aa0de3476acaf0a4ec5069c4bc3d651b101e9f16694f1525503510b5b8aed",
+      "size_in_bytes": 10844644,
+      "hash": "SHA256:617a6a546fe4bcea474a4d061a8802a05951e41150c66911bea71d448d0356ed",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0051.5f9aa0de3476acaf.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0051.617a6a546fe4bcea.blend"
     },
     {
       "path": "materials/bundle-0052.blend",
@@ -4071,10 +4078,10 @@
     },
     {
       "path": "materials/bundle-0053.blend",
-      "size_in_bytes": 3982865,
-      "hash": "SHA256:c1df0d5dac8b5d4c2545a9f252b8839cfe409f5f3b6d37c2354374e31e684d44",
+      "size_in_bytes": 3933683,
+      "hash": "SHA256:921709ad0d9815a7d8d6cf0bc51eed7649538d5da6ca32557fb76138d5abe309",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0053.c1df0d5dac8b5d4c.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0053.921709ad0d9815a7.blend"
     }
   ]
 }

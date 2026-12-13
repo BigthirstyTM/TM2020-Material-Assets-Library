@@ -1,0 +1,6528 @@
+{
+  "revision": "2026.12.13-flipbook-support-1",
+  "materials": [
+    {
+      "name": "TM_Ad1x1Screen_asset",
+      "id": "mat-b6c340c08ba6b1c9bb6504a7",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/Ad1x1Screen.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/Ad1x1Screen.Texture.gbx",
+        "image": "Image\\Ad1x1Screen.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\Ad1x1Screen.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              512
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells3_L.Texture.gbx",
+        "image": "Image\\LightCells3_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells3_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_Ad2x1Screen_asset",
+      "id": "mat-b4ddd3852f6b103dc9faefd3",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/Ad2x1Screen.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/Ad2x1Screen.Texture.gbx",
+        "image": "Image\\Ad2x1Screen.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\Ad2x1Screen.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              1024,
+              512
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells3_L.Texture.gbx",
+        "image": "Image\\LightCells3_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells3_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_Ad2x3Screen_asset",
+      "id": "mat-9891ae82947c74623f8f98e2",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/Ad2x3Screen.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium256/Media/Texture/WarpRace2x3A.Texture.gbx",
+        "image": "Image\\WarpRace2x3A.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.9803922176361084,
+        "rgb_range": 0.5921568870544434,
+        "sampled_layers": [
+          {
+            "image": "Image\\WarpRace2x3A.dds",
+            "rgb_max": 0.9803922176361084,
+            "rgb_range": 0.5921568870544434,
+            "size": [
+              256,
+              384
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells3_L.Texture.gbx",
+        "image": "Image\\LightCells3_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells3_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_Ad2x3ScreenVeryBig_asset",
+      "id": "mat-85e695bbe4791fb7b54bbffc",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/Ad2x3ScreenVeryBig.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium256/Media/Texture/WarpRace2x3A.Texture.gbx",
+        "image": "Image\\WarpRace2x3A.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.9803922176361084,
+        "rgb_range": 0.5921568870544434,
+        "sampled_layers": [
+          {
+            "image": "Image\\WarpRace2x3A.dds",
+            "rgb_max": 0.9803922176361084,
+            "rgb_range": 0.5921568870544434,
+            "size": [
+              256,
+              384
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells3_L.Texture.gbx",
+        "image": "Image\\LightCells3_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells3_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_Ad4x1Screen_asset",
+      "id": "mat-6f6e608d5becb7b478a202bd",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/Ad4x1Screen.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/Ad4x1Screen.Texture.gbx",
+        "image": "Image\\Ad4x1Screen.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\Ad4x1Screen.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              2048,
+              512
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells3_L.Texture.gbx",
+        "image": "Image\\LightCells3_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells3_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_Boost2_Sign_asset",
+      "id": "mat-035de32dffb4f14af926ae40",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/Boost2/Sign.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/SpecialSignBoost2_I.Texture.gbx",
+        "image": "Image\\SpecialSignBoost2_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\SpecialSignBoost2_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_Boost2_Sign_ColorBlindness_asset",
+      "id": "mat-cd4182b9d3d0d796156953fb",
+      "preview_only": true,
+      "native": "Stadium/Media/Modifier/Boost2/Sign.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/SpecialSignBoost2_I.Texture.gbx",
+        "image": "Image\\SpecialSignBoost2_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\SpecialSignBoost2_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_Boost2_SignOff_asset",
+      "id": "mat-23d8729679a597f1e09c55a8",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/Boost2/SignOff.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/SpecialSignBoost2Down_I.Texture.gbx",
+        "image": "Image\\SpecialSignBoost2Down_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\SpecialSignBoost2Down_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_Boost2_SignOff_ColorBlindness_asset",
+      "id": "mat-ab3316d09885742aa218102e",
+      "preview_only": true,
+      "native": "Stadium/Media/Modifier/Boost2/SignOff.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/SpecialSignBoost2Down_I.Texture.gbx",
+        "image": "Image\\SpecialSignBoost2Down_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\SpecialSignBoost2Down_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_Boost_Sign_asset",
+      "id": "mat-208e85160bfd14301e022037",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/Boost/Sign.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/SpecialSignBoost_I.Texture.gbx",
+        "image": "Image\\SpecialSignBoost_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\SpecialSignBoost_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_Boost_Sign_ColorBlindness_asset",
+      "id": "mat-6c0a516bc29718d54452defa",
+      "preview_only": true,
+      "native": "Stadium/Media/Modifier/Boost/Sign.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/SpecialSignBoost_I.Texture.gbx",
+        "image": "Image\\SpecialSignBoost_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\SpecialSignBoost_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_Boost_SignOff_asset",
+      "id": "mat-874aaadd954b21dbf825b5fb",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/Boost/SignOff.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/SpecialSignBoostDown_I.Texture.gbx",
+        "image": "Image\\SpecialSignBoostDown_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\SpecialSignBoostDown_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_Boost_SignOff_ColorBlindness_asset",
+      "id": "mat-c1bc90ce27dbdc9be4581b8a",
+      "preview_only": true,
+      "native": "Stadium/Media/Modifier/Boost/SignOff.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/SpecialSignBoostDown_I.Texture.gbx",
+        "image": "Image\\SpecialSignBoostDown_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\SpecialSignBoostDown_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_CanopyStructure_asset",
+      "id": "mat-f246ec6e6373af2c0fc3f8e8",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/CanopyStructure.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/CanopyStructure_I.Texture.gbx",
+        "image": "Image\\CanopyStructure_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\CanopyStructure_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              1024,
+              128
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/CanopyStructure_L.Texture.gbx",
+        "image": "Image\\CanopyStructure_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\CanopyStructure_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              1024,
+              128
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_Chrono-00-00-001_asset",
+      "id": "mat-27b737ebdec80a06c86999cb",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/Chrono-00-00-001.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/Chrono_I.Texture.gbx",
+        "image": "Image\\Chrono_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\Chrono_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/Chrono_L.Texture.gbx",
+        "image": "Image\\Chrono_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9058824181556702,
+        "sampled_layers": [
+          {
+            "image": "Image\\Chrono_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9058824181556702,
+            "size": [
+              256,
+              512
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "RaceTime",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_Chrono-00-00-01_asset",
+      "id": "mat-9f9fe36fa076822ce30cf179",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/Chrono-00-00-01.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/Chrono_I.Texture.gbx",
+        "image": "Image\\Chrono_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\Chrono_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/Chrono_L.Texture.gbx",
+        "image": "Image\\Chrono_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9058824181556702,
+        "sampled_layers": [
+          {
+            "image": "Image\\Chrono_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9058824181556702,
+            "size": [
+              256,
+              512
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "RaceTime",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_Chrono-00-00-10_asset",
+      "id": "mat-48ff6fb1a7cda5a15c7c99b0",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/Chrono-00-00-10.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/Chrono_I.Texture.gbx",
+        "image": "Image\\Chrono_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\Chrono_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/Chrono_L.Texture.gbx",
+        "image": "Image\\Chrono_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9058824181556702,
+        "sampled_layers": [
+          {
+            "image": "Image\\Chrono_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9058824181556702,
+            "size": [
+              256,
+              512
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "RaceTime",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_Chrono-00-01-00_asset",
+      "id": "mat-e40f43e489cc0b3a3c4ad202",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/Chrono-00-01-00.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/Chrono_I.Texture.gbx",
+        "image": "Image\\Chrono_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\Chrono_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/Chrono_L.Texture.gbx",
+        "image": "Image\\Chrono_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9058824181556702,
+        "sampled_layers": [
+          {
+            "image": "Image\\Chrono_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9058824181556702,
+            "size": [
+              256,
+              512
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "RaceTime",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_Chrono-00-10-00_asset",
+      "id": "mat-bf98729dc6db624ea48c37e7",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/Chrono-00-10-00.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/Chrono_I.Texture.gbx",
+        "image": "Image\\Chrono_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\Chrono_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/Chrono_L.Texture.gbx",
+        "image": "Image\\Chrono_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9058824181556702,
+        "sampled_layers": [
+          {
+            "image": "Image\\Chrono_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9058824181556702,
+            "size": [
+              256,
+              512
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "RaceTime",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_Chrono-01-00-00_asset",
+      "id": "mat-66b448a0eb80729d2975753a",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/Chrono-01-00-00.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/Chrono_I.Texture.gbx",
+        "image": "Image\\Chrono_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\Chrono_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/Chrono_L.Texture.gbx",
+        "image": "Image\\Chrono_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9058824181556702,
+        "sampled_layers": [
+          {
+            "image": "Image\\Chrono_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9058824181556702,
+            "size": [
+              256,
+              512
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "RaceTime",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_Chrono-10-00-00_asset",
+      "id": "mat-3cf2f9fbee8df724668d356a",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/Chrono-10-00-00.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/Chrono_I.Texture.gbx",
+        "image": "Image\\Chrono_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\Chrono_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/Chrono_L.Texture.gbx",
+        "image": "Image\\Chrono_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9058824181556702,
+        "sampled_layers": [
+          {
+            "image": "Image\\Chrono_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9058824181556702,
+            "size": [
+              256,
+              512
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "RaceTime",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_Chrono_asset",
+      "id": "mat-ce2ad383438ace371905f9e7",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/Chrono.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/Chrono_I.Texture.gbx",
+        "image": "Image\\Chrono_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\Chrono_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/Chrono_L.Texture.gbx",
+        "image": "Image\\Chrono_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9058824181556702,
+        "sampled_layers": [
+          {
+            "image": "Image\\Chrono_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9058824181556702,
+            "size": [
+              256,
+              512
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ChronoCheckpoint-00-00-001_asset",
+      "id": "mat-8e1afac25e5d8fde7c069447",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ChronoCheckpoint-00-00-001.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ChronoCheckpoint_I.Texture.gbx",
+        "image": "Image\\ChronoCheckpoint_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.9019608497619629,
+        "rgb_range": 0.9019608497619629,
+        "sampled_layers": [
+          {
+            "image": "Image\\ChronoCheckpoint_I.dds",
+            "rgb_max": 0.9019608497619629,
+            "rgb_range": 0.9019608497619629,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "RaceTime",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ChronoCheckpoint-00-00-01_asset",
+      "id": "mat-1475d5688a611c3c25a4b7e4",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ChronoCheckpoint-00-00-01.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ChronoCheckpoint_I.Texture.gbx",
+        "image": "Image\\ChronoCheckpoint_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.9019608497619629,
+        "rgb_range": 0.9019608497619629,
+        "sampled_layers": [
+          {
+            "image": "Image\\ChronoCheckpoint_I.dds",
+            "rgb_max": 0.9019608497619629,
+            "rgb_range": 0.9019608497619629,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "RaceTime",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ChronoCheckpoint-00-00-10_asset",
+      "id": "mat-e92474d21e6726d875a349f9",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ChronoCheckpoint-00-00-10.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ChronoCheckpoint_I.Texture.gbx",
+        "image": "Image\\ChronoCheckpoint_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.9019608497619629,
+        "rgb_range": 0.9019608497619629,
+        "sampled_layers": [
+          {
+            "image": "Image\\ChronoCheckpoint_I.dds",
+            "rgb_max": 0.9019608497619629,
+            "rgb_range": 0.9019608497619629,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "RaceTime",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ChronoCheckpoint-00-01-00_asset",
+      "id": "mat-eb9d29a46aef0e7637e39c7f",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ChronoCheckpoint-00-01-00.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ChronoCheckpoint_I.Texture.gbx",
+        "image": "Image\\ChronoCheckpoint_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.9019608497619629,
+        "rgb_range": 0.9019608497619629,
+        "sampled_layers": [
+          {
+            "image": "Image\\ChronoCheckpoint_I.dds",
+            "rgb_max": 0.9019608497619629,
+            "rgb_range": 0.9019608497619629,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "RaceTime",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ChronoCheckpoint-00-10-00_asset",
+      "id": "mat-7195b5fec51f3b0648f518a0",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ChronoCheckpoint-00-10-00.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ChronoCheckpoint_I.Texture.gbx",
+        "image": "Image\\ChronoCheckpoint_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.9019608497619629,
+        "rgb_range": 0.9019608497619629,
+        "sampled_layers": [
+          {
+            "image": "Image\\ChronoCheckpoint_I.dds",
+            "rgb_max": 0.9019608497619629,
+            "rgb_range": 0.9019608497619629,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "RaceTime",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ChronoCheckpoint-01-00-00_asset",
+      "id": "mat-dc73b1303f1299cb6e0703a8",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ChronoCheckpoint-01-00-00.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ChronoCheckpoint_I.Texture.gbx",
+        "image": "Image\\ChronoCheckpoint_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.9019608497619629,
+        "rgb_range": 0.9019608497619629,
+        "sampled_layers": [
+          {
+            "image": "Image\\ChronoCheckpoint_I.dds",
+            "rgb_max": 0.9019608497619629,
+            "rgb_range": 0.9019608497619629,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "RaceTime",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ChronoCheckpoint-10-00-00_asset",
+      "id": "mat-f5777d3ca2021efaa8560808",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ChronoCheckpoint-10-00-00.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ChronoCheckpoint_I.Texture.gbx",
+        "image": "Image\\ChronoCheckpoint_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.9019608497619629,
+        "rgb_range": 0.9019608497619629,
+        "sampled_layers": [
+          {
+            "image": "Image\\ChronoCheckpoint_I.dds",
+            "rgb_max": 0.9019608497619629,
+            "rgb_range": 0.9019608497619629,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "RaceTime",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ChronoCheckpoint_asset",
+      "id": "mat-e97bbdb8ac41e77e0c919a38",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ChronoCheckpoint.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ChronoCheckpoint_I.Texture.gbx",
+        "image": "Image\\ChronoCheckpoint_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.9019608497619629,
+        "rgb_range": 0.9019608497619629,
+        "sampled_layers": [
+          {
+            "image": "Image\\ChronoCheckpoint_I.dds",
+            "rgb_max": 0.9019608497619629,
+            "rgb_range": 0.9019608497619629,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ChronoFinish-00-00-001_asset",
+      "id": "mat-601d77cde930b02b5ea49073",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ChronoFinish-00-00-001.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ChronoFinish_I.Texture.gbx",
+        "image": "Image\\ChronoFinish_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ChronoFinish_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "RaceTime",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ChronoFinish-00-00-01_asset",
+      "id": "mat-512c997a317fcbae6a77b87d",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ChronoFinish-00-00-01.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ChronoFinish_I.Texture.gbx",
+        "image": "Image\\ChronoFinish_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ChronoFinish_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "RaceTime",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ChronoFinish-00-00-10_asset",
+      "id": "mat-5a737500bd350055f4c6fec9",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ChronoFinish-00-00-10.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ChronoFinish_I.Texture.gbx",
+        "image": "Image\\ChronoFinish_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ChronoFinish_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "RaceTime",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ChronoFinish-00-01-00_asset",
+      "id": "mat-4444e5b2f7516f4a70a08e98",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ChronoFinish-00-01-00.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ChronoFinish_I.Texture.gbx",
+        "image": "Image\\ChronoFinish_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ChronoFinish_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "RaceTime",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ChronoFinish-00-10-00_asset",
+      "id": "mat-18b7130af7c63fb430e3b754",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ChronoFinish-00-10-00.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ChronoFinish_I.Texture.gbx",
+        "image": "Image\\ChronoFinish_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ChronoFinish_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "RaceTime",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ChronoFinish-01-00-00_asset",
+      "id": "mat-adc1c8079a86bf9e9a48962d",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ChronoFinish-01-00-00.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ChronoFinish_I.Texture.gbx",
+        "image": "Image\\ChronoFinish_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ChronoFinish_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "RaceTime",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ChronoFinish-10-00-00_asset",
+      "id": "mat-302d6e7e321f1f8a418c5e8f",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ChronoFinish-10-00-00.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ChronoFinish_I.Texture.gbx",
+        "image": "Image\\ChronoFinish_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ChronoFinish_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "RaceTime",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ChronoFinish_asset",
+      "id": "mat-97fcdb48691a1c2f4572435d",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ChronoFinish.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ChronoFinish_I.Texture.gbx",
+        "image": "Image\\ChronoFinish_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ChronoFinish_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_Cruise_Sign_asset",
+      "id": "mat-3c0b55c51d98078606eac4e1",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/Cruise/Sign.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/SpecialSignCruise_I.Texture.gbx",
+        "image": "Image\\SpecialSignCruise_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\SpecialSignCruise_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_CustomModSelfIllum2_asset",
+      "id": "mat-eceee48cce9bf8630c503be0",
+      "preview_only": false,
+      "native": "Stadium/Media/Material_BlockCustom/CustomModSelfIllum2.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture_BlockCustom/CustomModSelfIllum2_I.Texture.gbx",
+        "image": "Image\\CustomModSelfIllum2_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\CustomModSelfIllum2_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              8,
+              8
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture_BlockCustom/CustomModSelfIllum2_L.Texture.gbx",
+        "image": "Image\\CustomModSelfIllum2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\CustomModSelfIllum2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              8,
+              8
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_CustomModSelfIllum_asset",
+      "id": "mat-aa141ff294e6fe4aff23e270",
+      "preview_only": false,
+      "native": "Stadium/Media/Material_BlockCustom/CustomModSelfIllum.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture_BlockCustom/CustomModSelfIllum_I.Texture.gbx",
+        "image": "Image\\CustomModSelfIllum_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\CustomModSelfIllum_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              8,
+              8
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture_BlockCustom/CustomModSelfIllum_L.Texture.gbx",
+        "image": "Image\\CustomModSelfIllum_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\CustomModSelfIllum_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              8,
+              8
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_Experimental_Techno3_Tech3_Block_TDSN_CubeOut_DispIn_43c1d96c_asset",
+      "id": "mat-ceb2af5717ac18f02536f0ec",
+      "preview_only": false,
+      "native": "Techno3/Media/MaterialInstance/Tech3_Block_TDSN_CubeOut_DispIn.Material.gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Texture\\DefaultRGB.Texture.Gbx",
+        "resolved": false
+      },
+      "light_mask": {
+        "resource": "Texture\\DefaultRGB.Texture.Gbx",
+        "resolved": false
+      },
+      "verified": false,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_Experimental_Techno3_Tech3_Block_TDSN_CubeOut_DispIn_Parallax_1d9cacf1_asset",
+      "id": "mat-aee6f7979c100b50b732c3fd",
+      "preview_only": false,
+      "native": "Techno3/Media/MaterialInstance/Tech3_Block_TDSN_CubeOut_DispIn_Parallax.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin_parallax",
+      "moving_texture": {
+        "resource": "Texture\\Rgba0000.Texture.gbx",
+        "resolved": false
+      },
+      "light_mask": {
+        "resource": "Texture\\Rgba0000.Texture.gbx",
+        "resolved": false
+      },
+      "verified": false,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_Fragile_Sign_asset",
+      "id": "mat-b7909136d0df536c158186dd",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/Fragile/Sign.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/SpecialSignFragile_I.Texture.gbx",
+        "image": "Image\\SpecialSignFragile_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\SpecialSignFragile_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_GateGameplayDesert_Screen_asset",
+      "id": "mat-14a9f3b5521489d3817b1bfc",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/GateGameplayDesert/Screen.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/GateGameplayScreen_Desert.Texture.Gbx",
+        "image": "Image\\GateGameplayScreen_Desert.dds",
+        "array_layers": [
+          "Image\\GateGameplayScreen_Desert.dds",
+          "Image\\GateGameplayScreen_Desert.dds",
+          "Image\\GateGameplayScreen_Desert.dds"
+        ],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\GateGameplayScreen_Desert.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              1024,
+              576
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells3_L.Texture.gbx",
+        "image": "Image\\LightCells3_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells3_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_GateGameplayRally_Screen_asset",
+      "id": "mat-5a3e46ed69c4cf14781c4701",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/GateGameplayRally/Screen.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/GateGameplayScreen_Rally.Texture.gbx",
+        "image": "Image\\GateGameplayScreen_Rally.dds",
+        "array_layers": [
+          "Image\\GateGameplayScreen_Rally.dds",
+          "Image\\GateGameplayScreen_Rally.dds",
+          "Image\\GateGameplayScreen_Rally.dds"
+        ],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\GateGameplayScreen_Rally.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              1024,
+              576
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells3_L.Texture.gbx",
+        "image": "Image\\LightCells3_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells3_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_GateGameplayRally_Sign_asset",
+      "id": "mat-e5256679f1a9dcfb2d62eb55",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/GateGameplayRally/Sign.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/GateGameplayScreen_Snow.Texture.Gbx",
+        "image": "Image\\GateGameplayScreen_Snow.dds",
+        "array_layers": [
+          "Image\\GateGameplayScreen_Snow.dds",
+          "Image\\GateGameplayScreen_Snow.dds",
+          "Image\\GateGameplayScreen_Snow.dds"
+        ],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\GateGameplayScreen_Snow.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              1024,
+              576
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_GateGameplayScreen_asset",
+      "id": "mat-b719e3d5b45d9c76ab67a07d",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/GateGameplayScreen.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/GateGameplayScreen.Texture.Gbx",
+        "image": "Image\\GateGameplayScreen.dds",
+        "array_layers": [
+          "Image\\GateGameplayScreen.dds",
+          "Image\\GateGameplayScreen.dds",
+          "Image\\GateGameplayScreen.dds"
+        ],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\GateGameplayScreen.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              1024,
+              576
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells3_L.Texture.gbx",
+        "image": "Image\\LightCells3_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells3_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_GateGameplaySnow_Screen_asset",
+      "id": "mat-1b0808143f1e1b98c45293b8",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/GateGameplaySnow/Screen.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/GateGameplayScreen_Snow.Texture.Gbx",
+        "image": "Image\\GateGameplayScreen_Snow.dds",
+        "array_layers": [
+          "Image\\GateGameplayScreen_Snow.dds",
+          "Image\\GateGameplayScreen_Snow.dds",
+          "Image\\GateGameplayScreen_Snow.dds"
+        ],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\GateGameplayScreen_Snow.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              1024,
+              576
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells3_L.Texture.gbx",
+        "image": "Image\\LightCells3_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells3_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_GateGameplaySnow_Sign_asset",
+      "id": "mat-79bc32bde507e360593ddf52",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/GateGameplaySnow/Sign.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/GateGameplayScreen_Snow.Texture.Gbx",
+        "image": "Image\\GateGameplayScreen_Snow.dds",
+        "array_layers": [
+          "Image\\GateGameplayScreen_Snow.dds",
+          "Image\\GateGameplayScreen_Snow.dds",
+          "Image\\GateGameplayScreen_Snow.dds"
+        ],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\GateGameplayScreen_Snow.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              1024,
+              576
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ItemCurveSign_asset",
+      "id": "mat-c674d97d18919854a964dd0a",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ItemCurveSign.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ItemAd1x1ScreenSmall_I.Texture.gbx",
+        "image": "Image\\ItemAd1x1ScreenSmall_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemAd1x1ScreenSmall_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              64,
+              64
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ItemCurveSignB_asset",
+      "id": "mat-f4b672807398d29fba09ec67",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ItemCurveSignB.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ItemAd1x1ScreenSmallB_I.Texture.gbx",
+        "image": "Image\\ItemAd1x1ScreenSmallB_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemAd1x1ScreenSmallB_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              64,
+              64
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ItemCurveSignB_ColorBlindness_asset",
+      "id": "mat-5711a1aa829a811d42edcc2a",
+      "preview_only": true,
+      "native": "Stadium/Media/Material/ItemCurveSignB.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ItemAd1x1ScreenSmallB_I.Texture.gbx",
+        "image": "Image\\ItemAd1x1ScreenSmallB_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemAd1x1ScreenSmallB_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              64,
+              64
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ItemCurveSignC_asset",
+      "id": "mat-12e8e95d8c58db89eb577822",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ItemCurveSignC.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ItemAd1x1ScreenSmallC_I.Texture.gbx",
+        "image": "Image\\ItemAd1x1ScreenSmallC_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemAd1x1ScreenSmallC_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              64,
+              64
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ItemCurveSignC_ColorBlindness_asset",
+      "id": "mat-2d4561dd26aa85f3d888d045",
+      "preview_only": true,
+      "native": "Stadium/Media/Material/ItemCurveSignC.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ItemAd1x1ScreenSmallC_I.Texture.gbx",
+        "image": "Image\\ItemAd1x1ScreenSmallC_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemAd1x1ScreenSmallC_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              64,
+              64
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ItemLampLight_asset",
+      "id": "mat-e6c67e8a279e2815a0398fab",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ItemLampLight.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ItemLamp_I.Texture.gbx",
+        "image": "Image\\ItemLamp_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemLamp_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              4,
+              4
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/ItemLamp_L.Texture.gbx",
+        "image": "Image\\ItemLamp_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemLamp_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_ItemLampLightB_asset",
+      "id": "mat-92a3da0ee60660fb7741fba9",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ItemLampLightB.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ItemLampB_I.Texture.gbx",
+        "image": "Image\\ItemLampB_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.9254902601242065,
+        "rgb_range": 0.9254902601242065,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemLampB_I.dds",
+            "rgb_max": 0.9254902601242065,
+            "rgb_range": 0.9254902601242065,
+            "size": [
+              512,
+              2048
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/ItemLamp_L.Texture.gbx",
+        "image": "Image\\ItemLamp_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemLamp_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ItemLampLightC_asset",
+      "id": "mat-f96a88582a9c9b9be5183cf4",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ItemLampLightC.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ItemLampC_I.Texture.gbx",
+        "image": "Image\\ItemLampC_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.9137255549430847,
+        "rgb_range": 0.9137255549430847,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemLampC_I.dds",
+            "rgb_max": 0.9137255549430847,
+            "rgb_range": 0.9137255549430847,
+            "size": [
+              512,
+              2048
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/ItemLamp_L.Texture.gbx",
+        "image": "Image\\ItemLamp_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemLamp_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ItemObstacle_ItemObstacleLightLevel0_asset",
+      "id": "mat-0bda486f8b8182528a64012e",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/ItemObstacle/ItemObstacleLightLevel0.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ItemObstacleLight_I_Level0.Texture.gbx",
+        "image": "Image\\ItemObstacleLight_I_Level0.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemObstacleLight_I_Level0.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              16,
+              4
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/ItemObstacleLight_L.Texture.gbx",
+        "image": "Image\\ItemObstacleLight_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemObstacleLight_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              128
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_ItemObstacle_ItemObstacleLightLevel1_asset",
+      "id": "mat-235002a1a5bcd9ab0772e99d",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/ItemObstacle/ItemObstacleLightLevel1.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ItemObstacleLight_I_Level1.Texture.gbx",
+        "image": "Image\\ItemObstacleLight_I_Level1.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemObstacleLight_I_Level1.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              16,
+              4
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/ItemObstacleLight_L.Texture.gbx",
+        "image": "Image\\ItemObstacleLight_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemObstacleLight_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              128
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_ItemObstacle_ItemObstacleLightLevel2_asset",
+      "id": "mat-340ec9e0c0ed1872d9ed2b5b",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/ItemObstacle/ItemObstacleLightLevel2.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ItemObstacleLight_I_Level2.Texture.gbx",
+        "image": "Image\\ItemObstacleLight_I_Level2.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemObstacleLight_I_Level2.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              16,
+              4
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/ItemObstacleLight_L.Texture.gbx",
+        "image": "Image\\ItemObstacleLight_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemObstacleLight_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              128
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_ItemObstacle_ScreenPusherLevel0_asset",
+      "id": "mat-3c95d44512e05ca542c13422",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/ItemObstacle/ScreenPusherLevel0.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ScreenPusher_I.Texture.gbx",
+        "image": "Image\\ScreenPusher_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ScreenPusher_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              2048
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/ScreenPusher_L_Level0.Texture.gbx",
+        "image": "Image\\ScreenPusher_L_Level0.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.7921568155288696,
+        "sampled_layers": [
+          {
+            "image": "Image\\ScreenPusher_L_Level0.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.7921568155288696,
+            "size": [
+              64,
+              64
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "ChallengeStartLight5",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ItemObstacle_ScreenPusherLevel1_asset",
+      "id": "mat-e2ace8a9d9c2d4e1a7d3aea3",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/ItemObstacle/ScreenPusherLevel1.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ScreenPusher_I.Texture.gbx",
+        "image": "Image\\ScreenPusher_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ScreenPusher_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              2048
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/ScreenPusher_L_Level1.Texture.gbx",
+        "image": "Image\\ScreenPusher_L_Level1.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ScreenPusher_L_Level1.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              64,
+              64
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "ChallengeStartLight5",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ItemObstacle_ScreenPusherLevel2_asset",
+      "id": "mat-2f47abde915a417d6a76f0f1",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/ItemObstacle/ScreenPusherLevel2.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ScreenPusher_I.Texture.gbx",
+        "image": "Image\\ScreenPusher_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ScreenPusher_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              2048
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/ScreenPusher_L_Level2.Texture.gbx",
+        "image": "Image\\ScreenPusher_L_Level2.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ScreenPusher_L_Level2.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              64,
+              64
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "ChallengeStartLight5",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ItemObstacleDiscontinuous_ItemObstacleLightLevel0_asset",
+      "id": "mat-1cbea0874652114225f6edda",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/ItemObstacleDiscontinuous/ItemObstacleLightLevel0.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ItemObstacleLight_I_DiscontinuousLevel0.Texture.gbx",
+        "image": "Image\\ItemObstacleLight_I_DiscontinuousLevel0.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemObstacleLight_I_DiscontinuousLevel0.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              16,
+              4
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/ItemObstacleLight_L.Texture.gbx",
+        "image": "Image\\ItemObstacleLight_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemObstacleLight_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              128
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_ItemObstacleDiscontinuous_ItemObstacleLightLevel1_asset",
+      "id": "mat-d6ac4efadf06be57085a4a3a",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/ItemObstacleDiscontinuous/ItemObstacleLightLevel1.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ItemObstacleLight_I_DiscontinuousLevel1.Texture.gbx",
+        "image": "Image\\ItemObstacleLight_I_DiscontinuousLevel1.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.9568628072738647,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemObstacleLight_I_DiscontinuousLevel1.dds",
+            "rgb_max": 0.9568628072738647,
+            "rgb_range": 0.0,
+            "size": [
+              16,
+              4
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/ItemObstacleLight_L.Texture.gbx",
+        "image": "Image\\ItemObstacleLight_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemObstacleLight_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              128
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_ItemObstacleDiscontinuous_ItemObstacleLightLevel2_asset",
+      "id": "mat-c67f25af6b083847d41ce4d4",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/ItemObstacleDiscontinuous/ItemObstacleLightLevel2.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ItemObstacleLight_I_DiscontinuousLevel2.Texture.gbx",
+        "image": "Image\\ItemObstacleLight_I_DiscontinuousLevel2.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemObstacleLight_I_DiscontinuousLevel2.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              16,
+              4
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/ItemObstacleLight_L.Texture.gbx",
+        "image": "Image\\ItemObstacleLight_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemObstacleLight_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              128
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_ItemObstacleDiscontinuous_ScreenPusherLevel0_asset",
+      "id": "mat-d8501245623f300315645951",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/ItemObstacleDiscontinuous/ScreenPusherLevel0.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ScreenPusher_I.Texture.gbx",
+        "image": "Image\\ScreenPusher_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ScreenPusher_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              2048
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/ScreenPusher_L_DiscontinuousLevel0.Texture.gbx",
+        "image": "Image\\ScreenPusher_L_DiscontinuousLevel0.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9529411792755127,
+        "sampled_layers": [
+          {
+            "image": "Image\\ScreenPusher_L_DiscontinuousLevel0.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9529411792755127,
+            "size": [
+              64,
+              64
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "ChallengeStartLight5",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ItemObstacleDiscontinuous_ScreenPusherLevel1_asset",
+      "id": "mat-3d27cb552d09db4aee6398ba",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/ItemObstacleDiscontinuous/ScreenPusherLevel1.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ScreenPusher_I.Texture.gbx",
+        "image": "Image\\ScreenPusher_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ScreenPusher_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              2048
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/ScreenPusher_L_DiscontinuousLevel1.Texture.gbx",
+        "image": "Image\\ScreenPusher_L_DiscontinuousLevel1.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ScreenPusher_L_DiscontinuousLevel1.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              64,
+              64
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "ChallengeStartLight5",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ItemObstacleDiscontinuous_ScreenPusherLevel2_asset",
+      "id": "mat-d1a5ba69519fcbb861dbca0a",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/ItemObstacleDiscontinuous/ScreenPusherLevel2.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ScreenPusher_I.Texture.gbx",
+        "image": "Image\\ScreenPusher_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ScreenPusher_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              2048
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/ScreenPusher_L_DiscontinuousLevel2.Texture.gbx",
+        "image": "Image\\ScreenPusher_L_DiscontinuousLevel2.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ScreenPusher_L_DiscontinuousLevel2.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              64,
+              64
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "ChallengeStartLight5",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ItemObstacleLight_asset",
+      "id": "mat-abaeb9f8519cc5a69d6835f4",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ItemObstacleLight.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ItemObstacleLight_I.Texture.gbx",
+        "image": "Image\\ItemObstacleLight_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemObstacleLight_I.dds",
+            "rgb_max": 0.0,
+            "rgb_range": 0.0,
+            "size": [
+              16,
+              4
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/ItemObstacleLight_L.Texture.gbx",
+        "image": "Image\\ItemObstacleLight_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemObstacleLight_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              128
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_ItemWrongWaySign_asset",
+      "id": "mat-acfdd9a77370e30f36ae2250",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ItemWrongWaySign.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ItemAd1x1ScreenSmallWrongWay_I.Texture.gbx",
+        "image": "Image\\ItemAd1x1ScreenSmallWrongWay_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemAd1x1ScreenSmallWrongWay_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              64,
+              64
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ItemWrongWaySign_ColorBlindness_asset",
+      "id": "mat-691d4049652cbc394afac335",
+      "preview_only": true,
+      "native": "Stadium/Media/Material/ItemWrongWaySign.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ItemAd1x1ScreenSmallWrongWay_I.Texture.gbx",
+        "image": "Image\\ItemAd1x1ScreenSmallWrongWay_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ItemAd1x1ScreenSmallWrongWay_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              64,
+              64
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_LightShape_asset",
+      "id": "mat-b9c076da60d266b78b6bb0af",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/LightShape.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/LightShape_I.Texture.gbx",
+        "image": "Image\\LightShape_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightShape_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              1024,
+              1024
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightShape_L.Texture.gbx",
+        "image": "Image\\LightShape_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.9058824181556702,
+        "rgb_range": 0.1254901885986328,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightShape_L.dds",
+            "rgb_max": 0.9058824181556702,
+            "rgb_range": 0.1254901885986328,
+            "size": [
+              1024,
+              1024
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_LightSpot2_asset",
+      "id": "mat-b3628d82178eb1fd4a9b9fb7",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/LightSpot2.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/LightSpot_I.Texture.gbx",
+        "image": "Image\\LightSpot_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightSpot_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              16,
+              16
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightSpot2_L.Texture.gbx",
+        "image": "Image\\LightSpot2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightSpot2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              128,
+              128
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_LightSpot_asset",
+      "id": "mat-56062cc3c730b8aac0491340",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/LightSpot.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/LightSpot_I.Texture.gbx",
+        "image": "Image\\LightSpot_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightSpot_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              16,
+              16
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightSpot_L.Texture.gbx",
+        "image": "Image\\LightSpot_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightSpot_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              128,
+              128
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_NoBrake_Sign_asset",
+      "id": "mat-76270885607998a9dc1d4e51",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/NoBrake/Sign.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/SpecialSignNoBrake_I.Texture.gbx",
+        "image": "Image\\SpecialSignNoBrake_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\SpecialSignNoBrake_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_NoEngine_Sign_asset",
+      "id": "mat-09c56e043312c8ccad44dd4f",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/NoEngine/Sign.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/SpecialSignNoEngine_I.Texture.gbx",
+        "image": "Image\\SpecialSignNoEngine_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.9686275124549866,
+        "rgb_range": 0.9686275124549866,
+        "sampled_layers": [
+          {
+            "image": "Image\\SpecialSignNoEngine_I.dds",
+            "rgb_max": 0.9686275124549866,
+            "rgb_range": 0.9686275124549866,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_NoEngine_Sign_ColorBlindness_asset",
+      "id": "mat-21a872dfb3787b3292742317",
+      "preview_only": true,
+      "native": "Stadium/Media/Modifier/NoEngine/Sign.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/SpecialSignNoEngine_I.Texture.gbx",
+        "image": "Image\\SpecialSignNoEngine_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.9686275124549866,
+        "rgb_range": 0.9686275124549866,
+        "sampled_layers": [
+          {
+            "image": "Image\\SpecialSignNoEngine_I.dds",
+            "rgb_max": 0.9686275124549866,
+            "rgb_range": 0.9686275124549866,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_NoSteering_Sign_asset",
+      "id": "mat-b5d0eda46e1a629201ff4b99",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/NoSteering/Sign.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/SpecialSignNoSteering_I.Texture.gbx",
+        "image": "Image\\SpecialSignNoSteering_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.9019608497619629,
+        "rgb_range": 0.9019608497619629,
+        "sampled_layers": [
+          {
+            "image": "Image\\SpecialSignNoSteering_I.dds",
+            "rgb_max": 0.9019608497619629,
+            "rgb_range": 0.9019608497619629,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_PodiumBorder_asset",
+      "id": "mat-17a7c66465655da13dd13229",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/PodiumBorder.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/PodiumBorder_I.Texture.gbx",
+        "image": "Image\\PodiumBorder_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.8901961445808411,
+        "rgb_range": 0.8901961445808411,
+        "sampled_layers": [
+          {
+            "image": "Image\\PodiumBorder_I.dds",
+            "rgb_max": 0.8901961445808411,
+            "rgb_range": 0.8901961445808411,
+            "size": [
+              4096,
+              512
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/PodiumBorder_L.Texture.gbx",
+        "image": "Image\\PodiumBorder_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\PodiumBorder_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              4096,
+              512
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_PodiumScreen155_asset",
+      "id": "mat-230b9c37d23d6fe33163e0f7",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/PodiumScreen155.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin_parallax",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/PodiumScreen155_I.Texture.gbx",
+        "image": "Image\\PodiumScreen155_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\PodiumScreen155_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              1024,
+              656
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells3_L.Texture.gbx",
+        "image": "Image\\LightCells3_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells3_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_PodiumStepScreen_asset",
+      "id": "mat-d9ef2a03f3aa7f1524b25421",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/PodiumStepScreen.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin_parallax",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/PodiumStepScreen.Texture.gbx",
+        "image": "Image\\PodiumStepScreen.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.12156863510608673,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\PodiumStepScreen.dds",
+            "rgb_max": 0.12156863510608673,
+            "rgb_range": 0.0,
+            "size": [
+              1024,
+              576
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells3_L.Texture.gbx",
+        "image": "Image\\LightCells3_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells3_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_PoolBorders_asset",
+      "id": "mat-2cdcc142fb45ef1c796e3685",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/PoolBorders.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/TrackBorders_I.Texture.gbx",
+        "image": "Image\\TrackBorders_I.tga",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\TrackBorders_I.tga",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              8,
+              2
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/TrackBorders_L.Texture.gbx",
+        "image": "Image\\TrackBorders_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\TrackBorders_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              4096,
+              1024
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_RaceAd6x1_asset",
+      "id": "mat-7877ca8f0a1288f6c0813c30",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/RaceAd6x1.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/RaceAd6x1.Texture.gbx",
+        "image": "Image\\RaceAd6x1.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\RaceAd6x1.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              80
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_RaceArchCheckpoint_asset",
+      "id": "mat-6cbc77ee27545b92290857b2",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/RaceArchCheckpoint.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/RaceArchCheckpoint_I.Texture.gbx",
+        "image": "Image\\RaceArchCheckpoint_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.760784387588501,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\RaceArchCheckpoint_I.dds",
+            "rgb_max": 0.760784387588501,
+            "rgb_range": 0.0,
+            "size": [
+              32,
+              4
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/RaceArch_L.Texture.gbx",
+        "image": "Image\\RaceArch_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\RaceArch_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              4096,
+              512
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_RaceArchCheckpointSmall_asset",
+      "id": "mat-668dd9cb4eacdca106d630d0",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/RaceArchCheckpointSmall.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/RaceArchCheckpoint_I.Texture.gbx",
+        "image": "Image\\RaceArchCheckpoint_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.760784387588501,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\RaceArchCheckpoint_I.dds",
+            "rgb_max": 0.760784387588501,
+            "rgb_range": 0.0,
+            "size": [
+              32,
+              4
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/RaceArch_L.Texture.gbx",
+        "image": "Image\\RaceArch_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\RaceArch_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              4096,
+              512
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_RaceArchFinish_asset",
+      "id": "mat-008741fecb7f1348cc869955",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/RaceArchFinish.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/RaceArchFinish_I.Texture.gbx",
+        "image": "Image\\RaceArchFinish_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.8549020290374756,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\RaceArchFinish_I.dds",
+            "rgb_max": 0.8549020290374756,
+            "rgb_range": 0.0,
+            "size": [
+              32,
+              4
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/RaceArch_L.Texture.gbx",
+        "image": "Image\\RaceArch_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\RaceArch_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              4096,
+              512
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_RaceArchFinishSmall_asset",
+      "id": "mat-93dcae04368dbb181c84b449",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/RaceArchFinishSmall.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/RaceArchFinish_I.Texture.gbx",
+        "image": "Image\\RaceArchFinish_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.8549020290374756,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\RaceArchFinish_I.dds",
+            "rgb_max": 0.8549020290374756,
+            "rgb_range": 0.0,
+            "size": [
+              32,
+              4
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/RaceArch_L.Texture.gbx",
+        "image": "Image\\RaceArch_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\RaceArch_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              4096,
+              512
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_RaceScreenStart_asset",
+      "id": "mat-58782a846c06d35ce1a0a9bd",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/RaceScreenStart.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/RaceScreenStart_I.Texture.gbx",
+        "image": "Image\\RaceScreenStart_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\RaceScreenStart_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              1024,
+              512
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "ChallengeStartLight5",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_RaceScreenStartMed_asset",
+      "id": "mat-a67429714c609461fbd36f1a",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/RaceScreenStartMed.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/RaceScreenStart_I.Texture.gbx",
+        "image": "Image\\RaceScreenStart_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\RaceScreenStart_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              1024,
+              512
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "ChallengeStartLight5",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_RaceScreenStartSmall8m_asset",
+      "id": "mat-1cf70d5ad51fc7aaa9e1f74b",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/RaceScreenStartSmall8m.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/RaceScreenStart_I.Texture.gbx",
+        "image": "Image\\RaceScreenStart_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\RaceScreenStart_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              1024,
+              512
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "ChallengeStartLight5",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_RaceScreenStartSmall_asset",
+      "id": "mat-ab34e8a6258745d67bf54361",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/RaceScreenStartSmall.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/RaceScreenStart_I.Texture.gbx",
+        "image": "Image\\RaceScreenStart_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\RaceScreenStart_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              1024,
+              512
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "ChallengeStartLight5",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_Reset_Sign_asset",
+      "id": "mat-2a89391c1ea5a36da4375401",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/Reset/Sign.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/SpecialSignReset_I.Texture.gbx",
+        "image": "Image\\SpecialSignReset_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\SpecialSignReset_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_ScreenPusher_asset",
+      "id": "mat-d76471d123bd50ebcc78bec7",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ScreenPusher.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ScreenPusher_I.Texture.gbx",
+        "image": "Image\\ScreenPusher_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ScreenPusher_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              2048
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/ScreenPusher_L.Texture.gbx",
+        "image": "Image\\ScreenPusher_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\ScreenPusher_L.dds",
+            "rgb_max": 0.0,
+            "rgb_range": 0.0,
+            "size": [
+              64,
+              64
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "ChallengeStartLight5",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_Show4x1_asset",
+      "id": "mat-71a9ebb0095e6ff8dc0eb92d",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/Show4x1.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/Show4x1.Texture.gbx",
+        "image": "Image\\Show4x1.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.9019608497619629,
+        "rgb_range": 0.13333332538604736,
+        "sampled_layers": [
+          {
+            "image": "Image\\Show4x1.dds",
+            "rgb_max": 0.9019608497619629,
+            "rgb_range": 0.13333332538604736,
+            "size": [
+              1024,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells3_L.Texture.gbx",
+        "image": "Image\\LightCells3_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells3_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Tester reports no visible moving-group animation; archived bitmap checks alone are insufficient"
+    },
+    {
+      "name": "TM_SlowMotion_Sign_asset",
+      "id": "mat-8083b99c0dee951cf252c151",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/SlowMotion/Sign.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/SpecialSignSlowMotion_I.Texture.gbx",
+        "image": "Image\\SpecialSignSlowMotion_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.9686275124549866,
+        "rgb_range": 0.9686275124549866,
+        "sampled_layers": [
+          {
+            "image": "Image\\SpecialSignSlowMotion_I.dds",
+            "rgb_max": 0.9686275124549866,
+            "rgb_range": 0.9686275124549866,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_SpecialSignOff_asset",
+      "id": "mat-95261e209c93b1e9d40ebbb0",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/SpecialSignOff.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/SpecialSignOff_I.Texture.gbx",
+        "image": "Image\\SpecialSignOff_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.5803921818733215,
+        "rgb_range": 0.5803921818733215,
+        "sampled_layers": [
+          {
+            "image": "Image\\SpecialSignOff_I.dds",
+            "rgb_max": 0.5803921818733215,
+            "rgb_range": 0.5803921818733215,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_SpecialSignTurbo_asset",
+      "id": "mat-2cb110ab4d614be857d2e63c",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/SpecialSignTurbo.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/SpecialSignTurbo_I.Texture.gbx",
+        "image": "Image\\SpecialSignTurbo_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\SpecialSignTurbo_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_Stadium_Ad155Screen_asset",
+      "id": "mat-eae6f718fa66c1076fcd8064",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/Ad155Screen.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin_parallax",
+      "moving_texture": {
+        "resource": "Stadium256/Media/Texture/WarpRace155.Texture.Gbx",
+        "image": "Image\\WarpRace155_pz1.dds",
+        "array_layers": [
+          "Image\\WarpRace155_pz1.dds",
+          "Image\\WarpRace155_pz2.dds",
+          "Image\\WarpRace155_pz3.dds"
+        ],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\WarpRace155_pz1.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              1024,
+              656
+            ]
+          },
+          {
+            "image": "Image\\WarpRace155_pz2.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              1024,
+              656
+            ]
+          },
+          {
+            "image": "Image\\WarpRace155_pz3.dds",
+            "rgb_max": 0.7450980544090271,
+            "rgb_range": 0.4117647111415863,
+            "size": [
+              1024,
+              656
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells3_L.Texture.gbx",
+        "image": "Image\\LightCells3_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells3_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_Stadium_Ad155ScreenSmall_asset",
+      "id": "mat-c9679f12f8c8c56ecfbeb433",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/Ad155ScreenSmall.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin_parallax",
+      "moving_texture": {
+        "resource": "Stadium256/Media/Texture/WarpRace155.Texture.Gbx",
+        "image": "Image\\WarpRace155_pz1.dds",
+        "array_layers": [
+          "Image\\WarpRace155_pz1.dds",
+          "Image\\WarpRace155_pz2.dds",
+          "Image\\WarpRace155_pz3.dds"
+        ],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\WarpRace155_pz1.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              1024,
+              656
+            ]
+          },
+          {
+            "image": "Image\\WarpRace155_pz2.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              1024,
+              656
+            ]
+          },
+          {
+            "image": "Image\\WarpRace155_pz3.dds",
+            "rgb_max": 0.7450980544090271,
+            "rgb_range": 0.4117647111415863,
+            "size": [
+              1024,
+              656
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells3_L.Texture.gbx",
+        "image": "Image\\LightCells3_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells3_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_Stadium_TrackBordersInWorld_asset",
+      "id": "mat-3138ca7ffe45af8435f89f59",
+      "preview_only": false,
+      "native": "BlueBay/Media/Modifier/StadiumOnTerrain/TrackBordersInWorld.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/TrackBorders_I.Texture.gbx",
+        "image": "Image\\TrackBorders_I.tga",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\TrackBorders_I.tga",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              8,
+              2
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/TrackBorders_L.Texture.gbx",
+        "image": "Image\\TrackBorders_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\TrackBorders_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              4096,
+              1024
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_ThemeSnowTempleLamp_asset",
+      "id": "mat-3dd993e985d8a0afdbfb023a",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/ThemeSnowTempleLamp.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/ThemeSnowTempleLamp_I.Texture.gbx",
+        "image": "Image\\ThemeSnowTempleLamp_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.9490196704864502,
+        "rgb_range": 0.8235294818878174,
+        "sampled_layers": [
+          {
+            "image": "Image\\ThemeSnowTempleLamp_I.dds",
+            "rgb_max": 0.9490196704864502,
+            "rgb_range": 0.8235294818878174,
+            "size": [
+              512,
+              512
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/ThemeSnowTempleLamp_L.Texture.gbx",
+        "image": "Image\\ThemeSnowTempleLamp_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.9254902601242065,
+        "rgb_range": 0.30588239431381226,
+        "sampled_layers": [
+          {
+            "image": "Image\\ThemeSnowTempleLamp_L.dds",
+            "rgb_max": 0.9254902601242065,
+            "rgb_range": 0.30588239431381226,
+            "size": [
+              512,
+              512
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_TrackBorders_asset",
+      "id": "mat-a0a0d2bfd41f7717c6d9d781",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/TrackBorders.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/TrackBorders_I.Texture.gbx",
+        "image": "Image\\TrackBorders_I.tga",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\TrackBorders_I.tga",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              8,
+              2
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/TrackBorders_L.Texture.gbx",
+        "image": "Image\\TrackBorders_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\TrackBorders_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              4096,
+              1024
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_TrackBordersOff_asset",
+      "id": "mat-d0a7e51841d7e88660997420",
+      "preview_only": false,
+      "native": "Stadium/Media/Material/TrackBordersOff.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/TrackBorders_I.Texture.gbx",
+        "image": "Image\\TrackBorders_I.tga",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\TrackBorders_I.tga",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              8,
+              2
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/TrackBorders_L.Texture.gbx",
+        "image": "Image\\TrackBorders_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\TrackBorders_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              4096,
+              1024
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_Turbo2_Sign_asset",
+      "id": "mat-1a18fe0b8d9524de6993221c",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/Turbo2/Sign.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/SpecialSignTurbo2_I.Texture.gbx",
+        "image": "Image\\SpecialSignTurbo2_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\SpecialSignTurbo2_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_Turbo2_SignOff_asset",
+      "id": "mat-eac31852dd89e9f164f4b2fb",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/Turbo2/SignOff.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/SpecialSignTurbo2Off_I.Texture.gbx",
+        "image": "Image\\SpecialSignTurbo2Off_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.9372549653053284,
+        "rgb_range": 0.9372549653053284,
+        "sampled_layers": [
+          {
+            "image": "Image\\SpecialSignTurbo2Off_I.dds",
+            "rgb_max": 0.9372549653053284,
+            "rgb_range": 0.9372549653053284,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_TurboRoulette_Sign_asset",
+      "id": "mat-9866fb06d8d52830f9bf03e0",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/TurboRoulette/Sign.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/SpecialSignTurboRoulette_I.Texture.gbx",
+        "image": "Image\\SpecialSignTurboRoulette_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\SpecialSignTurboRoulette_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              512
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "TurboRoulette",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_TurboRoulette_SignOff_asset",
+      "id": "mat-b753e6aea484d7da90f5387c",
+      "preview_only": false,
+      "native": "Stadium/Media/Modifier/TurboRoulette/SignOff.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/SpecialSignTurboRouletteOff_I.Texture.gbx",
+        "image": "Image\\SpecialSignTurboRouletteOff_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\SpecialSignTurboRouletteOff_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              512
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/LightCells2_L.Texture.gbx",
+        "image": "Image\\LightCells2_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.843137264251709,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells2_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.843137264251709,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "TurboRoulette",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_WarpLight_asset",
+      "id": "mat-1fd126bf4f721d93ec96388b",
+      "preview_only": false,
+      "native": "Stadium256/Media/Material/WarpLight.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium256/Media/Texture/WarpLight_L.Texture.gbx",
+        "image": "Image\\WarpLight_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.9686275124549866,
+        "rgb_range": 0.9686275124549866,
+        "sampled_layers": [
+          {
+            "image": "Image\\WarpLight_L.dds",
+            "rgb_max": 0.9686275124549866,
+            "rgb_range": 0.9686275124549866,
+            "size": [
+              2048,
+              1024
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium256/Media/Texture/WarpLight_I.Texture.gbx",
+        "image": "Image\\WarpLight_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\WarpLight_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              2048,
+              1024
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_WarpLightRay_asset",
+      "id": "mat-c87696bec8400e1abab101bd",
+      "preview_only": false,
+      "native": "Stadium256/Media/Material/WarpLightRay.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium256/Media/Texture/WarpLightRay_L.Texture.gbx",
+        "image": "Image\\WarpLightRay_L.tga",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.7450980544090271,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\WarpLightRay_L.tga",
+            "rgb_max": 0.7450980544090271,
+            "rgb_range": 0.0,
+            "size": [
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium256/Media/Texture/WarpLight_I.Texture.gbx",
+        "image": "Image\\WarpLight_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\WarpLight_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              2048,
+              1024
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_WarpLightRay_Dyna_asset",
+      "id": "mat-2cf80333a523aa386b9aba68",
+      "preview_only": false,
+      "native": "Stadium256/Media/Material/WarpLightRay_Dyna.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium256/Media/Texture/WarpLightRay_L.Texture.gbx",
+        "image": "Image\\WarpLightRay_L.tga",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.7450980544090271,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\WarpLightRay_L.tga",
+            "rgb_max": 0.7450980544090271,
+            "rgb_range": 0.0,
+            "size": [
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium256/Media/Texture/WarpLight_I.Texture.gbx",
+        "image": "Image\\WarpLight_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\WarpLight_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              2048,
+              1024
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_WarpScreen155_asset",
+      "id": "mat-2487ef19215d3426669490d5",
+      "preview_only": false,
+      "native": "Stadium256/Media/Material/WarpScreen155.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin_parallax",
+      "moving_texture": {
+        "resource": "Stadium256/Media/Texture/WarpRace155.Texture.Gbx",
+        "image": "Image\\WarpRace155_pz1.dds",
+        "array_layers": [
+          "Image\\WarpRace155_pz1.dds",
+          "Image\\WarpRace155_pz2.dds",
+          "Image\\WarpRace155_pz3.dds"
+        ],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\WarpRace155_pz1.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              1024,
+              656
+            ]
+          },
+          {
+            "image": "Image\\WarpRace155_pz2.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              1024,
+              656
+            ]
+          },
+          {
+            "image": "Image\\WarpRace155_pz3.dds",
+            "rgb_max": 0.7450980544090271,
+            "rgb_range": 0.4117647111415863,
+            "size": [
+              1024,
+              656
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium256/Media/Texture/LightCells_I.Texture.gbx",
+        "image": "Image\\LightCells_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_WarpScreen155B_asset",
+      "id": "mat-9d2c19ca8ac3b7c1f86154b8",
+      "preview_only": false,
+      "native": "Stadium256/Media/Material/WarpScreen155B.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin_parallax",
+      "moving_texture": {
+        "resource": "Stadium256/Media/Texture/WarpRace155B.Texture.gbx",
+        "image": "Image\\WarpRace155B.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\WarpRace155B.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              1024,
+              656
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium256/Media/Texture/LightCells_I.Texture.gbx",
+        "image": "Image\\LightCells_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_WarpScreen155C_asset",
+      "id": "mat-7243b281d8a7cf3fe9336de9",
+      "preview_only": false,
+      "native": "Stadium256/Media/Material/WarpScreen155C.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin_parallax",
+      "moving_texture": {
+        "resource": "Stadium256/Media/Texture/WarpRace155B.Texture.gbx",
+        "image": "Image\\WarpRace155B.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\WarpRace155B.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              1024,
+              656
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium256/Media/Texture/LightCells_I.Texture.gbx",
+        "image": "Image\\LightCells_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_WarpScreen16x9_asset",
+      "id": "mat-38b25cc861b5019584f6eab0",
+      "preview_only": false,
+      "native": "Stadium256/Media/Material/WarpScreen16x9.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin_parallax",
+      "moving_texture": {
+        "resource": "Stadium256/Media/Texture/WarpRace16x9.Texture.Gbx",
+        "image": "Image\\WarpRace16x9_pz1.dds",
+        "array_layers": [
+          "Image\\WarpRace16x9_pz1.dds",
+          "Image\\WarpRace16x9_pz2.dds",
+          "Image\\WarpRace16x9_pz3.dds"
+        ],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\WarpRace16x9_pz1.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              1024,
+              576
+            ]
+          },
+          {
+            "image": "Image\\WarpRace16x9_pz2.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              1024,
+              576
+            ]
+          },
+          {
+            "image": "Image\\WarpRace16x9_pz3.dds",
+            "rgb_max": 0.6784313917160034,
+            "rgb_range": 0.4313725531101227,
+            "size": [
+              1024,
+              576
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium256/Media/Texture/LightCells_I.Texture.gbx",
+        "image": "Image\\LightCells_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_WarpScreen1x4A_asset",
+      "id": "mat-bcde24e7c3f9aeb157036631",
+      "preview_only": false,
+      "native": "Stadium256/Media/Material/WarpScreen1x4A.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium256/Media/Texture/WarpRace1x4A.Texture.gbx",
+        "image": "Image\\WarpRace1x4A.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.29019609093666077,
+        "rgb_range": 0.1921568661928177,
+        "sampled_layers": [
+          {
+            "image": "Image\\WarpRace1x4A.dds",
+            "rgb_max": 0.29019609093666077,
+            "rgb_range": 0.1921568661928177,
+            "size": [
+              128,
+              512
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium256/Media/Texture/LightCells_I.Texture.gbx",
+        "image": "Image\\LightCells_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_WarpScreen2x1A_asset",
+      "id": "mat-29559ac00922abb1e673d410",
+      "preview_only": false,
+      "native": "Stadium256/Media/Material/WarpScreen2x1A.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium256/Media/Texture/WarpRace2x1A.Texture.gbx",
+        "image": "Image\\WarpRace2x1A.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\WarpRace2x1A.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              1024,
+              576
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium256/Media/Texture/LightCells_I.Texture.gbx",
+        "image": "Image\\LightCells_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_WarpScreen2x3A_asset",
+      "id": "mat-f0f5ea3b0a5fa8fabb4e4f5e",
+      "preview_only": false,
+      "native": "Stadium256/Media/Material/WarpScreen2x3A.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium256/Media/Texture/WarpRace2x3A.Texture.gbx",
+        "image": "Image\\WarpRace2x3A.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.9803922176361084,
+        "rgb_range": 0.5921568870544434,
+        "sampled_layers": [
+          {
+            "image": "Image\\WarpRace2x3A.dds",
+            "rgb_max": 0.9803922176361084,
+            "rgb_range": 0.5921568870544434,
+            "size": [
+              256,
+              384
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium256/Media/Texture/LightCells_I.Texture.gbx",
+        "image": "Image\\LightCells_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_WarpScreen2x3B_asset",
+      "id": "mat-5cf14dd5cd646cc6df7e555b",
+      "preview_only": false,
+      "native": "Stadium256/Media/Material/WarpScreen2x3B.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium256/Media/Texture/WarpRace2x3B.Texture.gbx",
+        "image": "Image\\WarpRace2x3B.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 0.9019608497619629,
+        "rgb_range": 0.7960785031318665,
+        "sampled_layers": [
+          {
+            "image": "Image\\WarpRace2x3B.dds",
+            "rgb_max": 0.9019608497619629,
+            "rgb_range": 0.7960785031318665,
+            "size": [
+              256,
+              384
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium256/Media/Texture/LightCells_I.Texture.gbx",
+        "image": "Image\\LightCells_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_WarpScreen4x1A_asset",
+      "id": "mat-99fc0baae00deeb1c01aae04",
+      "preview_only": false,
+      "native": "Stadium256/Media/Material/WarpScreen4x1A.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium256/Media/Texture/WarpRace4x1A.Texture.gbx",
+        "image": "Image\\WarpRace4x1A.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\WarpRace4x1A.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              1024,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium256/Media/Texture/LightCells_I.Texture.gbx",
+        "image": "Image\\LightCells_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_WarpScreen4x1B_asset",
+      "id": "mat-ce3f77eeb6616e79cb10b80e",
+      "preview_only": false,
+      "native": "Stadium256/Media/Material/WarpScreen4x1B.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium256/Media/Texture/WarpRace4x1B.Texture.gbx",
+        "image": "Image\\WarpRace4x1B.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\WarpRace4x1B.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              1024,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium256/Media/Texture/LightCells_I.Texture.gbx",
+        "image": "Image\\LightCells_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_WarpScreenBench16x1_asset",
+      "id": "mat-1359c02a473bb1fa99c4b6d1",
+      "preview_only": false,
+      "native": "Stadium256/Media/Material/WarpScreenBench16x1.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium256/Media/Texture/WarpRace16x1A.Texture.gbx",
+        "image": "Image\\WarpRace16x1A.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\WarpRace16x1A.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              2048,
+              128
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium256/Media/Texture/LightCells_I.Texture.gbx",
+        "image": "Image\\LightCells_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_WarpScreenBench8x1_asset",
+      "id": "mat-c39a9685be6b797641e4cb73",
+      "preview_only": false,
+      "native": "Stadium256/Media/Material/WarpScreenBench8x1.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium256/Media/Texture/WarpRace8x1A.Texture.gbx",
+        "image": "Image\\WarpRace8x1A.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\WarpRace8x1A.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              2048,
+              256
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium256/Media/Texture/LightCells_I.Texture.gbx",
+        "image": "Image\\LightCells_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.9686274528503418,
+        "sampled_layers": [
+          {
+            "image": "Image\\LightCells_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 0.9686274528503418,
+            "size": [
+              2048,
+              2048
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_WarpSpotLightLogo_asset",
+      "id": "mat-dc6cd698ae26e5d4c7807c7b",
+      "preview_only": false,
+      "native": "Stadium256/Media/Material/WarpSpotLightLogo.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium256/Media/Texture/WarpSpotLightLogo_D.Texture.gbx",
+        "image": "Image\\WarpSpotLightLogo_D.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\WarpSpotLightLogo_D.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              512,
+              128
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium256/Media/Texture/WarpSpotLight_I.Texture.gbx",
+        "image": "Image\\WarpSpotLight_I.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\WarpSpotLight_I.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              128,
+              128
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": true,
+      "automatic_input": "",
+      "reason": "Moving-group flipbook affects MulInside only"
+    },
+    {
+      "name": "TM_BlueBay_TrackBordersOffInWorld_asset",
+      "id": "mat-fb6c90d52ac6498490fcea83",
+      "preview_only": false,
+      "native": "BlueBay/Media/Modifier/StadiumOnTerrain/TrackBordersOffInWorld.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/TrackBorders_I.Texture.gbx",
+        "image": "Image\\TrackBorders_I.tga",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\TrackBorders_I.tga",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              8,
+              2
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/TrackBorders_L.Texture.gbx",
+        "image": "Image\\TrackBorders_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\TrackBorders_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              4096,
+              1024
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_GreenCoast_TrackBordersInWorld_asset",
+      "id": "mat-e301b5140079b000c6044a9b",
+      "preview_only": false,
+      "native": "GreenCoast/Media/Modifier/StadiumOnTerrain/TrackBordersInWorld.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/TrackBorders_I.Texture.gbx",
+        "image": "Image\\TrackBorders_I.tga",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\TrackBorders_I.tga",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              8,
+              2
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/TrackBorders_L.Texture.gbx",
+        "image": "Image\\TrackBorders_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\TrackBorders_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              4096,
+              1024
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_GreenCoast_TrackBordersOffInWorld_asset",
+      "id": "mat-a4f4b1c1ebef8ae8f5461ce0",
+      "preview_only": false,
+      "native": "GreenCoast/Media/Modifier/StadiumOnTerrain/TrackBordersOffInWorld.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/TrackBorders_I.Texture.gbx",
+        "image": "Image\\TrackBorders_I.tga",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\TrackBorders_I.tga",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              8,
+              2
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/TrackBorders_L.Texture.gbx",
+        "image": "Image\\TrackBorders_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\TrackBorders_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              4096,
+              1024
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_RedIsland_TrackBordersInWorld_asset",
+      "id": "mat-4bc119ae249d8bbe40ed5361",
+      "preview_only": false,
+      "native": "RedIsland/Media/Modifier/StadiumOnTerrain/TrackBordersInWorld.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/TrackBorders_I.Texture.gbx",
+        "image": "Image\\TrackBorders_I.tga",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\TrackBorders_I.tga",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              8,
+              2
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/TrackBorders_L.Texture.gbx",
+        "image": "Image\\TrackBorders_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\TrackBorders_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              4096,
+              1024
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_RedIsland_TrackBordersOffInWorld_asset",
+      "id": "mat-74ce475dd3a34b88f279a928",
+      "preview_only": false,
+      "native": "RedIsland/Media/Modifier/StadiumOnTerrain/TrackBordersOffInWorld.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/TrackBorders_I.Texture.gbx",
+        "image": "Image\\TrackBorders_I.tga",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\TrackBorders_I.tga",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              8,
+              2
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/TrackBorders_L.Texture.gbx",
+        "image": "Image\\TrackBorders_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\TrackBorders_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              4096,
+              1024
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_WhiteShore_TrackBordersInWorld_asset",
+      "id": "mat-7377fccaf14e380bf3e32593",
+      "preview_only": false,
+      "native": "WhiteShore/Media/Modifier/StadiumOnTerrain/TrackBordersInWorld.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/TrackBorders_I.Texture.gbx",
+        "image": "Image\\TrackBorders_I.tga",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\TrackBorders_I.tga",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              8,
+              2
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/TrackBorders_L.Texture.gbx",
+        "image": "Image\\TrackBorders_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\TrackBorders_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              4096,
+              1024
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    },
+    {
+      "name": "TM_WhiteShore_TrackBordersOffInWorld_asset",
+      "id": "mat-b488f3aae2b47b76dc662b41",
+      "preview_only": false,
+      "native": "WhiteShore/Media/Modifier/StadiumOnTerrain/TrackBordersOffInWorld.Material.Gbx",
+      "shader": "tech3_block_tdsn_cubeout_dispin",
+      "moving_texture": {
+        "resource": "Stadium/Media/Texture/TrackBorders_I.Texture.gbx",
+        "image": "Image\\TrackBorders_I.tga",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 0.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\TrackBorders_I.tga",
+            "rgb_max": 1.0,
+            "rgb_range": 0.0,
+            "size": [
+              8,
+              2
+            ]
+          }
+        ]
+      },
+      "light_mask": {
+        "resource": "Stadium/Media/Texture/TrackBorders_L.Texture.gbx",
+        "image": "Image\\TrackBorders_L.dds",
+        "array_layers": [],
+        "resolved": true,
+        "rgb_max": 1.0,
+        "rgb_range": 1.0,
+        "sampled_layers": [
+          {
+            "image": "Image\\TrackBorders_L.dds",
+            "rgb_max": 1.0,
+            "rgb_range": 1.0,
+            "size": [
+              4096,
+              1024
+            ]
+          }
+        ]
+      },
+      "verified": true,
+      "badge": false,
+      "automatic_input": "",
+      "reason": "Uniform or unresolved moving image / black SI light mask"
+    }
+  ],
+  "shader_materials": 132,
+  "verified": 130,
+  "badge_count": 96
+}
