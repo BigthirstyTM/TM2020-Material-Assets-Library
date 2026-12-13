@@ -10,6 +10,7 @@ The small symbols on saved material thumbnails identify features.
 | Purple layered rectangles | Screen depth or parallax. |
 | Orange/red flag | Cloth or flag feature. |
 | Amber play symbol | Animation, animated UVs or an image atlas. |
+| Pink filmstrip | Verified native moving-group flipbook capability on the light/screen image. Requires a configured moving-group texture animation; does not imply automatic playback. Search **Moving-group flipbook**. [Scope and exclusions](PERFORMANCE-AND-FLIPBOOKS.md). |
 | Teal grid / arrow | World-projected material or projection adapter. |
 | Blue arrow / dashed wall | Invisible in game, with collision information recorded in the item files. |
 | Red paintbrush | Native ingame colorpicker palette binding. Only authored regions may change. See [all 86 materials and source evidence](COLORPICKER-MATERIALS.md). |

@@ -1,6 +1,8 @@
 """Opt-in bridge for native library clocks; never rebuild custom UV animations."""
 import json
+import sys
 import bpy
+from bpy.app.handlers import persistent
 from . import ui
 
 BACKUP = '_tm_toolbox_animation_backup'
@@ -8,6 +10,29 @@ PREFIX = 'mtb_'
 EXPRESSIONS = {'(frame-1)*fps_base/fps', '(frame-1)*fps_base/max(fps,1)'}
 AUTOMATIC_INPUTS = {'RaceTime', 'TurboRoulette'}
 STATE_INPUTS = {'ChallengeStartLight5'}
+_scene_signatures = {}
+
+
+def discover():
+    """Connect newly applied materials; playback stays on Blendermania's timer."""
+    scene = bpy.context.scene
+    if scene and available(scene) and scene.mtb_auto_connect_animation and scene.tm_preview_uv_anims:
+        signature = tuple(sorted({slot.material.as_pointer() for obj in scene.objects
+                                  for slot in obj.material_slots if slot.material}))
+        key = scene.as_pointer()
+        if _scene_signatures.get(key) != signature:
+            connect(scene)
+            _scene_signatures[key] = signature
+            # A running shared clock can have stopped when its previews were off.
+            module = sys.modules.get('blendermania-addon.utils.Animations')
+            if module and scene.tm_preview_playing and not scene.tm_preview_use_timeline:
+                module.on_preview_toggled(scene)
+    return 1.0
+
+
+@persistent
+def loaded(_dummy):
+    _scene_signatures.clear()
 
 
 def freeze_state_clocks(material):
@@ -176,7 +201,24 @@ class MTB_OT_animation_disconnect(bpy.types.Operator):
     bl_options = {'REGISTER', 'UNDO'}
 
     def execute(self, context):
+        context.scene.mtb_auto_connect_animation = False
         self.report({'INFO'}, f'Restored {disconnect()} material clocks')
+        return {'FINISHED'}
+
+
+class MTB_OT_animation_play(bpy.types.Operator):
+    bl_idname = 'tm_materials_toolbox.animation_play'
+    bl_label = 'Play Internal Clock'
+    bl_description = 'Connect supported scene materials and play the shared Blendermania clock without changing the timeline'
+
+    def execute(self, context):
+        scene = context.scene
+        if not available(scene):
+            return {'CANCELLED'}
+        connect(scene)
+        scene.tm_preview_use_timeline = False
+        scene.tm_preview_uv_anims = True
+        scene.tm_preview_playing = True
         return {'FINISHED'}
 
 
@@ -206,7 +248,9 @@ class MTB_PT_animation(bpy.types.Panel):
         row.scale_y = 1.2
         row.operator(MTB_OT_animation_connect.bl_idname, text='Connect Materials', icon='LINKED')
         box.operator(MTB_OT_animation_disconnect.bl_idname, text='Restore Original Clocks', icon='LOOP_BACK')
-        ui.note(layout, 'Uses the same clock and switches as Blendermania. Connect again after adding materials.', context)
+        box.prop(scene, 'mtb_auto_connect_animation')
+        box.operator(MTB_OT_animation_play.bl_idname, icon='PLAY')
+        ui.note(layout, 'Uses the shared Blendermania clock. Automatic connection includes newly applied materials.', context)
         body = ui.section(layout, 'playback', 'Playback', 'TIME')
         if body:
             body.prop(scene, 'tm_preview_uv_anims', text='Material animations')
@@ -217,19 +261,27 @@ class MTB_PT_animation(bpy.types.Panel):
                 body.prop(scene, 'tm_preview_time')
                 body.prop(scene, 'tm_preview_playing')
                 body.prop(scene, 'tm_preview_speed')
-        ui.note(layout, 'Pusher and start-light textures select gameplay states and do not follow this clock.', context)
+        ui.note(layout, 'A flipbook badge indicates moving-group support; it does not make a gameplay-state material animate automatically.', context)
 
 
-CLASSES = (MTB_OT_animation_connect, MTB_OT_animation_disconnect, MTB_PT_animation)
+CLASSES = (MTB_OT_animation_connect, MTB_OT_animation_disconnect, MTB_OT_animation_play, MTB_PT_animation)
 
 
 def changed(scene, context):
+    _scene_signatures.pop(scene.as_pointer(), None)
     scene.update_tag()
 
 
 def register():
     for cls in CLASSES:
         bpy.utils.register_class(cls)
+    bpy.types.Scene.mtb_auto_connect_animation = bpy.props.BoolProperty(
+        name='Auto-connect Applied Materials', default=True, update=changed,
+        description='Connect recognized automatic clocks when materials are applied and material animation preview is enabled; gameplay-state textures stay fixed')
+    if loaded not in bpy.app.handlers.load_post:
+        bpy.app.handlers.load_post.append(loaded)
+    if not bpy.app.background and not bpy.app.timers.is_registered(discover):
+        bpy.app.timers.register(discover, first_interval=1.0, persistent=True)
     bpy.types.Scene.mtb_simulate_gameplay = bpy.props.BoolProperty(
         name='Simulate Gameplay Inputs', default=False, update=changed,
         description='Demonstrate gameplay-driven texture states using the shared clock; not a game simulation')
@@ -239,8 +291,13 @@ def register():
 
 
 def unregister():
+    if bpy.app.timers.is_registered(discover):
+        bpy.app.timers.unregister(discover)
+    if loaded in bpy.app.handlers.load_post:
+        bpy.app.handlers.load_post.remove(loaded)
+    _scene_signatures.clear()
     disconnect()
-    for name in ('mtb_simulate_gameplay', 'mtb_gameplay_time'):
+    for name in ('mtb_simulate_gameplay', 'mtb_gameplay_time', 'mtb_auto_connect_animation'):
         delattr(bpy.types.Scene, name)
     for cls in reversed(CLASSES):
         bpy.utils.unregister_class(cls)

@@ -74,10 +74,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\Ad1x1Screen",
       "catalog": "Trackmania2020/01 Stadium/Materials/AD SCREENS",
@@ -99,7 +101,13 @@
         "image": "Ad1x1Screen.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-b4ddd3852f6b103dc9faefd3",
@@ -107,10 +115,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\Ad2x1Screen",
       "catalog": "Trackmania2020/01 Stadium/Materials/AD SCREENS",
@@ -132,7 +142,13 @@
         "image": "Ad2x1Screen.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-9891ae82947c74623f8f98e2",
@@ -140,10 +156,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\Ad2x3Screen",
       "catalog": "Trackmania2020/01 Stadium/Materials/AD SCREENS",
@@ -165,7 +183,13 @@
         "image": "WarpRace2x3A.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-85e695bbe4791fb7b54bbffc",
@@ -173,10 +197,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\Ad2x3ScreenVeryBig",
       "catalog": "Trackmania2020/01 Stadium/Materials/AD SCREENS",
@@ -198,7 +224,13 @@
         "image": "WarpRace2x3A.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-6f6e608d5becb7b478a202bd",
@@ -206,10 +238,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\Ad4x1Screen",
       "catalog": "Trackmania2020/01 Stadium/Materials/AD SCREENS",
@@ -231,7 +265,13 @@
         "image": "Ad4x1Screen.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-223b5357226a789731e8df24",
@@ -2442,10 +2482,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\Boost2\\Sign",
       "catalog": "Trackmania2020/01 Stadium/Materials/BOOST2",
@@ -2467,7 +2509,13 @@
         "image": "TM COLOR SpecialSignBoost2_I.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-cd4182b9d3d0d796156953fb",
@@ -2477,11 +2525,13 @@
         "Preview only. Game setting selects the alternate palette; the link exports the ordinary base material.",
         "Exports the native base material. ColorBlindness appearance depends on the game accessibility setting; the Blender alternate texture is not embedded or forced.",
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Runtime color variant"
+        "Runtime color variant",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\Boost2\\Sign",
       "catalog": "Trackmania2020/08 Preview only/Conditional variants/Color blindness",
@@ -2503,7 +2553,13 @@
         "image": "TM COLOR SpecialSignBoost2_I.tga",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-23d8729679a597f1e09c55a8",
@@ -2511,10 +2567,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\Boost2\\SignOff",
       "catalog": "Trackmania2020/01 Stadium/Materials/BOOST2",
@@ -2536,7 +2594,13 @@
         "image": "TM COLOR SpecialSignBoost2Down_I.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-ab3316d09885742aa218102e",
@@ -2546,11 +2610,13 @@
         "Preview only. Game setting selects the alternate palette; the link exports the ordinary base material.",
         "Exports the native base material. ColorBlindness appearance depends on the game accessibility setting; the Blender alternate texture is not embedded or forced.",
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Runtime color variant"
+        "Runtime color variant",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\Boost2\\SignOff",
       "catalog": "Trackmania2020/08 Preview only/Conditional variants/Color blindness",
@@ -2572,7 +2638,13 @@
         "image": "TM COLOR SpecialSignBoost2Down_I.tga",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-c621c9f1a4ec0b5828abf9b4",
@@ -2814,10 +2886,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\Boost\\Sign",
       "catalog": "Trackmania2020/01 Stadium/Materials/BOOST",
@@ -2839,7 +2913,13 @@
         "image": "TM COLOR SpecialSignBoost_I.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-6c0a516bc29718d54452defa",
@@ -2849,11 +2929,13 @@
         "Preview only. Game setting selects the alternate palette; the link exports the ordinary base material.",
         "Exports the native base material. ColorBlindness appearance depends on the game accessibility setting; the Blender alternate texture is not embedded or forced.",
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Runtime color variant"
+        "Runtime color variant",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\Boost\\Sign",
       "catalog": "Trackmania2020/08 Preview only/Conditional variants/Color blindness",
@@ -2875,7 +2957,13 @@
         "image": "TM COLOR SpecialSignBoost_I.tga",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-874aaadd954b21dbf825b5fb",
@@ -2883,10 +2971,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\Boost\\SignOff",
       "catalog": "Trackmania2020/01 Stadium/Materials/BOOST",
@@ -2908,7 +2998,13 @@
         "image": "TM COLOR SpecialSignBoostDown_I.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-c1bc90ce27dbdc9be4581b8a",
@@ -2918,11 +3014,13 @@
         "Preview only. Game setting selects the alternate palette; the link exports the ordinary base material.",
         "Exports the native base material. ColorBlindness appearance depends on the game accessibility setting; the Blender alternate texture is not embedded or forced.",
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Runtime color variant"
+        "Runtime color variant",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\Boost\\SignOff",
       "catalog": "Trackmania2020/08 Preview only/Conditional variants/Color blindness",
@@ -2944,7 +3042,13 @@
         "image": "TM COLOR SpecialSignBoostDown_I.tga",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-cbe0f2e014a15364768c3240",
@@ -3253,11 +3357,13 @@
       "preview_type": "Composed material / clock position",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Animation"
+        "Animation",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\Chrono-00-00-001",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -3283,7 +3389,13 @@
           0.5
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-9f9fe36fa076822ce30cf179",
@@ -3291,11 +3403,13 @@
       "preview_type": "Composed material / clock position",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Animation"
+        "Animation",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\Chrono-00-00-01",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -3321,7 +3435,13 @@
           0.5
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-48ff6fb1a7cda5a15c7c99b0",
@@ -3329,11 +3449,13 @@
       "preview_type": "Composed material / clock position",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Animation"
+        "Animation",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\Chrono-00-00-10",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -3359,7 +3481,13 @@
           0.5
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-e40f43e489cc0b3a3c4ad202",
@@ -3367,11 +3495,13 @@
       "preview_type": "Composed material / clock position",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Animation"
+        "Animation",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\Chrono-00-01-00",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -3397,7 +3527,13 @@
           0.5
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-bf98729dc6db624ea48c37e7",
@@ -3405,11 +3541,13 @@
       "preview_type": "Composed material / clock position",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Animation"
+        "Animation",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\Chrono-00-10-00",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -3435,7 +3573,13 @@
           0.5
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-66b448a0eb80729d2975753a",
@@ -3443,11 +3587,13 @@
       "preview_type": "Composed material / clock position",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Animation"
+        "Animation",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\Chrono-01-00-00",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -3473,7 +3619,13 @@
           0.5
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-3cf2f9fbee8df724668d356a",
@@ -3481,11 +3633,13 @@
       "preview_type": "Composed material / clock position",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Animation"
+        "Animation",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\Chrono-10-00-00",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -3511,17 +3665,25 @@
           0.5
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-ce2ad383438ace371905f9e7",
       "name": "TM_Chrono_asset",
       "preview_type": "Composed material",
       "usage": [
-        "Use a UV map named BaseMaterial."
+        "Use a UV map named BaseMaterial.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\Chrono",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -3543,7 +3705,13 @@
         "image": "TM COLOR Chrono_D.dds",
         "reason": "primary color image"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-8e1afac25e5d8fde7c069447",
@@ -3551,11 +3719,13 @@
       "preview_type": "Composed material / clock position",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Animation"
+        "Animation",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ChronoCheckpoint-00-00-001",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -3581,7 +3751,13 @@
           0.25
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-1475d5688a611c3c25a4b7e4",
@@ -3589,11 +3765,13 @@
       "preview_type": "Composed material / clock position",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Animation"
+        "Animation",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ChronoCheckpoint-00-00-01",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -3619,7 +3797,13 @@
           0.25
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-e92474d21e6726d875a349f9",
@@ -3627,11 +3811,13 @@
       "preview_type": "Composed material / clock position",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Animation"
+        "Animation",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ChronoCheckpoint-00-00-10",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -3657,7 +3843,13 @@
           0.25
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-eb9d29a46aef0e7637e39c7f",
@@ -3665,11 +3857,13 @@
       "preview_type": "Composed material / clock position",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Animation"
+        "Animation",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ChronoCheckpoint-00-01-00",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -3695,7 +3889,13 @@
           0.25
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-7195b5fec51f3b0648f518a0",
@@ -3703,11 +3903,13 @@
       "preview_type": "Composed material / clock position",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Animation"
+        "Animation",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ChronoCheckpoint-00-10-00",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -3733,7 +3935,13 @@
           0.25
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-dc73b1303f1299cb6e0703a8",
@@ -3741,11 +3949,13 @@
       "preview_type": "Composed material / clock position",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Animation"
+        "Animation",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ChronoCheckpoint-01-00-00",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -3771,7 +3981,13 @@
           0.25
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-f5777d3ca2021efaa8560808",
@@ -3779,11 +3995,13 @@
       "preview_type": "Composed material / clock position",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Animation"
+        "Animation",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ChronoCheckpoint-10-00-00",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -3809,7 +4027,13 @@
           0.25
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-e97bbdb8ac41e77e0c919a38",
@@ -3817,10 +4041,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ChronoCheckpoint",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -3842,7 +4068,13 @@
         "image": "TM COLOR ChronoCheckpoint_I.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-601d77cde930b02b5ea49073",
@@ -3850,11 +4082,13 @@
       "preview_type": "Composed material / clock position",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Animation"
+        "Animation",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ChronoFinish-00-00-001",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -3880,7 +4114,13 @@
           0.25
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-512c997a317fcbae6a77b87d",
@@ -3888,11 +4128,13 @@
       "preview_type": "Composed material / clock position",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Animation"
+        "Animation",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ChronoFinish-00-00-01",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -3918,7 +4160,13 @@
           0.25
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-5a737500bd350055f4c6fec9",
@@ -3926,11 +4174,13 @@
       "preview_type": "Composed material / clock position",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Animation"
+        "Animation",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ChronoFinish-00-00-10",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -3956,7 +4206,13 @@
           0.25
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-4444e5b2f7516f4a70a08e98",
@@ -3964,11 +4220,13 @@
       "preview_type": "Composed material / clock position",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Animation"
+        "Animation",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ChronoFinish-00-01-00",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -3994,7 +4252,13 @@
           0.25
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-18b7130af7c63fb430e3b754",
@@ -4002,11 +4266,13 @@
       "preview_type": "Composed material / clock position",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Animation"
+        "Animation",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ChronoFinish-00-10-00",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -4032,7 +4298,13 @@
           0.25
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-adc1c8079a86bf9e9a48962d",
@@ -4040,11 +4312,13 @@
       "preview_type": "Composed material / clock position",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Animation"
+        "Animation",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ChronoFinish-01-00-00",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -4070,7 +4344,13 @@
           0.25
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-302d6e7e321f1f8a418c5e8f",
@@ -4078,11 +4358,13 @@
       "preview_type": "Composed material / clock position",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Animation"
+        "Animation",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ChronoFinish-10-00-00",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -4108,7 +4390,13 @@
           0.25
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-97fcdb48691a1c2f4572435d",
@@ -4116,10 +4404,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ChronoFinish",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -4141,7 +4431,13 @@
         "image": "TM COLOR ChronoFinish_I.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-0397097668961e66a94092d2",
@@ -4182,10 +4478,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\Cruise\\Sign",
       "catalog": "Trackmania2020/01 Stadium/Materials/CRUISE",
@@ -4207,7 +4505,13 @@
         "image": "TM COLOR SpecialSignCruise_I.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-e23215c6dcdddcb0e56f69ca",
@@ -18088,10 +18392,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\Fragile\\Sign",
       "catalog": "Trackmania2020/01 Stadium/Materials/FRAGILE",
@@ -18113,7 +18419,13 @@
         "image": "TM COLOR SpecialSignFragile_I.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-3b92000c0446132e4757c84e",
@@ -18235,10 +18547,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\GateGameplayDesert\\Screen",
       "catalog": "Trackmania2020/01 Stadium/Materials/THEME DESERT",
@@ -18260,7 +18574,13 @@
         "image": "TM COLOR GateGameplayScreen_Desert.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-2b971b5b314d35f6b89075e5",
@@ -18301,10 +18621,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\GateGameplayRally\\Screen",
       "catalog": "Trackmania2020/01 Stadium/Materials/THEME RALLY",
@@ -18326,7 +18648,13 @@
         "image": "TM COLOR GateGameplayScreen_Rally.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-e5256679f1a9dcfb2d62eb55",
@@ -18334,10 +18662,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\GateGameplayRally\\Sign",
       "catalog": "Trackmania2020/01 Stadium/Materials/THEME RALLY",
@@ -18359,7 +18689,13 @@
         "image": "TM COLOR GateGameplayScreen_Snow.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-b719e3d5b45d9c76ab67a07d",
@@ -18367,10 +18703,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\GateGameplayScreen",
       "catalog": "Trackmania2020/01 Stadium/Materials/THEME SNOW",
@@ -18392,7 +18730,13 @@
         "image": "TM COLOR GateGameplayScreen.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-b2f191f336315916b1744291",
@@ -18433,10 +18777,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\GateGameplaySnow\\Screen",
       "catalog": "Trackmania2020/01 Stadium/Materials/THEME SNOW",
@@ -18458,7 +18804,13 @@
         "image": "TM COLOR GateGameplayScreen_Snow.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-79bc32bde507e360593ddf52",
@@ -18466,10 +18818,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\GateGameplaySnow\\Sign",
       "catalog": "Trackmania2020/01 Stadium/Materials/THEME SNOW",
@@ -18491,7 +18845,13 @@
         "image": "TM COLOR GateGameplayScreen_Snow.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-2a6c2a7991d7eedec9338b09",
@@ -21859,10 +22219,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ItemCurveSign",
       "catalog": "Trackmania2020/01 Stadium/Materials/ITEMS",
@@ -21884,7 +22246,13 @@
         "image": "TM COLOR ItemAd1x1ScreenSmall_I.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-f4b672807398d29fba09ec67",
@@ -21892,10 +22260,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ItemCurveSignB",
       "catalog": "Trackmania2020/01 Stadium/Materials/ITEMS",
@@ -21917,7 +22287,13 @@
         "image": "TM COLOR ItemAd1x1ScreenSmallB_I.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-5711a1aa829a811d42edcc2a",
@@ -21927,11 +22303,13 @@
         "Preview only. Game setting selects the alternate palette; the link exports the ordinary base material.",
         "Exports the native base material. ColorBlindness appearance depends on the game accessibility setting; the Blender alternate texture is not embedded or forced.",
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Runtime color variant"
+        "Runtime color variant",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ItemCurveSignB",
       "catalog": "Trackmania2020/08 Preview only/Conditional variants/Color blindness",
@@ -21953,7 +22331,13 @@
         "image": "TM COLOR ItemAd1x1ScreenSmallB_I.tga",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-12e8e95d8c58db89eb577822",
@@ -21961,10 +22345,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ItemCurveSignC",
       "catalog": "Trackmania2020/01 Stadium/Materials/ITEMS",
@@ -21986,7 +22372,13 @@
         "image": "TM COLOR ItemAd1x1ScreenSmallC_I.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-2d4561dd26aa85f3d888d045",
@@ -21996,11 +22388,13 @@
         "Preview only. Game setting selects the alternate palette; the link exports the ordinary base material.",
         "Exports the native base material. ColorBlindness appearance depends on the game accessibility setting; the Blender alternate texture is not embedded or forced.",
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Runtime color variant"
+        "Runtime color variant",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ItemCurveSignC",
       "catalog": "Trackmania2020/08 Preview only/Conditional variants/Color blindness",
@@ -22022,7 +22416,13 @@
         "image": "TM COLOR ItemAd1x1ScreenSmallC_I.tga",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-6c19bb43ce9aadf36dce2f7c",
@@ -22296,10 +22696,12 @@
       "name": "TM_ItemLampLightB_asset",
       "preview_type": "Source texture",
       "usage": [
-        "Use a UV map named BaseMaterial."
+        "Use a UV map named BaseMaterial.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ItemLampLightB",
       "catalog": "Trackmania2020/01 Stadium/Materials/ITEMS",
@@ -22321,17 +22723,25 @@
         "image": "TM COLOR ItemLamp_D.dds",
         "reason": "recorded source texture"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-f96a88582a9c9b9be5183cf4",
       "name": "TM_ItemLampLightC_asset",
       "preview_type": "Source texture",
       "usage": [
-        "Use a UV map named BaseMaterial."
+        "Use a UV map named BaseMaterial.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ItemLampLightC",
       "catalog": "Trackmania2020/01 Stadium/Materials/ITEMS",
@@ -22353,7 +22763,13 @@
         "image": "TM COLOR ItemLamp_D.dds",
         "reason": "recorded source texture"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-3c587bb25c52d7d02724ea34",
@@ -22667,10 +23083,12 @@
       "preview_type": "Rendered animation state",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
+        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\ItemObstacle\\ScreenPusherLevel0",
       "catalog": "Trackmania2020/01 Stadium/Materials/ITEMS OBSTACLES",
@@ -22696,7 +23114,13 @@
           0.125
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-e2ace8a9d9c2d4e1a7d3aea3",
@@ -22704,10 +23128,12 @@
       "preview_type": "Rendered animation state",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
+        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\ItemObstacle\\ScreenPusherLevel1",
       "catalog": "Trackmania2020/01 Stadium/Materials/ITEMS OBSTACLES",
@@ -22733,7 +23159,13 @@
           0.125
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-2f47abde915a417d6a76f0f1",
@@ -22741,10 +23173,12 @@
       "preview_type": "Rendered animation state",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
+        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\ItemObstacle\\ScreenPusherLevel2",
       "catalog": "Trackmania2020/01 Stadium/Materials/ITEMS OBSTACLES",
@@ -22770,7 +23204,13 @@
           0.125
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-3c793cdb1379d747e4937758",
@@ -23054,10 +23494,12 @@
       "preview_type": "Rendered animation state",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
+        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\ItemObstacleDiscontinuous\\ScreenPusherLevel0",
       "catalog": "Trackmania2020/01 Stadium/Materials/ITEMS OBSTACLES",
@@ -23083,7 +23525,13 @@
           0.125
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-3d27cb552d09db4aee6398ba",
@@ -23091,10 +23539,12 @@
       "preview_type": "Rendered animation state",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
+        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\ItemObstacleDiscontinuous\\ScreenPusherLevel1",
       "catalog": "Trackmania2020/01 Stadium/Materials/ITEMS OBSTACLES",
@@ -23120,7 +23570,13 @@
           0.125
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-d1a5ba69519fcbb861dbca0a",
@@ -23128,10 +23584,12 @@
       "preview_type": "Rendered animation state",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
+        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\ItemObstacleDiscontinuous\\ScreenPusherLevel2",
       "catalog": "Trackmania2020/01 Stadium/Materials/ITEMS OBSTACLES",
@@ -23157,7 +23615,13 @@
           0.125
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-abaeb9f8519cc5a69d6835f4",
@@ -23707,10 +24171,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ItemWrongWaySign",
       "catalog": "Trackmania2020/01 Stadium/Materials/ITEMS",
@@ -23732,7 +24198,13 @@
         "image": "TM COLOR ItemAd1x1ScreenSmallWrongWay_I.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-691d4049652cbc394afac335",
@@ -23742,11 +24214,13 @@
         "Preview only. Game setting selects the alternate palette; the link exports the ordinary base material.",
         "Exports the native base material. ColorBlindness appearance depends on the game accessibility setting; the Blender alternate texture is not embedded or forced.",
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Runtime color variant"
+        "Runtime color variant",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ItemWrongWaySign",
       "catalog": "Trackmania2020/08 Preview only/Conditional variants/Color blindness",
@@ -23768,7 +24242,13 @@
         "image": "TM COLOR ItemAd1x1ScreenSmallWrongWay_I.tga",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-b9c076da60d266b78b6bb0af",
@@ -23967,10 +24447,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\NoBrake\\Sign",
       "catalog": "Trackmania2020/01 Stadium/Materials/NOBRAKE",
@@ -23992,7 +24474,13 @@
         "image": "TM COLOR SpecialSignNoBrake_I.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-a9d20605540a96706cb90988",
@@ -24149,10 +24637,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\NoEngine\\Sign",
       "catalog": "Trackmania2020/01 Stadium/Materials/NOENGINE",
@@ -24174,7 +24664,13 @@
         "image": "TM COLOR SpecialSignNoEngine_I.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-21a872dfb3787b3292742317",
@@ -24184,11 +24680,13 @@
         "Preview only. Game setting selects the alternate palette; the link exports the ordinary base material.",
         "Exports the native base material. ColorBlindness appearance depends on the game accessibility setting; the Blender alternate texture is not embedded or forced.",
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Runtime color variant"
+        "Runtime color variant",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\NoEngine\\Sign",
       "catalog": "Trackmania2020/08 Preview only/Conditional variants/Color blindness",
@@ -24210,7 +24708,13 @@
         "image": "TM COLOR SpecialSignNoEngine_I.tga",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-2fd97fc0fdab1746a2253fb7",
@@ -24332,10 +24836,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\NoSteering\\Sign",
       "catalog": "Trackmania2020/01 Stadium/Materials/NOSTEERING",
@@ -24357,7 +24863,13 @@
         "image": "TM COLOR SpecialSignNoSteering_I.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-80c225391d8450a533c1ce21",
@@ -25510,10 +26022,12 @@
       "name": "TM_PodiumBorder_asset",
       "preview_type": "Source texture",
       "usage": [
-        "Use a UV map named BaseMaterial."
+        "Use a UV map named BaseMaterial.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\PodiumBorder",
       "catalog": "Trackmania2020/01 Stadium/Materials/PODIUM",
@@ -25535,7 +26049,13 @@
         "image": "TM COLOR PodiumBorder_D.dds",
         "reason": "recorded source texture"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-09e5db65a215ec02bbdc6510",
@@ -25575,11 +26095,13 @@
         "Use a UV map named BaseMaterial.",
         "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
         "Orbit the view in Material Preview/Rendered to see depth; silhouette stays flat.",
-        "Native refract ratio and double-refraction controls applied to internal parallax layers. See docs/SURFACE-PREVIEWS.md."
+        "Native refract ratio and double-refraction controls applied to internal parallax layers. See docs/SURFACE-PREVIEWS.md.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Parallax"
+        "Parallax",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\PodiumScreen155",
       "catalog": "Trackmania2020/01 Stadium/Materials/PODIUM",
@@ -25601,7 +26123,13 @@
         "image": "TM COLOR PodiumScreen155_I.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-ebcd67d6a8d5bc3c046e6e5f",
@@ -25771,10 +26299,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\RaceAd6x1",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -25796,7 +26326,13 @@
         "image": "TM COLOR RaceAd6x1.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-6cbc77ee27545b92290857b2",
@@ -25932,10 +26468,12 @@
       "preview_type": "Rendered animation state",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
+        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\RaceScreenStart",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -25961,7 +26499,13 @@
           0.125
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-a67429714c609461fbd36f1a",
@@ -25969,10 +26513,12 @@
       "preview_type": "Rendered animation state",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
+        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\RaceScreenStartMed",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -25998,7 +26544,13 @@
           0.125
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-1cf70d5ad51fc7aaa9e1f74b",
@@ -26006,10 +26558,12 @@
       "preview_type": "Rendered animation state",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
+        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\RaceScreenStartSmall8m",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -26035,7 +26589,13 @@
           0.125
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-ab34e8a6258745d67bf54361",
@@ -26043,10 +26603,12 @@
       "preview_type": "Rendered animation state",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state."
+        "Gameplay selects the texture state; no automatic timeline playback. Input zero is a static preview example, not a verified resting state.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\RaceScreenStartSmall",
       "catalog": "Trackmania2020/01 Stadium/Materials/RACING",
@@ -26072,7 +26634,13 @@
           0.125
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-261f724daba79d27d3853310",
@@ -28944,10 +29512,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\Reset\\Sign",
       "catalog": "Trackmania2020/01 Stadium/Materials/RESET",
@@ -28969,7 +29539,13 @@
         "image": "TM COLOR SpecialSignReset_I.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-a9aad310419f80c3fe628d9a",
@@ -29407,10 +29983,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\SlowMotion\\Sign",
       "catalog": "Trackmania2020/01 Stadium/Materials/SLOWMOTION",
@@ -29432,7 +30010,13 @@
         "image": "TM COLOR SpecialSignSlowMotion_I.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-e7b92375d141d995bd9be0ac",
@@ -29659,10 +30243,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\SpecialSignOff",
       "catalog": "Trackmania2020/01 Stadium/Materials/SPECIAL TURBO",
@@ -29684,7 +30270,13 @@
         "image": "TM COLOR SpecialSignOff_I.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-2cb110ab4d614be857d2e63c",
@@ -29692,10 +30284,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\SpecialSignTurbo",
       "catalog": "Trackmania2020/01 Stadium/Materials/SPECIAL TURBO",
@@ -29717,7 +30311,13 @@
         "image": "TM COLOR SpecialSignTurbo_I.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-91e59d3c5556f12bdc1353cf",
@@ -29817,11 +30417,13 @@
         "Use a UV map named BaseMaterial.",
         "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
         "Orbit the view in Material Preview/Rendered to see depth; silhouette stays flat.",
-        "Native refract ratio and double-refraction controls applied to internal parallax layers. See docs/SURFACE-PREVIEWS.md."
+        "Native refract ratio and double-refraction controls applied to internal parallax layers. See docs/SURFACE-PREVIEWS.md.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Parallax"
+        "Parallax",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\Ad155Screen",
       "catalog": "Trackmania2020/01 Stadium/Materials/AD SCREENS",
@@ -29843,7 +30445,13 @@
         "image": "TM COLOR PodiumScreen155_I.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-c9679f12f8c8c56ecfbeb433",
@@ -29853,11 +30461,13 @@
         "Use a UV map named BaseMaterial.",
         "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
         "Orbit the view in Material Preview/Rendered to see depth; silhouette stays flat.",
-        "Native refract ratio and double-refraction controls applied to internal parallax layers. See docs/SURFACE-PREVIEWS.md."
+        "Native refract ratio and double-refraction controls applied to internal parallax layers. See docs/SURFACE-PREVIEWS.md.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Parallax"
+        "Parallax",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\Ad155ScreenSmall",
       "catalog": "Trackmania2020/01 Stadium/Materials/AD SCREENS",
@@ -29879,7 +30489,13 @@
         "image": "TM COLOR PodiumScreen155_I.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-9b03f5879172f928af35f4ce",
@@ -33115,10 +33731,12 @@
       "name": "TM_ThemeSnowTempleLamp_asset",
       "preview_type": "Source texture",
       "usage": [
-        "Use a UV map named BaseMaterial."
+        "Use a UV map named BaseMaterial.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Material\\ThemeSnowTempleLamp",
       "catalog": "Trackmania2020/01 Stadium/Materials/THEME SNOW",
@@ -33140,7 +33758,13 @@
         "image": "TM COLOR ThemeSnowTempleLamp_D.dds",
         "reason": "recorded source texture"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-fa992af6541b44989e852728",
@@ -33474,10 +34098,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\Turbo2\\Sign",
       "catalog": "Trackmania2020/01 Stadium/Materials/TURBO2",
@@ -33499,7 +34125,13 @@
         "image": "TM COLOR SpecialSignTurbo2_I.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-eac31852dd89e9f164f4b2fb",
@@ -33507,10 +34139,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\Turbo2\\SignOff",
       "catalog": "Trackmania2020/01 Stadium/Materials/TURBO2",
@@ -33532,7 +34166,13 @@
         "image": "TM COLOR SpecialSignTurbo2Off_I.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-62177020f7f773295699cdef",
@@ -33656,11 +34296,13 @@
       "preview_type": "Rendered animation state",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Animation"
+        "Animation",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\TurboRoulette\\Sign",
       "catalog": "Trackmania2020/01 Stadium/Materials/TURBO ROULETTE",
@@ -33686,7 +34328,13 @@
           0.5
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-b753e6aea484d7da90f5387c",
@@ -33694,11 +34342,13 @@
       "preview_type": "Rendered animation state",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender."
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Animation"
+        "Animation",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium\\Media\\Modifier\\TurboRoulette\\SignOff",
       "catalog": "Trackmania2020/01 Stadium/Materials/TURBO ROULETTE",
@@ -33724,7 +34374,13 @@
           0.5
         ]
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-1e1c9b29514baad6678e252b",
@@ -34115,10 +34771,12 @@
       "name": "TM_WarpLight_asset",
       "preview_type": "Source texture",
       "usage": [
-        "Use a UV map named BaseMaterial."
+        "Use a UV map named BaseMaterial.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium256\\Media\\Material\\WarpLight",
       "catalog": "Trackmania2020/01 Stadium/Materials/WARP",
@@ -34140,7 +34798,13 @@
         "image": "TM COLOR WarpLight_D.dds",
         "reason": "recorded source texture"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-39c3fe2c31bb44dfcb02d5e5",
@@ -34244,11 +34908,13 @@
         "Use a UV map named BaseMaterial.",
         "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
         "Orbit the view in Material Preview/Rendered to see depth; silhouette stays flat.",
-        "Native refract ratio and double-refraction controls applied to internal parallax layers. See docs/SURFACE-PREVIEWS.md."
+        "Native refract ratio and double-refraction controls applied to internal parallax layers. See docs/SURFACE-PREVIEWS.md.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Parallax"
+        "Parallax",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium256\\Media\\Material\\WarpScreen155",
       "catalog": "Trackmania2020/01 Stadium/Materials/WARP",
@@ -34270,7 +34936,13 @@
         "image": "TM COLOR WarpRace155.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-9d2c19ca8ac3b7c1f86154b8",
@@ -34280,11 +34952,13 @@
         "Use a UV map named BaseMaterial.",
         "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
         "Orbit the view in Material Preview/Rendered to see depth; silhouette stays flat.",
-        "Native refract ratio and double-refraction controls applied to internal parallax layers. See docs/SURFACE-PREVIEWS.md."
+        "Native refract ratio and double-refraction controls applied to internal parallax layers. See docs/SURFACE-PREVIEWS.md.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Parallax"
+        "Parallax",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium256\\Media\\Material\\WarpScreen155B",
       "catalog": "Trackmania2020/01 Stadium/Materials/WARP",
@@ -34306,7 +34980,13 @@
         "image": "TM COLOR WarpRace155B.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-7243b281d8a7cf3fe9336de9",
@@ -34316,11 +34996,13 @@
         "Use a UV map named BaseMaterial.",
         "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
         "Orbit the view in Material Preview/Rendered to see depth; silhouette stays flat.",
-        "Native refract ratio and double-refraction controls applied to internal parallax layers. See docs/SURFACE-PREVIEWS.md."
+        "Native refract ratio and double-refraction controls applied to internal parallax layers. See docs/SURFACE-PREVIEWS.md.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Parallax"
+        "Parallax",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium256\\Media\\Material\\WarpScreen155C",
       "catalog": "Trackmania2020/01 Stadium/Materials/WARP",
@@ -34342,7 +35024,13 @@
         "image": "TM COLOR WarpRace155B.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-38b25cc861b5019584f6eab0",
@@ -34352,11 +35040,13 @@
         "Use a UV map named BaseMaterial.",
         "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
         "Orbit the view in Material Preview/Rendered to see depth; silhouette stays flat.",
-        "Native refract ratio and double-refraction controls applied to internal parallax layers. See docs/SURFACE-PREVIEWS.md."
+        "Native refract ratio and double-refraction controls applied to internal parallax layers. See docs/SURFACE-PREVIEWS.md.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "Parallax"
+        "Parallax",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium256\\Media\\Material\\WarpScreen16x9",
       "catalog": "Trackmania2020/01 Stadium/Materials/WARP",
@@ -34378,7 +35068,13 @@
         "image": "TM COLOR WarpRace16x9C.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-e61577f995f3b3e2611f58e2",
@@ -34454,10 +35150,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium256\\Media\\Material\\WarpScreen1x4A",
       "catalog": "Trackmania2020/01 Stadium/Materials/WARP",
@@ -34479,7 +35177,13 @@
         "image": "WarpRace1x4A.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-29559ac00922abb1e673d410",
@@ -34487,10 +35191,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium256\\Media\\Material\\WarpScreen2x1A",
       "catalog": "Trackmania2020/01 Stadium/Materials/WARP",
@@ -34512,7 +35218,13 @@
         "image": "TM COLOR WarpRace2x1A.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-f0f5ea3b0a5fa8fabb4e4f5e",
@@ -34520,10 +35232,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium256\\Media\\Material\\WarpScreen2x3A",
       "catalog": "Trackmania2020/01 Stadium/Materials/WARP",
@@ -34545,7 +35259,13 @@
         "image": "WarpRace2x3A.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-5cf14dd5cd646cc6df7e555b",
@@ -34553,10 +35273,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium256\\Media\\Material\\WarpScreen2x3B",
       "catalog": "Trackmania2020/01 Stadium/Materials/WARP",
@@ -34578,7 +35300,13 @@
         "image": "TM COLOR WarpRace2x3B.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-99fc0baae00deeb1c01aae04",
@@ -34586,10 +35314,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium256\\Media\\Material\\WarpScreen4x1A",
       "catalog": "Trackmania2020/01 Stadium/Materials/WARP",
@@ -34611,7 +35341,13 @@
         "image": "TM COLOR WarpRace4x1A.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-ce3f77eeb6616e79cb10b80e",
@@ -34619,10 +35355,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium256\\Media\\Material\\WarpScreen4x1B",
       "catalog": "Trackmania2020/01 Stadium/Materials/WARP",
@@ -34644,7 +35382,13 @@
         "image": "TM COLOR WarpRace4x1B.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-1359c02a473bb1fa99c4b6d1",
@@ -34652,10 +35396,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium256\\Media\\Material\\WarpScreenBench16x1",
       "catalog": "Trackmania2020/01 Stadium/Materials/WARP",
@@ -34677,7 +35423,13 @@
         "image": "WarpRace16x1A.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-c39a9685be6b797641e4cb73",
@@ -34685,10 +35437,12 @@
       "preview_type": "Composed screen",
       "usage": [
         "Use a UV map named BaseMaterial.",
-        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale."
+        "Screen image: UV 0-1 spans one image; match panel aspect ratio. LED detail retains its own scale.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium256\\Media\\Material\\WarpScreenBench8x1",
       "catalog": "Trackmania2020/01 Stadium/Materials/WARP",
@@ -34710,17 +35464,25 @@
         "image": "WarpRace8x1A.dds",
         "reason": "screen image layer (not the square LED/detail layer)"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-dc6cd698ae26e5d4c7807c7b",
       "name": "TM_WarpSpotLightLogo_asset",
       "preview_type": "Enlarged source texture",
       "usage": [
-        "Use a UV map named BaseMaterial."
+        "Use a UV map named BaseMaterial.",
+        "Moving-group flipbook support affects the light/screen image only. Requires a moving-group texture animation; this badge does not imply automatic playback."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Moving-group flipbook"
       ],
       "native_link": "Stadium256\\Media\\Material\\WarpSpotLightLogo",
       "catalog": "Trackmania2020/01 Stadium/Materials/WARP",
@@ -34742,7 +35504,13 @@
         "image": "TM COLOR WarpSpotLight_D.dds",
         "reason": "primary color image"
       },
-      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip."
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "moving_group_flipbook": {
+        "supported": true,
+        "layer": "MulInside",
+        "shader_texture_register": 3,
+        "implies_automatic_playback": false
+      }
     },
     {
       "id": "mat-0a3d1e2ed2f861d2b5bf5b9d",

@@ -1,5 +1,7 @@
 # Shared material animation preview
 
+Materials Toolbox **0.4.32** adds **Play Internal Clock** and automatic connection of newly applied materials while material preview is enabled. Restore Original Clocks disables automatic reconnection. The clock still belongs to Blendermania; no second playback timer is added. See [the current controls and flipbook distinction](PERFORMANCE-AND-FLIPBOOKS.md). Native moving-group capability is separate from an automatic material animation.
+
 This integration targets Blendermania 4.4.12 and Blender 5.3. Materials Toolbox 0.2.1 introduced this optional integration; its reviewed input policy is updated in version 0.4.27. See the [installation page](https://bigthirstytm.github.io/TM2020-Material-Assets-Library/materials-toolbox/) for the animated comparison and installation button.
 
 In **N > Materials Toolbox > Material Animation Preview**, click **Connect Scene Material Animations**. Only recognized time drivers in local library materials used by objects in the current scene are connected. Connect again after adding materials. Linked read-only materials and Blendermania custom UV animation graphs are left alone. Material copies shared by objects or scenes remain shared.

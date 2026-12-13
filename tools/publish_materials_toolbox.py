@@ -154,6 +154,22 @@ s.frame_set(2)
 bpy.context.view_layer.update()
 assert abs(clock(pusher))<1e-4
 assert a.disconnect()==2
+if hasattr(s, 'mtb_auto_connect_animation'):
+    # Verify the downloaded package's clock setup without changing frames.
+    s.mtb_auto_connect_animation=True
+    a.discover()
+    s.tm_preview_use_timeline=False
+    current_frame=s.frame_current
+    for ms in (1250,3750):
+        s.tm_preview_time=ms
+        bpy.context.view_layer.update()
+        assert abs(clock(chrono)-ms/1000)<1e-4
+        assert abs(clock(pusher))<1e-4
+        assert s.frame_current==current_frame
+    assert bpy.ops.tm_materials_toolbox.animation_play()=={'FINISHED'}
+    assert s.tm_preview_playing and not s.tm_preview_use_timeline
+    s.tm_preview_playing=False
+    assert a.disconnect()==2
 assert before==[(x.name,x.path) for x in bpy.context.preferences.filepaths.asset_libraries]
 assert bpy.context.scene.world==world
 print('PUBLIC_SHARED_ANIMATION_CLOCK_PASSED')
