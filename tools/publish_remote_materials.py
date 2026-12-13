@@ -98,11 +98,12 @@ try:
  shutil.copytree(out/'site',checkout,dirs_exist_ok=True);git('add','.',cwd=checkout)
  if git('status','--porcelain',cwd=checkout).strip():git('commit','-m','Publish full Materials Library extension for Blender 5.3',cwd=checkout)
  allowed();save(phase='publishing-pages');git('push','origin',plan['pages_branch'],cwd=checkout)
- expected=(out/'site/remote/tm2020-materials/_asset-library-meta.json').read_bytes();save(phase='waiting-for-pages')
+ expected=(out/'site/remote/tm2020-materials/_asset-library-meta.json').read_bytes();expected_index=(out/'site/index.html').read_bytes();save(phase='waiting-for-pages')
  for attempt in range(60):
   allowed()
   try:
-   if get(plan['library_url']+'_asset-library-meta.json?verify=production100')==expected:break
+   if (get(plan['library_url']+'_asset-library-meta.json?verify=production100')==expected
+       and get(plan['pages_url']+'index.html?verify=production100')==expected_index):break
   except Exception:pass
   time.sleep(10)
  else:raise RuntimeError('New production Pages listing did not appear')
