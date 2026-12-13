@@ -4,6 +4,13 @@ from site_badge_search import decorate
 
 
 class MetadataCases(unittest.TestCase):
+    def test_afterdecals_is_render_order_and_custom_export_replaces_shader(self):
+        for effective in ({}, {'type': 'Custom', 'model': 'TIAdd'}):
+            result = metadata('Flame', {'tm_exact_shader_resource': 'Dyna_TAdd_AfterDecals'},
+                              {'effective': effective, 'native_link': 'Vehicles/Boost_Turbo'})
+            self.assertIn('Decal: No', result['description'])
+            self.assertNotIn('Decal', result['tags'])
+
     def test_custom_export_physics_wins_over_original_vehicle(self):
         result = metadata('TM_Experimental_Vehicles_ParticleExhaustCenter_asset',
                           {'tm_collision_source_physics': 'Concrete'},

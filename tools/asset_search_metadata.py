@@ -33,8 +33,10 @@ def metadata(name, props, inventory, kind='MATERIAL'):
         tags.add('Gameplay: ' + gameplay)
     native = (inventory.get('native_link') or '').replace('\\', '/')
     shader = props.get('tm_exact_shader_resource', '')
+    if effective.get('type') == 'Custom':
+        shader = effective['model']
     native_name = native.rsplit('/', 1)[-1]
-    decal = 'decal' in native_name.lower() or 'decal' in shader.lower()
+    decal = 'decal' in native_name.lower() or 'decal' in shader.lower().replace('afterdecals', '')
     lines.append('Decal: ' + ('Yes' if decal else 'No' if native or shader else 'Not specified'))
     if decal:
         tags.add('Decal')
