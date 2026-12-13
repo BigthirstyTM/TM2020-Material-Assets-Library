@@ -107,3 +107,6 @@ Game assets remain the property of their respective owners. This is an independe
 For rebuilding and publishing the project, see [Maintaining](docs/MAINTAINING.md). The original installer and build tooling are covered by [LICENSE-CODE](LICENSE-CODE); this licence does not apply to game assets.
 
 > The published remote library and both offline ZIP editions include the 53 new vista materials with corrected catalogs. The five quarantined screens remain only under Preview only in Complete; no replacement materials are substituted.
+
+
+Materials Library **1.0.17** adds four more static TIAdd vehicle flame colors, explicit 3-second ItemTorchFlame animation and a static Sparkle mesh adaptation. [Scope, limitations and update instructions](docs/STATIC-EXHAUST-MATERIALS.md). Toolbox and offline packages are unchanged.

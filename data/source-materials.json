@@ -17336,18 +17336,31 @@
     {
       "id": "mat-eb9ced1d8fc7b83f46fe7f0b",
       "name": "TM_Experimental_Vehicles_Boost_Turbo2_asset",
-      "preview_type": "Source texture",
+      "preview_type": "Animated static TIAdd",
       "usage": [
-        "Use a UV map named BaseMaterial.",
-        "Associated historical load failure needs individual isolation; group evidence does not identify a culprit or prove this material unsafe."
+        "Use BaseMaterial UVs.",
+        "Static TIAdd adaptation using original game image Vehicles/Media/Texture/Image/AnimBoost_Turbo2_D.dds.",
+        "64 frames, 0.5 seconds GameTime.",
+        "Requires current Blendermania custom-material export. Download a fresh material copy and re-export existing items.",
+        "Per-variant game validation pending; vehicle/particle runtime inputs and SoftDepth are not reproduced."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Static TIAdd"
       ],
       "native_link": "Vehicles\\Media\\Material\\Boost_Turbo2",
       "catalog": "Trackmania2020/07 Experimental/Vehicles/Not yet tested/Effects",
       "effective": {
-        "link": "Experimental_Vehicles_Boost_Turbo2"
+        "type": "Custom",
+        "model": "TIAdd",
+        "link": "",
+        "image": "Vehicles/Media/Texture/Image/AnimBoost_Turbo2_D.dds",
+        "selfillum_scale": 5,
+        "frames": 64,
+        "frames_x": 16,
+        "frames_y": 4,
+        "period": 0.5,
+        "input": "GameTime"
       },
       "collision": {
         "physics": "NotCollidable",
@@ -17369,18 +17382,31 @@
     {
       "id": "mat-3d7b0595864c2fe1137fee83",
       "name": "TM_Experimental_Vehicles_Boost_Turbo_asset",
-      "preview_type": "Source texture",
+      "preview_type": "Animated static TIAdd",
       "usage": [
-        "Use a UV map named BaseMaterial.",
-        "Associated historical load failure needs individual isolation; group evidence does not identify a culprit or prove this material unsafe."
+        "Use BaseMaterial UVs.",
+        "Static TIAdd adaptation using original game image Vehicles/Media/Texture/Image/AnimBoost_Turbo_D.dds.",
+        "64 frames, 0.5 seconds GameTime.",
+        "Requires current Blendermania custom-material export. Download a fresh material copy and re-export existing items.",
+        "Per-variant game validation pending; vehicle/particle runtime inputs and SoftDepth are not reproduced."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Static TIAdd"
       ],
       "native_link": "Vehicles\\Media\\Material\\Boost_Turbo",
       "catalog": "Trackmania2020/07 Experimental/Vehicles/Not yet tested/Effects",
       "effective": {
-        "link": "Experimental_Vehicles_Boost_Turbo"
+        "type": "Custom",
+        "model": "TIAdd",
+        "link": "",
+        "image": "Vehicles/Media/Texture/Image/AnimBoost_Turbo_D.dds",
+        "selfillum_scale": 5,
+        "frames": 64,
+        "frames_x": 16,
+        "frames_y": 4,
+        "period": 0.5,
+        "input": "GameTime"
       },
       "collision": {
         "physics": "NotCollidable",
@@ -17402,18 +17428,31 @@
     {
       "id": "mat-e6271b3c45e2660486604aca",
       "name": "TM_Experimental_Vehicles_Boost_TurboRoulette2_asset",
-      "preview_type": "Source texture",
+      "preview_type": "Animated static TIAdd",
       "usage": [
-        "Use a UV map named BaseMaterial.",
-        "Associated historical load failure needs individual isolation; group evidence does not identify a culprit or prove this material unsafe."
+        "Use BaseMaterial UVs.",
+        "Static TIAdd adaptation using original game image Vehicles/Media/Texture/Image/AnimBoost_TurboRoulette2_D.dds.",
+        "64 frames, 0.5 seconds GameTime.",
+        "Requires current Blendermania custom-material export. Download a fresh material copy and re-export existing items.",
+        "Per-variant game validation pending; vehicle/particle runtime inputs and SoftDepth are not reproduced."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Static TIAdd"
       ],
       "native_link": "Vehicles\\Media\\Material\\Boost_TurboRoulette2",
       "catalog": "Trackmania2020/07 Experimental/Vehicles/Not yet tested/Effects",
       "effective": {
-        "link": "Experimental_Vehicles_Boost_TurboRoulette2"
+        "type": "Custom",
+        "model": "TIAdd",
+        "link": "",
+        "image": "Vehicles/Media/Texture/Image/AnimBoost_TurboRoulette2_D.dds",
+        "selfillum_scale": 5,
+        "frames": 64,
+        "frames_x": 16,
+        "frames_y": 4,
+        "period": 0.5,
+        "input": "GameTime"
       },
       "collision": {
         "physics": "NotCollidable",
@@ -17435,18 +17474,31 @@
     {
       "id": "mat-eb35f26b546176524829874a",
       "name": "TM_Experimental_Vehicles_Boost_TurboRoulette3_asset",
-      "preview_type": "Source texture",
+      "preview_type": "Animated static TIAdd",
       "usage": [
-        "Use a UV map named BaseMaterial.",
-        "Associated historical load failure needs individual isolation; group evidence does not identify a culprit or prove this material unsafe."
+        "Use BaseMaterial UVs.",
+        "Static TIAdd adaptation using original game image Vehicles/Media/Texture/Image/AnimBoost_TurboRoulette3_D.dds.",
+        "64 frames, 0.5 seconds GameTime.",
+        "Requires current Blendermania custom-material export. Download a fresh material copy and re-export existing items.",
+        "Per-variant game validation pending; vehicle/particle runtime inputs and SoftDepth are not reproduced."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Static TIAdd"
       ],
       "native_link": "Vehicles\\Media\\Material\\Boost_TurboRoulette3",
       "catalog": "Trackmania2020/07 Experimental/Vehicles/Not yet tested/Effects",
       "effective": {
-        "link": "Experimental_Vehicles_Boost_TurboRoulette3"
+        "type": "Custom",
+        "model": "TIAdd",
+        "link": "",
+        "image": "Vehicles/Media/Texture/Image/AnimBoost_TurboRoulette3_D.dds",
+        "selfillum_scale": 5,
+        "frames": 64,
+        "frames_x": 16,
+        "frames_y": 4,
+        "period": 0.5,
+        "input": "GameTime"
       },
       "collision": {
         "physics": "NotCollidable",
@@ -17734,22 +17786,34 @@
     {
       "id": "mat-d7fe00f5cf128737b6de655f",
       "name": "TM_Experimental_Vehicles_ParticleExhaustCenter_asset",
-      "preview_type": "Source texture",
+      "preview_type": "Static additive sparkle",
       "usage": [
-        "Use a UV map named BaseMaterial.",
-        "UV Reference Switch: 1 = source reference, 0 = original shader. Reference mode is not proof of native mapping."
+        "Use BaseMaterial UVs.",
+        "Static TIAdd adaptation using original game image Vehicles/Media/Texture/Image/Sparkle.dds.",
+        "Static sparkle on the authored mesh; no particle emitter, lifetime or automatic camera-facing billboarding.",
+        "Requires current Blendermania custom-material export. Download a fresh material copy and re-export existing items.",
+        "Per-variant game validation pending; vehicle/particle runtime inputs and SoftDepth are not reproduced."
       ],
       "usage_tags": [
         "BaseMaterial UV",
-        "UV Reference"
+        "Static TIAdd"
       ],
       "native_link": "Vehicles\\Media\\Material\\ParticleExhaustCenter",
       "catalog": "Trackmania2020/07 Experimental/Vehicles/Not yet tested/Effects",
       "effective": {
-        "link": "Experimental_Vehicles_ParticleExhaustCenter"
+        "type": "Custom",
+        "model": "TIAdd",
+        "link": "",
+        "image": "Vehicles/Media/Texture/Image/Sparkle.dds",
+        "selfillum_scale": 1,
+        "frames": 0,
+        "frames_x": 0,
+        "frames_y": 0,
+        "period": 0,
+        "input": null
       },
       "collision": {
-        "physics": "Concrete",
+        "physics": "NotCollidable",
         "gameplay": "None"
       },
       "preview_only": false,
@@ -23976,23 +24040,34 @@
     {
       "id": "mat-68895a49ccc61f6152fdd86a",
       "name": "TM_ItemTorchFlame_asset",
-      "preview_type": "Animation source frame",
+      "preview_type": "Animated static TIAdd",
       "usage": [
-        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
-        "Transparent plus emission; black adds no light. Native soft-depth and exact game tonemapping remain approximate.",
-        "Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass."
+        "Use BaseMaterial UVs.",
+        "Static TIAdd adaptation using original game image Stadium/Media/Texture/Image/ItemTorchFlame_I.dds.",
+        "64 frames, 3 seconds GameTime.",
+        "Requires current Blendermania custom-material export. Download a fresh material copy and re-export existing items.",
+        "Per-variant game validation pending; vehicle/particle runtime inputs and SoftDepth are not reproduced."
       ],
       "usage_tags": [
-        "Animation",
-        "Additive"
+        "BaseMaterial UV",
+        "Static TIAdd"
       ],
       "native_link": "Stadium\\Media\\Material\\ItemTorchFlame",
       "catalog": "Trackmania2020/01 Stadium/Materials/THEME RALLY",
       "effective": {
-        "link": "ItemTorchFlame"
+        "type": "Custom",
+        "model": "TIAdd",
+        "link": "",
+        "image": "Stadium/Media/Texture/Image/ItemTorchFlame_I.dds",
+        "selfillum_scale": 1.2,
+        "frames": 64,
+        "frames_x": 16,
+        "frames_y": 4,
+        "period": 3,
+        "input": "GameTime"
       },
       "collision": {
-        "physics": "MetalTrans",
+        "physics": "NotCollidable",
         "gameplay": "None"
       },
       "preview_only": false

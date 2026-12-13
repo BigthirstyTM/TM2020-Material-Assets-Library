@@ -1,0 +1,77 @@
+{
+  "revision": "2026.12.13-static-effects-expansion-1",
+  "materials": [
+    {
+      "name": "TM_Experimental_Vehicles_Boost_Turbo_asset",
+      "suffix": "Boost_Turbo",
+      "native": "Vehicles/Media/Material/Boost_Turbo",
+      "image": "Vehicles/Media/Texture/Image/AnimBoost_Turbo_D.dds",
+      "scale": 5,
+      "frames": 64,
+      "frames_x": 16,
+      "frames_y": 4,
+      "period": 0.5,
+      "mechanism": "Dyna_TAdd_AfterDecals plus AnimFire2; replaces moving-context shader with static additive mesh material"
+    },
+    {
+      "name": "TM_Experimental_Vehicles_Boost_Turbo2_asset",
+      "suffix": "Boost_Turbo2",
+      "native": "Vehicles/Media/Material/Boost_Turbo2",
+      "image": "Vehicles/Media/Texture/Image/AnimBoost_Turbo2_D.dds",
+      "scale": 5,
+      "frames": 64,
+      "frames_x": 16,
+      "frames_y": 4,
+      "period": 0.5,
+      "mechanism": "Dyna_TAdd_AfterDecals plus AnimFire2; replaces moving-context shader with static additive mesh material"
+    },
+    {
+      "name": "TM_Experimental_Vehicles_Boost_TurboRoulette2_asset",
+      "suffix": "Boost_TurboRoulette2",
+      "native": "Vehicles/Media/Material/Boost_TurboRoulette2",
+      "image": "Vehicles/Media/Texture/Image/AnimBoost_TurboRoulette2_D.dds",
+      "scale": 5,
+      "frames": 64,
+      "frames_x": 16,
+      "frames_y": 4,
+      "period": 0.5,
+      "mechanism": "Dyna_TAdd_AfterDecals plus AnimFire2; replaces moving-context shader with static additive mesh material"
+    },
+    {
+      "name": "TM_Experimental_Vehicles_Boost_TurboRoulette3_asset",
+      "suffix": "Boost_TurboRoulette3",
+      "native": "Vehicles/Media/Material/Boost_TurboRoulette3",
+      "image": "Vehicles/Media/Texture/Image/AnimBoost_TurboRoulette3_D.dds",
+      "scale": 5,
+      "frames": 64,
+      "frames_x": 16,
+      "frames_y": 4,
+      "period": 0.5,
+      "mechanism": "Dyna_TAdd_AfterDecals plus AnimFire2; replaces moving-context shader with static additive mesh material"
+    },
+    {
+      "name": "TM_ItemTorchFlame_asset",
+      "suffix": "ItemTorchFlame",
+      "native": "Stadium/Media/Material/ItemTorchFlame",
+      "image": "Stadium/Media/Texture/Image/ItemTorchFlame_I.dds",
+      "scale": 1.2,
+      "frames": 64,
+      "frames_x": 16,
+      "frames_y": 4,
+      "period": 3,
+      "mechanism": "Block TAdd plus TorchFlame; explicit static additive export preserves its own 3-second animation, not the exhaust period"
+    },
+    {
+      "name": "TM_Experimental_Vehicles_ParticleExhaustCenter_asset",
+      "suffix": "ParticleExhaustCenter",
+      "native": "Vehicles/Media/Material/ParticleExhaustCenter",
+      "image": "Vehicles/Media/Texture/Image/Sparkle.dds",
+      "scale": 1,
+      "frames": 0,
+      "frames_x": 0,
+      "frames_y": 0,
+      "period": 0,
+      "mechanism": "SpriteAdd source Sparkle image adapted to a static additive mesh. No particle emitter, sprite billboarding, lifetime or per-particle vertex controls reproduced; unit emission is the static fixture setting"
+    }
+  ]
+}

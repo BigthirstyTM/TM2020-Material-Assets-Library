@@ -1,27 +1,35 @@
-# Static exhaust materials
+# Static flame and sparkle materials
 
-Materials Library 1.0.15 adapts ExhaustFlame2, ExhaustNitro and ExhaustBoost for ordinary static custom items. The current Blendermania custom-material exporter already supports the required TIAdd model, native game image references and flipbook animation; no converter patch or Openplanet runtime patch is required. Toolbox remains 0.4.31.
+Materials Library **1.0.17** adds static-item TIAdd adaptations for four more vehicle-flame colors, ItemTorchFlame and ParticleExhaustCenter. The three previously adapted exhaust materials remain included. Current Blendermania already supports Custom / TIAdd, built-in game-image references and these UV animations; no converter or Openplanet patch is needed. Toolbox remains 0.4.32. Offline editions are unchanged.
 
-| Library asset suffix | Game image | SelfIllumScale | Animation |
+| Material suffix | Original game image | Emission scale | Animation |
 | --- | --- | --- | --- |
-| Experimental_Vehicles_ExhaustFlame2 | Vehicles/Media/Texture/Image/AnimFire_D.dds | 5 | 64 frames, 16 x 4, 0.5 seconds GameTime |
-| Experimental_Vehicles_ExhaustNitro | Vehicles/Media/Texture/Image/AnimNitro_D.dds | 5 | Same native AnimFire2 function |
-| Experimental_Vehicles_ExhaustBoost | Vehicles/Media/Texture/Image/AnimBoost_D.dds | 3 | Same native AnimFire2 function |
+| ExhaustFlame2 | Vehicles/Media/Texture/Image/AnimFire_D.dds | 5 | 64 frames, 16 x 4, 0.5 s |
+| ExhaustNitro | Vehicles/Media/Texture/Image/AnimNitro_D.dds | 5 | 64 frames, 16 x 4, 0.5 s |
+| ExhaustBoost | Vehicles/Media/Texture/Image/AnimBoost_D.dds | 3 | 64 frames, 16 x 4, 0.5 s |
+| Boost_Turbo | Vehicles/Media/Texture/Image/AnimBoost_Turbo_D.dds | 5 | 64 frames, 16 x 4, 0.5 s |
+| Boost_Turbo2 | Vehicles/Media/Texture/Image/AnimBoost_Turbo2_D.dds | 5 | 64 frames, 16 x 4, 0.5 s |
+| Boost_TurboRoulette2 | Vehicles/Media/Texture/Image/AnimBoost_TurboRoulette2_D.dds | 5 | 64 frames, 16 x 4, 0.5 s |
+| Boost_TurboRoulette3 | Vehicles/Media/Texture/Image/AnimBoost_TurboRoulette3_D.dds | 5 | 64 frames, 16 x 4, 0.5 s |
+| ItemTorchFlame | Stadium/Media/Texture/Image/ItemTorchFlame_I.dds | 1.2 | 64 frames, 16 x 4, **3 s** |
+| ParticleExhaustCenter | Vehicles/Media/Texture/Image/Sparkle.dds | 1 (static fixture setting) | Static image; no UV animation |
 
-All three now export as Custom / TIAdd with an empty native material Link. An internal unlisted image-carrier material stores the original game-image path. Its image pointer and packed preview data travel with the asset when appended. Textures are referenced from built-in game data during export, so no custom DDS needs to be shipped. Material names, asset IDs, catalogs, icons and existing badges are retained. The Blender preview now uses an actual animated additive shader; use the installed Blendermania UV-animation clock/timeline controls. Self Illum Scale and the animation can be edited in the Toolbox material settings.
+## What changed and why
 
-## Crash evidence
+The four additional Boost materials bind AnimFire2.FuncShader and Tech3_Dyna_TAdd_AfterDecals. Their own colored images, 0.5-second cycle and emission scale 5 are retained in an explicit static TIAdd custom material. The existing three Exhaust materials use the related Dyna_TAdd shader. The earlier ExhaustFlame2 crash dump identified a missing vehicle shader context when used on a static item: MovingHueIntensGauge read through a null pointer. TIAdd removes this vehicle-context dependency. It does not reproduce vehicle hue/intensity/ghost inputs, randomized instance phase, SoftDepth or the original AfterDecals render ordering.
 
-The user's December 11 crash dump reports a read access violation at address 0x1F0 in Trackmania.exe RVA 0xA9A245. The instruction reads `[r13 + 0x1F0]` while R13 is zero. Its dispatch selector is 0x129, identified as `MovingHueIntensGauge` from the executable's semantic-name pointer table. The ExhaustFlame2 native shader is Tech3_Dyna_TAdd; all four inspected Dyna_TAddModCV pixel permutations request `GbxMovingHueIntensGauge` and `GbxVehicleGhostAlpha`. The original item is a static common-item entity and contains the expected ExhaustFlame2 native link. This establishes the missing moving-context read at the reported crash, rather than a missing texture or UV layer.
+ItemTorchFlame already used a Block TAdd shader; it is not implicated by that vehicle-context crash. Its native TorchFlame.FuncShader uses a distinct 3-second cycle and SelfIllumScale 1.2. The adaptation makes its texture animation explicit in the static-item export without changing that period to the exhaust period. Exact native depth fading is not reproduced.
 
-The user confirmed that the separate TIAdd candidate works without this crash. Nitro and Boost share the same native Dyna shader and AnimFire2 function, so the same static adaptation removes that dependency; their individual in-game visuals still need confirmation. No claim is made that every vehicle or particle shader can be converted in this way.
+ParticleExhaustCenter binds the SpriteAdd shader and Sparkle texture, with no FuncShader UV animation. Its replacement displays the original Sparkle image additively on the authored mesh. **It is a static mesh-material adaptation, not a particle system:** no emitter, lifetime, per-particle colors or automatic camera-facing billboards are created. Orient and size the mesh yourself. Unit emission is an explicit editable fixture choice, not a measured reproduction of runtime particle brightness. This limitation is also recorded on the asset.
 
-The adaptation preserves the authored atlas, period and emission strength. Vehicle hue/intensity/ghost controls and randomized instance phase are intentionally absent in a static item. Exact SoftDepth and vehicle visual parity are not claimed. ParticleExhaustCenter uses SpriteAdd and remains unchanged. ItemTorchFlame already uses a Block TAdd shader and remains unchanged.
+Generic Dyna and Sprite shader templates have no reviewed standalone visual definition and are not converted by this update.
 
-## Updating and verification
+## Updating
 
-Update the remote library, refresh its listing, re-download these three assets and append fresh copies. Reassign the updated material on existing meshes and re-export existing Item.Gbx files. Re-exporting an old appended material alone still retains its old binding. Use a current Blendermania version with Custom / TIAdd and GameTexture support.
+Update the online library extension, Refresh Remote Listing, download the affected assets again and append fresh material copies. Reassign them on existing meshes and re-export the items. Old scene materials retain their old native links. Use BaseMaterial UVs and current Blendermania custom-material export support. Built-in game-image paths are exported, so custom DDS files do not need to be distributed. Names, asset IDs, catalogs, icons, existing badges and MaterialLib are preserved.
 
-The source is saved/reopened and unrelated assets, shader groups, material IDs, catalogs, icons and MaterialLib are checked unchanged. Separate tests append the actual saved assets, generate configurations through Blendermania's material builder, convert all three items and read back their custom material/animation values. Public downloads receive the same export checks. These are export checks; only the earlier ExhaustFlame2 candidate has user-confirmed game runtime validation.
+## Evidence and validation
 
-Only the remote library is republished. Offline editions, Toolbox and installed converter code remain unchanged.
+The extracted native material, bitmap and FuncShader data determine the images, emission scales and animation periods. The reviewed adaptation specification is in data/static-effect-adaptations.json. Source save/reopen and bundled-neighbour checks preserve unrelated materials and shared shader groups. Real exporter configurations, converted Item.Gbx files and readback verify TIAdd, an empty native Link, each image reference, emission scale and animation (including the unanimated sparkle). Blender renders verify that the five animated additions change over time and the sparkle remains static.
+
+The user confirmed that the earlier TIAdd flame candidate survived editor use and that blue/yellow flames now display correctly. **No new per-variant game runtime test has been performed for these six additions.** Export/readback and Blender preview checks are not a claim of exact ingame visual parity or a guarantee against every runtime failure.
