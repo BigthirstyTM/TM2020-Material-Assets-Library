@@ -22,7 +22,7 @@
           "ShootMania"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -46,7 +46,7 @@
           "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -70,7 +70,7 @@
           "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -94,7 +94,7 @@
           "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -117,7 +117,7 @@
           "Vehicles"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -141,7 +141,7 @@
           "Vehicles"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Invisible collision\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -166,7 +166,7 @@
           "Vertex paint",
           "Vertex paint Alpha"
         ],
-        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha)"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nDecal: Yes\nSupports: Vertex paint (Alpha)"
       }
     },
     {
@@ -191,7 +191,7 @@
           "Vertex paint",
           "Vertex paint Alpha"
         ],
-        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nSupports: Vertex paint (Alpha), Animation"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nSupports: Vertex paint (Alpha), Animation"
       }
     },
     {
@@ -214,7 +214,7 @@
           "Physics: Metal",
           "Stadium"
         ],
-        "description": "Physics: Metal\nGameplay: None\nDecal: Yes"
+        "description": "Physics: Metal\nHasBasematerial: No\nHasLightMap: No\nDecal: Yes"
       }
     },
     {
@@ -236,7 +236,7 @@
           "Physics: Metal",
           "Stadium"
         ],
-        "description": "Physics: Metal\nGameplay: None\nDecal: No"
+        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes"
       }
     },
     {
@@ -256,11 +256,12 @@
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
         "tags": [
           "Animation",
+          "Illuminated",
           "Moving-group flipbook",
           "Physics: Plastic",
           "Stadium"
         ],
-        "description": "Physics: Plastic\nGameplay: None\nDecal: No\nSupports: Animation, Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
+        "description": "Physics: Plastic\nHasBasematerial: Yes\nHasLightMap: Yes\nIlluminated: Yes\nSupports: Animation, Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
       }
     },
     {
@@ -280,11 +281,12 @@
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
         "tags": [
           "Animation",
+          "Illuminated",
           "Moving-group flipbook",
           "Physics: Plastic",
           "Stadium"
         ],
-        "description": "Physics: Plastic\nGameplay: None\nDecal: No\nSupports: Animation, Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
+        "description": "Physics: Plastic\nHasBasematerial: Yes\nHasLightMap: Yes\nIlluminated: Yes\nSupports: Animation, Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
       }
     },
     {
@@ -304,11 +306,12 @@
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
         "tags": [
           "Animation",
+          "Illuminated",
           "Moving-group flipbook",
           "Physics: Plastic",
           "Stadium"
         ],
-        "description": "Physics: Plastic\nGameplay: None\nDecal: No\nSupports: Animation, Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
+        "description": "Physics: Plastic\nHasBasematerial: Yes\nHasLightMap: Yes\nIlluminated: Yes\nSupports: Animation, Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
       }
     },
     {
@@ -328,11 +331,12 @@
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
         "tags": [
           "Animation",
+          "Illuminated",
           "Moving-group flipbook",
           "Physics: Plastic",
           "Stadium"
         ],
-        "description": "Physics: Plastic\nGameplay: None\nDecal: No\nSupports: Animation, Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
+        "description": "Physics: Plastic\nHasBasematerial: Yes\nHasLightMap: Yes\nIlluminated: Yes\nSupports: Animation, Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
       }
     },
     {
@@ -352,11 +356,12 @@
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
         "tags": [
           "Animation",
+          "Illuminated",
           "Moving-group flipbook",
           "Physics: Plastic",
           "Stadium"
         ],
-        "description": "Physics: Plastic\nGameplay: None\nDecal: No\nSupports: Animation, Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
+        "description": "Physics: Plastic\nHasBasematerial: Yes\nHasLightMap: Yes\nIlluminated: Yes\nSupports: Animation, Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
       }
     },
     {
@@ -376,11 +381,12 @@
         "catalog_id": "cd9ea286-3bab-4278-8bdf-d59859f30020",
         "tags": [
           "Animation",
+          "Illuminated",
           "Moving-group flipbook",
           "Physics: Plastic",
           "Stadium"
         ],
-        "description": "Physics: Plastic\nGameplay: None\nDecal: No\nSupports: Animation, Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
+        "description": "Physics: Plastic\nHasBasematerial: Yes\nHasLightMap: Yes\nIlluminated: Yes\nSupports: Animation, Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
       }
     },
     {
@@ -400,10 +406,11 @@
         "catalog_id": "9984b186-0ceb-4096-bc5f-e64cbb67af38",
         "tags": [
           "Animation",
+          "Illuminated",
           "Physics: NotCollidable",
           "Stadium"
         ],
-        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nSupports: Animation"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nSupports: Animation"
       }
     },
     {
@@ -426,7 +433,7 @@
           "Physics: Plastic",
           "Stadium"
         ],
-        "description": "Physics: Plastic\nGameplay: None\nDecal: No\nSupports: Animation\nMapping: BaseMaterial UV"
+        "description": "Physics: Plastic\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Animation\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -448,7 +455,7 @@
           "Physics: Metal",
           "Stadium"
         ],
-        "description": "Physics: Metal\nGameplay: None\nDecal: No"
+        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes"
       }
     },
     {
@@ -467,10 +474,11 @@
       "meta": {
         "catalog_id": "35253e7c-8d09-4a3f-9c95-1a2cc4561be5",
         "tags": [
+          "Illuminated",
           "Physics: Plastic",
           "Stadium"
         ],
-        "description": "Physics: Plastic\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
+        "description": "Physics: Plastic\nHasBasematerial: Yes\nHasLightMap: Yes\nIlluminated: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -491,10 +499,11 @@
         "tags": [
           "BlueBay",
           "Game colorpicker",
+          "Illuminated",
           "Physics: Rubber"
         ],
         "author": "Ubisoft Nadeo (source textures)",
-        "description": "Physics: Rubber\nGameplay: None\nDecal: No\nSupports: Game colorpicker\nMapping: BaseMaterial UV"
+        "description": "Physics: Rubber\nHasBasematerial: Yes\nHasLightMap: Yes\nIlluminated: Yes\nSupports: Game colorpicker\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -514,10 +523,11 @@
         "catalog_id": "35253e7c-8d09-4a3f-9c95-1a2cc4561be5",
         "tags": [
           "Game colorpicker",
+          "Illuminated",
           "Physics: Rubber",
           "Stadium"
         ],
-        "description": "Physics: Rubber\nGameplay: None\nDecal: No\nSupports: Game colorpicker\nMapping: BaseMaterial UV"
+        "description": "Physics: Rubber\nHasBasematerial: Yes\nHasLightMap: Yes\nIlluminated: Yes\nSupports: Game colorpicker\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -537,10 +547,11 @@
         "catalog_id": "35253e7c-8d09-4a3f-9c95-1a2cc4561be5",
         "tags": [
           "Game colorpicker",
+          "Illuminated",
           "Physics: Rubber",
           "Stadium"
         ],
-        "description": "Physics: Rubber\nGameplay: None\nDecal: No\nSupports: Game colorpicker\nMapping: BaseMaterial UV"
+        "description": "Physics: Rubber\nHasBasematerial: Yes\nHasLightMap: Yes\nIlluminated: Yes\nSupports: Game colorpicker\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -563,7 +574,7 @@
           "Stadium",
           "World projection"
         ],
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: World projection\nMapping: World projection"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: World projection\nMapping: World projection"
       }
     },
     {
@@ -585,7 +596,7 @@
           "Physics: Concrete",
           "Stadium"
         ],
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes"
       }
     },
     {
@@ -605,12 +616,13 @@
         "catalog_id": "230e8191-891e-40a7-90e1-f7f5362ac3a9",
         "tags": [
           "Animation",
+          "Illuminated",
           "Physics: NotCollidable",
           "Stadium",
           "Vertex paint",
           "Vertex paint RGB"
         ],
-        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nSupports: Vertex paint (RGB), Animation"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nSupports: Vertex paint (RGB), Animation"
       }
     },
     {
@@ -635,7 +647,7 @@
           "Vertex paint RGB",
           "World projection"
         ],
-        "description": "Physics: Metal\nGameplay: None\nDecal: No\nSupports: Vertex paint (RGB), World projection\nMapping: World projection"
+        "description": "Physics: Metal\nHasBasematerial: No\nHasLightMap: Yes\nSupports: Vertex paint (RGB), World projection\nMapping: World projection"
       }
     },
     {
@@ -660,7 +672,7 @@
           "Vertex paint RGB",
           "World projection"
         ],
-        "description": "Physics: Metal\nGameplay: None\nDecal: No\nSupports: Vertex paint (RGB), World projection\nMapping: World projection"
+        "description": "Physics: Metal\nHasBasematerial: No\nHasLightMap: Yes\nSupports: Vertex paint (RGB), World projection\nMapping: World projection"
       }
     },
     {
@@ -683,7 +695,7 @@
           "Physics: Concrete",
           "Stadium"
         ],
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Game colorpicker"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Game colorpicker"
       }
     },
     {
@@ -707,7 +719,7 @@
           "Physics: Concrete"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: Turbo\nDecal: No\nMapping: BaseMaterial UV"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nGameplay: Turbo\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -731,7 +743,7 @@
           "Physics: Green"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Green\nGameplay: Turbo\nDecal: No\nMapping: BaseMaterial UV"
+        "description": "Physics: Green\nHasBasematerial: Yes\nHasLightMap: Yes\nGameplay: Turbo\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -755,7 +767,7 @@
           "Physics: RoadSynthetic"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: RoadSynthetic\nGameplay: Turbo\nDecal: No\nMapping: BaseMaterial UV"
+        "description": "Physics: RoadSynthetic\nHasBasematerial: Yes\nHasLightMap: Yes\nGameplay: Turbo\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -779,7 +791,7 @@
           "Physics: Concrete"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Invisible collision\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -803,7 +815,7 @@
           "Physics: Concrete"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Invisible collision\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -827,7 +839,7 @@
           "Physics: Concrete"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Invisible collision\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -851,7 +863,7 @@
           "Physics: Concrete"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Invisible collision\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -875,7 +887,7 @@
           "Physics: Concrete"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Invisible collision\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -899,7 +911,7 @@
           "Physics: Concrete"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Invisible collision\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -923,7 +935,7 @@
           "ShootMania"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Invisible collision\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -944,10 +956,11 @@
         "tags": [
           "Physics: Concrete",
           "Shader template",
-          "Techno3"
+          "Techno3",
+          "Two-sided"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nTwo-sided: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -971,7 +984,7 @@
           "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -995,7 +1008,7 @@
           "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -1019,7 +1032,7 @@
           "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -1043,7 +1056,7 @@
           "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -1067,7 +1080,7 @@
           "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -1091,7 +1104,7 @@
           "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -1115,7 +1128,7 @@
           "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -1135,11 +1148,12 @@
         "catalog_id": "85b2bc68-dfa6-5c2a-b042-957667445f50",
         "tags": [
           "Custom TIAdd",
+          "Illuminated",
           "Physics: NotCollidable",
           "Vehicles"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nAnimation: 64 frames / 0.5 s\nExport: Custom TIAdd; current Blendermania required"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nMapping: BaseMaterial UV\nAnimation: 64 frames / 0.5 s\nExport: Custom TIAdd; current Blendermania required"
       }
     },
     {
@@ -1159,10 +1173,11 @@
         "catalog_id": "587c9897-7576-4a57-9a9b-ca30b6567ea2",
         "tags": [
           "Animation",
+          "Illuminated",
           "Physics: NotCollidable",
           "Stadium"
         ],
-        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nSupports: Animation"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nSupports: Animation"
       }
     },
     {
@@ -1184,7 +1199,7 @@
           "Physics: Metal",
           "Stadium"
         ],
-        "description": "Physics: Metal\nGameplay: None\nDecal: No"
+        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes"
       }
     },
     {
@@ -1207,7 +1222,7 @@
           "Physics: Stone"
         ],
         "author": "Ubisoft Nadeo (source textures)",
-        "description": "Physics: Stone\nGameplay: None\nDecal: No"
+        "description": "Physics: Stone\nHasBasematerial: Yes\nHasLightMap: Yes"
       }
     },
     {
@@ -1230,7 +1245,7 @@
           "Physics: Rock"
         ],
         "author": "Ubisoft Nadeo (source textures)",
-        "description": "Physics: Rock\nGameplay: None\nDecal: No"
+        "description": "Physics: Rock\nHasBasematerial: Yes\nHasLightMap: Yes"
       }
     },
     {
@@ -1253,7 +1268,7 @@
           "Physics: Green",
           "Stadium"
         ],
-        "description": "Physics: Green\nGameplay: None\nDecal: Yes"
+        "description": "Physics: Green\nHasBasematerial: No\nHasLightMap: No\nDecal: Yes"
       }
     },
     {
@@ -1276,7 +1291,7 @@
           "Physics: MetalTrans",
           "Stadium"
         ],
-        "description": "Physics: MetalTrans\nGameplay: None\nDecal: Yes"
+        "description": "Physics: MetalTrans\nHasBasematerial: No\nHasLightMap: No\nDecal: Yes"
       }
     },
     {
@@ -1296,12 +1311,13 @@
         "catalog_id": "8d234412-69ec-4f4f-be3f-63986b0d241b",
         "tags": [
           "Animation",
+          "Illuminated",
           "Physics: NotCollidable",
           "Stadium",
           "Vertex paint",
           "Vertex paint RGB"
         ],
-        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nSupports: Vertex paint (RGB), Animation"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nSupports: Vertex paint (RGB), Animation"
       }
     },
     {
@@ -1323,7 +1339,7 @@
           "Physics: Metal",
           "Stadium"
         ],
-        "description": "Physics: Metal\nGameplay: None\nDecal: No"
+        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes"
       }
     },
     {
@@ -1342,11 +1358,12 @@
       "meta": {
         "catalog_id": "f8e02114-07fa-42a2-a58c-350bb6b25694",
         "tags": [
+          "Illuminated",
           "Moving-group flipbook",
           "Physics: Metal",
           "Stadium"
         ],
-        "description": "Physics: Metal\nGameplay: None\nDecal: No\nSupports: Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
+        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes\nIlluminated: Yes\nSupports: Moving-group flipbook\nMapping: BaseMaterial UV\nFlipbook: Light/screen image; configure moving-group animation"
       }
     },
     {
@@ -1370,7 +1387,7 @@
           "World projection"
         ],
         "author": "Ubisoft Nadeo (source textures)",
-        "description": "Physics: Rock\nGameplay: None\nDecal: No\nSupports: World projection\nMapping: World projection"
+        "description": "Physics: Rock\nHasBasematerial: No\nHasLightMap: Yes\nSupports: World projection\nMapping: World projection"
       }
     },
     {
@@ -1393,7 +1410,7 @@
           "Stadium",
           "World projection"
         ],
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: World projection\nMapping: World projection"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: World projection\nMapping: World projection"
       }
     },
     {
@@ -1416,7 +1433,7 @@
           "Stadium",
           "World projection"
         ],
-        "description": "Physics: Asphalt\nGameplay: None\nDecal: No\nSupports: World projection\nMapping: World projection"
+        "description": "Physics: Asphalt\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: World projection\nMapping: World projection"
       }
     },
     {
@@ -1439,7 +1456,7 @@
           "Stadium",
           "World projection"
         ],
-        "description": "Physics: Asphalt\nGameplay: None\nDecal: No\nSupports: World projection\nMapping: World projection"
+        "description": "Physics: Asphalt\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: World projection\nMapping: World projection"
       }
     },
     {
@@ -1463,7 +1480,7 @@
           "World projection"
         ],
         "author": "Ubisoft Nadeo (source textures)",
-        "description": "Physics: Sand\nGameplay: None\nDecal: No\nSupports: World projection\nMapping: World projection"
+        "description": "Physics: Sand\nHasBasematerial: No\nHasLightMap: Yes\nSupports: World projection\nMapping: World projection"
       }
     },
     {
@@ -1486,7 +1503,7 @@
           "Physics: Plastic",
           "Stadium"
         ],
-        "description": "Physics: Plastic\nGameplay: None\nDecal: No\nSupports: Game colorpicker"
+        "description": "Physics: Plastic\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Game colorpicker"
       }
     },
     {
@@ -1512,7 +1529,7 @@
           "Vertex paint",
           "Vertex paint Alpha"
         ],
-        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha), Game colorpicker"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nDecal: Yes\nSupports: Vertex paint (Alpha), Game colorpicker"
       }
     },
     {
@@ -1534,7 +1551,7 @@
           "Physics: Plastic",
           "Stadium"
         ],
-        "description": "Physics: Plastic\nGameplay: None\nDecal: No"
+        "description": "Physics: Plastic\nHasBasematerial: Yes\nHasLightMap: Yes"
       }
     },
     {
@@ -1556,7 +1573,7 @@
           "Physics: Plastic",
           "Stadium"
         ],
-        "description": "Physics: Plastic\nGameplay: None\nDecal: No"
+        "description": "Physics: Plastic\nHasBasematerial: Yes\nHasLightMap: Yes"
       }
     },
     {
@@ -1578,7 +1595,7 @@
           "Physics: Plastic",
           "Stadium"
         ],
-        "description": "Physics: Plastic\nGameplay: None\nDecal: No"
+        "description": "Physics: Plastic\nHasBasematerial: Yes\nHasLightMap: Yes"
       }
     },
     {
@@ -1600,7 +1617,7 @@
           "Physics: Plastic",
           "Stadium"
         ],
-        "description": "Physics: Plastic\nGameplay: None\nDecal: No"
+        "description": "Physics: Plastic\nHasBasematerial: Yes\nHasLightMap: Yes"
       }
     },
     {
@@ -1622,7 +1639,7 @@
           "Physics: Plastic",
           "Stadium"
         ],
-        "description": "Physics: Plastic\nGameplay: None\nDecal: No"
+        "description": "Physics: Plastic\nHasBasematerial: Yes\nHasLightMap: Yes"
       }
     },
     {
@@ -1644,7 +1661,7 @@
           "Physics: Plastic",
           "Stadium"
         ],
-        "description": "Physics: Plastic\nGameplay: None\nDecal: No"
+        "description": "Physics: Plastic\nHasBasematerial: Yes\nHasLightMap: Yes"
       }
     },
     {
@@ -1666,7 +1683,7 @@
           "Physics: Plastic",
           "Stadium"
         ],
-        "description": "Physics: Plastic\nGameplay: None\nDecal: No"
+        "description": "Physics: Plastic\nHasBasematerial: Yes\nHasLightMap: Yes"
       }
     },
     {
@@ -1688,7 +1705,7 @@
           "Physics: Metal",
           "Stadium256"
         ],
-        "description": "Physics: Metal\nGameplay: None\nDecal: No"
+        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes"
       }
     },
     {
@@ -1713,7 +1730,7 @@
           "Vertex paint RGB",
           "World projection"
         ],
-        "description": "Physics: Ice\nGameplay: None\nDecal: No\nSupports: Vertex paint (RGB), World projection\nMapping: World projection"
+        "description": "Physics: Ice\nHasBasematerial: No\nHasLightMap: Yes\nSupports: Vertex paint (RGB), World projection\nMapping: World projection"
       }
     },
     {
@@ -1732,12 +1749,13 @@
       "meta": {
         "catalog_id": "c898c0c9-c108-480d-9c15-582f8d769eb9",
         "tags": [
+          "Illuminated",
           "Physics: Concrete",
           "Stadium",
           "Vertex paint",
           "Vertex paint RGB"
         ],
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Vertex paint (RGB)"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nSupports: Vertex paint (RGB)"
       }
     },
     {
@@ -1762,7 +1780,7 @@
           "Vertex paint",
           "Vertex paint Alpha"
         ],
-        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha)"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nDecal: Yes\nSupports: Vertex paint (Alpha)"
       }
     },
     {
@@ -1784,7 +1802,7 @@
           "Physics: Concrete",
           "Stadium"
         ],
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes"
       }
     },
     {
@@ -1806,7 +1824,7 @@
           "Physics: MetalTrans",
           "Stadium"
         ],
-        "description": "Physics: MetalTrans\nGameplay: None\nDecal: No"
+        "description": "Physics: MetalTrans\nHasBasematerial: Yes\nHasLightMap: Yes"
       }
     },
     {
@@ -1831,7 +1849,7 @@
           "Vertex paint RGB",
           "World projection"
         ],
-        "description": "Physics: Plastic\nGameplay: None\nDecal: No\nSupports: Vertex paint (RGB), World projection\nMapping: World projection"
+        "description": "Physics: Plastic\nHasBasematerial: No\nHasLightMap: Yes\nSupports: Vertex paint (RGB), World projection\nMapping: World projection"
       }
     },
     {
@@ -1854,7 +1872,7 @@
           "Physics: Ice"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Ice\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
+        "description": "Physics: Ice\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -1877,7 +1895,7 @@
           "Physics: PlayerOnly"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: PlayerOnly\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
+        "description": "Physics: PlayerOnly\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -1900,7 +1918,7 @@
           "Physics: TechGround"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: TechGround\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
+        "description": "Physics: TechGround\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -1923,7 +1941,7 @@
           "Physics: TechSafe"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: TechSafe\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
+        "description": "Physics: TechSafe\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -1946,7 +1964,7 @@
           "Physics: NotCollidable"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -1970,7 +1988,7 @@
           "Physics: Concrete"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Invisible collision\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -1994,7 +2012,7 @@
           "Physics: Concrete"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Invisible collision\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2018,7 +2036,7 @@
           "Physics: Concrete"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Invisible collision\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2042,7 +2060,7 @@
           "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -2066,7 +2084,7 @@
           "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -2090,7 +2108,7 @@
           "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -2114,7 +2132,7 @@
           "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -2138,7 +2156,7 @@
           "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -2162,7 +2180,7 @@
           "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -2187,7 +2205,7 @@
           "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Invisible collision\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -2211,7 +2229,7 @@
           "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -2230,13 +2248,12 @@
       "meta": {
         "catalog_id": "db30dc3c-3db1-546c-9321-ccf0298568ac",
         "tags": [
-          "Decal",
           "Physics: Concrete",
           "Shader template",
           "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: Yes\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -2260,7 +2277,7 @@
           "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -2284,7 +2301,7 @@
           "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -2308,7 +2325,7 @@
           "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -2331,7 +2348,7 @@
           "Vehicles"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2354,7 +2371,7 @@
           "Physics: Metal",
           "Stadium"
         ],
-        "description": "Physics: Metal\nGameplay: None\nDecal: No\nSupports: Game colorpicker"
+        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Game colorpicker"
       }
     },
     {
@@ -2377,7 +2394,7 @@
           "Physics: Metal",
           "Stadium"
         ],
-        "description": "Physics: Metal\nGameplay: None\nDecal: No\nSupports: Game colorpicker"
+        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Game colorpicker"
       }
     },
     {
@@ -2400,7 +2417,7 @@
           "Physics: Metal",
           "Stadium"
         ],
-        "description": "Physics: Metal\nGameplay: None\nDecal: No\nSupports: Game colorpicker"
+        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Game colorpicker"
       }
     },
     {
@@ -2423,7 +2440,7 @@
           "Physics: Metal",
           "Stadium"
         ],
-        "description": "Physics: Metal\nGameplay: None\nDecal: No\nSupports: Game colorpicker"
+        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Game colorpicker"
       }
     },
     {
@@ -2443,12 +2460,13 @@
         "catalog_id": "ff553561-7969-4278-819b-889ed54cdc44",
         "tags": [
           "Animation",
+          "Illuminated",
           "Physics: NotCollidable",
           "Stadium",
           "Vertex paint",
           "Vertex paint RGB"
         ],
-        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nSupports: Vertex paint (RGB), Animation"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nSupports: Vertex paint (RGB), Animation"
       }
     },
     {
@@ -2471,7 +2489,7 @@
           "Stadium",
           "World projection"
         ],
-        "description": "Physics: Asphalt\nGameplay: None\nDecal: No\nSupports: World projection\nMapping: World projection"
+        "description": "Physics: Asphalt\nHasBasematerial: No\nHasLightMap: Yes\nSupports: World projection\nMapping: World projection"
       }
     },
     {
@@ -2494,7 +2512,7 @@
           "Stadium",
           "World projection"
         ],
-        "description": "Physics: Asphalt\nGameplay: None\nDecal: No\nSupports: World projection\nMapping: World projection"
+        "description": "Physics: Asphalt\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: World projection\nMapping: World projection"
       }
     },
     {
@@ -2519,7 +2537,7 @@
           "Vertex paint RGB",
           "World projection"
         ],
-        "description": "Physics: Dirt\nGameplay: None\nDecal: No\nSupports: Vertex paint (RGB), World projection\nMapping: World projection"
+        "description": "Physics: Dirt\nHasBasematerial: No\nHasLightMap: Yes\nSupports: Vertex paint (RGB), World projection\nMapping: World projection"
       }
     },
     {
@@ -2542,7 +2560,7 @@
           "Stadium",
           "World projection"
         ],
-        "description": "Physics: Dirt\nGameplay: None\nDecal: No\nSupports: World projection\nMapping: World projection"
+        "description": "Physics: Dirt\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: World projection\nMapping: World projection"
       }
     },
     {
@@ -2568,7 +2586,7 @@
           "Vertex paint Alpha",
           "World projection"
         ],
-        "description": "Physics: Dirt\nGameplay: None\nDecal: No\nSupports: Vertex paint (Alpha), World projection, Game colorpicker\nMapping: World projection"
+        "description": "Physics: Dirt\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Vertex paint (Alpha), World projection, Game colorpicker\nMapping: World projection"
       }
     },
     {
@@ -2594,7 +2612,7 @@
           "Vertex paint Alpha",
           "World projection"
         ],
-        "description": "Physics: Dirt\nGameplay: None\nDecal: No\nSupports: Vertex paint (Alpha), World projection, Game colorpicker\nMapping: World projection"
+        "description": "Physics: Dirt\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Vertex paint (Alpha), World projection, Game colorpicker\nMapping: World projection"
       }
     },
     {
@@ -2619,7 +2637,7 @@
           "Vertex paint RGB",
           "World projection"
         ],
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Vertex paint (RGB), World projection\nMapping: World projection"
+        "description": "Physics: Concrete\nHasBasematerial: No\nHasLightMap: Yes\nSupports: Vertex paint (RGB), World projection\nMapping: World projection"
       }
     },
     {
@@ -2643,7 +2661,7 @@
           "World projection"
         ],
         "author": "Ubisoft Nadeo (source textures)",
-        "description": "Physics: Grass\nGameplay: None\nDecal: No\nSupports: World projection\nMapping: World projection"
+        "description": "Physics: Grass\nHasBasematerial: No\nHasLightMap: Yes\nSupports: World projection\nMapping: World projection"
       }
     },
     {
@@ -2665,7 +2683,7 @@
           "Physics: Asphalt",
           "Stadium256"
         ],
-        "description": "Physics: Asphalt\nGameplay: None\nDecal: No"
+        "description": "Physics: Asphalt\nHasBasematerial: Yes\nHasLightMap: Yes"
       }
     },
     {
@@ -2687,7 +2705,7 @@
           "Physics: Asphalt",
           "Stadium256"
         ],
-        "description": "Physics: Asphalt\nGameplay: None\nDecal: No"
+        "description": "Physics: Asphalt\nHasBasematerial: Yes\nHasLightMap: Yes"
       }
     },
     {
@@ -2712,7 +2730,7 @@
           "Vertex paint RGB",
           "World projection"
         ],
-        "description": "Physics: Plastic\nGameplay: None\nDecal: No\nSupports: Vertex paint (RGB), World projection\nMapping: World projection"
+        "description": "Physics: Plastic\nHasBasematerial: No\nHasLightMap: Yes\nSupports: Vertex paint (RGB), World projection\nMapping: World projection"
       }
     },
     {
@@ -2738,7 +2756,7 @@
           "Vertex paint",
           "Vertex paint Alpha"
         ],
-        "description": "Physics: NotCollidable\nGameplay: None\nDecal: Yes\nSupports: Vertex paint (Alpha), Game colorpicker"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nDecal: Yes\nSupports: Vertex paint (Alpha), Game colorpicker"
       }
     },
     {
@@ -2761,7 +2779,7 @@
           "Physics: Concrete"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2784,7 +2802,7 @@
           "Physics: NotCollidable"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2807,7 +2825,7 @@
           "Physics: NotCollidable"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2831,7 +2849,7 @@
           "Physics: Concrete"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Invisible collision\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2855,7 +2873,7 @@
           "Physics: Concrete"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Invisible collision\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2878,7 +2896,7 @@
           "Physics: NotCollidable"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2901,7 +2919,7 @@
           "Physics: NotCollidable"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: NotCollidable\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2925,7 +2943,7 @@
           "Physics: Concrete"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Invisible collision\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2949,7 +2967,7 @@
           "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -2970,10 +2988,11 @@
         "tags": [
           "Physics: Concrete",
           "Shader template",
-          "Techno3"
+          "Techno3",
+          "Two-sided"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nTwo-sided: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -2997,7 +3016,7 @@
           "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV\nType: Shader template"
       }
     },
     {
@@ -3022,136 +3041,136 @@
           "Techno3"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Physics: Concrete\nGameplay: None\nDecal: No\nSupports: Invisible collision\nMapping: BaseMaterial UV\nType: Shader template"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Invisible collision\nMapping: BaseMaterial UV\nType: Shader template"
       }
     }
   ],
   "files": [
     {
       "path": "materials/bundle-0036.blend",
-      "size_in_bytes": 5006360,
-      "hash": "SHA256:71144df050cfeae0af1afa298c8efe987b9a69311c7c011ecad768e5cbc54108",
+      "size_in_bytes": 5006156,
+      "hash": "SHA256:d9f0fad8c3e89ff2c099b88b833fafb4582a7857382b77a8348e104d6b13789e",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0036.71144df050cfeae0.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0036.d9f0fad8c3e89ff2.blend"
     },
     {
       "path": "materials/bundle-0037.blend",
-      "size_in_bytes": 3268250,
-      "hash": "SHA256:d0d92ee3349a4466f92422d59b32e70e0095fd19d0cf9d6ed10c5fec01665681",
+      "size_in_bytes": 3268284,
+      "hash": "SHA256:ed047b50bb0629e08bb21d09b60d53f7c0205e3976b26180cb04245baaaf0a14",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0037.d0d92ee3349a4466.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0037.ed047b50bb0629e0.blend"
     },
     {
       "path": "materials/bundle-0038.blend",
-      "size_in_bytes": 9133923,
-      "hash": "SHA256:2442eacbc5badaaa4fd1d046d816e8a6d2f992f1927b34a95eb0fd579739fe12",
+      "size_in_bytes": 9133162,
+      "hash": "SHA256:ebe111882dfb37188e362835029e330e7c36d662a7c7965ae9f4d47d0b9468e7",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0038.2442eacbc5badaaa.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0038.ebe111882dfb3718.blend"
     },
     {
       "path": "materials/bundle-0039.blend",
-      "size_in_bytes": 8784946,
-      "hash": "SHA256:041d0fe979ef5d96bcebfdff11ed319cdf10bba90b3a9d6ac631a58dc6ad69bb",
+      "size_in_bytes": 8783715,
+      "hash": "SHA256:229c3efac890d2167b520256e3935609d41a0a77c2bc71b6db785c38a52e17cb",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0039.041d0fe979ef5d96.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0039.229c3efac890d216.blend"
     },
     {
       "path": "materials/bundle-0040.blend",
-      "size_in_bytes": 39195077,
-      "hash": "SHA256:4f8aafb3fdceffc0903edf8fdffb186eacc6cbac49cc532d62043e46cabee782",
+      "size_in_bytes": 39195781,
+      "hash": "SHA256:ba56d965fb233ef8705ea42d1f82e4df63fb75400d7c0aad67e9418e27de0d2a",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0040.4f8aafb3fdceffc0.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0040.ba56d965fb233ef8.blend"
     },
     {
       "path": "materials/bundle-0041.blend",
-      "size_in_bytes": 31260184,
-      "hash": "SHA256:bff6df97a17a5204ea095504687c59658c385dad4c9325597580e31b917928a6",
+      "size_in_bytes": 31258357,
+      "hash": "SHA256:81ebd55cfad7fbdbe424476ac8f6185202d315d1b94ec9b6438cf627373c3904",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0041.bff6df97a17a5204.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0041.81ebd55cfad7fbdb.blend"
     },
     {
       "path": "materials/bundle-0042.blend",
-      "size_in_bytes": 29479033,
-      "hash": "SHA256:ed5b19928f357dc39b7cf76906de891b33ae1934b23ec43535c60642298291e3",
+      "size_in_bytes": 29476872,
+      "hash": "SHA256:cbe447d6e0d2a9c6d82515ca1b32357b0b1be49c54d4c85272e53b6aaefe4a8f",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0042.ed5b19928f357dc3.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0042.cbe447d6e0d2a9c6.blend"
     },
     {
       "path": "materials/bundle-0043.blend",
-      "size_in_bytes": 5777854,
-      "hash": "SHA256:946a9b0a330709020da8f2f506b96b6888faf2dcf28d889c91728d11ed6b906f",
+      "size_in_bytes": 5777898,
+      "hash": "SHA256:133add82803741902baf2d57923b5a733a88c200ae882dfa9d27fc1c98e17bb8",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0043.946a9b0a33070902.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0043.133add8280374190.blend"
     },
     {
       "path": "materials/bundle-0044.blend",
-      "size_in_bytes": 279431,
-      "hash": "SHA256:1411fa0bc4f50397269cd767004f95f89ec1d8cd3fe33db79e64462993da0a6d",
+      "size_in_bytes": 279467,
+      "hash": "SHA256:0d345c2694cd129d2fa3ff4e4b369ad50ac70cd303ac9c5e6b19963bb30ea680",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0044.1411fa0bc4f50397.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0044.0d345c2694cd129d.blend"
     },
     {
       "path": "materials/bundle-0045.blend",
-      "size_in_bytes": 1106904,
-      "hash": "SHA256:578d5e1f317460cca15b386200ba0fd98a8d0da129fd15c89551053e1a358d5d",
+      "size_in_bytes": 1106986,
+      "hash": "SHA256:13fcb0e06cfe070ab0e36032c7f22ac493384e03b6087ef03dcc28d1f013f99f",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0045.578d5e1f317460cc.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0045.13fcb0e06cfe070a.blend"
     },
     {
       "path": "materials/bundle-0046.blend",
-      "size_in_bytes": 620010,
-      "hash": "SHA256:a919f23ccb51e500fa7d71e81aed3b7ae0b5111eaaa64f54a45abe816b53ccd6",
+      "size_in_bytes": 619916,
+      "hash": "SHA256:5113ba337bde57135e39c55d23a5058ddc7d88d08d980b500a1cac7d64156f9e",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0046.a919f23ccb51e500.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0046.5113ba337bde5713.blend"
     },
     {
       "path": "materials/bundle-0047.blend",
-      "size_in_bytes": 4643316,
-      "hash": "SHA256:666ee82a4c2fbdd3a5b9c5e1e336fe712cfd9bfd73e2736cb94ff09521a10348",
+      "size_in_bytes": 4643855,
+      "hash": "SHA256:1b468a20360826db8e82552b860cb1bb0e2bd0c0164ab937dd1624d3c5c67d57",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0047.666ee82a4c2fbdd3.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0047.1b468a20360826db.blend"
     },
     {
       "path": "materials/bundle-0048.blend",
-      "size_in_bytes": 11892916,
-      "hash": "SHA256:4069679c5d2c42cd154fa5f7f9f7d29b3c3829cbd55cae1c9f30df4d1492a366",
+      "size_in_bytes": 11891562,
+      "hash": "SHA256:2fb713903952bd31d04af254168347303f6e45636168511f3e8f9686b83dade6",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0048.4069679c5d2c42cd.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0048.2fb713903952bd31.blend"
     },
     {
       "path": "materials/bundle-0049.blend",
-      "size_in_bytes": 157682636,
-      "hash": "SHA256:c61ac9ec1a9fb7ec38a8e818b058e160b533f047e472357656d30263aa73a968",
+      "size_in_bytes": 157686140,
+      "hash": "SHA256:6afa4f1da6c2325a80183a7aae79b8fa757e6e298a7cd3307d9c11cb018a9014",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0049.c61ac9ec1a9fb7ec.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0049.6afa4f1da6c2325a.blend"
     },
     {
       "path": "materials/bundle-0050.blend",
-      "size_in_bytes": 3879017,
-      "hash": "SHA256:4cc4e13418ca9f76419a83d911a45b6e021bb3c4a0d2e9b9c9f9260e3f1ed5a9",
+      "size_in_bytes": 3878774,
+      "hash": "SHA256:47fa30ecaad961193171e8e7dea0543d7bc54e50e1fe37ca63a4dd2e6356c71b",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0050.4cc4e13418ca9f76.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0050.47fa30ecaad96119.blend"
     },
     {
       "path": "materials/bundle-0051.blend",
-      "size_in_bytes": 10844203,
-      "hash": "SHA256:541208c06f760da753db3a2708b1e46c74131b1f45a05d65371991a24dc58a2f",
+      "size_in_bytes": 10844364,
+      "hash": "SHA256:4815d4c4b7c3dab2ff4029656a4ed144554479389cfd904cd690fd4ed60f00ee",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0051.541208c06f760da7.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0051.4815d4c4b7c3dab2.blend"
     },
     {
       "path": "materials/bundle-0052.blend",
-      "size_in_bytes": 2751078,
-      "hash": "SHA256:fb3177466d034ac6220c68bb66f6a46be3d796378187eb013faf0de5b93991b9",
+      "size_in_bytes": 2751085,
+      "hash": "SHA256:539bc8fb42757405b6edd217a364cb3dc36cc14b2f342c2f48dca3982f7948b6",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0052.fb3177466d034ac6.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0052.539bc8fb42757405.blend"
     },
     {
       "path": "materials/bundle-0053.blend",
-      "size_in_bytes": 3929012,
-      "hash": "SHA256:c7d55e30a3986eb5b87d9536ebf5921d0c7b0fc18b5b51e4b354ef5b9305a18a",
+      "size_in_bytes": 3929504,
+      "hash": "SHA256:8e5ac6877d68dca011ca68cd9a0127ad67b4e5fdbf56019ee61ad0ebb3c70cb9",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0053.c7d55e30a3986eb5.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0053.8e5ac6877d68dca0.blend"
     }
   ]
 }
