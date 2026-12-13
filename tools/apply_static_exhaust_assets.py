@@ -26,6 +26,7 @@ def main():
   native='Vehicles/Media/Material/'+suffix;im=next(n.image for n in m.node_tree.nodes if n.type=='TEX_IMAGE' and n.image and n.image.name==texture)
   if not im.packed_file:
    assert Path(bpy.path.abspath(im.filepath)).is_file();im.pack()
+  im.filepath='//Textures/Exhaust/'+texture;clean_packed_paths(im)
   carrier=bpy.data.materials.new('TM internal exhaust image - '+suffix);carrier.use_fake_user=True;cp=carrier.tm_asset_properties;cp.is_asset=True;cp.asset_type='IMAGE';cp.image=im;cp.game_path='Vehicles/Media/Texture/Image/'+texture
   m.link='';m.baseTexture='';m.model='TIAdd';m.gameType='Trackmania2020';m.isLibraryMaterial=False;m.useColor=False;m.usePhysicsId=True;m.physicsId='NotCollidable';m.useGameplayId=True;m.gameplayId='None'
   p=m.tm_asset_properties;p.is_asset=True;p.asset_type='CUSTOMMATERIAL';cm=p.custom_material;cm.model='TIAdd';cm.surface_material='NotCollidable';cm.gameplay_effect='None';cm.selfillum_image=carrier;cm.selfillum_scale=strength;cm.uv_anims.clear();anim=cm.uv_anims.add();anim.layer='SelfIllum';anim.anim_type='TransSubTexture';anim.period=.5;anim.input_val='GameTime';anim.frame_count=64;anim.frames_x=16;anim.frames_y=4

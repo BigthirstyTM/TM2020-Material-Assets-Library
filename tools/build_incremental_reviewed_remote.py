@@ -77,6 +77,12 @@ for bundle in report['bundles']:
             (out/'neighbour-expected.json').write_text((ref/row['contract_path']).read_text())
             raise AssertionError(('Unexpected bundled neighbour change',m.name))
         (out/row['contract_path']).write_text(json.dumps(data));row['fingerprint']=sig;contracts[row['id']]=sig
+    # Custom image assets can be referenced through material properties without
+    # appearing in a shader node. Sanitize their packed paths as well.
+    for image in bpy.data.images:
+        if image.packed_file:
+            image.filepath=clean(image.filepath)
+            clean_packed_paths(image)
     pending=dest.with_suffix('.pending.blend');bpy.data.libraries.write(str(pending),{bpy.data.materials[r['name']] for r in members},path_remap='NONE',fake_user=True,compress=True);pending.replace(dest)
     digest=sha(dest);size=dest.stat().st_size;bundle.update(sha256=digest,bytes=size,fingerprint=fingerprint(contracts))
     for row in members:row.update(sha256=digest,bytes=size)
