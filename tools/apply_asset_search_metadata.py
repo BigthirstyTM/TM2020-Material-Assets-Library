@@ -4,7 +4,7 @@ from pathlib import Path
 import bpy
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from apply_shader_fidelity import identity, graph, sha
-from asset_search_metadata import metadata, BADGE_TAGS
+from asset_search_metadata import metadata, BADGE_TAGS, MATERIAL_INFO
 
 p = argparse.ArgumentParser()
 for key in ('installation', 'output'):
@@ -14,6 +14,7 @@ a = p.parse_args(sys.argv[sys.argv.index('--') + 1:])
 out = a.output.resolve(); out.mkdir(parents=True, exist_ok=True)
 receipt = json.loads(a.installation.read_text()); source = Path(receipt['installed'])
 assert sha(source) == receipt['sha256']
+assert sha(source.parent / 'MaterialLib.txt') == MATERIAL_INFO['materiallib_sha256'], 'Re-audit UV fields after changing MaterialLib'
 inventory = {r['name']: r for r in json.loads((Path(__file__).resolve().parents[1] / 'data/source-materials.json').read_text(encoding='utf-8'))['materials']}
 bpy.ops.wm.open_mainfile(filepath=str(source), load_ui=False)
 def assets():
@@ -72,7 +73,7 @@ if a.install:
         verify(source)
     except BaseException:
         shutil.copy2(backup / source.name, source); raise
-    (out / 'installation.json').write_text(json.dumps(dict(revision='2026.12.13-badge-search-tooltips-1',
+    (out / 'installation.json').write_text(json.dumps(dict(revision='2026.12.13-material-info-2',
         installed=str(source), sha256=sha(source), previous_sha256=receipt['sha256'], backup=str(backup),
         offline_packages_changed=False, verification=proof), indent=2))
 print('ASSET_SEARCH_METADATA_VERIFIED', len(expected), flush=True)

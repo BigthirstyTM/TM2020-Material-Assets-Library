@@ -5,6 +5,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BADGES = json.loads((ROOT / 'data/badge-search-tags.json').read_text(encoding='utf-8'))
 BADGE_TAGS = {r['badge']: r['tag'] for r in BADGES['badges']}
+MATERIAL_INFO = json.loads((ROOT / 'data/material-feature-tags.json').read_text(encoding='utf-8'))
+FEATURES = MATERIAL_INFO['materials']
 
 
 def metadata(name, props, inventory, kind='MATERIAL'):
@@ -27,19 +29,30 @@ def metadata(name, props, inventory, kind='MATERIAL'):
         gameplay = gameplay or props.get('tm_collision_source_gameplay') or props.get('tm_source_gameplay')
     physics = physics or 'Not specified'
     gameplay = gameplay or 'None'
-    lines = ['Physics: ' + physics, 'Gameplay: ' + gameplay]
-    tags.add('Physics: ' + physics)
+    if inventory.get('name') and name not in FEATURES:
+        raise ValueError(('Missing audited material fields', name))
+    features = FEATURES.get(name, {})
+    lines = ['Physics: ' + physics,
+             'HasBasematerial: ' + ('Yes' if features.get('has_basematerial') else 'No'),
+             'HasLightMap: ' + ('Yes' if features.get('has_lightmap') else 'No')]
+    if physics != 'Not specified':
+        tags.add('Physics: ' + physics)
     if gameplay != 'None':
+        lines.append('Gameplay: ' + gameplay)
         tags.add('Gameplay: ' + gameplay)
     native = (inventory.get('native_link') or '').replace('\\', '/')
     shader = props.get('tm_exact_shader_resource', '')
     if effective.get('type') == 'Custom':
         shader = effective['model']
     native_name = native.rsplit('/', 1)[-1]
-    decal = 'decal' in native_name.lower() or 'decal' in shader.lower().replace('afterdecals', '')
-    lines.append('Decal: ' + ('Yes' if decal else 'No' if native or shader else 'Not specified'))
+    decal = 'decal' in native_name.lower().replace('afterdecals', '') or 'decal' in shader.lower().replace('afterdecals', '')
     if decal:
+        lines.append('Decal: Yes')
         tags.add('Decal')
+    for key, label in [('illuminated', 'Illuminated'), ('two_sided', 'Two-sided')]:
+        if features.get(key):
+            lines.append(label + ': Yes')
+            tags.add(label)
     supports = []
     if 'vertex_paint' in badges:
         channel = str(props.get('tm_vertex_paint_channels', '')).strip()
@@ -71,7 +84,7 @@ def metadata(name, props, inventory, kind='MATERIAL'):
         lines.append('Export: Custom ' + effective['model'] + '; current Blendermania required')
         tags.add('Custom ' + effective['model'])
     if name.endswith('ParticleExhaustCenter_asset'):
-        lines.append('Effect: Static glow; no particle emitter or billboarding')
+        lines.append('Effect: Static glow on mesh')
     if inventory.get('preview_only'):
         lines.append('Availability: Preview only')
         tags.add('Preview only')

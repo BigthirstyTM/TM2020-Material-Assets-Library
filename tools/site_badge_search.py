@@ -3,9 +3,18 @@ import html, json, re
 from pathlib import Path
 from asset_search_metadata import BADGES, BADGE_TAGS
 
+TOOLTIP_EXAMPLE = '''Physics: Grass
+HasBasematerial: Yes
+HasLightMap: Yes
+Supports: Vertex paint (Alpha), World projection
+Mapping: World projection'''
+TOOLTIP_GUIDE = 'Physics, HasBasematerial and HasLightMap are always shown. Other properties appear only when applicable: Decal: Yes, an assigned Gameplay ID, supported features and relevant mapping or animation setup. Search <code>Illuminated</code> for documented emissive/additive materials (including TriggerFX), or <code>Two-sided</code> for materials with confirmed native double-sided rendering. Emissive surfaces do not imply a separate scene light. Two-sided is not inferred from Blender backface-culling defaults. Badges describe features; a flipbook badge requires a configured moving-group animation.'
+
 
 def decorate(page, counts=None):
     if 'id="badge-search-tags"' in page:
+        page = re.sub(r'<pre class="tooltip-example">.*?</pre>', '<pre class="tooltip-example">' + TOOLTIP_EXAMPLE + '</pre>', page, flags=re.S)
+        page = re.sub(r'<p>Hover a material for compact Physics,.*?</p>', '<p>' + TOOLTIP_GUIDE + '</p>', page, flags=re.S)
         return page
     def card(match):
         fragment = match.group()
@@ -33,6 +42,8 @@ Mapping: World projection</pre><p class="meta">Update the extension and Refresh 
     anchor = '</section>'
     start = page.index('<section aria-labelledby="badges-heading">')
     end = page.index(anchor, start) + len(anchor)
+    section = re.sub(r'<pre class="tooltip-example">.*?</pre>', '<pre class="tooltip-example">' + TOOLTIP_EXAMPLE + '</pre>', section, flags=re.S)
+    section = re.sub(r'<p>Hover a material for compact Physics,.*?</p>', '<p>' + TOOLTIP_GUIDE + '</p>', section, flags=re.S)
     page = page[:end] + section + page[end:]
     css = '<style id="badge-search-style">.badge-search{margin-top:12px!important}.badge-search code{font-size:.78rem;overflow-wrap:anywhere}.badge-filter-table{width:100%;border-collapse:collapse;font-size:.9rem}.badge-filter-table th,.badge-filter-table td{text-align:left;vertical-align:top;border-bottom:1px solid #35434f;padding:10px 8px;overflow-wrap:anywhere}.badge-filter-table code{white-space:normal}.tooltip-example{background:#202a33;border:1px solid #35434f;border-radius:8px;padding:18px;white-space:pre-wrap;font-size:.9rem}</style>'
     return page.replace('</head>', css + '</head>', 1)
