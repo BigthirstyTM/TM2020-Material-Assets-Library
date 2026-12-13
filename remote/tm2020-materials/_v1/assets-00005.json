@@ -3603,24 +3603,25 @@
       "meta": {
         "catalog_id": "85b2bc68-dfa6-5c2a-b042-957667445f50",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Vehicles",
-          "Effects",
-          "Runtime unverified",
-          "source_data_only",
           "Collision shape present",
-          "Physics: Concrete",
           "Collision: present in file",
-          "Group load cycle captured",
-          "Preview: Source texture",
+          "Effects",
+          "Evidence: Historical file check",
+          "Experimental",
           "Export: Native binding",
+          "Group load cycle captured",
+          "Physics: Concrete",
+          "Preview: Source texture",
+          "Runtime unverified",
+          "Static TIAdd",
+          "Trackmania2020",
           "Usage: BaseMaterial UV",
           "Usage: UV Reference",
-          "Evidence: Historical file check"
+          "Vehicles",
+          "source_data_only"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial. | UV Reference Switch: 1 = source reference, 0 = original shader. Reference mode is not proof of native mapping."
+        "description": "Use BaseMaterial UVs. | Static TIAdd adaptation using original game image Vehicles/Media/Texture/Image/Sparkle.dds. | Static sparkle on the authored mesh; no particle emitter, lifetime or automatic camera-facing billboarding. | Requires current Blendermania custom-material export. Download a fresh material copy and re-export existing items. | Per-variant game validation pending; vehicle/particle runtime inputs and SoftDepth are not reproduced."
       }
     },
     {
@@ -4184,10 +4185,10 @@
     },
     {
       "path": "materials/bundle-0086.blend",
-      "size_in_bytes": 2360559,
-      "hash": "SHA256:4c0f293e2dcd6f221ff7fb97f2450c55e3c1f1691c6f0411212e4f235214d05d",
+      "size_in_bytes": 2325114,
+      "hash": "SHA256:2e79991611385aca8d0dea4786cb54b6786033afc8de5fbb879f72da61bad590",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0086.4c0f293e2dcd6f22.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0086.2e79991611385aca.blend"
     },
     {
       "path": "materials/bundle-0087.blend",
@@ -4233,10 +4234,10 @@
     },
     {
       "path": "materials/bundle-0093.blend",
-      "size_in_bytes": 2951944,
-      "hash": "SHA256:a1537786b3e772fb8a2410f09ac363c84f985dfe8e3ba26f53e4153a7e487adb",
+      "size_in_bytes": 2963727,
+      "hash": "SHA256:846501a25cb8820c5c1a2a620bf3d55e5cf985b38113346950fa551d5e273c72",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0093.a1537786b3e772fb.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0093.846501a25cb8820c.blend"
     }
   ]
 }

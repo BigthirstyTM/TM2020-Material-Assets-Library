@@ -1628,14 +1628,15 @@
         "catalog_id": "102a5d56-8bfe-4677-9e2e-397814704e5a",
         "tags": [
           "Effect: Timeline animation",
+          "Evidence: Export readback inconclusive",
+          "Export: Native binding",
           "Physics: MetalTrans",
           "Preview: Animation source frame",
-          "Export: Native binding",
-          "Usage: Animation",
+          "Static TIAdd",
           "Usage: Additive",
-          "Evidence: Export readback inconclusive"
+          "Usage: Animation"
         ],
-        "description": "Native binding established | Preview: Animation source frame | Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender. | Transparent plus emission; black adds no light. Native soft-depth and exact game tonemapping remain approximate. | Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass."
+        "description": "Use BaseMaterial UVs. | Static TIAdd adaptation using original game image Stadium/Media/Texture/Image/ItemTorchFlame_I.dds. | 64 frames, 3 seconds GameTime. | Requires current Blendermania custom-material export. Download a fresh material copy and re-export existing items. | Per-variant game validation pending; vehicle/particle runtime inputs and SoftDepth are not reproduced."
       }
     },
     {
@@ -4133,10 +4134,10 @@
     },
     {
       "path": "materials/bundle-0060.blend",
-      "size_in_bytes": 6025676,
-      "hash": "SHA256:7789252b39ebdfe5988703b0d915124d8b3aa6bff884ee58cf8bf8edf71ec245",
+      "size_in_bytes": 6030770,
+      "hash": "SHA256:877e4869138d42d4fb5b1fbd587dc8e0f30e229c43da49c0eba42cba7d9a06e3",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0060.7789252b39ebdfe5.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0060.877e4869138d42d4.blend"
     },
     {
       "path": "materials/bundle-0061.blend",

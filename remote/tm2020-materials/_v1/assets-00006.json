@@ -779,24 +779,25 @@
       "meta": {
         "catalog_id": "85b2bc68-dfa6-5c2a-b042-957667445f50",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Vehicles",
-          "Effects",
-          "Runtime unverified",
-          "source_texture_adapter",
           "Collision shape present",
-          "Physics: NotCollidable",
           "Collision: NotCollidable",
-          "Group load failure unresolved",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
+          "Effects",
+          "Evidence: Group load unresolved",
           "Evidence: Historical file check",
-          "Evidence: Group load unresolved"
+          "Experimental",
+          "Export: Native binding",
+          "Group load failure unresolved",
+          "Physics: NotCollidable",
+          "Preview: Source texture",
+          "Runtime unverified",
+          "Static TIAdd",
+          "Trackmania2020",
+          "Usage: BaseMaterial UV",
+          "Vehicles",
+          "source_texture_adapter"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial. | Associated historical load failure needs individual isolation; group evidence does not identify a culprit or prove this material unsafe."
+        "description": "Use BaseMaterial UVs. | Static TIAdd adaptation using original game image Vehicles/Media/Texture/Image/AnimBoost_Turbo2_D.dds. | 64 frames, 0.5 seconds GameTime. | Requires current Blendermania custom-material export. Download a fresh material copy and re-export existing items. | Per-variant game validation pending; vehicle/particle runtime inputs and SoftDepth are not reproduced."
       }
     },
     {
@@ -815,24 +816,25 @@
       "meta": {
         "catalog_id": "85b2bc68-dfa6-5c2a-b042-957667445f50",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Vehicles",
-          "Effects",
-          "Runtime unverified",
-          "source_texture_adapter",
           "Collision shape present",
-          "Physics: NotCollidable",
           "Collision: NotCollidable",
-          "Group load failure unresolved",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
+          "Effects",
+          "Evidence: Group load unresolved",
           "Evidence: Historical file check",
-          "Evidence: Group load unresolved"
+          "Experimental",
+          "Export: Native binding",
+          "Group load failure unresolved",
+          "Physics: NotCollidable",
+          "Preview: Source texture",
+          "Runtime unverified",
+          "Static TIAdd",
+          "Trackmania2020",
+          "Usage: BaseMaterial UV",
+          "Vehicles",
+          "source_texture_adapter"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial. | Associated historical load failure needs individual isolation; group evidence does not identify a culprit or prove this material unsafe."
+        "description": "Use BaseMaterial UVs. | Static TIAdd adaptation using original game image Vehicles/Media/Texture/Image/AnimBoost_TurboRoulette2_D.dds. | 64 frames, 0.5 seconds GameTime. | Requires current Blendermania custom-material export. Download a fresh material copy and re-export existing items. | Per-variant game validation pending; vehicle/particle runtime inputs and SoftDepth are not reproduced."
       }
     },
     {
@@ -851,24 +853,25 @@
       "meta": {
         "catalog_id": "85b2bc68-dfa6-5c2a-b042-957667445f50",
         "tags": [
-          "Trackmania2020",
-          "Experimental",
-          "Vehicles",
-          "Effects",
-          "Runtime unverified",
-          "source_texture_adapter",
           "Collision shape present",
-          "Physics: NotCollidable",
           "Collision: NotCollidable",
-          "Group load failure unresolved",
-          "Preview: Source texture",
-          "Export: Native binding",
-          "Usage: BaseMaterial UV",
+          "Effects",
+          "Evidence: Group load unresolved",
           "Evidence: Historical file check",
-          "Evidence: Group load unresolved"
+          "Experimental",
+          "Export: Native binding",
+          "Group load failure unresolved",
+          "Physics: NotCollidable",
+          "Preview: Source texture",
+          "Runtime unverified",
+          "Static TIAdd",
+          "Trackmania2020",
+          "Usage: BaseMaterial UV",
+          "Vehicles",
+          "source_texture_adapter"
         ],
         "author": "Ubisoft Nadeo (native source)",
-        "description": "Native binding established | Preview: Source texture | Use a UV map named BaseMaterial. | Associated historical load failure needs individual isolation; group evidence does not identify a culprit or prove this material unsafe."
+        "description": "Use BaseMaterial UVs. | Static TIAdd adaptation using original game image Vehicles/Media/Texture/Image/AnimBoost_TurboRoulette3_D.dds. | 64 frames, 0.5 seconds GameTime. | Requires current Blendermania custom-material export. Download a fresh material copy and re-export existing items. | Per-variant game validation pending; vehicle/particle runtime inputs and SoftDepth are not reproduced."
       }
     },
     {
@@ -3466,10 +3469,10 @@
   "files": [
     {
       "path": "materials/bundle-0093.blend",
-      "size_in_bytes": 2951944,
-      "hash": "SHA256:a1537786b3e772fb8a2410f09ac363c84f985dfe8e3ba26f53e4153a7e487adb",
+      "size_in_bytes": 2963727,
+      "hash": "SHA256:846501a25cb8820c5c1a2a620bf3d55e5cf985b38113346950fa551d5e273c72",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0093.a1537786b3e772fb.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0093.846501a25cb8820c.blend"
     },
     {
       "path": "materials/bundle-0094.blend",
