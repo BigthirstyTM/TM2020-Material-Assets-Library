@@ -17164,18 +17164,30 @@
     {
       "id": "mat-16030909497991fbbb64a9d8",
       "name": "TM_Experimental_Vehicles_ExhaustBoost_asset",
-      "preview_type": "Source texture",
+      "preview_type": "Animated static TIAdd",
       "usage": [
-        "Use a UV map named BaseMaterial.",
-        "Associated historical load failure needs individual isolation; group evidence does not identify a culprit or prove this material unsafe."
+        "Use BaseMaterial UVs.",
+        "Static TIAdd adaptation using the original game image and a 64-frame 16x4 flipbook (0.5 seconds).",
+        "Requires Blendermania custom-material export support. Re-download, append a fresh material and re-export existing items.",
+        "ExhaustFlame2 adaptation confirmed by user to survive editor use; Boost/Nitro share the same native shader/function but need individual runtime visual confirmation."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Static TIAdd"
       ],
       "native_link": "Vehicles\\Media\\Material\\ExhaustBoost",
       "catalog": "Trackmania2020/07 Experimental/Vehicles/Not yet tested/Effects",
       "effective": {
-        "link": "Experimental_Vehicles_ExhaustBoost"
+        "type": "Custom",
+        "model": "TIAdd",
+        "link": "",
+        "image": "Vehicles/Media/Texture/Image/AnimBoost_D.dds",
+        "selfillum_scale": 3,
+        "frames": 64,
+        "frames_x": 16,
+        "frames_y": 4,
+        "period": 0.5,
+        "input": "GameTime"
       },
       "collision": {
         "physics": "NotCollidable",
@@ -17197,18 +17209,30 @@
     {
       "id": "mat-e90e7bbd0e4ea2de9799dbef",
       "name": "TM_Experimental_Vehicles_ExhaustFlame2_asset",
-      "preview_type": "Source texture",
+      "preview_type": "Animated static TIAdd",
       "usage": [
-        "Use a UV map named BaseMaterial.",
-        "Associated historical load failure needs individual isolation; group evidence does not identify a culprit or prove this material unsafe."
+        "Use BaseMaterial UVs.",
+        "Static TIAdd adaptation using the original game image and a 64-frame 16x4 flipbook (0.5 seconds).",
+        "Requires Blendermania custom-material export support. Re-download, append a fresh material and re-export existing items.",
+        "ExhaustFlame2 adaptation confirmed by user to survive editor use; Boost/Nitro share the same native shader/function but need individual runtime visual confirmation."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Static TIAdd"
       ],
       "native_link": "Vehicles\\Media\\Material\\ExhaustFlame2",
       "catalog": "Trackmania2020/07 Experimental/Vehicles/Not yet tested/Effects",
       "effective": {
-        "link": "Experimental_Vehicles_ExhaustFlame2"
+        "type": "Custom",
+        "model": "TIAdd",
+        "link": "",
+        "image": "Vehicles/Media/Texture/Image/AnimFire_D.dds",
+        "selfillum_scale": 5,
+        "frames": 64,
+        "frames_x": 16,
+        "frames_y": 4,
+        "period": 0.5,
+        "input": "GameTime"
       },
       "collision": {
         "physics": "NotCollidable",
@@ -17230,18 +17254,30 @@
     {
       "id": "mat-786bde3bbdb69f32a5bbda7d",
       "name": "TM_Experimental_Vehicles_ExhaustNitro_asset",
-      "preview_type": "Source texture",
+      "preview_type": "Animated static TIAdd",
       "usage": [
-        "Use a UV map named BaseMaterial.",
-        "Associated historical load failure needs individual isolation; group evidence does not identify a culprit or prove this material unsafe."
+        "Use BaseMaterial UVs.",
+        "Static TIAdd adaptation using the original game image and a 64-frame 16x4 flipbook (0.5 seconds).",
+        "Requires Blendermania custom-material export support. Re-download, append a fresh material and re-export existing items.",
+        "ExhaustFlame2 adaptation confirmed by user to survive editor use; Boost/Nitro share the same native shader/function but need individual runtime visual confirmation."
       ],
       "usage_tags": [
-        "BaseMaterial UV"
+        "BaseMaterial UV",
+        "Static TIAdd"
       ],
       "native_link": "Vehicles\\Media\\Material\\ExhaustNitro",
       "catalog": "Trackmania2020/07 Experimental/Vehicles/Not yet tested/Effects",
       "effective": {
-        "link": "Experimental_Vehicles_ExhaustNitro"
+        "type": "Custom",
+        "model": "TIAdd",
+        "link": "",
+        "image": "Vehicles/Media/Texture/Image/AnimNitro_D.dds",
+        "selfillum_scale": 5,
+        "frames": 64,
+        "frames_x": 16,
+        "frames_y": 4,
+        "period": 0.5,
+        "input": "GameTime"
       },
       "collision": {
         "physics": "NotCollidable",
