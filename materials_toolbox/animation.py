@@ -71,6 +71,10 @@ def freeze_state_clocks(material):
 
 
 def automatic(material):
+    from . import material_registry
+    row = material_registry.record(material)
+    if row and material.get('tm_animation_input', row['animation']['input']) == row['animation']['input']:
+        return row['animation']['automatic']
     if material.get('tm_animation_input') in AUTOMATIC_INPUTS:
         return True
     if material.get('tm_animation_input'):

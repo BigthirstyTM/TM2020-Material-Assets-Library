@@ -62,9 +62,9 @@ def rgb_connected(material):
 def paint_support(material):
     if not material:
         return None
-    if paint_support.records is None:
-        paint_support.records = json.loads((Path(__file__).parent / 'data/vertex-paint-materials.json').read_text())
-    return paint_support.records.get(material.get('tm_asset_id'))
+    from . import material_registry
+    row = material_registry.record(material)
+    return row['paint'] if row else None
 
 
 paint_support.records = None
@@ -81,12 +81,9 @@ def selected_channel(context):
 def native_support(material):
     if not material:
         return None
-    records = native_support.records
-    if records is None:
-        records = json.loads((Path(__file__).parent / 'data/vertex-alpha-materials.json').read_text())
-        native_support.records = records
-    asset_id = material.get('tm_asset_id')
-    return records.get(asset_id)
+    from . import material_registry
+    row = material_registry.record(material)
+    return row['native_alpha'] if row else None
 
 
 native_support.records = None

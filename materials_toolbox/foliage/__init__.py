@@ -65,7 +65,9 @@ def material_routes(material):
         keys.insert(0, json.loads(material.get('MAT_PROPS_AS_JSON', '{}')).get('link', ''))
     except (TypeError, ValueError):
         pass
-    routes = next((effects['links'][key] for key in keys if key in effects['links']), None)
+    from .. import material_registry
+    row = material_registry.record(material)
+    routes = row['foliage_routes'] if row else next((effects['links'][key] for key in keys if key in effects['links']), None)
     if routes is None:
         routes = _legacy_material_routes(material)
     routes = list(routes)

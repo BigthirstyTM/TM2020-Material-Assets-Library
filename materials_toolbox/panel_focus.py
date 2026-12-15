@@ -61,7 +61,7 @@ def apply_material(state, related, focus):
 def related_panels(material):
     if material is None:
         return set()
-    from . import animation, foliage, vertex_alpha_tools
+    from . import animation, foliage, vertex_alpha_tools, material_registry
     # Material Settings provides BaseMaterial UV tools for every material.
     related = {'material'}
     paint = vertex_alpha_tools.paint_support(material)
@@ -71,11 +71,13 @@ def related_panels(material):
     if foliage.material_routes(material):
         related.add('foliage')
     tags = {tag.name for tag in material.asset_data.tags} if material.asset_data else set()
+    resolved = material_registry.record(material)
+    flipbook = bool(resolved and 'flipbook' in resolved['badges'])
     props = getattr(material, 'tm_asset_properties', None)
     custom = getattr(props, 'custom_material', None)
     if (material.get('tm_animation_input') or material.get('tm_water_animation')
             or material.get('tm_moving_group_flipbook')
-            or 'Moving-group flipbook' in tags or animation.automatic(material)
+            or flipbook or 'Moving-group flipbook' in tags or animation.automatic(material)
             or (custom and len(custom.uv_anims))):
         related.add('animation')
     return related

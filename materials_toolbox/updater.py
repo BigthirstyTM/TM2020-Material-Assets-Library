@@ -301,7 +301,7 @@ def panel_preferences_changed(self, context):
 class MTB_Preferences(bpy.types.AddonPreferences):
     bl_idname=PACKAGE
     auto_check:bpy.props.BoolProperty(name='Automatically check for Toolbox updates',default=True)
-    preview_game_sides:bpy.props.BoolProperty(name='Match Native Material Sides', default=False,
+    preview_game_sides:bpy.props.BoolProperty(name='Auto Backface Culling from Shader Data', default=False,
         description='Preview audited native shader sides in Material Preview / Eevee. Unknown and linked materials stay unchanged. Restore original culling when disabled; no mesh, shader-node or export edits. Cycles and Solid mode are not affected',
         update=lambda self, context: importlib.import_module(__package__+'.sidedness').changed(self, context))
     classic_panel_layout:bpy.props.BoolProperty(name='Original Panel Layout', default=True,

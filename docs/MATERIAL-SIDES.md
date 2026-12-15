@@ -1,6 +1,6 @@
 # Native material sides — optional Toolbox preview
 
-Toolbox 0.4.36 adds **Settings > Match Native Material Sides**, disabled by default.
+Toolbox 0.4.36 adds **Settings > Auto Backface Culling from Shader Data**, disabled by default.
 The Materials Library's saved materials and defaults are unchanged.
 
 Face Orientation shows mesh face direction. Front/back-face culling decides

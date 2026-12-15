@@ -1,10 +1,16 @@
 # Materials Toolbox
 
-Standalone Blender 5.3 extension, version 0.4.36.
+Standalone Blender 5.3 extension, version 0.4.37.
+
+The compiled `data/material-registry.json` is the shared source for reviewed
+paint capabilities, automatic clocks, native foliage routing, flipbook routing
+and shader culling. Asset description/tag generation reads the same registry.
+It retains texture slots, UV generators, decoded constants and raster states
+with source references. Unknown data is not interpreted as an enabled feature.
 
 ## Native material sides (optional preview)
 
-**Settings > Match Native Material Sides** is off by default. It applies audited
+**Settings > Auto Backface Culling from Shader Data** is off by default. It applies audited
 native shader sidedness to editable materials used on loaded meshes, including
 newly dropped materials. It works independently of the panel-layout choice.
 Only Blender's material backface-culling flag changes; shader nodes, normals,

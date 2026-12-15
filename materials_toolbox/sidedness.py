@@ -14,7 +14,8 @@ _by_link = {}
 def audit():
     global _audit
     if _audit is None:
-        _audit = json.loads((Path(__file__).parent/'data/material-sides.json').read_text(encoding='utf-8'))
+        from . import material_registry
+        _audit = material_registry.data()['sidedness']
         for rule in _audit['materials'].values():
             _by_name[rule['name']] = rule
             if rule.get('export_link'):

@@ -54,11 +54,13 @@ assert {'vertex', 'animation', 'material'} <= set(routes[names[4]]), routes
 assert f.related_panels(None) == set()
 # Audited RGB and inactive-alpha cases, independent of display names.
 rgb = bpy.data.materials.new('Renamed RGB material')
-rgb['tm_asset_id'] = next(key for key, row in package.vertex_alpha_tools.paint_support.records.items()
+from materials_toolbox import material_registry
+paint_records={key:row['paint'] for key,row in material_registry.data()['materials'].items() if row['paint']}
+rgb['tm_asset_id'] = next(key for key, row in paint_records.items()
                           if row.get('channel') == 'RGB')
 assert 'vertex' in f.related_panels(rgb)
 inactive = bpy.data.materials.new('Inactive alpha option')
-inactive['tm_asset_id'] = next(key for key, row in package.vertex_alpha_tools.paint_support.records.items()
+inactive['tm_asset_id'] = next(key for key, row in paint_records.items()
                                if row['status'] == 'alpha_option_without_layer')
 assert 'vertex' not in f.related_panels(inactive)
 flipbook = bpy.data.materials.new('Renamed moving-group screen')

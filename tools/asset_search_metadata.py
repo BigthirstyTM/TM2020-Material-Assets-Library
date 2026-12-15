@@ -8,13 +8,25 @@ BADGE_TAGS = {r['badge']: r['tag'] for r in BADGES['badges']}
 MATERIAL_INFO = json.loads((ROOT / 'data/material-feature-tags.json').read_text(encoding='utf-8'))
 FEATURES = MATERIAL_INFO['materials']
 
+def registry_features(name):
+    # Loaded by path: release builders need no Blender package registration.
+    global _registry, _registry_names
+    if _registry is None:
+        _registry=json.loads((ROOT/'materials_toolbox/data/material-registry.json').read_text(encoding='utf-8'))
+        _registry_names={r['name']:r for r in _registry['materials'].values()}
+    return _registry_names.get(name)
+
+_registry=None
+_registry_names={}
+
 
 def metadata(name, props, inventory, kind='MATERIAL'):
     if kind == 'WORLD':
         label = name.removeprefix('TM_').removesuffix('_world').replace('_', ' ')
         return {'description': 'Type: HDRI World\nPreset: ' + label + '\nUse: Scene lighting and background',
                 'tags': sorted({BADGE_TAGS['world_mood'], *label.split()})}
-    badges = json.loads(props.get('tm_asset_effect_badges', '[]'))
+    resolved = registry_features(name)
+    badges = resolved['badges'] if resolved else json.loads(props.get('tm_asset_effect_badges', '[]'))
     unknown = set(badges) - set(BADGE_TAGS)
     if unknown:
         raise ValueError(('Unmapped badge', name, unknown))
@@ -31,7 +43,7 @@ def metadata(name, props, inventory, kind='MATERIAL'):
     gameplay = gameplay or 'None'
     if inventory.get('name') and name not in FEATURES:
         raise ValueError(('Missing audited material fields', name))
-    features = FEATURES.get(name, {})
+    features = resolved['features'] if resolved else FEATURES.get(name, {})
     lines = ['Physics: ' + physics,
              'HasBasematerial: ' + ('Yes' if features.get('has_basematerial') else 'No'),
              'HasLightMap: ' + ('Yes' if features.get('has_lightmap') else 'No')]
@@ -55,7 +67,7 @@ def metadata(name, props, inventory, kind='MATERIAL'):
             tags.add(label)
     supports = []
     if 'vertex_paint' in badges:
-        channel = str(props.get('tm_vertex_paint_channels', '')).strip()
+        channel = str(resolved['paint_label'] if resolved else props.get('tm_vertex_paint_channels', '')).strip()
         if not channel:
             raise ValueError(('Vertex paint badge without a documented channel', name))
         technical = 'water' in channel.lower() or 'technical' in channel.lower()
