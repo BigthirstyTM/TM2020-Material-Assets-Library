@@ -1,6 +1,31 @@
 # Materials Toolbox
 
-Standalone Blender 5.3 extension, version 0.1.0.
+Standalone Blender 5.3 extension, version 0.4.33.
+
+## Settings: section focus and material tools
+
+Open **N > TM Materials Toolbox > Settings**. Both options are off by default
+and are stored in Blender add-on preferences. Use **Save Preferences** if
+automatic preference saving is disabled.
+
+- **Auto-collapse / Focus**: manually opening a section closes the others.
+- **Auto-open Material Tools**: selecting a mesh, switching its active material
+  slot or dropping a material opens the applicable tools. Material Settings
+  supplies UV controls for every material; audited vertex-paint support opens
+  Vertex Paint, foliage routes open Foliage Preview, and supported animation
+  inputs, moving-group flipbooks or custom UV animations open Animation Preview.
+
+When both options are enabled, automatic material selection focuses **all**
+matching sections as one group. A subsequent manual open focuses that single
+section. Closing a section is respected until the active object, material,
+slot or supported features change. Without Focus, automatic opening preserves
+other open sections. Empty selection leaves the layout unchanged.
+
+The controls only change section visibility. They do not turn preview features
+on, start animations, activate paint mode or edit/export any material data.
+The sidebar uses explicit section buttons because Blender has no public API
+to set other native panels' collapsed state. Section visibility is local to
+the workspace screen and is not saved into the blend file.
 
 Install the ZIP through Preferences > Get Extensions > menu > Install from Disk,
 then enable Materials Toolbox. Open the 3D View sidebar with N and select

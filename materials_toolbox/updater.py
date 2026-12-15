@@ -293,10 +293,24 @@ def tick():
     return .5
 
 
+def panel_preferences_changed(self, context):
+    from . import panel_focus
+    panel_focus.reset()
+
+
 class MTB_Preferences(bpy.types.AddonPreferences):
     bl_idname=PACKAGE
     auto_check:bpy.props.BoolProperty(name='Automatically check for Toolbox updates',default=True)
-    def draw(self,context):self.layout.prop(self,'auto_check')
+    auto_focus_panels:bpy.props.BoolProperty(name='Auto-collapse / Focus', default=False,
+        description='Manually opening a Toolbox section closes other sections; automatic material focus keeps all relevant sections open',
+        update=panel_preferences_changed)
+    auto_material_panels:bpy.props.BoolProperty(name='Auto-open Material Tools', default=False,
+        description='When selecting a mesh or applying a material, open all matching material tools without changing the material or activating paint mode',
+        update=panel_preferences_changed)
+    def draw(self,context):
+        self.layout.prop(self,'auto_focus_panels')
+        self.layout.prop(self,'auto_material_panels')
+        self.layout.prop(self,'auto_check')
 
 
 class MTB_OT_check_update(bpy.types.Operator):
