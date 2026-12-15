@@ -33,6 +33,9 @@ def remote_assets(release_id):
   page+=1
 def git(*args,cwd):return subprocess.check_output([str(a.git.resolve()),*map(str,args)],cwd=cwd,text=True,stderr=subprocess.STDOUT)
 def get(url):
+ # A fixed verification query can serve the previous successful deployment
+ # from the Pages cache even after a new build has completed.
+ url=url.replace('verify=production100','verify='+str(time.time_ns()))
  req=urllib.request.Request(url,headers={'User-Agent':'TM2020-Materials-Extension-Verification'})
  for attempt in range(5):
   try:
