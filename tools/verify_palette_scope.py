@@ -47,8 +47,10 @@ assert len({o.material_slots[0].material.as_pointer() for o in [*items,new,outsi
 base=items[0].active_material;duplicate=base.copy();duplicate.name=base.name+'.001';dupobj=obj('Duplicate',[duplicate])
 assert w.signature(base)==w.signature(duplicate)
 changed=base.copy();changed.diffuse_color=(.3,.2,.1,1);different=obj('Different',[changed])
+base_signature=w.signature(base)
 replaced,skipped=w.consolidate(bpy.context)
-assert replaced>=1 and dupobj.active_material==base
+assert replaced>=1 and dupobj.active_material==items[0].active_material
+assert w.signature(dupobj.active_material)==base_signature
 assert different.active_material==changed
 # Restore does not grow the material set or change immutable linked source.
 applied_objects,k=s.preview_selected_palette(bpy.context,'Default','classic');assert not k,k

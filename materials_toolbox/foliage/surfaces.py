@@ -104,7 +104,7 @@ def surface(obj, depsgraph, indices, projection):
         alpha = mesh.color_attributes.get('Color')
         exact_color = any(obj.material_slots[i].material and
                           obj.material_slots[i].material.get('tm_deco_alpha_revision')
-                          for i in indices)
+                          for i in indices if 0 <= i < len(obj.material_slots))
         if alpha is None and not exact_color:
             alpha = mesh.color_attributes.active_color
         triangles, positions, world_triangles, normals, alphas, uv_triangles = [], [], [], [], [], []

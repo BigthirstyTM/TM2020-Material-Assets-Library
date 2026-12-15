@@ -105,6 +105,22 @@ class MTB_OT_vertex_rgb(bpy.types.Operator):
     action: bpy.props.EnumProperty(items=[('FILL','Fill color',''),('WHITE','White / neutral',''),('BLACK','Black',''),('RESET','Reset RGB to original',''),('PAINT','Paint RGB','')])
 
     @classmethod
+    def description(cls, context, properties):
+        text = {
+            'FILL': 'Fill Color RGB in this face scope using the colour picker; preserve alpha',
+            'WHITE': 'Fill white RGB (neutral for native colour modulation); preserve alpha',
+            'BLACK': 'Fill black RGB (removes light from native colour modulation); preserve alpha',
+            'RESET': 'Restore RGB recorded before the first Toolbox RGB edit; preserve alpha',
+            'PAINT': 'Paint the exportable Color RGB with an alpha-preserving brush and Material Preview. Mesh vertices interpolate strokes; subdivide for finer detail',
+        }.get(properties.action, cls.bl_description)
+        obj = context.object
+        record = alpha.paint_support(obj.active_material) if obj and obj.type == 'MESH' else None
+        text += ('. White is neutral; dark colours reduce the source colour' if record and record.get('channel') == 'RGB' else '. Native RGB recolouring is not established for this material')
+        if obj and obj.type == 'MESH' and not alpha.rgb_connected(obj.active_material):
+            text += '. Current preview has no connected Color-RGB input'
+        return text
+
+    @classmethod
     def poll(cls, context):
         return alpha.MTB_OT_vertex_alpha.poll(context)
 
@@ -126,12 +142,6 @@ class MTB_OT_vertex_rgb(bpy.types.Operator):
 
 def draw(layout, context):
     obj=context.object;material=obj.active_material
-    record=alpha.paint_support(material)
-    ui.note(layout, 'Color RGB connected in preview.' if alpha.rgb_connected(material) else 'Current preview has no connected Color-RGB input.', context, icon='CHECKMARK' if alpha.rgb_connected(material) else 'INFO')
-    if not record or record['channel'] != 'RGB':
-        ui.note(layout, 'Native RGB recolouring is not established for this material. Mesh RGB can still be edited.', context, icon='INFO')
-    else:
-        ui.note(layout, 'Native RGB modulation: white is neutral; dark colours reduce the source colour.', context)
     layout.prop(context.scene, 'mtb_vertex_alpha_scope', text='Faces')
     column=layout.column();column.enabled=obj.is_editable and obj.mode in {'OBJECT','EDIT','VERTEX_PAINT'}
     column.prop(context.scene, 'mtb_vertex_rgb_color', text='RGB colour')
@@ -142,7 +152,6 @@ def draw(layout, context):
     row.operator(MTB_OT_vertex_rgb.bl_idname,text='Black').action='BLACK'
     row=column.row();row.enabled=ORIGINAL in obj.data
     row.operator(MTB_OT_vertex_rgb.bl_idname,text='Reset RGB to original',icon='LOOP_BACK').action='RESET'
-    ui.note(column, 'Edits and RGB reset preserve alpha. Original RGB is recorded before the first Toolbox RGB edit.', context)
     column.operator(MTB_OT_vertex_rgb.bl_idname,text='Paint RGB',icon='BRUSH_DATA').action='PAINT'
     if obj.mode=='VERTEX_PAINT':
         column.prop(context.space_data.overlay,'show_paint_wire',text='Show mesh edges')
@@ -150,12 +159,9 @@ def draw(layout, context):
         if brush and brush.get(BRUSH_TAG):
             column.prop(brush,'size',text='Brush radius')
             column.prop(brush,'strength',text='Brush strength',slider=True)
-        else:
-            ui.note(column, 'Choose Paint RGB to activate the alpha-preserving colour brush.', context)
     if obj.mode=='VERTEX_PAINT' or alpha.PAINT_STATE in obj:
         column.operator(alpha.MTB_OT_vertex_alpha_paint.bl_idname,text='Finish Painting',icon='CHECKMARK').action='EXIT'
     column.operator(alpha.MTB_OT_vertex_alpha_paint.bl_idname,text='Material Preview',icon='SHADING_TEXTURE').action='PREVIEW'
-    ui.note(column, 'Uses the exportable Color attribute. Paint is interpolated between mesh vertices; subdivide for finer strokes.', context)
     if context.scene.get('mtb_vertex_alpha_status'):
         ui.note(column,context.scene['mtb_vertex_alpha_status'],context,icon='INFO')
 

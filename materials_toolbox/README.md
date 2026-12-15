@@ -1,6 +1,31 @@
 # Materials Toolbox
 
-Standalone Blender 5.3 extension, version 0.4.35.
+Standalone Blender 5.3 extension, version 0.4.36.
+
+## Native material sides (optional preview)
+
+**Settings > Match Native Material Sides** is off by default. It applies audited
+native shader sidedness to editable materials used on loaded meshes, including
+newly dropped materials. It works independently of the panel-layout choice.
+Only Blender's material backface-culling flag changes; shader nodes, normals,
+geometry and export properties remain intact. Disable it to restore the
+captured original flags. Unregistering the add-on restores them too.
+
+Use **Material Preview** or **Eevee**. Solid mode has a separate viewport-wide
+culling switch, and Cycles ignores this material flag. Unknown materials stay
+unchanged. Linked materials stay read-only; Make Editable Copy can prepare the
+active material slot explicitly. Hover over the Native sides status for shader
+evidence and limitations.
+
+The audit records the complete available native parent-material/shader chain,
+not Blender defaults or a name-based guess. Out of 1172 source assets, 769 have
+one-sided shader state and 60 have two-sided state; 343 are unresolved or
+preview-only. Of the 873 online material assets, 44 are unresolved. These are
+archived render states, not proof of runtime overrides or visible game output.
+See `docs/MATERIAL-SIDES.md` and the per-material JSON/CSV report.
+
+Repeated static instructions are in control tooltips. Actual errors, changing
+values and missing-dependency status remain visible in the panels.
 
 ## Settings: section focus and material tools
 

@@ -158,14 +158,12 @@ class MTB_PT_toolbox_settings(bpy.types.Panel):
             ui.note(self.layout, 'Enable TM Materials Toolbox in Preferences to configure it.', context)
             return
         self.layout.prop(prefs, 'classic_panel_layout')
-        if classic(context):
-            ui.note(self.layout, 'Original Blender panels: the previous layout, headers and backgrounds. Automatic focus requires the optional smart layout; turn Original Panel Layout off to use it.', context)
         options = self.layout.column()
         options.enabled = not classic(context)
         options.prop(prefs, 'auto_focus_panels')
         options.prop(prefs, 'auto_material_panels')
-        ui.note(self.layout, 'Focus: opening a section manually closes the others. Material auto-open: opens all sections relevant to the active mesh material.', context)
-        ui.note(self.layout, 'With both enabled, material changes focus the whole relevant group. A manual click then focuses one section. Closing a section stays respected until the object or material changes.', context)
+        from . import sidedness
+        sidedness.draw(self.layout, context, prefs)
         self.layout.prop(prefs, 'auto_check')
         self.layout.operator('wm.save_userpref', text='Save Preferences', icon='FILE_TICK')
 

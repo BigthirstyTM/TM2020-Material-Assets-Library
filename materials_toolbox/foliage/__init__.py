@@ -241,6 +241,7 @@ def tick():
 class TM_OT_foliage_refresh(bpy.types.Operator):
     bl_idname = 'tm_materials_toolbox.foliage_refresh'
     bl_label = 'Refresh Foliage Preview'
+    bl_description = 'Rebuild native atlas sprites using authored sizes and per-tile placements; this is an approximate Blender preview, not export vegetation'
     bl_options = {'REGISTER', 'UNDO'}
 
     def execute(self, context):
@@ -267,8 +268,6 @@ class TM_PT_foliage(bpy.types.Panel):
         box = layout.box()
         box.prop(context.scene, 'tm_foliage_enabled', text='Automatic foliage')
         box.prop(context.scene, 'tm_foliage_embedded_preview', text='Experimental transition placements')
-        if context.scene.tm_foliage_embedded_preview:
-            ui.note(box, 'Placement data preview; game mask filtering is unverified.', context)
         row = box.row()
         row.scale_y = 1.2
         row.operator('tm_materials_toolbox.foliage_refresh', icon='FILE_REFRESH')
@@ -276,7 +275,6 @@ class TM_PT_foliage(bpy.types.Panel):
         row = layout.row(align=True)
         row.label(text=f"{sum(o.get('tm_foliage_count', 0) for o in previews):,} sprites", icon='OUTLINER_OB_POINTCLOUD')
         row.label(text=f"{len(effect_sources()['material_records'])} materials", icon='MATERIAL')
-        ui.note(layout, 'Native atlas sprites, sizes and per-tile placements.', context)
         if any(o.get('tm_foliage_capped') for o in previews):
             ui.note(layout, 'Preview limit reached on a large surface.', context, icon='INFO')
 
@@ -289,7 +287,8 @@ def register():
         raise RuntimeError('Disable Trackmania Foliage Preview before enabling TM Materials Toolbox; both provide the same foliage preview.')
     for cls in CLASSES:
         bpy.utils.register_class(cls)
-    bpy.types.Scene.tm_foliage_enabled = bpy.props.BoolProperty(name='Automatic foliage preview', default=True)
+    bpy.types.Scene.tm_foliage_enabled = bpy.props.BoolProperty(name='Automatic foliage preview', default=True,
+        description='Generate native atlas sprite previews for supported mesh materials; placement and game mask filtering remain approximations')
     bpy.types.Scene.tm_foliage_embedded_preview = bpy.props.BoolProperty(
         name='Experimental transition placements', default=False,
         description='Include authored placements embedded in transition textures. Combination and filtering in the game are not verified')

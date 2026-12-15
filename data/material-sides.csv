@@ -1,0 +1,1173 @@
+﻿Material,State,Binding,Shader,Reason
+TM_16x9ScreenOff_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Ad16x9Screen_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Ad1x1Screen_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Ad2x1Screen_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Ad2x3Screen_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Ad2x3ScreenVeryBig_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Ad4x1Screen_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_BlueBay_Ad1x1Screen_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_Ad2x1Screen_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_Ad4x1Screen_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_BannerChallenge_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_BannerChallengeGrey_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_CarAsphaltMarks_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_CarAsphaltSmoke_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_CarDirtMarks_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_CarDirtSmoke_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_CarGrassMarks_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_CarSandMarks_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_CliffPxz_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx,
+TM_BlueBay_Decals3D2_D _asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_Decals3D_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_DecalSponsor1x1BigA_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_Deco_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzDiff_Spec_Norm PC3.Shader.Gbx,
+TM_BlueBay_DecoHill2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx,
+TM_BlueBay_DecoHill_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx,
+TM_BlueBay_HillPxz_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx,
+TM_BlueBay_IconCollection_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_ItemFlag_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_Land_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx,
+TM_BlueBay_Land_HX2_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_LoadScreen_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_RocksTop_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx,
+TM_BlueBay_Sand_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx,
+TM_BlueBay_SeaFloor_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx,
+TM_BlueBay_Transition_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_TransitionRocks_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TDiff_Spec_Norm PC3.Shader.Gbx,
+TM_BlueBay_TransitionRocksToLand_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_BlueBay_TransitionToLand_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_BlueBay_VegetBananaTreePalms_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetBananaTreeTrunk_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetBanania_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetBananiaBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetBeachPalmBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetBeachPalmBaseTop_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetBigBeachTreeBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetBigBeachTreeBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetBonsaiBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetBonsaiBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetCerberaBranches_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetDwarfumbrellaBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetDwarfumbrellaBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetHoneyLocustBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetHoneyLocustBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetJungleBushBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetJungleBushBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetJungleForest_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetLaurelBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetOldTrunks2_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetPalmTreeSugar_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetPalmTreeSugarTrunk_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetTrachycarpusBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetTrachycarpusBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetTreeUrbanBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetTreeUrbanBarkB_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetTreeUrbanBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetWhiteBarkPalmAtlas_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetWhiteBarkPalmBaseTop_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_VegetWhiteBarkPalmBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_WarpSand_asset,one_sided,native,Techno3/Media/Shader/Tech3 Warp PyPxzDiff.Shader.Gbx,
+TM_BlueBay_Water_asset,one_sided,native,Techno3/Media/Shader/Tech3_Water_MultiH.Shader.Gbx,
+TM_BlueBay_WaterSea_Fog_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Boost2_Decal_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_Boost2_Decal_ColorBlindness_asset,unknown,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,Preview-only asset; native rendering binding not established
+TM_Boost2_Sign_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Boost2_Sign_ColorBlindness_asset,unknown,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,Preview-only asset; native rendering binding not established
+TM_Boost2_SignOff_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Boost2_SignOff_ColorBlindness_asset,unknown,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,Preview-only asset; native rendering binding not established
+TM_Boost2_SpecialFX_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,
+TM_Boost2_SpecialFX_ColorBlindness_asset,unknown,native,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,Preview-only asset; native rendering binding not established
+TM_Boost2_TriggerFX_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAddModCV.Shader.Gbx,
+TM_Boost2_TriggerFX_ColorBlindness_asset,unknown,native,Techno3/Media/Shader/Tech3 Block TAddModCV.Shader.Gbx,Preview-only asset; native rendering binding not established
+TM_Boost_Decal_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_Boost_Decal_ColorBlindness_asset,unknown,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,Preview-only asset; native rendering binding not established
+TM_Boost_Sign_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Boost_Sign_ColorBlindness_asset,unknown,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,Preview-only asset; native rendering binding not established
+TM_Boost_SignOff_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Boost_SignOff_ColorBlindness_asset,unknown,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,Preview-only asset; native rendering binding not established
+TM_Boost_SpecialFX_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,
+TM_Boost_SpecialFX_ColorBlindness_asset,unknown,native,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,Preview-only asset; native rendering binding not established
+TM_Boost_TriggerFX_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAddModCV.Shader.Gbx,
+TM_Boost_TriggerFX_ColorBlindness_asset,unknown,native,Techno3/Media/Shader/Tech3 Block TAddModCV.Shader.Gbx,Preview-only asset; native rendering binding not established
+TM_Canopy_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzDiff_Spec_Norm PC3.Shader.Gbx,
+TM_CanopyGlass_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDiffABlend_SpecNorm_CubeOut.Shader.Gbx,
+TM_CanopyStructure_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Chrono-00-00-001_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Chrono-00-00-01_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Chrono-00-00-10_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Chrono-00-01-00_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Chrono-00-10-00_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Chrono-01-00-00_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Chrono-10-00-00_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Chrono_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ChronoCheckpoint-00-00-001_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ChronoCheckpoint-00-00-01_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ChronoCheckpoint-00-00-10_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ChronoCheckpoint-00-01-00_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ChronoCheckpoint-00-10-00_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ChronoCheckpoint-01-00-00_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ChronoCheckpoint-10-00-00_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ChronoCheckpoint_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ChronoFinish-00-00-001_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ChronoFinish-00-00-01_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ChronoFinish-00-00-10_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ChronoFinish-00-01-00_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ChronoFinish-00-10-00_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ChronoFinish-01-00-00_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ChronoFinish-10-00-00_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ChronoFinish_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Cruise_Decal_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_Cruise_Sign_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Cruise_SpecialFX_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,
+TM_Cruise_TriggerFX_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAddModCV.Shader.Gbx,
+TM_CustomBricks_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Hue.Shader.Gbx,
+TM_CustomConcrete_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Hue.Shader.Gbx,
+TM_CustomDirt_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Hue.Shader.Gbx,
+TM_CustomGlass_asset,one_sided,native,Techno3/Media/Shader/GlassBasic.Shader.Gbx,
+TM_CustomGrass_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Hue.Shader.Gbx,
+TM_CustomIce_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Hue.Shader.Gbx,
+TM_CustomMetal_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Hue.Shader.Gbx,
+TM_CustomMetalPainted_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Hue.Shader.Gbx,
+TM_CustomModAddSelfIllum2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAddModCV.Shader.Gbx,
+TM_CustomModAddSelfIllum_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAddModCV.Shader.Gbx,
+TM_CustomModColorize2_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_CustomModColorize_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_CustomModDecal2_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_CustomModDecal_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_CustomModOpaque2_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_CustomModOpaque_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_CustomModSelfIllum2_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_CustomModSelfIllum_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_CustomModSelfIllumSimple2_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSNI_CubeOut.Shader.Gbx,
+TM_CustomModSelfIllumSimple_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSNI_CubeOut.Shader.Gbx,
+TM_CustomModTrans2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TDiffA_Spec_Norm PC3.Shader.Gbx,
+TM_CustomModTrans_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TDiffA_Spec_Norm PC3.Shader.Gbx,
+TM_CustomPlastic_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Hue.Shader.Gbx,
+TM_CustomPlasticShiny_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Hue.Shader.Gbx,
+TM_CustomRock_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Hue.Shader.Gbx,
+TM_CustomRoughWood_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Hue.Shader.Gbx,
+TM_CustomSand_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Hue.Shader.Gbx,
+TM_CustomSnow_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Hue.Shader.Gbx,
+TM_DecalCurbs_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_DecalGateGameplay_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_DecalMarks_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_DecalMarksItems_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_DecalMarksRamp_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_DecalMarksStart_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_DecalObstaclePusher_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_DecalObstacleTube_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_DecalObstacleTurnstileLeft_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_DecalObstacleTurnstileRight_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_DecalPaint2Logo4x1_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_DecalPaint2Logo8x1_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_DecalPaint2Sponsor4x1A_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_DecalPaint2Sponsor4x1B_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_DecalPaint2Sponsor4x1C_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_DecalPaint2Sponsor4x1D_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_DecalPaint2Sponsor4x1NoColorizeA_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_DecalPaint2Sponsor4x1NoColorizeB_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_DecalPaint2Sponsor4x1NoColorizeC_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_DecalPaint2Sponsor4x1NoColorizeD_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_DecalPaintLogo4x1_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_DecalPaintLogo8x1_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_DecalPaintLogo8x1Colorize_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_DecalPaintSponsor4x1A_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_DecalPaintSponsor4x1B_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_DecalPaintSponsor4x1C_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_DecalPaintSponsor4x1D_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_DecalPaintSponsor4x1NoColorizeA_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_DecalPaintSponsor4x1NoColorizeB_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_DecalPaintSponsor4x1NoColorizeC_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_DecalPaintSponsor4x1NoColorizeD_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_DecalPlatform_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_DecalSpecialTurbo_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_DecalSponsor1x1BigA_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_DecoCliff_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzDiff_Spec_Norm PC3.Shader.Gbx,
+TM_DecoCliffBase_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_DecoHill2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx,
+TM_DecoHill_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx,
+TM_DecoTechnics_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_Experimental_Clouds_Clouds2_asset,two_sided,native,Clouds/Media/Shader/CloudsTech3PC3.Shader.Gbx | Clouds/Media/Shader/CloudsTech3_PreModInvA.Shader.Gbx,
+TM_Experimental_Clouds_CloudsT3b_asset,two_sided,native,Clouds/Media/Shader/CloudsT3b.Shader.Gbx | Clouds/Media/Shader/CloudsT3b_PreModInvA.Shader.Gbx,
+TM_Experimental_Clouds_CloudsTech3_asset,two_sided,native,Clouds/Media/Shader/CloudsTech3PC3.Shader.Gbx | Clouds/Media/Shader/CloudsTech3_PreModInvA.Shader.Gbx,
+TM_Experimental_Editors_Asphalt_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_Concrete_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_Dirt_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_DirtRoad_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_Energy_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_Forest_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_Grass_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_Gravel_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_Green_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_Ice_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_Metal_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_MetalFence_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_MetalTrans_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_NotCollidable_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_Pavement_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_PavementStair_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_Plastic_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_PlayerOnly_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_ResonantMetal_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_RoadIce_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_RoadSynthetic_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_Rock_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_Rubber_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_RubberBand_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_Sand_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_SlidingRubber_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_SlidingWood_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_Snow_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_Stone_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_Tech_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_TechArmor_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_TechArrow_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_TechGravityChange_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_TechGravityReset_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_TechGround_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_TechHook2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_TechHook_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_TechLaser_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_TechMagnetic_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_TechMagneticAccel_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_TechNucleus_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_TechSafe_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_TechSuperMagnetic_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_TechTarget_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_TechTeleport_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_TechWall_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_Trunk_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzDiff_Spec_Norm PC3.Shader.Gbx,
+TM_Experimental_Editors_WallJump_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_Water_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_WetAsphalt_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_WetDirtRoad_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_WetGrass_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_WetPavement_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_Wheat_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Editors_Wood_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Effects_CollisionBumper_asset,unknown,native,,
+TM_Experimental_Effects_CollisionConcrete_asset,unknown,native,,
+TM_Experimental_Effects_CollisionDirt_asset,unknown,native,,
+TM_Experimental_Effects_CollisionDirtRoad_asset,unknown,native,,
+TM_Experimental_Effects_CollisionEnergy_asset,unknown,native,,
+TM_Experimental_Effects_CollisionFreeWheeling_asset,unknown,native,,
+TM_Experimental_Effects_CollisionFreeWheelingTechMagnetic_asset,unknown,native,,
+TM_Experimental_Effects_CollisionGrass_asset,unknown,native,,
+TM_Experimental_Effects_CollisionIce_asset,unknown,native,,
+TM_Experimental_Effects_CollisionMetal_asset,unknown,native,,
+TM_Experimental_Effects_CollisionPavement_asset,unknown,native,,
+TM_Experimental_Effects_CollisionPavementStair_asset,unknown,native,,
+TM_Experimental_Effects_CollisionPlayerOnly_asset,unknown,native,,
+TM_Experimental_Effects_CollisionSlidingWood_asset,unknown,native,,
+TM_Experimental_Effects_CollisionStone_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTech_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTechArmor_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTechArrow_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTechGravityChange_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTechGround_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTechHook2_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTechHook_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTechLaser_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTechMagnetic_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTechMagneticAccel_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTechNucleus_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTechSafe_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTechSuperMagnetic_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTechTeleport_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTechWall_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTurbo2_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTurbo2TechMagnetic_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTurbo_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTurboDirt_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTurboGrass_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTurboGreen_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTurboPlastic_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTurboPlayer_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTurboRoadIce_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTurboRoadSynthetic_asset,unknown,native,,
+TM_Experimental_Effects_CollisionTurboTechMagnetic_asset,unknown,native,,
+TM_Experimental_Effects_CollisionWallJump_asset,unknown,native,,
+TM_Experimental_Effects_CollisionWood_asset,unknown,native,,
+TM_Experimental_Effects_EditorHelpers_asset,one_sided,native,Techno3/Media/Shader/Tech3 EditorHelpers PC3.Shader.Gbx,
+TM_Experimental_Effects_EditorHelpersTranslucent_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarGlassPC3.Shader.Gbx,
+TM_Experimental_Effects_GrassMarkFenceIntens_asset,one_sided,native,Effects/Media/Shader/Invisible.Shader.Gbx | Effects/Media/Shader/GrassMarkFenceIntens.Shader.Gbx,
+TM_Experimental_Effects_Invisible_asset,one_sided,native,Effects/Media/Shader/Invisible.Shader.Gbx,
+TM_Experimental_Effects_InvisibleShadowCaster_asset,one_sided,native,Effects/Media/Shader/ShadowCaster.Shader.Gbx,
+TM_Experimental_Effects_LightTrail_asset,one_sided,native,Effects/Media/Shader/LightTrail PC3.Shader.Gbx,
+TM_Experimental_Effects_LightTrail_Particle_asset,one_sided,native,Effects/Media/Shader/LightTrail_Particle.Shader.Gbx,
+TM_Experimental_Engines_FillColor_ShowInvalid_asset,one_sided,native,Engines/Media/Shader/FillColor_ShowInvalid.Shader.Gbx,
+TM_Experimental_Garage_Garage_TDiff_asset,one_sided,native,Garage/Media/Shader/Garage TDiff PC0.Shader.Gbx,
+TM_Experimental_Garage_Garage_TDiff_GroundReflect_asset,one_sided,native,Garage/Media/Shader/Garage TDiff PC0.Shader.Gbx | Garage/Media/Shader/Garage TDiff GroundReflect PC3.Shader.Gbx,
+TM_Experimental_Garage_Garage_TSelfI_asset,one_sided,native,Garage/Media/Shader/Garage TSelfI.Shader.Gbx,
+TM_Experimental_Garage_GarageBackGround_asset,one_sided,native,Garage/Media/Shader/Garage TDiff PC0.Shader.Gbx,
+TM_Experimental_Garage_GarageGround2_asset,one_sided,native,Garage/Media/Shader/Garage TDiff PC0.Shader.Gbx,
+TM_Experimental_Garage_GarageGround_asset,one_sided,native,Garage/Media/Shader/Garage TDiff PC0.Shader.Gbx | Garage/Media/Shader/Garage TDiff GroundReflect PC3.Shader.Gbx,
+TM_Experimental_Garage_GarageSocle_asset,one_sided,native,Garage/Media/Shader/Garage TSelfI.Shader.Gbx,
+TM_Experimental_Garage_ManiaPlanetStation_asset,one_sided,native,Techno3/Media/Shader/Tech3 TitleCover.Shader.Gbx,
+TM_Experimental_Garage_ManiaPlanetTitleCover_asset,one_sided,native,Techno3/Media/Shader/Tech3 TitleCover.Shader.Gbx,
+TM_Experimental_Menu_321Go_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_BackgroundLayerBlur_asset,one_sided,native,Menu/Media/Shader/BackgroundLayerBlurPC3.Shader.Gbx,
+TM_Experimental_Menu_BackgroundLayerBlurSimple_asset,one_sided,native,Menu/Media/Shader/BackgroundLayerBlurPC3.Shader.Gbx,
+TM_Experimental_Menu_Bg1_asset,one_sided,native,Menu/Media/Shader/BackgroundLayerBlurPC3.Shader.Gbx,
+TM_Experimental_Menu_Bg1InRace_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_BgMainMenuTitleHeader_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_BgsButtons_asset,one_sided,native,Menu/Media/Shader/BackgroundLayerBlurPC3.Shader.Gbx,
+TM_Experimental_Menu_BgsChallengeMedals_asset,one_sided,native,Menu/Media/Shader/BackgroundLayerBlurPC3.Shader.Gbx,
+TM_Experimental_Menu_BgsPlayerCard2_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_BgsPlayerCard_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_BlendTexture_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_BlendTextureAndBorderMask_asset,one_sided,native,Menu/Media/Shader/BlendTextureAndBorderMask.Shader.Gbx,
+TM_Experimental_Menu_BlendTextureHueShift_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerHueShift.Shader.Gbx,
+TM_Experimental_Menu_BlendTextureSuperSample_AddModSrcA_asset,two_sided,native,Menu/Media/Shader/BlendTextureSuperSamplePC33_AddModSrcA.Shader.Gbx,
+TM_Experimental_Menu_BlendTextureSuperSample_asset,two_sided,native,Menu/Media/Shader/BlendTextureSuperSamplePC33.Shader.Gbx,
+TM_Experimental_Menu_EditorBulletButtons_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_EditorButtons2_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_EditorButtons_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_EditorButtonsSimple_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_EditorMeshButtons_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_EntryFocusArea_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_EntryFocusAreaFocused_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_Hud3dEchelons_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_Icons64x64_1_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_Icons64x64_2_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_IconsSystem_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_ManiaPlanetLogoBig_asset,one_sided,native,Menu/Media/Shader/BackgroundLayerBlurPC3.Shader.Gbx,
+TM_Experimental_Menu_ManiaPlanetMainMenu_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_MedalsBig_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_MenuBox3dBoxCase_asset,one_sided,native,Techno3/Media/Shader/Tech3 TitleCover.Shader.Gbx,
+TM_Experimental_Menu_MenuBox3dGlass_asset,one_sided,native,Techno3/Media/Shader/Tech3_MenuBox.Shader.Gbx,
+TM_Experimental_Menu_MenuBox3dLight_asset,one_sided,native,Techno3/Media/Shader/Tech3_MenuBox_Light.Shader.Gbx,
+TM_Experimental_Menu_MenuBox3dMetal_asset,one_sided,native,Techno3/Media/Shader/Tech3_MenuBox.Shader.Gbx,
+TM_Experimental_Menu_MenuBox3dStation_asset,one_sided,native,Techno3/Media/Shader/Tech3 TitleCover.Shader.Gbx,
+TM_Experimental_Menu_MenuBox3dTransp_asset,one_sided,native,Techno3/Media/Shader/Tech3_MenuBox_Transp.Shader.Gbx,
+TM_Experimental_Menu_MeshModelerIcons1_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_MeshModelerIcons2_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_MeshModelerIcons_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_ScriptEditorFocusArea_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_ScriptEditorFocusAreaFocused_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_SkyDome_asset,one_sided,native,Techno3/Media/Shader/Tech3 Sky PC3.Shader.Gbx,
+TM_Experimental_Menu_SMIconsColorizable_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerHueShift.Shader.Gbx,
+TM_Experimental_Menu_SMInterfaceColorizable_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerHueShift.Shader.Gbx,
+TM_Experimental_Menu_SMInterfaceEmblem_asset,one_sided,native,Menu/Media/Shader/BlendTextureAndBorderMask.Shader.Gbx,
+TM_Experimental_Menu_SMVersusColorizable_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerHueShift.Shader.Gbx,
+TM_Experimental_Menu_TitleLogos_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_TranslucentSelection_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_UIBgBottomMultiRace_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_UIBgCard_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_UIBgCenterRace_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_UICommon128_1_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_UICommon64_1_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_Menu_UICommon64_2_asset,two_sided,native,Menu/Media/Shader/BackgroundLayerPC3.Shader.Gbx,
+TM_Experimental_PainterTech_FillColor_asset,unknown,native,PainterTech/Media/Shader/Paint_BlendLayer.Shader.Gbx,
+TM_Experimental_PainterTech_Paint_BlendLayer_asset,two_sided,native,PainterTech/Media/Shader/Paint_BlendLayer.Shader.Gbx,
+TM_Experimental_PainterTech_Paint_ModulateLayer_asset,two_sided,native,PainterTech/Media/Shader/Paint_ModulateLayer.Shader.Gbx,
+TM_Experimental_PainterTech_PaintWithAlpha_asset,two_sided,native,PainterTech/Media/Shader/PaintWithAlpha PC2.Shader.Gbx,
+TM_Experimental_ShootMania_AttractorBeam_asset,one_sided,native,ShootMania/Media/Shader/AttractorBeamPC3.Shader.Gbx,
+TM_Experimental_ShootMania_Bonus_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAddModCV.Shader.Gbx,
+TM_Experimental_ShootMania_BulletRail1Small_asset,one_sided,native,Techno3/Media/Shader/Tech3_Weapon_Laser.Shader.Gbx,
+TM_Experimental_ShootMania_GoalDeathZone_asset,two_sided,native,Effects/Media/Shader/SmGoalOffZone_Perlin3d.Shader.Gbx,
+TM_Experimental_ShootMania_Rope_asset,one_sided,native,Techno3/Media/Shader/Tech3 BodyParticule PC3.Shader.Gbx,
+TM_Experimental_Sky_SkyDay_asset,one_sided,native,Sky/Media/Shader/SkyDay.Shader.Gbx,
+TM_Experimental_Techno3_Block_TDSN_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TDiff_Spec_Norm PC3.Shader.Gbx,
+TM_Experimental_Techno3_BodyAnimSkel_ActionMakerOtherFrames_asset,one_sided,native,Techno3/Media/Shader/Tech3 BodyAnimSkel Transp.Shader.Gbx,
+TM_Experimental_Techno3_BodyAnimSkel_Aniso_asset,one_sided,native,Techno3/Media/Shader/Tech3 BodyAnimSkel Aniso.Shader.Gbx,
+TM_Experimental_Techno3_BodyAnimSkel_Diffuse_Energy_Specular_Normal_asset,one_sided,native,Techno3/Media/Shader/Tech3 BodyAnimSkel DiffNrj.Shader.Gbx,
+TM_Experimental_Techno3_BodyAnimSkel_DiffuseOp_Energy_Specular_Normal_TMask_asset,one_sided,native,Techno3/Media/Shader/Tech3 BodyAnimSkel TDOpSNEM.Shader.Gbx,
+TM_Experimental_Techno3_BodyAnimSkel_DiffuseTransp_2Sided_asset,one_sided,native,Techno3/Media/Shader/Tech3 BodyAnimSkel Transp.Shader.Gbx,
+TM_Experimental_Techno3_BodyAnimSkel_DiffuseTransp_Specular_asset,one_sided,native,Techno3/Media/Shader/Tech3 BodyAnimSkel Transp.Shader.Gbx,
+TM_Experimental_Techno3_BodyAnimSkel_DiffuseTransp_Specular_Normal_asset,one_sided,native,Techno3/Media/Shader/Tech3 BodyAnimSkel Transp.Shader.Gbx,
+TM_Experimental_Techno3_BodyAnimSkel_Energy_asset,one_sided,native,Techno3/Media/Shader/Tech3 BodyAnimSkel Energy.Shader.Gbx,
+TM_Experimental_Techno3_BodyAnimSkel_Shield_asset,two_sided,native,Techno3/Media/Shader/Tech3 BodyAnimSkel Shield.Shader.Gbx,
+TM_Experimental_Techno3_BodyAnimSkel_ShowEnergy_asset,two_sided,native,Techno3/Media/Shader/Tech3 BodyAnimSkel_ShowEnergy.Shader.Gbx,
+TM_Experimental_Techno3_BodyAnimSkel_Teleport_asset,two_sided,native,Techno3/Media/Shader/Tech3 BodyAnimSkel Teleport.Shader.Gbx,
+TM_Experimental_Techno3_CharAnimSkel_Body_63805ad9_asset,one_sided,native,Techno3/Media/Shader/CharAnimSkel_Body.Shader.Gbx,
+TM_Experimental_Techno3_CharAnimSkel_Body_asset,one_sided,native,Techno3/Media/Shader/CharAnimSkel_Body.Shader.Gbx,
+TM_Experimental_Techno3_CharAnimSkel_Part_03ce4c14_asset,one_sided,native,Techno3/Media/Shader/CharAnimSkel_Part.Shader.Gbx,
+TM_Experimental_Techno3_CharAnimSkel_Part_asset,one_sided,native,Techno3/Media/Shader/CharAnimSkel_Part.Shader.Gbx,
+TM_Experimental_Techno3_Dyna0_Shield_asset,one_sided,native,Techno3/Media/Shader/Tech3_Dyna_TAddShield.Shader.Gbx,
+TM_Experimental_Techno3_Dyna0_TDSNE_asset,one_sided,native,Techno3/Media/Shader/Tech3_Dyna0_TDSNE.Shader.Gbx,
+TM_Experimental_Techno3_Dyna0_TDSNI_asset,one_sided,native,Techno3/Media/Shader/Tech3_Dyna0_TDSNI.Shader.Gbx,
+TM_Experimental_Techno3_Dyna0_TE_asset,one_sided,native,Techno3/Media/Shader/Tech3_Dyna0_TE.Shader.Gbx,
+TM_Experimental_Techno3_Dyna0_TI_AddModCV_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAddModCV.Shader.Gbx,
+TM_Experimental_Techno3_Dyna0_TI_asset,one_sided,native,Techno3/Media/Shader/Tech3_Dyna0_TI.Shader.Gbx,
+TM_Experimental_Techno3_Dyna0_TIce_asset,one_sided,native,Techno3/Media/Shader/Tech3_Dyna0_Ice.Shader.Gbx,
+TM_Experimental_Techno3_GlassBasic_asset,one_sided,native,Techno3/Media/Shader/GlassBasic.Shader.Gbx,
+TM_Experimental_Techno3_Static_TDOBSN_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TDiffABlend_Spec_Norm PC3.Shader.Gbx,
+TM_Experimental_Techno3_Static_TDOSN_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TDiffA_Spec_Norm PC3.Shader.Gbx,
+TM_Experimental_Techno3_Static_TDSN_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TDiff_Spec_Norm PC3.Shader.Gbx,
+TM_Experimental_Techno3_Static_TDSNE_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TEnergySwitch.Shader.Gbx,
+TM_Experimental_Techno3_Static_TDSNI_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TSelfIllum PC3.Shader.Gbx,
+TM_Experimental_Techno3_Static_TDSNI_Night_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TSelfIllum PC3.Shader.Gbx,
+TM_Experimental_Techno3_Static_TIAdd_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_AddSelfIllumAtHue_asset,one_sided,native,Techno3/Media/Shader/Tech3_AddSelfIllumAtHue.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_DecalGeom_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_DecalGeom_TOp_PyDNS_X2H2_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyDNS_X2H2.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_Ice_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block Ice.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_Ice_TcTrans_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block Ice_TcTrans.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_PDiff_Spec_Norm_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PDiff_Spec_Norm PC3.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_PDiff_Spec_Norm_GrassX2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PDiff_Spec_Norm GrassX2 PC3.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_PoleEmblem_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PoleEmblem.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_PoleEnergy_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PoleEnergy.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_PoleEnergyInt_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PoleEnergyInt.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_PTDiff_Spec_Norm_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PTDiff_Spec_Norm PC3.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_PTDiff_Spec_Norm_PGrassX2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PTDiff_Spec_Norm PGrassX2 PC3.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_PxzDiff_Spec_Norm_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PxzDiff_Spec_Norm PC3.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_PxzDiff_Spec_Norm_X2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PxzDiff_Spec_Norm_X2.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_PxzTDiff_Spec_Norm_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PxzTDiff_Spec_Norm PC3.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_PxzTDiff_Spec_Norm_X2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PxzTDiff_Spec_Norm_X2.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_PyDiffSpecNormSwitch_PyGrassX2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyDiffSpecNormSwitch_PyGrassX2.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_PyDSN_PyGrassX2_TDecalMod_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_PyDSN_PyGrassX2_TDecalMod.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_PyPxz_Blend2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Blend2.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_PyPxz_Hue_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Hue.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_PyPxz_Ids_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_PyPxz_Ids_Tex_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_PyPxzDiff_Spec_Norm_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzDiff_Spec_Norm PC3.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_PyPxzDiff_Spec_Norm_LM1_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzDiff_Spec_Norm_LM1.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_PyPxzTDiffSpecNorm_PyX2Hx2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_PyPxzTLayered_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzTLayered_NoDecal.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_PyPxzTLayered_Decal_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzTLayered.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TAdd_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TAddLighted_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAddLighted.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TAddModCV_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAddModCV.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TAddShield_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAddShield.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TAddSwitch_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAddSwitch.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TDiff_Spec_Norm_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TDiff_Spec_Norm PC3.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TDiff_Spec_Norm_Probe_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TDiff_Spec_Norm_Probe.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TDiff_Spec_Norm_Switch_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TDiff_Spec_Norm_Switch.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TDiffA_Spec_Norm_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TDiffA_Spec_Norm PC3.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TDiffA_SpecNorm_CubeOut_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDiffA_SpecNorm_CubeOut.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TDiffABlend_Spec_Norm_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TDiffABlend_Spec_Norm PC3.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TDiffABlend_SpecNorm_CubeOut_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDiffABlend_SpecNorm_CubeOut.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TDSN_CubeOut_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TDSN_CubeOut_CubeIn_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_CubeIn.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TDSN_CubeOut_DecalMod_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DecalMod.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TDSN_CubeOut_DispIn_43c1d96c_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TDSN_CubeOut_DispIn_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TDSN_CubeOut_DispIn_Parallax_1d9cacf1_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn_Parallax.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TDSN_CubeOut_DispIn_Parallax_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn_Parallax.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TDSN_DecalMod_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_DecalMod.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TDSN_DecalMod_TestOp_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_DecalMod_TestOp.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TDSN_TI_CubeOut_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_TI_CubeOut.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TDSNI_CubeOut_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSNI_CubeOut.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TDSNM_CubeOut_CubeIn_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSNM_CubeOut_CubeIn.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TEnergySwitch_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TEnergySwitch.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TreeSprite_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TreeSprite PC3.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TRenderOverlay_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TRenderOverlay.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TSelfI_TDiffA_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TSelfI_TDiffA.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TSelfI_TxDiffA_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TSelfI_TxDiffA.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TSelfIllum_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TSelfIllum PC3.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_TSelfIllumNightOnly_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TDiff_Spec_Norm PC3.Shader.Gbx | Techno3/Media/Shader/Tech3 Block TSelfIllum PC3.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Block_WaterWall_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block WaterWall.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_BodyAnim_ClipAlpha_asset,one_sided,native,Techno3/Media/Shader/Tech3 BodyAnim ClipAlpha.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_BodyAnimSkel_Aniso_asset,one_sided,native,Techno3/Media/Shader/Tech3 BodyAnimSkel Aniso.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_BodyAnimSkel_DiffNrj_asset,one_sided,native,Techno3/Media/Shader/Tech3 BodyAnimSkel DiffNrj.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_BodyAnimSkel_Energy_asset,one_sided,native,Techno3/Media/Shader/Tech3 BodyAnimSkel Energy.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_BodyAnimSkel_Shield_asset,two_sided,native,Techno3/Media/Shader/Tech3 BodyAnimSkel Shield.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_BodyAnimSkel_ShowEnergy_asset,two_sided,native,Techno3/Media/Shader/Tech3 BodyAnimSkel_ShowEnergy.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_BodyAnimSkel_TDOpSNEM_asset,one_sided,native,Techno3/Media/Shader/Tech3 BodyAnimSkel TDOpSNEM.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_BodyAnimSkel_Teleport_asset,two_sided,native,Techno3/Media/Shader/Tech3 BodyAnimSkel Teleport.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_BodyAnimSkel_Transp_asset,one_sided,native,Techno3/Media/Shader/Tech3 BodyAnimSkel Transp.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_BodyParticule_asset,one_sided,native,Techno3/Media/Shader/Tech3 BodyParticule PC3.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_CarDetailsSkelDmg_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarDetailsSkelDmg.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_CarDetailsSkelDmg_Decal_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarDetailsSkelDmg_Decal.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_CarGems_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarGems.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_CarGhost_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarGhost.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_CarGlass_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarGlassPC3.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_CarGlassRefract_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarGlassRefract.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_CarGlassSkelDmg_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarGlassSkelDmg.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_CarGlassSkelDmg_Decal_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarGlassSkelDmg_Decal.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_CarSkelDmg_Shield_asset,two_sided,native,Techno3/Media/Shader/Tech3 CarSkelDmg Shield.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_CarSkelDmg_Teleport_asset,two_sided,native,Techno3/Media/Shader/Tech3 CarSkelDmg Teleport.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_CarSkinSkelDmg_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarSkinSkelDmg.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_CarSkinSkelDmg_Decal_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarSkinSkelDmg_Decal.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Decal_2d_asset,one_sided,native,Techno3/Media/Shader/Tech3 Decal 2d.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Decal_Sprite_asset,one_sided,native,Techno3/Media/Shader/Tech3 Decal Sprite PC3.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Decal_Sprite_VSampler_asset,one_sided,native,Techno3/Media/Shader/Tech3 Decal Sprite PC3.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Decal_SpriteMacro_asset,one_sided,native,Techno3/Media/Shader/Tech3 Decal SpriteMacro.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_DeclSprite_asset,one_sided,native,Techno3/Media/Shader/Tech3 Decal Sprite PC3.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_DeclSpriteMacro_asset,one_sided,native,Techno3/Media/Shader/Tech3 Decal SpriteMacro.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Dyna0_Ice_asset,one_sided,native,Techno3/Media/Shader/Tech3_Dyna0_Ice.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Dyna0_LProbe_TDSN_asset,one_sided,native,Techno3/Media/Shader/Tech3_Dyna0_LProbe_TDSN.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Dyna0_TDSNE_asset,one_sided,native,Techno3/Media/Shader/Tech3_Dyna0_TDSNE.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Dyna0_TDSNI_asset,one_sided,native,Techno3/Media/Shader/Tech3_Dyna0_TDSNI.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Dyna0_TE_asset,one_sided,native,Techno3/Media/Shader/Tech3_Dyna0_TE.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Dyna0_TI_asset,one_sided,native,Techno3/Media/Shader/Tech3_Dyna0_TI.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Dyna1_TDSNE_asset,one_sided,native,Techno3/Media/Shader/Tech3_Dyna1_TDSNE.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Dyna1_TDSNI_asset,one_sided,native,Techno3/Media/Shader/Tech3_Dyna1_TDSNI.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Dyna_SphereShield_asset,two_sided,native,Techno3/Media/Shader/Tech3_Dyna_SphereShield.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Dyna_TAdd_AfterDecals_asset,one_sided,native,Techno3/Media/Shader/Tech3_Dyna_TAdd_AfterDecals.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Dyna_TAdd_asset,one_sided,native,Techno3/Media/Shader/Tech3_Dyna_TAdd.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Dyna_TAddModCV_asset,one_sided,native,Techno3/Media/Shader/Tech3_Dyna_TAddModCV.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Dyna_TAddShield_asset,one_sided,native,Techno3/Media/Shader/Tech3_Dyna_TAddShield.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_DynaFacing_ForceNMap_CubeOut_TestOp_asset,one_sided,native,Techno3/Media/Shader/Tech3_DynaFacing_ForceNMap_CubeOut_TestOp.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_EditorHelpers_asset,one_sided,native,Techno3/Media/Shader/Tech3 EditorHelpers PC3.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_FxHitShield_asset,two_sided,native,Techno3/Media/Shader/Tech3_FxHitShield.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_GrassFence_VDepLight_asset,two_sided,native,Techno3/Media/Shader/Tech3 GrassFence_VDepLight.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_MenuBox_asset,one_sided,native,Techno3/Media/Shader/Tech3_MenuBox.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_MenuBox_Light_asset,one_sided,native,Techno3/Media/Shader/Tech3_MenuBox_Light.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_MenuBox_Transp_asset,one_sided,native,Techno3/Media/Shader/Tech3_MenuBox_Transp.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Sea_asset,one_sided,native,Techno3/Media/Shader/Tech3 Sea PC3.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Sky_asset,one_sided,native,Techno3/Media/Shader/Tech3 Sky PC3.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_SpriteAdd_asset,one_sided,native,Techno3/Media/Shader/Tech3 SpriteAdd PC3.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_SpriteAddSoft_asset,one_sided,native,Techno3/Media/Shader/Tech3 SpriteAddSoft PC33.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_SpriteAddSoft_ColorRotate_asset,one_sided,native,Techno3/Media/Shader/Tech3 SpriteAddSoft ColorRotate.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_SpriteBlendSoftLightedVtxAmbient_asset,one_sided,native,Techno3/Media/Shader/Tech3 SpriteBlendSoftLightedVtxAmbient.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Stars_asset,two_sided,native,Techno3/Media/Shader/Tech3 Stars PC3.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_TitleCover_asset,one_sided,native,Techno3/Media/Shader/Tech3 TitleCover.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Voxel_TDSNI_CubeOut_asset,one_sided,native,Techno3/Media/Shader/Tech3_Voxel_TDSNI_CubeOut.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Warp_PDiff_To_PDiffPGrassX2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Warp PDiff To PDiffPGrassX2.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Warp_PyaDiff_To_PDiffPGrassX2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Warp_PyaDiff_To_PDiffPGrassX2.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Warp_PyaPxzDiff_asset,one_sided,native,Techno3/Media/Shader/Tech3 Warp PyaPxzDiff.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Warp_PyPxzDiff_asset,one_sided,native,Techno3/Media/Shader/Tech3 Warp PyPxzDiff.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Warp_TDiffSpec_VertexTween_asset,one_sided,native,Techno3/Media/Shader/Tech3_Warp_TDiffSpec_VertexTween.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Warp_TDiffSpecNormSI_CSpecSoft_asset,one_sided,native,Techno3/Media/Shader/Tech3_Warp_TDiffSpecNormSI_CSpecSoft.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Water_MultiH_asset,one_sided,native,Techno3/Media/Shader/Tech3_Water_MultiH.Shader.Gbx,
+TM_Experimental_Techno3_Tech3_Weapon_Laser_asset,one_sided,native,Techno3/Media/Shader/Tech3_Weapon_Laser.Shader.Gbx,
+TM_Experimental_Techno3_VehicleDetails_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarDetailsSkelDmg.Shader.Gbx,
+TM_Experimental_Techno3_VehicleDetailsDmg_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarDetailsSkelDmg.Shader.Gbx,
+TM_Experimental_Techno3_VehicleDetailsDmgDecal_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarDetailsSkelDmg_Decal.Shader.Gbx,
+TM_Experimental_Techno3_VehicleDetailsDmgNormal_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarDetailsSkelDmg.Shader.Gbx,
+TM_Experimental_Techno3_VehicleDetailsNoSkelDmg_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarDetailsSkelDmg.Shader.Gbx,
+TM_Experimental_Techno3_VehicleGems_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarGems.Shader.Gbx,
+TM_Experimental_Techno3_VehicleGemsNoSkelDmg_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarGems.Shader.Gbx,
+TM_Experimental_Techno3_VehicleGlass_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarGlassSkelDmg.Shader.Gbx,
+TM_Experimental_Techno3_VehicleGlassDmg_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarGlassSkelDmg.Shader.Gbx,
+TM_Experimental_Techno3_VehicleGlassDmgCrack_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarGlassSkelDmg.Shader.Gbx,
+TM_Experimental_Techno3_VehicleGlassDmgDecal_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarGlassSkelDmg_Decal.Shader.Gbx,
+TM_Experimental_Techno3_VehicleGlassNoSkelDmg_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarGlassSkelDmg.Shader.Gbx,
+TM_Experimental_Techno3_VehicleGlassRefract_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarGlassRefract.Shader.Gbx,
+TM_Experimental_Techno3_VehicleGlassRefractNoSkelDmg_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarGlassRefract.Shader.Gbx,
+TM_Experimental_Techno3_VehicleShield_asset,two_sided,native,Techno3/Media/Shader/Tech3 CarSkelDmg Shield.Shader.Gbx,
+TM_Experimental_Techno3_VehicleSkin_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarSkinSkelDmg.Shader.Gbx,
+TM_Experimental_Techno3_VehicleSkinDmg_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarSkinSkelDmg.Shader.Gbx,
+TM_Experimental_Techno3_VehicleSkinDmg_Decal_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarSkinSkelDmg_Decal.Shader.Gbx,
+TM_Experimental_Techno3_VehicleSkinNoSkelDmg_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarSkinSkelDmg.Shader.Gbx,
+TM_Experimental_Techno3_VehicleTeleport_asset,two_sided,native,Techno3/Media/Shader/Tech3 CarSkelDmg Teleport.Shader.Gbx,
+TM_Experimental_Techno3_ZOnly_Water_asset,one_sided,native,Techno3/Media/Shader/ZOnly_Water.Shader.Gbx,
+TM_Experimental_Vehicles_Boost_Turbo2_asset,one_sided,custom_static_model,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,
+TM_Experimental_Vehicles_Boost_Turbo_asset,one_sided,custom_static_model,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,
+TM_Experimental_Vehicles_Boost_TurboRoulette2_asset,one_sided,custom_static_model,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,
+TM_Experimental_Vehicles_Boost_TurboRoulette3_asset,one_sided,custom_static_model,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,
+TM_Experimental_Vehicles_ExhaustBoost_asset,one_sided,custom_static_model,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,
+TM_Experimental_Vehicles_ExhaustFlame2_asset,one_sided,custom_static_model,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,
+TM_Experimental_Vehicles_ExhaustNitro_asset,one_sided,custom_static_model,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,
+TM_Experimental_Vehicles_GrassMarkGround_asset,one_sided,native,Techno3/Media/Shader/Tech3 Decal 2d.Shader.Gbx,
+TM_Experimental_Vehicles_ParticleChunksDirt_asset,one_sided,native,Techno3/Media/Shader/Tech3 SpriteBlendSoftLightedVtxAmbient.Shader.Gbx,
+TM_Experimental_Vehicles_ParticleChunksSand_asset,one_sided,native,Techno3/Media/Shader/Tech3 SpriteBlendSoftLightedVtxAmbient.Shader.Gbx,
+TM_Experimental_Vehicles_ParticleChunksSnow_asset,one_sided,native,Techno3/Media/Shader/Tech3 SpriteBlendSoftLightedVtxAmbient.Shader.Gbx,
+TM_Experimental_Vehicles_ParticleExhaustCenter_asset,one_sided,custom_static_model,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,
+TM_Experimental_Vehicles_ParticleSmokeAsphalt_ac3e74e8_asset,one_sided,native,Techno3/Media/Shader/Tech3 SpriteBlendSoftLightedVtxAmbient.Shader.Gbx,
+TM_Experimental_Vehicles_ParticleSmokeAsphalt_asset,one_sided,native,Techno3/Media/Shader/Tech3 SpriteBlendSoftLightedVtxAmbient.Shader.Gbx,
+TM_Experimental_Vehicles_ParticleSmokeDirt_asset,one_sided,native,Techno3/Media/Shader/Tech3 SpriteBlendSoftLightedVtxAmbient.Shader.Gbx,
+TM_Experimental_Vehicles_ParticleSmokeDirtHovering_asset,one_sided,native,Techno3/Media/Shader/Tech3 SpriteBlendSoftLightedVtxAmbient.Shader.Gbx,
+TM_Experimental_Vehicles_ParticleSmokeSand_asset,one_sided,native,Techno3/Media/Shader/Tech3 SpriteBlendSoftLightedVtxAmbient.Shader.Gbx,
+TM_Experimental_Vehicles_ParticleSmokeSnow_asset,one_sided,native,Techno3/Media/Shader/Tech3 SpriteBlendSoftLightedVtxAmbient.Shader.Gbx,
+TM_Experimental_Vehicles_Tech3_CommonCarDetails_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarDetailsSkelDmg.Shader.Gbx,
+TM_Experimental_Vehicles_Tech3_CommonCarGlass_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarGlassSkelDmg.Shader.Gbx,
+TM_Experimental_Vehicles_Tech3_CommonCarPilot_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarDetailsSkelDmg.Shader.Gbx,
+TM_Experimental_Vehicles_Tech3_CommonCarSkin_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarSkinSkelDmg.Shader.Gbx,
+TM_Experimental_Vehicles_Tech3_CommonCarWheels_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarDetailsSkelDmg.Shader.Gbx,
+TM_Experimental_Vehicles_Tech3_ParticleGlass_asset,one_sided,native,Techno3/Media/Shader/Tech3 CarGlassPC3.Shader.Gbx,
+TM_Experimental_Vehicles_WheelMarksAsphalt_asset,one_sided,native,Techno3/Media/Shader/Tech3 Decal 2d.Shader.Gbx,
+TM_Experimental_Vehicles_WheelMarksDirt_asset,one_sided,native,Techno3/Media/Shader/Tech3 Decal 2d.Shader.Gbx,
+TM_Experimental_Vehicles_WheelMarksIce_asset,one_sided,native,Techno3/Media/Shader/Tech3 Decal 2d.Shader.Gbx,
+TM_Experimental_Vehicles_WheelMarksSand_asset,one_sided,native,Techno3/Media/Shader/Tech3 Decal 2d.Shader.Gbx,
+TM_Experimental_Vehicles_WheelMarksSnow_asset,one_sided,native,Techno3/Media/Shader/Tech3 Decal 2d.Shader.Gbx,
+TM_Experimental_Vehicles_WheelMarksWet_asset,one_sided,native,Techno3/Media/Shader/Tech3 Decal 2d.Shader.Gbx,
+TM_Fragile_Decal_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_Fragile_Sign_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Fragile_SpecialFX_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,
+TM_Fragile_TriggerFX_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAddModCV.Shader.Gbx,
+TM_GateGameplayDesert_Decal_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_GateGameplayDesert_Screen_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_GateGameplayRally_Decal_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_GateGameplayRally_Screen_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_GateGameplayRally_Sign_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_GateGameplayScreen_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_GateGameplaySnow_Decal_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_GateGameplaySnow_Screen_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_GateGameplaySnow_Sign_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_GlassWaterWall_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block WaterWall.Shader.Gbx,
+TM_GlossyFloor_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_Grass_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PDiff_Spec_Norm GrassX2 PC3.Shader.Gbx,
+TM_GreenCoast_Ad1x1Screen_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_Ad2x1Screen_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_Ad4x1Screen_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_BannerChallenge_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_BannerChallengeGrey_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_BannerEnv_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_CarAsphaltMarks_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_CarAsphaltSmoke_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_CarDirtMarks_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_CarDirtSmoke_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_CarGrassMarks_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_CarSandMarks_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_Cliff2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx,
+TM_GreenCoast_Cliff3_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx,
+TM_GreenCoast_Cliff4_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx,
+TM_GreenCoast_Cliff_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx,
+TM_GreenCoast_CliffTransition2_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_CliffTransition2ToGrass_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_GreenCoast_CliffTransition_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_CliffTransitionToGrass_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_GreenCoast_DecalSponsor1x1BigA_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_Deco_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzDiff_Spec_Norm PC3.Shader.Gbx,
+TM_GreenCoast_DecoHill2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx,
+TM_GreenCoast_DecoHill_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx,
+TM_GreenCoast_Grass_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx,
+TM_GreenCoast_Grass_HX2_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_GrassHill_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_IconCollection_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_ItemFlag_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_Lake_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx,
+TM_GreenCoast_LakeRocks_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TDiff_Spec_Norm PC3.Shader.Gbx,
+TM_GreenCoast_LakeShore_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_LakeShoreToGrass_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_GreenCoast_LoadScreen_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_TrackWallInWorld_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzDiff_Spec_Norm_LM1.Shader.Gbx,
+TM_GreenCoast_TransitionForest_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_TransitionForestToGrass_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_GreenCoast_TreeBranch_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TDiffA_Spec_Norm PC3.Shader.Gbx,
+TM_GreenCoast_Trees2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TreeSprite PC3.Shader.Gbx,
+TM_GreenCoast_TrunkA_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PxzDiff_Spec_Norm PC3.Shader.Gbx,
+TM_GreenCoast_TrunkToGrass_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx,
+TM_GreenCoast_VegetAdenium_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetAlderBushBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetAlderBushLeaf_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetBigOakBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetBirchBark2_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetBirchBranch2_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetBlueBerry_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetCercidophylleBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetCercidophylleBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetDryBushLeaf_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetDryGrassA_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetForsythia_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetGuinceBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetHazelBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetHazelBush_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetHazeltree_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetHazeltreeBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetHoneyLocustBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetHoneyLocustBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetLaurelBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetLaurelBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetLittleBirchBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetLittleBirchBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetMapleBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetMapleTrunk_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetMapleTrunkTile_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetOakBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetPopulusBark2_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetPopulusBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetPopulusBranch2_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetPopulusBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetSenna_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetSousBois6Bark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetSousBois6Branch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetSousBois7Bark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_VegetSousBois7Branch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_Vegetthistle_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_GreenCoast_Water_asset,one_sided,native,Techno3/Media/Shader/Tech3_Water_MultiH.Shader.Gbx,
+TM_GreenCoast_WaterFog_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Invisible_Asphalt_asset,one_sided,native,Effects/Media/Shader/Invisible.Shader.Gbx,
+TM_Invisible_Concrete_asset,one_sided,native,Effects/Media/Shader/Invisible.Shader.Gbx,
+TM_Invisible_Dirt_asset,one_sided,native,Effects/Media/Shader/Invisible.Shader.Gbx,
+TM_Invisible_Grass_asset,one_sided,native,Effects/Media/Shader/Invisible.Shader.Gbx,
+TM_Invisible_Green_asset,one_sided,native,Effects/Media/Shader/Invisible.Shader.Gbx,
+TM_Invisible_Ice_asset,one_sided,native,Effects/Media/Shader/Invisible.Shader.Gbx,
+TM_Invisible_Metal_asset,one_sided,native,Effects/Media/Shader/Invisible.Shader.Gbx,
+TM_Invisible_MetalTrans_asset,one_sided,native,Effects/Media/Shader/Invisible.Shader.Gbx,
+TM_Invisible_NotCollidable_asset,one_sided,native,Effects/Media/Shader/Invisible.Shader.Gbx,
+TM_Invisible_Pavement_asset,one_sided,native,Effects/Media/Shader/Invisible.Shader.Gbx,
+TM_Invisible_Plastic_asset,one_sided,native,Effects/Media/Shader/Invisible.Shader.Gbx,
+TM_Invisible_ResonantMetal_asset,one_sided,native,Effects/Media/Shader/Invisible.Shader.Gbx,
+TM_Invisible_RoadIce_asset,one_sided,native,Effects/Media/Shader/Invisible.Shader.Gbx,
+TM_Invisible_RoadSynthetic_asset,one_sided,native,Effects/Media/Shader/Invisible.Shader.Gbx,
+TM_Invisible_Rock_asset,one_sided,native,Effects/Media/Shader/Invisible.Shader.Gbx,
+TM_Invisible_Rubber_asset,one_sided,native,Effects/Media/Shader/Invisible.Shader.Gbx,
+TM_Invisible_Sand_asset,one_sided,native,Effects/Media/Shader/Invisible.Shader.Gbx,
+TM_Invisible_Snow_asset,one_sided,native,Effects/Media/Shader/Invisible.Shader.Gbx,
+TM_Invisible_TechMagnetic_asset,one_sided,native,Effects/Media/Shader/Invisible.Shader.Gbx,
+TM_Invisible_TechMagneticAccel_asset,one_sided,native,Effects/Media/Shader/Invisible.Shader.Gbx,
+TM_Invisible_TechSuperMagnetic_asset,one_sided,native,Effects/Media/Shader/Invisible.Shader.Gbx,
+TM_Invisible_Wood_asset,one_sided,native,Effects/Media/Shader/Invisible.Shader.Gbx,
+TM_ItemBase_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemBorder_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemCactus_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemCurveSign_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ItemCurveSignB_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ItemCurveSignB_ColorBlindness_asset,unknown,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,Preview-only asset; native rendering binding not established
+TM_ItemCurveSignC_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ItemCurveSignC_ColorBlindness_asset,unknown,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,Preview-only asset; native rendering binding not established
+TM_ItemFlag_animated_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_ItemFlagNoAnim_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemInflatableFloor_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemInflatableMat_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemInflatableTube_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemLamp_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemLampLight_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ItemLampLightB_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ItemLampLightC_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ItemObstacle_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemObstacle_ItemObstacleLevel0_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemObstacle_ItemObstacleLevel1_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemObstacle_ItemObstacleLevel2_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemObstacle_ItemObstacleLightLevel0_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ItemObstacle_ItemObstacleLightLevel1_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ItemObstacle_ItemObstacleLightLevel2_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ItemObstacle_ItemObstaclePusherLevel0_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemObstacle_ItemObstaclePusherLevel1_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemObstacle_ItemObstaclePusherLevel2_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemObstacle_ScreenPusherLevel0_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ItemObstacle_ScreenPusherLevel1_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ItemObstacle_ScreenPusherLevel2_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ItemObstacleDiscontinuous_ItemObstacleLevel0_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemObstacleDiscontinuous_ItemObstacleLevel1_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemObstacleDiscontinuous_ItemObstacleLevel2_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemObstacleDiscontinuous_ItemObstacleLightLevel0_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ItemObstacleDiscontinuous_ItemObstacleLightLevel1_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ItemObstacleDiscontinuous_ItemObstacleLightLevel2_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ItemObstacleDiscontinuous_ItemObstaclePusherLevel0_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemObstacleDiscontinuous_ItemObstaclePusherLevel1_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemObstacleDiscontinuous_ItemObstaclePusherLevel2_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemObstacleDiscontinuous_ScreenPusherLevel0_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ItemObstacleDiscontinuous_ScreenPusherLevel1_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ItemObstacleDiscontinuous_ScreenPusherLevel2_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ItemObstacleLight_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ItemObstaclePusher_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemPillar2_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemPillar_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemRamp_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemRoadSign_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemSpectator_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemSpectatorLow_asset,one_sided,native,Techno3/Media/Shader/Tech3_DynaFacing_ForceNMap_CubeOut_TestOp.Shader.Gbx,
+TM_ItemSupportConnector_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemSupportTube_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemTorchFlame_asset,one_sided,custom_static_model,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,
+TM_ItemTrackBarrier2_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemTrackBarrier_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemTrackBarrierB_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemTrackBarrierC_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ItemWrongWaySign_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ItemWrongWaySign_ColorBlindness_asset,unknown,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,Preview-only asset; native rendering binding not established
+TM_LightShape_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_LightSpot2_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_LightSpot_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_LightTubeBig_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSNI_CubeOut.Shader.Gbx,
+TM_LightTubeSmall_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSNI_CubeOut.Shader.Gbx,
+TM_NoBrake_Decal_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_NoBrake_Sign_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_NoBrake_SpecialFX_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,
+TM_NoBrake_TriggerFX_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAddModCV.Shader.Gbx,
+TM_NoEngine_Decal_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_NoEngine_Decal_ColorBlindness_asset,unknown,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,Preview-only asset; native rendering binding not established
+TM_NoEngine_Sign_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_NoEngine_Sign_ColorBlindness_asset,unknown,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,Preview-only asset; native rendering binding not established
+TM_NoEngine_SpecialFX_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,
+TM_NoEngine_TriggerFX_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAddModCV.Shader.Gbx,
+TM_NoSteering_Decal_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_NoSteering_Sign_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_NoSteering_SpecialFX_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,
+TM_NoSteering_TriggerFX_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAddModCV.Shader.Gbx,
+TM_OpenTechBorders_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_PlatformDirt_DecalPlatform_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_PlatformDirt_DecoCliff_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzDiff_Spec_Norm PC3.Shader.Gbx,
+TM_PlatformDirt_DecoCliffBase_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_PlatformDirt_DecoGrass_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Hue.Shader.Gbx,
+TM_PlatformDirt_DecoHill2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx,
+TM_PlatformDirt_DecoHill_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx,
+TM_PlatformDirt_OpenTechBorders_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_PlatformDirt_PlatformTech_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzDiff_Spec_Norm_LM1.Shader.Gbx,
+TM_PlatformDirt_TrackWall_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzDiff_Spec_Norm_LM1.Shader.Gbx,
+TM_PlatformGrass_DecalPlatform_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_PlatformGrass_DecoCliff_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzDiff_Spec_Norm PC3.Shader.Gbx,
+TM_PlatformGrass_OpenTechBorders_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_PlatformGrass_PlatformTech_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TDiff_Spec_Norm PC3.Shader.Gbx,
+TM_PlatformGrass_TrackWall_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzDiff_Spec_Norm_LM1.Shader.Gbx,
+TM_PlatformIce_DecalPlatform_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_PlatformIce_DecoCliff_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzDiff_Spec_Norm PC3.Shader.Gbx,
+TM_PlatformIce_DecoCliffBase_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_PlatformIce_DecoGrass_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Hue.Shader.Gbx,
+TM_PlatformIce_DecoHill2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx,
+TM_PlatformIce_DecoHill_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx,
+TM_PlatformIce_OpenTechBorders_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzTLayered_NoDecal.Shader.Gbx,
+TM_PlatformIce_PlatformTech_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzTLayered_NoDecal.Shader.Gbx,
+TM_PlatformIce_TrackWall_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzDiff_Spec_Norm_LM1.Shader.Gbx,
+TM_PlatformPlastic_DecalPlatform_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_PlatformPlastic_PlatformTech_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzDiff_Spec_Norm_LM1.Shader.Gbx,
+TM_PlatformTech_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_PodiumBorder_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_PodiumMedalMetal_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_PodiumScreen155_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn_Parallax.Shader.Gbx,
+TM_PodiumScreen16x9_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_PodiumSelfIllum_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSNI_CubeOut.Shader.Gbx,
+TM_PodiumStepScreen_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn_Parallax.Shader.Gbx,
+TM_PoolBorders_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Pylon_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_RaceAd6x1_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_RaceArchCheckpoint_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_RaceArchCheckpointSmall_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_RaceArchFinish_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_RaceArchFinishSmall_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_RaceScreenStart_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_RaceScreenStartMed_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_RaceScreenStartSmall8m_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_RaceScreenStartSmall_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_RaceTriggerFXCheckpoint_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAddModCV.Shader.Gbx,
+TM_RaceTriggerFXFinish_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAddModCV.Shader.Gbx,
+TM_RaceTriggerFXMultilap_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAddModCV.Shader.Gbx,
+TM_RedIsland_Ad1x1Screen_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_Ad2x1Screen_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_Ad4x1Screen_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_BannerChallenge_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_BannerChallengeGrey_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_CarAsphaltMarks_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_CarAsphaltSmoke_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_CarDirtMarks_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_CarDirtSmoke_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_CarGrassMarks_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_CarSandMarks_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_Cliff3_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx,
+TM_RedIsland_CliffEndsPxz_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_CliffEndsPy_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_CliffPxz2_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_CliffPxz3_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_CliffPxz4_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_CliffPxz_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_DecalSponsor1x1BigA_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_Deco_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzDiff_Spec_Norm PC3.Shader.Gbx,
+TM_RedIsland_DecoHill2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx,
+TM_RedIsland_DecoHill_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx,
+TM_RedIsland_Details_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_DetailsCliff_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_DetailsCliffToDirt_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_RedIsland_DetailsRocks2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TDiff_Spec_Norm PC3.Shader.Gbx,
+TM_RedIsland_DetailsRocks3_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TDiff_Spec_Norm PC3.Shader.Gbx,
+TM_RedIsland_DetailsRocks_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_DetailsRocksToDirt_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_RedIsland_DetailsToDirt_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_RedIsland_DetailsVegetation_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_DetailsVegetationToDirt_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_RedIsland_Dirt_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx,
+TM_RedIsland_Dirt_HX2_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_DirtHill_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_DirtRocky_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx,
+TM_RedIsland_DirtSoft_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_ForestSprite_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_IconCollection_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_ItemFlag_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_LakeBottom_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzDiff_Spec_Norm PC3.Shader.Gbx,
+TM_RedIsland_LakeBottomPxz_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_LoadScreen_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_RiverShore_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_RiverShoreToRiverSide_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_RedIsland_RiverSide_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx,
+TM_RedIsland_RiverSidePy_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_Rock_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_RockToDirt_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_RedIsland_VegetAgave_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_VegetAgaveAzul_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_VegetBushCreosoteBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_VegetBushCreosoteBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_VegetBushCreosoteEBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_VegetBushCreosoteELeaf_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_VegetBushCreosoteFlowerLeaf_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_VegetBushCreosoteLeaf02_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_VegetBushCreosoteLeaf_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_VegetBushDryCreosoteLeaf_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_VegetBushDryLeaf_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_VegetBushSedumLeaf_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_VegetBushTumbleweed_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_VegetCactusJoshuaTreeBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_VegetCactusJoshuaTreeLeaf_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_VegetCactusSaguaroBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_VegetCactusSaguaroLeaf_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_VegetFlowerYellowSenna_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_VegetFlowerYellowSennaB_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_VegetGrassDry_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_VegetGrassGreenSageLeaf_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_VegetGrassPurpleSageLeaf_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_VegetTreePineBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_VegetTreePineLeaf_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_WarpSat_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_Water_asset,one_sided,native,Techno3/Media/Shader/Tech3_Water_MultiH.Shader.Gbx,
+TM_RedIsland_WaterFog_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_RedIsland_WaterGround_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PDiff_Spec_Norm GrassX2 PC3.Shader.Gbx,
+TM_Reset_Decal_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_Reset_Sign_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Reset_SpecialFX_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,
+TM_Reset_TriggerFX_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAddModCV.Shader.Gbx,
+TM_RoadBump_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_RoadDirt_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx,
+TM_RoadDirtFullColorize_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx,
+TM_RoadIce_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzTLayered_NoDecal.Shader.Gbx,
+TM_RoadTech_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ScreenBack_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ScreenPusher_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Show4x1_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_SlowMotion_Decal_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_SlowMotion_Sign_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_SlowMotion_SpecialFX_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,
+TM_SlowMotion_TriggerFX_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAddModCV.Shader.Gbx,
+TM_SpeakerFront_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_SpeakerSide_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_SpecialFXGateGameplay_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,
+TM_SpecialFXTurbo_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,
+TM_SpecialSignOff_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_SpecialSignTurbo_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Speedometer_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_SpeedometerLight_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSNI_CubeOut.Shader.Gbx,
+TM_SpeedometerLight_Dyna_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSNI_CubeOut.Shader.Gbx,
+TM_Stadium_Ad155Screen_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn_Parallax.Shader.Gbx,
+TM_Stadium_Ad155ScreenSmall_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn_Parallax.Shader.Gbx,
+TM_Stadium_DecalSpecialMarks_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_Stadium_EnvLayerDirt_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_ARG_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_AUS_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_AUT_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_BEL_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_BGR_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_BIH_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_BLR_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_BRA_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_CAN_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_CHE_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_CHN_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_COL_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_CZE_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_DEU_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_DNK_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_DZA_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_ESP_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_EST_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_FIN_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_FRA_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_GBR_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_GRC_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_HRV_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_HUN_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_IND_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_ITA_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_JPN_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_KOR_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_LTU_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_MEX_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_MKD_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_MYS_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_NLD_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_NOR_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_NZL_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_POL_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_PRT_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_ROU_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_RUS_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_SAU_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_SRB_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_SVK_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_SVN_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_SWE_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_TUR_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_UKR_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_USA_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Flag_ZAF_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_FoggerSmoke_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_GrassFence_asset,two_sided,native,Techno3/Media/Shader/Tech3 GrassFence_VDepLight.Shader.Gbx,
+TM_Stadium_ItemCherryTreeBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_ItemCherryTreePetals_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_ItemCypressBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_ItemFallTreeBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_ItemFallTreePetals_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_ItemFirBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_ItemFirSnowBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_ItemFrozenTreeBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_ItemPalmTreeBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_ItemPalmTreeBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_ItemSpringTreeBranch_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_ItemTreeTrunk_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Sparkler_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_SparklerEnd_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_SpecialSignTurboOff_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Stadium256_LightCells_I_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Stadium256_WarpGlow_I_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Stadium256_WarpRace155_pz1_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Stadium256_WarpRace155_pz2_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Stadium256_WarpRace155_pz3_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Stadium256_WarpRace16x9_pz1_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Stadium256_WarpRace16x9_pz2_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Stadium256_WarpRace16x9_pz3_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_Stadium256_WarpSpotLight_I_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_Stadium_StructureInWorld_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_Stadium_StructureTruss_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_Stadium_TechnicsStepLow_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_Stadium_ThemeDesertBarrier_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_Stadium_TrackBordersInWorld_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Stadium_TrackWallClipsInWorld_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_Stadium_TrackWallPxzInWorld_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzDiff_Spec_Norm_LM1.Shader.Gbx,
+TM_Structure_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_Technics_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_TechnicsSpecials_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_TechnicsStep_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_TechnicsTrims_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_TechnicsTrimsColorize_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ThemeRallyBarrier_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ThemeRallyCastleBorders_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ThemeRallyCastleBordersTransparent_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TDiffA_Spec_Norm PC3.Shader.Gbx,
+TM_ThemeRallyCastleRoof_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ThemeRallyCastleWall_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzDiff_Spec_Norm PC3.Shader.Gbx,
+TM_ThemeRallyCastleWallUV_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ThemeSnowRoad_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ThemeSnowRoadBorder_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ThemeSnowTempleDetails_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ThemeSnowTempleFloor_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_ThemeSnowTempleLamp_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_ThemeSnowTempleTransparent_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TDiffA_Spec_Norm PC3.Shader.Gbx,
+TM_TrackBorders_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_TrackBordersOff_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_TrackWall_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx,
+TM_TrackWallClips_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_TriggerFXGateGameplay_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAddModCV.Shader.Gbx,
+TM_TriggerFXTurbo_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAddModCV.Shader.Gbx,
+TM_Turbo2_Decal_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_Turbo2_Sign_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Turbo2_SignOff_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_Turbo2_SpecialFX_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,
+TM_Turbo2_TriggerFX_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAddModCV.Shader.Gbx,
+TM_TurboRoulette_Decal_asset,one_sided,native,Techno3/Media/Shader/Tech3 DeferredDecal.Shader.Gbx,
+TM_TurboRoulette_Sign_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_TurboRoulette_SignOff_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_TurboRoulette_SpecialFX_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAdd.Shader.Gbx,
+TM_TurboRoulette_TriggerFX_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TAddModCV.Shader.Gbx,
+TM_Underwater_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_WarpCeiling_asset,unknown,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,Preview-only asset; native rendering binding not established
+TM_WarpCeiling_WithLightmap_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_WarpDetails_asset,unknown,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,Preview-only asset; native rendering binding not established
+TM_WarpDetails_Dyna_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_WarpDetails_WithLightmap_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_WarpGlass_asset,unknown,native,Techno3/Media/Shader/Tech3_Block_TDiffABlend_SpecNorm_CubeOut.Shader.Gbx,Preview-only asset; native rendering binding not established
+TM_WarpGlass_WithLightmap_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDiffABlend_SpecNorm_CubeOut.Shader.Gbx,
+TM_WarpGrass2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PDiff_Spec_Norm GrassX2 PC3.Shader.Gbx,
+TM_WarpGrass_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PDiff_Spec_Norm GrassX2 PC3.Shader.Gbx,
+TM_WarpLight_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_WarpLight_Dyna_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block TSelfIllum PC3.Shader.Gbx,
+TM_WarpLightRay_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_WarpLightRay_Dyna_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_WarpScreen155_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn_Parallax.Shader.Gbx,
+TM_WarpScreen155B_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn_Parallax.Shader.Gbx,
+TM_WarpScreen155C_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn_Parallax.Shader.Gbx,
+TM_WarpScreen16x9_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn_Parallax.Shader.Gbx,
+TM_WarpScreen16x9B_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WarpScreen16x9C_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WarpScreen1x4A_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_WarpScreen2x1A_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_WarpScreen2x3A_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_WarpScreen2x3B_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_WarpScreen4x1A_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_WarpScreen4x1B_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_WarpScreenBench16x1_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_WarpScreenBench8x1_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_WarpSpotLightLogo_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_WarpTechnic_asset,unknown,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,Preview-only asset; native rendering binding not established
+TM_WarpTechnic_WithLightmap_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_WarpWall2_asset,unknown,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,Preview-only asset; native rendering binding not established
+TM_WarpWall2_WithLightmap_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_WarpWall2Bottom_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_WarpWall_asset,unknown,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,Preview-only asset; native rendering binding not established
+TM_WarpWall_WithLightmap_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_Water_asset,one_sided,native,Techno3/Media/Shader/Tech3_Water_MultiH.Shader.Gbx,
+TM_WaterBorders_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_Waterground_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzDiff_Spec_Norm PC3.Shader.Gbx,
+TM_WhiteShore_Ad1x1Screen_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_Ad2x1Screen_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_Ad4x1Screen_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_BannerChallenge_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_BannerChallengeGrey_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_Beach_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx,
+TM_WhiteShore_CarAsphaltMarks_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_CarAsphaltSmoke_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_CarDirtMarks_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_CarDirtSmoke_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_CarGrassMarks_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_CarSandMarks_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_DecalGrass_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_DecalSponsor1x1BigA_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_Deco_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzDiff_Spec_Norm PC3.Shader.Gbx,
+TM_WhiteShore_DecoHill2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx,
+TM_WhiteShore_DecoHill_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx,
+TM_WhiteShore_IconCollection_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_ItemFlag_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_Land_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx,
+TM_WhiteShore_Land_HX2_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_LandHill_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_LandRocky_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_LoadScreen_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_VegetBushDryCreosoteLeaf_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_VegetBushDryLeaf_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_VegetTreeFirBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_VegetTreeFirLeaf_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_VegetTreePineBark_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_Water_asset,one_sided,native,Techno3/Media/Shader/Tech3_Water_MultiH.Shader.Gbx,
+TM_WhiteShore_WaterBottom_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx,
+TM_WhiteShore_WaterBottom_HX2_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_WaterBottomPxz_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_WaterFog_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_WhiteShore_WaterShore_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_WhiteShore_WaterShoreRocky_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_WhiteShore_WaterShoreToBeach_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_WhiteShore_WaterSide_asset,unknown,native,,Preview-only asset; native rendering binding not established
+TM_BlueBay_TransitionRocksToCliffPxz_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_BlueBay_TransitionRocksToRocksTop_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_BlueBay_TransitionRocksToSand_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_BlueBay_TransitionRocksToSeaFloor_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_BlueBay_TransitionToCliffPxz_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_BlueBay_TransitionToSand_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_BlueBay_TransitionToSeaFloor_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_BlueBay_DecalPaint2Sponsor4x1D_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_BlueBay_DecalPaint2Sponsor4x1NoColorizeD_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_BlueBay_DecalPaintSponsor4x1D_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_BlueBay_DecalPaintSponsor4x1NoColorizeD_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_BlueBay_TrackBordersOffInWorld_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_GreenCoast_CliffTransition2ToCliff3_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_GreenCoast_CliffTransitionToCliff2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_GreenCoast_LakeShoreToLake_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_GreenCoast_TransitionForestToTrunkA_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PxzTDiff_Spec_Norm PC3.Shader.Gbx,
+TM_GreenCoast_WarpGround_asset,one_sided,native,Techno3/Media/Shader/Tech3 Warp PyPxzDiff.Shader.Gbx,
+TM_GreenCoast_DecalPaint2Sponsor4x1D_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_GreenCoast_DecalPaint2Sponsor4x1NoColorizeD_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_GreenCoast_DecalPaintSponsor4x1D_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_GreenCoast_DecalPaintSponsor4x1NoColorizeD_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_GreenCoast_StructureInWorld_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_GreenCoast_TrackBordersInWorld_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_GreenCoast_TrackBordersOffInWorld_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_GreenCoast_TrackWallClipsInWorld_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_RedIsland_Cliff_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx,
+TM_RedIsland_Cliff2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx,
+TM_RedIsland_Cliff4_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx,
+TM_RedIsland_CliffEnds_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx,
+TM_RedIsland_DetailsRocksToCliff2_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_RedIsland_RiverSideToLakeBottom_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx,
+TM_RedIsland_WarpGround_asset,one_sided,native,Techno3/Media/Shader/Tech3 Warp PyPxzDiff.Shader.Gbx,
+TM_RedIsland_DecalPaint2Sponsor4x1D_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_RedIsland_DecalPaint2Sponsor4x1NoColorizeD_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_RedIsland_DecalPaintSponsor4x1D_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_RedIsland_DecalPaintSponsor4x1NoColorizeD_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_RedIsland_StructureInWorld_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_RedIsland_TrackBordersInWorld_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_RedIsland_TrackBordersOffInWorld_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_RedIsland_TrackWallClipsInWorld_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_RedIsland_TrackWallInWorld_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzDiff_Spec_Norm_LM1.Shader.Gbx,
+TM_WhiteShore_WarpGround_asset,one_sided,native,Techno3/Media/Shader/Tech3 Warp PyPxzDiff.Shader.Gbx,
+TM_WhiteShore_WaterShoreRockyToWaterBottom_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_WhiteShore_WaterShoreToWaterBottom_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxz_Ids_Tex.Shader.Gbx,
+TM_WhiteShore_DecalPaint2Sponsor4x1D_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_WhiteShore_DecalPaint2Sponsor4x1NoColorizeD_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_WhiteShore_DecalPaintSponsor4x1D_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_WhiteShore_DecalPaintSponsor4x1NoColorizeD_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_DecalGeom_TOp_PyPxzDSN_X2.Shader.Gbx,
+TM_WhiteShore_StructureInWorld_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_WhiteShore_TrackBordersInWorld_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_WhiteShore_TrackBordersOffInWorld_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut_DispIn.Shader.Gbx,
+TM_WhiteShore_TrackWallClipsInWorld_asset,one_sided,native,Techno3/Media/Shader/Tech3_Block_TDSN_CubeOut.Shader.Gbx,
+TM_WhiteShore_TrackWallInWorld_asset,one_sided,native,Techno3/Media/Shader/Tech3 Block PyPxzDiff_Spec_Norm_LM1.Shader.Gbx,

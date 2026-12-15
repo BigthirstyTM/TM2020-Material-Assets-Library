@@ -563,7 +563,7 @@ class MTB_OT_palette_preview(bpy.types.Operator):
 class MTB_OT_palette_slot(bpy.types.Operator):
     bl_idname = 'tm_materials_toolbox.palette_slot'
     bl_label = 'Choose Native Palette Slot'
-    bl_description = 'Preview this native slot across the scene, collection or selected meshes, reusing shared editable materials. The target map must use the matching palette'
+    bl_description = 'Preview this slot across the chosen scope using one scene-wide palette. Linked materials get editable copies. The target map must use the matching palette. Also sets the colour slot for placed map items; standalone item brush colour export is unsupported. Native masks and tables can change the displayed RGB'
     bl_options = {'REGISTER', 'UNDO'}
     choice: bpy.props.EnumProperty(items=PALETTE_ITEMS)
     variant: bpy.props.StringProperty(default='', options={'SKIP_SAVE'})
@@ -635,6 +635,7 @@ class MTB_OT_scale_uv(bpy.types.Operator):
 class MTB_OT_uv_animation(bpy.types.Operator):
     bl_idname = 'tm_materials_toolbox.uv_animation'
     bl_label = 'Edit Export UV Animations'
+    bl_description = 'Add or remove a custom material UV animation; only the first two animations export on supported shader models'
     bl_options = {'REGISTER', 'UNDO'}
     remove: bpy.props.BoolProperty(default=False)
 
@@ -685,15 +686,10 @@ class MTB_PT_material_settings(bpy.types.Panel):
                 header.prop(scene, 'mtb_palette_colorblind', text='Colorblind')
                 header.operator(MTB_OT_palette_grid.bl_idname, text='Expand', icon='FULLSCREEN_ENTER')
                 draw_palette_grid(box, context)
-                ui.note(box, 'First choose one palette for the scene. Apply a colour to Scene, Collection or Selected; other colours must use this same palette.', context)
                 current = dict((v[0], v[1]) for v in VARIANT_ITEMS)[scene.mtb_palette_variant]
                 ui.note(box, ('Scene palette: ' + current + ' / last colour: ' + next(v[1] for v in PALETTE_ITEMS if v[0] == scene.mtb_palette_choice)) if scene.mtb_palette_chosen else 'Choose a palette card to enable its colours.', context)
                 op = box.operator(MTB_OT_palette_preview.bl_idname, text='Restore Original Preview', icon='LOOP_BACK')
                 op.restore = True
-                if context.object and context.object in map_items([context.object]):
-                    ui.note(box, 'Also sets this placed item export slot.', context, icon='INFO')
-                ui.markdown(box, '**Preview only:** standalone brush color export is unsupported.')
-                ui.note(box, 'Swatches show the default game palette. Material tables and masks can change RGB.', context)
                 if row and any(t.get('palette_sources', {}).get(scene.mtb_palette_variant) == 'default_table_fallback' for t in row['tables']):
                     ui.note(box, 'Default-table fallback preview.', context, icon='INFO')
         if material is None:
@@ -707,7 +703,6 @@ class MTB_PT_material_settings(bpy.types.Panel):
                     box.prop(context.object, 'mtb_active_target_color', text='Color')
                     if not material.library:
                         box.prop(material, 'useColor', text='Export color override')
-                    ui.markdown(box, '**Export:** choosing a color enables its TargetColor override.')
                 else:
                     ui.note(box, 'Native color node is missing.', context, icon='ERROR')
         box = ui.section(layout, 'uv', 'UV Coordinates', 'UV', 'export')
@@ -715,10 +710,8 @@ class MTB_PT_material_settings(bpy.types.Panel):
             ui.badge(box, 'MESH EXPORT', 'export')
             box.prop(scene, 'mtb_uv_scale', text='UV repeat')
             box.operator(MTB_OT_scale_uv.bl_idname, icon='LOOP_BACK')
-            ui.note(box, 'Live on selected meshes, for active material faces.', context)
             if scene.get('mtb_uv_status'):
                 ui.note(box, scene['mtb_uv_status'], context, icon='INFO')
-            ui.markdown(box, '**UV meshes only.** World-projected textures keep their original scale.')
         props = getattr(material, 'tm_asset_properties', None)
         custom = bool(props and props.is_asset and props.asset_type == 'CUSTOMMATERIAL')
         if custom:
@@ -778,7 +771,7 @@ def register():
     bpy.types.Scene.mtb_palette_variant = bpy.props.EnumProperty(name='Native palette', items=VARIANT_ITEMS, default='classic')
     bpy.types.Scene.mtb_palette_chosen = bpy.props.BoolProperty(name='Scene palette selected',default=False)
     bpy.types.Scene.mtb_export_color = bpy.props.FloatVectorProperty(name='Export color', subtype='COLOR', size=4, default=(0., 1., 0., 1.), min=0, max=1)
-    bpy.types.Scene.mtb_uv_scale = bpy.props.FloatProperty(name='UV repeat multiplier',get=get_uv_scale,set=set_uv_scale,min=.001,soft_max=10,description='Live repeat relative to original BaseMaterial UVs on selected meshes; preserved in mesh export')
+    bpy.types.Scene.mtb_uv_scale = bpy.props.FloatProperty(name='UV repeat multiplier',get=get_uv_scale,set=set_uv_scale,min=.001,soft_max=10,description='Live repeat relative to original BaseMaterial UVs on selected meshes, active material faces; preserved in mesh export. World-projected textures keep their original scale')
 
 
 def unregister():

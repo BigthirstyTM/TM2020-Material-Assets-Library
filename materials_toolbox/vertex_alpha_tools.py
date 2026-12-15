@@ -1,4 +1,4 @@
-﻿"""Edit exportable Color alpha, with material-scoped native viewport painting."""
+"""Edit exportable Color alpha, with material-scoped native viewport painting."""
 import json
 import base64
 import zlib
@@ -317,6 +317,23 @@ class MTB_OT_vertex_alpha(bpy.types.Operator):
     value: bpy.props.FloatProperty(default=1, min=0, max=1)
 
     @classmethod
+    def description(cls, context, properties):
+        details = {
+            'SET': 'Fill Color alpha on the chosen faces; preserve RGB. The first edit records original alpha for reset',
+            'PREPARE': 'Create the exportable Color attribute if missing and make it active; preserve existing colours',
+            'INVERT': 'Invert Color alpha on the chosen faces; preserve RGB',
+            'RESET': 'Restore alpha recorded before the first Toolbox edit in this face scope; preserve RGB. The original is saved with the mesh',
+        }
+        text = details.get(properties.action, cls.bl_description) + '. Alpha only reveals a layer when the shader supports it; DecoHill keeps projected grass outside its decoration mask'
+        obj = context.object
+        material = obj.active_material if obj and obj.type == 'MESH' else None
+        if not alpha_connected(material):
+            text += '. Current preview has no connected Color-alpha input'
+        if native_support(material) is False:
+            text += '. This native material does not declare Color0; mesh edits do not add shader support'
+        return text
+
+    @classmethod
     def poll(cls, context):
         return bool(context.object and context.object.type == 'MESH' and context.object.is_editable)
 
@@ -435,6 +452,19 @@ class MTB_OT_vertex_alpha_paint(bpy.types.Operator):
     action: bpy.props.EnumProperty(items=[('ZERO','Paint toward 0%',''),('ONE','Paint toward 100%',''),('EXIT','Finish Painting',''),('PREVIEW','Material Preview','')])
 
     @classmethod
+    def description(cls, context, properties):
+        if properties.action == 'EXIT':
+            return 'Finish painting and restore the recorded face selection and paint masks'
+        if properties.action == 'PREVIEW':
+            return 'Switch this viewport to Material Preview to see the material textures and painted channels'
+        text = ('Paint Color alpha toward ' + ('100%' if properties.action == 'ONE' else '0%') +
+                ' while preserving RGB. Prepare Color and Material Preview automatically. Strokes interpolate mesh vertices: subdivide or enlarge the brush for broad faces. Leaves Edit Mode when needed')
+        obj = context.object
+        if obj and obj.type == 'MESH' and not alpha_connected(obj.active_material):
+            text += '. Current material preview has no connected Color-alpha input'
+        return text
+
+    @classmethod
     def poll(cls, context):
         return MTB_OT_vertex_alpha.poll(context)
 
@@ -481,20 +511,6 @@ class MTB_PT_vertex_alpha(bpy.types.Panel):
             from . import vertex_rgb_tools
             vertex_rgb_tools.draw(layout, context)
             return
-        support = native_support(material)
-        record = paint_support(material)
-        if record and record['status'] == 'alpha_option_without_layer':
-            ui.note(layout, 'Native VertexAlpha option is inactive here: this shader has no UV decoration layer. Painting alpha does not reveal a game layer.', context, icon='INFO')
-        if record and record['channel'] == 'RGB':
-            ui.note(layout, 'This shader uses RGB. Select RGB to recolour it; alpha does not change its colour.', context, icon='INFO')
-        if alpha_connected(material):
-            ui.note(layout, 'Color alpha connected in preview.', context, icon='CHECKMARK')
-        else:
-            ui.note(layout, 'Current material preview has no connected Color-alpha input.', context, icon='INFO')
-        if support is False:
-            ui.note(layout, 'This native material does not declare Color0; alpha edits do not enable a game shader input.', context, icon='INFO')
-        elif support is True:
-            ui.note(layout, 'Native export: vertex color enabled.', context)
         layout.prop(context.scene, 'mtb_vertex_alpha_scope', text='Faces')
         editable_layout = layout.column()
         editable_layout.enabled = obj.is_editable and obj.mode in {'OBJECT','VERTEX_PAINT','EDIT'}
@@ -504,8 +520,6 @@ class MTB_PT_vertex_alpha(bpy.types.Panel):
         result = stats(obj, scope_for(context))
         if result and abs(result[2] - result[1]) > .001:
             ui.note(editable_layout, f'Mixed: {result[1]*100:.1f}% to {result[2]*100:.1f}%. Slider fills these faces.', context)
-        if obj.mode == 'EDIT':
-            ui.note(editable_layout, 'Preset and Paint buttons leave Edit Mode and use the current face selection.', context)
         row = editable_layout.row(align=True)
         for value, text in [(0,'0%'),(.5,'50%'),(1,'100%')]:
             op = row.operator(MTB_OT_vertex_alpha.bl_idname, text=text)
@@ -516,8 +530,6 @@ class MTB_PT_vertex_alpha(bpy.types.Panel):
         row = editable_layout.row()
         row.enabled = ORIGINAL in obj.data
         row.operator(MTB_OT_vertex_alpha.bl_idname, text='Reset to original', icon='LOOP_BACK').action = 'RESET'
-        ui.note(editable_layout, 'Original alpha is recorded before the first Toolbox edit and saved with the mesh.', context)
-        ui.note(editable_layout, 'Writes mesh alpha; preserves RGB. The shader determines whether alpha blends layers, fades a decal or scales water normals.', context)
         editable_layout.separator()
         row = editable_layout.row(align=True)
         row.operator(MTB_OT_vertex_alpha_paint.bl_idname, text='Paint to 0%', icon='BRUSH_DATA').action = 'ZERO'
@@ -530,14 +542,9 @@ class MTB_PT_vertex_alpha(bpy.types.Panel):
                 settings = paint.unified_paint_settings
                 editable_layout.prop(settings if brush.use_unified_size else brush, 'size', text='Brush Radius')
                 editable_layout.prop(settings if brush.use_unified_strength else brush, 'strength', text='Brush Strength', slider=True)
-            else:
-                ui.note(layout, 'Choose an alpha paint button to activate the dedicated RGB-preserving brush.', context)
         if obj.mode == 'VERTEX_PAINT' or PAINT_STATE in obj:
             editable_layout.operator(MTB_OT_vertex_alpha_paint.bl_idname, text='Finish Painting', icon='CHECKMARK').action = 'EXIT'
         editable_layout.operator(MTB_OT_vertex_alpha_paint.bl_idname, text='Material Preview', icon='SHADING_TEXTURE').action = 'PREVIEW'
-        ui.note(editable_layout, 'Paint changes mesh vertices, not texture pixels. The brush must reach vertices; use more vertices or a larger radius for broad faces.', context)
-        if material and material.get('tm_deco_alpha_revision'):
-            ui.note(editable_layout, 'DecoHill: alpha blends the masked decoration. Projected grass outside that mask stays visible.', context)
         if context.scene.get('mtb_vertex_alpha_status'):
             ui.note(layout, context.scene['mtb_vertex_alpha_status'], context, icon='INFO')
 
@@ -559,7 +566,7 @@ def register():
         update=lambda self, context: sync_tool_brush(context))
     bpy.types.Object.mtb_vertex_alpha_percent = bpy.props.FloatProperty(name='Vertex Alpha', min=0, max=100,
         subtype='PERCENTAGE', get=slider_get, set=slider_set, options=set(),
-        description='Fill actual Color alpha in this face scope; preserve RGB. Mixed values show their mean')
+        description='Fill actual Color alpha in this face scope; preserve RGB. Mixed values show their mean. Original alpha is recorded before the first edit and saved with the mesh for Reset to original')
     subscribe_mask()
     if on_load not in bpy.app.handlers.load_post:
         bpy.app.handlers.load_post.append(on_load)

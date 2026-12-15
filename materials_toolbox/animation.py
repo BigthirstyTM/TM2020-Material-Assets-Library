@@ -181,7 +181,7 @@ def disconnect():
 class MTB_OT_animation_connect(bpy.types.Operator):
     bl_idname = 'tm_materials_toolbox.animation_connect'
     bl_label = 'Connect Scene Material Animations'
-    bl_description = 'Use the Blendermania UV preview clock for local library materials used in this scene'
+    bl_description = 'Connect reviewed automatic clocks to the shared Blendermania clock. A moving-group flipbook badge alone does not make gameplay-state materials animate. Auto-connect Applied Materials includes newly applied materials'
     bl_options = {'REGISTER', 'UNDO'}
 
     def execute(self, context):
@@ -250,18 +250,14 @@ class MTB_PT_animation(bpy.types.Panel):
         box.operator(MTB_OT_animation_disconnect.bl_idname, text='Restore Original Clocks', icon='LOOP_BACK')
         box.prop(scene, 'mtb_auto_connect_animation')
         box.operator(MTB_OT_animation_play.bl_idname, icon='PLAY')
-        ui.note(layout, 'Uses the shared Blendermania clock. Automatic connection includes newly applied materials.', context)
         body = ui.section(layout, 'playback', 'Playback', 'TIME')
         if body:
             body.prop(scene, 'tm_preview_uv_anims', text='Material animations')
             body.prop(scene, 'tm_preview_use_timeline')
-            if scene.tm_preview_use_timeline:
-                ui.note(body, 'Space: play / pause timeline', context, icon='EVENT_SPACEKEY')
-            else:
+            if not scene.tm_preview_use_timeline:
                 body.prop(scene, 'tm_preview_time')
                 body.prop(scene, 'tm_preview_playing')
                 body.prop(scene, 'tm_preview_speed')
-        ui.note(layout, 'A flipbook badge indicates moving-group support; it does not make a gameplay-state material animate automatically.', context)
 
 
 CLASSES = (MTB_OT_animation_connect, MTB_OT_animation_disconnect, MTB_OT_animation_play, MTB_PT_animation)

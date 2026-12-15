@@ -301,11 +301,14 @@ def panel_preferences_changed(self, context):
 class MTB_Preferences(bpy.types.AddonPreferences):
     bl_idname=PACKAGE
     auto_check:bpy.props.BoolProperty(name='Automatically check for Toolbox updates',default=True)
+    preview_game_sides:bpy.props.BoolProperty(name='Match Native Material Sides', default=False,
+        description='Preview audited native shader sides in Material Preview / Eevee. Unknown and linked materials stay unchanged. Restore original culling when disabled; no mesh, shader-node or export edits. Cycles and Solid mode are not affected',
+        update=lambda self, context: importlib.import_module(__package__+'.sidedness').changed(self, context))
     classic_panel_layout:bpy.props.BoolProperty(name='Original Panel Layout', default=True,
         description='Restore the original native Blender panels exactly. Turn off for the optional smart layout with automatic panel focus',
         update=panel_preferences_changed)
     auto_focus_panels:bpy.props.BoolProperty(name='Auto-collapse / Focus', default=False,
-        description='Manually opening a Toolbox section closes other sections; automatic material focus keeps all relevant sections open',
+        description='Manually opening a Toolbox section closes the others. With Auto-open Material Tools enabled, material changes open all matching sections as a group; a manual open then focuses one section',
         update=panel_preferences_changed)
     auto_material_panels:bpy.props.BoolProperty(name='Auto-open Material Tools', default=False,
         description='When selecting a mesh or applying a material, open all matching material tools without changing the material or activating paint mode',
@@ -316,6 +319,7 @@ class MTB_Preferences(bpy.types.AddonPreferences):
         options.enabled=not self.classic_panel_layout
         options.prop(self,'auto_focus_panels')
         options.prop(self,'auto_material_panels')
+        self.layout.prop(self,'preview_game_sides')
         self.layout.prop(self,'auto_check')
 
 

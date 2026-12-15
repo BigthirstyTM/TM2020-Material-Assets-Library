@@ -116,8 +116,8 @@ def consolidation_key(material):
     if asset_id:
         root = re.sub(r'(?:\.\d{3,})+$', '', material.name)
         if material.get('useColor'):
-            return ('colored', str(asset_id), tuple(round(float(v), 6) for v in material.get('surfaceColor', (0.0, 0.0, 0.0))))
-        return ('asset', str(asset_id), root)
+            return ('colored', str(asset_id), signature(material))
+        return ('asset', str(asset_id), root, signature(material))
     return ('signature', signature(material))
 def outside_users(material, targets):
     keys = {(obj.as_pointer(), index) for obj, index in targets}
@@ -220,9 +220,8 @@ def consolidate(context):
     skipped = 0
     for material in slots:
         try:
-            # Native copies always share one canonical bucket. A deliberate
-            # palette/export color is retained as its own visual variant;
-            # materials without a native ID remain signature-based.
+            # A shared native ID is not proof of equivalent preview or export
+            # settings. Preserve authored edits using the full signature.
             signatures[material] = consolidation_key(material)
             buckets.setdefault(signatures[material], []).append(material)
         except (ValueError, TypeError, RuntimeError):
@@ -318,7 +317,6 @@ class MTB_PT_organize(bpy.types.Panel):
     def draw(self, context):
         scope_ui(self.layout, context)
         self.layout.operator(MTB_OT_consolidate.bl_idname, icon='AUTOMERGE_ON')
-        ui.note(self.layout, 'Reuse the original material and remove unused numbered copies. Different colours, shaders, export settings and animations stay separate. Users outside the scope are preserved.', context)
         if context.scene.get('mtb_consolidation_status'):
             ui.note(self.layout, context.scene['mtb_consolidation_status'], context)
 

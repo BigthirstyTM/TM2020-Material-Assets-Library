@@ -27,7 +27,7 @@ for index,m in enumerate(dst.materials):
  s.preview_palette(m,'Blue');s.preview_palette(m,'Default');original=values(m);originals[m.name]=original
  for choice in ('Green','Blue'):
   s.preview_palette(m,choice);assert len(t.nodes)==ncount
-  assert {k:str(v.to_dict() if hasattr(v,'to_dict') else list(v) if hasattr(v,'to_list') else v) for k,v in m.items() if k!=s.BACKUP}==before,m.name
+  assert {k:str(v.to_dict() if hasattr(v,'to_dict') else list(v) if hasattr(v,'to_list') else v) for k,v in m.items() if k not in (s.BACKUP,'_mtb_palette_slot','_mtb_palette_variant')}==before,m.name
   assert invariant=={x.name:([(l.from_node.name,l.from_socket.name) for l in x.links],str(x.default_value)) for x in bsdf.inputs if x.name!='Base Color' and x.name!='Emission Color'},m.name
   s.preview_palette(m,'Default');assert values(m)==original,m.name
  x=(index%cols+.5)*w;y=-(index//cols+.5)*h
