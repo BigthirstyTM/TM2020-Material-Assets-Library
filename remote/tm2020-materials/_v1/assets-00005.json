@@ -70,7 +70,7 @@
           "Physics: Wood",
           "Stadium"
         ],
-        "description": "Physics: Wood\nHasBasematerial: No\nHasLightMap: No\nDecal: Yes"
+        "description": "Physics: Wood\nHasBasematerial: No\nHasLightMap: No\nDecal: Yes\nMapping: Shader-generated / no BaseMaterial UV"
       }
     },
     {
@@ -92,7 +92,7 @@
           "Physics: Metal",
           "Stadium"
         ],
-        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes"
+        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -118,7 +118,7 @@
           "Vertex paint",
           "Vertex paint RGB"
         ],
-        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nSupports: Vertex paint (RGB), Animation"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nSupports: Vertex paint (RGB)\nMapping: BaseMaterial UV\nAnimation: Requires setup"
       }
     },
     {
@@ -140,7 +140,7 @@
           "Physics: Metal",
           "Stadium"
         ],
-        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes"
+        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -164,7 +164,7 @@
           "Stadium"
         ],
         "author": "Ubisoft Nadeo (source textures)",
-        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: Yes\nDecal: Yes"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: Yes\nDecal: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -187,7 +187,7 @@
           "Stadium"
         ],
         "author": "Ubisoft Nadeo (source textures)",
-        "description": "Physics: Not specified\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Game colorpicker"
+        "description": "Physics: Not specified\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Game colorpicker\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -210,7 +210,7 @@
           "Physics: Metal",
           "Stadium"
         ],
-        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Game colorpicker"
+        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Game colorpicker\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -236,7 +236,7 @@
           "Vertex paint",
           "Vertex paint RGB"
         ],
-        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nSupports: Vertex paint (RGB), Animation"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nSupports: Vertex paint (RGB)\nMapping: BaseMaterial UV\nAnimation: Requires setup"
       }
     },
     {
@@ -284,7 +284,7 @@
           "Stadium",
           "World projection"
         ],
-        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: World projection\nMapping: World projection"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: World projection\nMapping: World projection + BaseMaterial UV"
       }
     },
     {
@@ -306,7 +306,7 @@
           "Physics: Metal",
           "Stadium"
         ],
-        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes"
+        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -329,7 +329,7 @@
           "Physics: Metal",
           "Stadium"
         ],
-        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Game colorpicker"
+        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Game colorpicker\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -354,7 +354,7 @@
           "Vertex paint",
           "Vertex paint Alpha"
         ],
-        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nDecal: Yes\nSupports: Vertex paint (Alpha)"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nDecal: Yes\nSupports: Vertex paint (Alpha)\nMapping: BaseMaterial UV; Vertex Alpha controls decal opacity"
       }
     },
     {
@@ -399,7 +399,7 @@
           "Physics: Concrete",
           "Stadium"
         ],
-        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -986,7 +986,7 @@
           "Vertex paint",
           "Vertex paint Alpha"
         ],
-        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nDecal: Yes\nSupports: Vertex paint (Alpha)"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nDecal: Yes\nSupports: Vertex paint (Alpha)\nMapping: BaseMaterial UV; Vertex Alpha controls decal opacity"
       }
     },
     {
@@ -1009,7 +1009,7 @@
           "Physics: Metal",
           "Stadium"
         ],
-        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Game colorpicker"
+        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Game colorpicker\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -1056,7 +1056,7 @@
           "Physics: NotCollidable",
           "Stadium"
         ],
-        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nSupports: Animation"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nMapping: BaseMaterial UV\nAnimation: Requires setup"
       }
     },
     {
@@ -1080,7 +1080,7 @@
           "Physics: NotCollidable",
           "Stadium"
         ],
-        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nSupports: Animation"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nMapping: BaseMaterial UV\nAnimation: Requires setup"
       }
     },
     {
@@ -1106,7 +1106,7 @@
           "Vertex paint",
           "Vertex paint RGB"
         ],
-        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nSupports: Vertex paint (RGB), Animation"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nSupports: Vertex paint (RGB)\nMapping: BaseMaterial UV\nAnimation: Requires setup"
       }
     },
     {
@@ -1128,7 +1128,7 @@
           "Physics: Wood",
           "Stadium256"
         ],
-        "description": "Physics: Wood\nHasBasematerial: Yes\nHasLightMap: Yes"
+        "description": "Physics: Wood\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -1175,7 +1175,7 @@
           "Physics: NotCollidable",
           "Stadium"
         ],
-        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nSupports: Animation"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nMapping: BaseMaterial UV\nAnimation: Requires setup"
       }
     },
     {
@@ -1199,7 +1199,7 @@
           "Physics: NotCollidable",
           "Stadium"
         ],
-        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nSupports: Animation"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nMapping: BaseMaterial UV\nAnimation: Requires setup"
       }
     },
     {
@@ -1802,7 +1802,7 @@
           "Physics: Plastic",
           "Stadium"
         ],
-        "description": "Physics: Plastic\nHasBasematerial: No\nHasLightMap: No\nDecal: Yes"
+        "description": "Physics: Plastic\nHasBasematerial: No\nHasLightMap: No\nDecal: Yes\nMapping: Shader-generated / no BaseMaterial UV"
       }
     },
     {
@@ -1825,7 +1825,7 @@
           "Physics: Snow",
           "Stadium"
         ],
-        "description": "Physics: Snow\nHasBasematerial: No\nHasLightMap: No\nDecal: Yes"
+        "description": "Physics: Snow\nHasBasematerial: No\nHasLightMap: No\nDecal: Yes\nMapping: Shader-generated / no BaseMaterial UV"
       }
     },
     {
@@ -1847,7 +1847,7 @@
           "Physics: RoadSynthetic",
           "Stadium"
         ],
-        "description": "Physics: RoadSynthetic\nHasBasematerial: Yes\nHasLightMap: Yes"
+        "description": "Physics: RoadSynthetic\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -1871,7 +1871,7 @@
           "Physics: NotCollidable",
           "Stadium"
         ],
-        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nSupports: Animation"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nMapping: BaseMaterial UV\nAnimation: Requires setup"
       }
     },
     {
@@ -1895,7 +1895,7 @@
           "Physics: NotCollidable",
           "Stadium"
         ],
-        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nSupports: Animation"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nMapping: BaseMaterial UV\nAnimation: Requires setup"
       }
     },
     {
@@ -1919,7 +1919,7 @@
           "Stadium"
         ],
         "author": "Ubisoft Nadeo (source textures)",
-        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Game colorpicker"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Game colorpicker\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -1942,7 +1942,7 @@
           "Physics: NotCollidable"
         ],
         "author": "Ubisoft Nadeo (source textures)",
-        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: Yes"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -1965,7 +1965,7 @@
           "Stadium",
           "World projection"
         ],
-        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: World projection\nMapping: World projection"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: World projection\nMapping: World projection + BaseMaterial UV"
       }
     },
     {
@@ -1988,7 +1988,7 @@
           "Stadium",
           "World projection"
         ],
-        "description": "Physics: Asphalt\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: World projection\nMapping: World projection"
+        "description": "Physics: Asphalt\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: World projection\nMapping: World projection + BaseMaterial UV"
       }
     },
     {
@@ -2035,7 +2035,7 @@
           "Physics: Asphalt",
           "Stadium"
         ],
-        "description": "Physics: Asphalt\nHasBasematerial: Yes\nHasLightMap: Yes"
+        "description": "Physics: Asphalt\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2082,7 +2082,7 @@
           "Physics: Asphalt",
           "Stadium"
         ],
-        "description": "Physics: Asphalt\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Game colorpicker"
+        "description": "Physics: Asphalt\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Game colorpicker\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2106,7 +2106,7 @@
           "Physics: NotCollidable",
           "Stadium"
         ],
-        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nSupports: Animation"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nMapping: BaseMaterial UV\nAnimation: Requires setup"
       }
     },
     {
@@ -2131,7 +2131,7 @@
           "Vertex paint",
           "Vertex paint RGB"
         ],
-        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nSupports: Vertex paint (RGB)"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nSupports: Vertex paint (RGB)\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2156,7 +2156,7 @@
           "Vertex paint",
           "Vertex paint Alpha"
         ],
-        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nDecal: Yes\nSupports: Vertex paint (Alpha)"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nDecal: Yes\nSupports: Vertex paint (Alpha)\nMapping: BaseMaterial UV; Vertex Alpha controls decal opacity"
       }
     },
     {
@@ -2690,7 +2690,7 @@
           "Vertex paint",
           "Vertex paint RGB"
         ],
-        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nSupports: Vertex paint (RGB), Animation"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nSupports: Vertex paint (RGB)\nMapping: BaseMaterial UV\nAnimation: Requires setup"
       }
     },
     {
@@ -2715,7 +2715,7 @@
           "Vertex paint",
           "Vertex paint Alpha"
         ],
-        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nDecal: Yes\nSupports: Vertex paint (Alpha)"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nDecal: Yes\nSupports: Vertex paint (Alpha)\nMapping: BaseMaterial UV; Vertex Alpha controls decal opacity"
       }
     },
     {
@@ -2738,7 +2738,7 @@
           "Physics: RoadIce",
           "Stadium"
         ],
-        "description": "Physics: RoadIce\nHasBasematerial: No\nHasLightMap: No\nDecal: Yes"
+        "description": "Physics: RoadIce\nHasBasematerial: No\nHasLightMap: No\nDecal: Yes\nMapping: Shader-generated / no BaseMaterial UV"
       }
     },
     {
@@ -2760,7 +2760,7 @@
           "Physics: Metal",
           "Stadium"
         ],
-        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes"
+        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2782,7 +2782,7 @@
           "Physics: NotCollidable",
           "Stadium"
         ],
-        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: Yes"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2808,7 +2808,7 @@
           "Vertex paint",
           "Vertex paint RGB"
         ],
-        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nSupports: Vertex paint (RGB), Animation"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nIlluminated: Yes\nSupports: Vertex paint (RGB)\nMapping: BaseMaterial UV\nAnimation: Requires setup"
       }
     },
     {
@@ -2830,7 +2830,7 @@
           "Physics: Concrete",
           "Stadium"
         ],
-        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes"
+        "description": "Physics: Concrete\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2877,7 +2877,7 @@
           "Physics: Metal",
           "Stadium"
         ],
-        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Game colorpicker"
+        "description": "Physics: Metal\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Game colorpicker\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2900,7 +2900,7 @@
           "Physics: NotCollidable"
         ],
         "author": "Ubisoft Nadeo (source textures)",
-        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: Yes"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: Yes\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2947,7 +2947,7 @@
           "Physics: ResonantMetal",
           "Stadium"
         ],
-        "description": "Physics: ResonantMetal\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Game colorpicker"
+        "description": "Physics: ResonantMetal\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Game colorpicker\nMapping: BaseMaterial UV"
       }
     },
     {
@@ -2996,7 +2996,7 @@
           "Vertex paint",
           "Vertex paint Alpha"
         ],
-        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nDecal: Yes\nSupports: Vertex paint (Alpha)"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nDecal: Yes\nSupports: Vertex paint (Alpha)\nMapping: BaseMaterial UV; Vertex Alpha controls decal opacity"
       }
     },
     {
@@ -3069,17 +3069,17 @@
           "Vertex paint",
           "Vertex paint Alpha"
         ],
-        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nDecal: Yes\nSupports: Vertex paint (Alpha), Game colorpicker"
+        "description": "Physics: NotCollidable\nHasBasematerial: Yes\nHasLightMap: No\nDecal: Yes\nSupports: Vertex paint (Alpha), Game colorpicker\nMapping: BaseMaterial UV; Vertex Alpha controls decal opacity"
       }
     }
   ],
   "files": [
     {
       "path": "materials/bundle-0071.blend",
-      "size_in_bytes": 1283164,
-      "hash": "SHA256:7fbe7e1afa55fca2a7c9922221d4eeb095e04f8f47a5d7979e900a6f6323c2f6",
+      "size_in_bytes": 1283933,
+      "hash": "SHA256:47a333970bab6534c479e8c0c2999a52adccd7738b9a84193683b49d83863081",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0071.7fbe7e1afa55fca2.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0071.47a333970bab6534.blend"
     },
     {
       "path": "materials/bundle-0072.blend",
@@ -3090,38 +3090,38 @@
     },
     {
       "path": "materials/bundle-0073.blend",
-      "size_in_bytes": 105083,
-      "hash": "SHA256:9f9fc6df1275b945f0eb44354442a0bb8a5f7f0be9d32ad64db163c20b13ab39",
+      "size_in_bytes": 105051,
+      "hash": "SHA256:b3b63062c4d19dec542e4b013bdd7da8a957c75a9e8d899609425f6d115719b4",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0073.9f9fc6df1275b945.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0073.b3b63062c4d19dec.blend"
     },
     {
       "path": "materials/bundle-0074.blend",
-      "size_in_bytes": 1435457,
-      "hash": "SHA256:3248e5bec3577ba8f97795e342f2f11daef53d47e68210cf87e7bba0d0a1f698",
+      "size_in_bytes": 1435433,
+      "hash": "SHA256:64086d249e164a8562722b5bfa0de43449672335ad2652332cb5e095a737d694",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0074.3248e5bec3577ba8.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0074.64086d249e164a85.blend"
     },
     {
       "path": "materials/bundle-0075.blend",
-      "size_in_bytes": 1112057,
-      "hash": "SHA256:d694e6f0a80d18f6f22c94cb421aa65d0c4d050158fa5ae457cf9d37dc227bbb",
+      "size_in_bytes": 1112045,
+      "hash": "SHA256:70271abbb7388ef8cd56483cdbc4abaf1bf3ea934a3bff40aaa220842055ce40",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0075.d694e6f0a80d18f6.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0075.70271abbb7388ef8.blend"
     },
     {
       "path": "materials/bundle-0076.blend",
-      "size_in_bytes": 1732506,
-      "hash": "SHA256:1044e59eb97f2337d513825683e694970122d5f836dd1047166d626babacad9a",
+      "size_in_bytes": 1731838,
+      "hash": "SHA256:009a6eb40608c0244e201ece82dfbe22860528ee4600642e6713a4426f74b11b",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0076.1044e59eb97f2337.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0076.009a6eb40608c024.blend"
     },
     {
       "path": "materials/bundle-0077.blend",
-      "size_in_bytes": 3641702,
-      "hash": "SHA256:628bd739f8cabdbaf51f0c09c34c552c83583c830856bf2b961fe789d7381357",
+      "size_in_bytes": 3641626,
+      "hash": "SHA256:b47a86ca516a7dcdf2b9cbc8a8773c257e2f0882d25b4f9e15333d58034b8ed8",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0077.628bd739f8cabdba.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0077.b47a86ca516a7dcd.blend"
     },
     {
       "path": "materials/bundle-0078.blend",
@@ -3132,24 +3132,24 @@
     },
     {
       "path": "materials/bundle-0079.blend",
-      "size_in_bytes": 3295745,
-      "hash": "SHA256:3045b562c3cff6ac06a232ae3440b3b6b0198096c88a0aa9c6e1fb1dbd7d2b4d",
+      "size_in_bytes": 3295563,
+      "hash": "SHA256:0ae9d54bb413dfb4390bddf426e91e558a8e3b7f4cc63a4f679ea2da5220f9f0",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0079.3045b562c3cff6ac.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0079.0ae9d54bb413dfb4.blend"
     },
     {
       "path": "materials/bundle-0080.blend",
-      "size_in_bytes": 12401589,
-      "hash": "SHA256:71e659b3b7d028ff8d111415a9419d5469a53aeee1dc79e248ede8ed4d6630d4",
+      "size_in_bytes": 12400956,
+      "hash": "SHA256:51b4a9ef09a0a487a8bb8d262ebc05f26f1ccba9dcfeb26fd378c6c7618fe401",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0080.71e659b3b7d028ff.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0080.51b4a9ef09a0a487.blend"
     },
     {
       "path": "materials/bundle-0081.blend",
-      "size_in_bytes": 30828808,
-      "hash": "SHA256:20f88d2b160165ea1d46fbf3ebc4a425ce801e3f9a3ada2b361eff8c394174a3",
+      "size_in_bytes": 30828490,
+      "hash": "SHA256:d2a4f4a4dc87a26510e8b2c278be2c35c71f4e10b73ad2447f98db7e3974d0ef",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0081.20f88d2b160165ea.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0081.d2a4f4a4dc87a265.blend"
     },
     {
       "path": "materials/bundle-0082.blend",
@@ -3160,10 +3160,10 @@
     },
     {
       "path": "materials/bundle-0083.blend",
-      "size_in_bytes": 4864590,
-      "hash": "SHA256:cccd5a1d098c52e30cf9f0401dbaf4afda64db734e3eb2c7587cd46c8e0f6f7d",
+      "size_in_bytes": 4865711,
+      "hash": "SHA256:f860c5a4cc513f170c7b72ab2c766b181656d2c19e206ac8b8863957504386b2",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0083.cccd5a1d098c52e3.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0083.f860c5a4cc513f17.blend"
     },
     {
       "path": "materials/bundle-0084.blend",
@@ -3174,31 +3174,31 @@
     },
     {
       "path": "materials/bundle-0085.blend",
-      "size_in_bytes": 14187311,
-      "hash": "SHA256:35ee60387e75439b4cbd498b3807fe8cb151c27c3381b5a5cc55bed5ace3d6ab",
+      "size_in_bytes": 14189073,
+      "hash": "SHA256:673ef876409ef6d2ed05fec587dc75d1fbe8e8d916d759cd3c763e10e5df44be",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0085.35ee60387e75439b.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0085.673ef876409ef6d2.blend"
     },
     {
       "path": "materials/bundle-0086.blend",
-      "size_in_bytes": 1551146,
-      "hash": "SHA256:3b886c99a4178ce0f8c5196f428d30823ebd46b2b728a9afe65c1d6b4b762c61",
+      "size_in_bytes": 1550438,
+      "hash": "SHA256:22f3dde2daa4308b5548c2630314fce86a5156b882b4f68b0b0e26bb9da2f7de",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0086.3b886c99a4178ce0.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0086.22f3dde2daa4308b.blend"
     },
     {
       "path": "materials/bundle-0087.blend",
-      "size_in_bytes": 735929,
-      "hash": "SHA256:a252b87c89fcde8ba7c7de8905864ceac893c01d7a8ebcd119e3a0973ca18e0d",
+      "size_in_bytes": 735948,
+      "hash": "SHA256:3dee69a2fbe1aa1e5751bfcd24264650fdc50b49470b01359a120b34e2c16030",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0087.a252b87c89fcde8b.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0087.3dee69a2fbe1aa1e.blend"
     },
     {
       "path": "materials/bundle-0088.blend",
-      "size_in_bytes": 5053942,
-      "hash": "SHA256:fd80d31cdcdb01ef5ee813133564e54103ca0e2ae093946889a02657c41ccbf5",
+      "size_in_bytes": 5054201,
+      "hash": "SHA256:3178946b4064295cc9f2699872ec09da11c0e765b97f48f984ffcc4046591a9b",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0088.fd80d31cdcdb01ef.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0088.3178946b4064295c.blend"
     },
     {
       "path": "materials/bundle-0089.blend",
@@ -3209,10 +3209,10 @@
     },
     {
       "path": "materials/bundle-0090.blend",
-      "size_in_bytes": 11642241,
-      "hash": "SHA256:93f4ebaf5f8743de817164a65c2116d8d471746305479ac6136db89f22a9b6e5",
+      "size_in_bytes": 11642656,
+      "hash": "SHA256:bc74306d13e2726be2602c60bd2b67c1698e76f45b89941d812a220a3b1f3f53",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0090.93f4ebaf5f8743de.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0090.bc74306d13e2726b.blend"
     },
     {
       "path": "materials/bundle-0091.blend",
@@ -3223,17 +3223,17 @@
     },
     {
       "path": "materials/bundle-0092.blend",
-      "size_in_bytes": 571069,
-      "hash": "SHA256:4868159857d77abd8cea055245212c1cb1d59040fae10cec5d594ea29b368192",
+      "size_in_bytes": 571245,
+      "hash": "SHA256:63b2d0f48184988997cbb1e219733c1c52ac0a5820cd45149a94754c09829c6a",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0092.4868159857d77abd.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0092.63b2d0f481849889.blend"
     },
     {
       "path": "materials/bundle-0093.blend",
-      "size_in_bytes": 2256837,
-      "hash": "SHA256:c74078fdf2aea11120f757f93e89dcb49660cc8b2421174cec067fb17c93e32d",
+      "size_in_bytes": 2256368,
+      "hash": "SHA256:dcae8f270aabca43fde2c7fc52b59a6bf0c6b3d2802da9e1b56b2101bd647878",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0093.c74078fdf2aea111.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0093.dcae8f270aabca43.blend"
     }
   ]
 }
