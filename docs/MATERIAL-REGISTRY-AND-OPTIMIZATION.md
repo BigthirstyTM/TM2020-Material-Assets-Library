@@ -86,6 +86,8 @@ are retained; this does not imply the same percentage improvement in UI speed.
 
 ## Measured scope
 
+![Measured file sizes and warm-cache append time](images/material-optimization-summary.png)
+
 A six-material, three-repeat alternating warm-cache append-and-assign test
 measured median 1.491 seconds before and 0.908 seconds after staging. Loaded image
 datablocks decreased from 35 to 26. This is a local headless append measurement;
