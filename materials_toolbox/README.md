@@ -1,6 +1,6 @@
 # Materials Toolbox
 
-Standalone Blender 5.3 extension, version 0.4.33.
+Standalone Blender 5.3 extension, version 0.4.34.
 
 ## Settings: section focus and material tools
 

@@ -21,6 +21,30 @@ state = bpy.context.screen.mtb_panel_state
 assert state.material and state.updates and not state.vertex
 assert len(f._wrapped) == 7
 assert all('HIDE_HEADER' in cls.bl_options for cls, _, _ in f._wrapped)
+# Draw adapter must retain one themed surface around header AND body.
+class LayoutProbe:
+    def __init__(self, events, name='root'):
+        self.events, self.name = events, name
+    def box(self):
+        self.events.append(('box', self.name))
+        return LayoutProbe(self.events, 'panel')
+    def row(self, **kwargs):
+        self.events.append(('row', self.name))
+        return self
+    def operator(self, *args, **kwargs):
+        from types import SimpleNamespace
+        self.events.append(('operator', self.name))
+        return SimpleNamespace()
+    def label(self, **kwargs):
+        self.events.append(('label', self.name))
+events = []
+cls = package.workflow.MTB_PT_organize
+state.cleanup = False
+from types import SimpleNamespace
+cls.draw(SimpleNamespace(layout=LayoutProbe(events)), bpy.context)
+assert events[0] == ('box', 'root')
+assert all(name == 'panel' for action, name in events[1:]), events
+state.cleanup = False
 f.toggle(state, 'vertex', True)
 assert [k for k in f.KEYS if getattr(state, k)] == ['vertex']
 f.toggle(state, 'animation', False)

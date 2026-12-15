@@ -1,5 +1,6 @@
 """Public-RNA sidebar sections; no native Panel memory or context-toggle hacks."""
 from functools import wraps
+from types import SimpleNamespace
 import bpy
 from bpy.app.handlers import persistent
 from . import ui
@@ -170,14 +171,17 @@ def wrap_panels(modules):
             def managed(self, context):
                 state = context.screen.mtb_panel_state
                 opened = getattr(state, key)
-                row = self.layout.row(align=True)
-                row.scale_y = 1.15
+                # HIDE_HEADER removes Blender's outer panel background too.
+                # Keep the whole section on a native themed panel surface,
+                # including its original contents and nested controls.
+                panel = self.layout.box()
+                row = panel.row(align=True)
                 op = row.operator(MTB_OT_toggle_panel.bl_idname, text=title,
-                                  icon='TRIA_DOWN' if opened else 'TRIA_RIGHT', depress=opened)
+                                  icon='TRIA_DOWN' if opened else 'TRIA_RIGHT', emboss=False)
                 op.key = key
                 ui.icon(row, icon)
                 if opened:
-                    draw(self, context)
+                    draw(SimpleNamespace(layout=panel), context)
             return managed
         cls.draw = make_draw(original, key, title, icon)
         cls.bl_options = {'HIDE_HEADER'}
