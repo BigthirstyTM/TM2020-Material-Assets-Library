@@ -639,7 +639,7 @@ class MTB_PT_vertex_alpha(bpy.types.Panel):
         editable_layout.enabled = obj.is_editable and obj.mode in {'OBJECT','VERTEX_PAINT','EDIT'}
         editable_layout.prop(context.scene, 'mtb_vertex_alpha_target', text='Alpha target', slider=True)
         row = editable_layout.row(align=True)
-        op = row.operator(MTB_OT_vertex_alpha.bl_idname, text='Fill selection', icon='PAINT_HLT')
+        op = row.operator(MTB_OT_vertex_alpha.bl_idname, text='Fill selection', icon='TPAINT_HLT')
         op.action = 'FILL'; op.selection_only = True
         row.operator(MTB_OT_vertex_alpha.bl_idname, text='Fill face scope').action = 'FILL'
         result = stats(obj, scope_for(context))

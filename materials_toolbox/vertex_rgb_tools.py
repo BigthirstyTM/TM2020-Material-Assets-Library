@@ -150,7 +150,7 @@ def draw(layout, context):
     column=layout.column();column.enabled=obj.is_editable and obj.mode in {'OBJECT','EDIT','VERTEX_PAINT'}
     column.prop(context.scene, 'mtb_vertex_rgb_color', text='RGB colour')
     row=column.row()
-    op=row.operator(MTB_OT_vertex_rgb.bl_idname,text='Fill selection',icon='PAINT_HLT');op.action='FILL';op.selection_only=True
+    op=row.operator(MTB_OT_vertex_rgb.bl_idname,text='Fill selection',icon='TPAINT_HLT');op.action='FILL';op.selection_only=True
     row=column.row(align=True)
     row.operator(MTB_OT_vertex_rgb.bl_idname,text='Fill colour').action='FILL'
     row.operator(MTB_OT_vertex_rgb.bl_idname,text='White / neutral').action='WHITE'

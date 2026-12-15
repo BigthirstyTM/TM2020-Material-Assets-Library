@@ -1,6 +1,9 @@
 # Materials Toolbox
 
-Standalone Blender 5.3 extension, version 0.4.38.
+Standalone Blender 5.3 extension, version 0.4.39.
+
+0.4.39 corrects the Fill selection icon in both channels. An invalid icon in
+0.4.38 interrupted panel drawing and hid the remaining paint/reset controls.
 
 Vertex Paint includes **Paint Alpha** toward a chosen 0–100% target, explicit
 **Fill selection** for faces/vertices in both channels, and visible mesh-wire
