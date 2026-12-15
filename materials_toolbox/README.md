@@ -1,10 +1,18 @@
 # Materials Toolbox
 
-Standalone Blender 5.3 extension, version 0.4.34.
+Standalone Blender 5.3 extension, version 0.4.35.
 
 ## Settings: section focus and material tools
 
-Open **N > TM Materials Toolbox > Settings**. Both options are off by default
+Open **N > TM Materials Toolbox > Settings**. **Original Panel Layout** is on
+by default and restores the native Blender panels from before the Settings
+addition, including their original header drawing, icons and backgrounds.
+Blender exposes no public setter for native panels' collapsed state, so the
+automatic focus options are inactive in this layout. Turn Original Panel
+Layout off to use the optional smart layout. The two focus choices remain
+stored when switching layouts.
+
+Both focus options are off by default
 and are stored in Blender add-on preferences. Use **Save Preferences** if
 automatic preference saving is disabled.
 

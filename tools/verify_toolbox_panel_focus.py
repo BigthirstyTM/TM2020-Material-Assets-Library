@@ -20,31 +20,14 @@ assert prefs and not prefs.auto_focus_panels and not prefs.auto_material_panels
 state = bpy.context.screen.mtb_panel_state
 assert state.material and state.updates and not state.vertex
 assert len(f._wrapped) == 7
-assert all('HIDE_HEADER' in cls.bl_options for cls, _, _ in f._wrapped)
-# Draw adapter must retain one themed surface around header AND body.
-class LayoutProbe:
-    def __init__(self, events, name='root'):
-        self.events, self.name = events, name
-    def box(self):
-        self.events.append(('box', self.name))
-        return LayoutProbe(self.events, 'panel')
-    def row(self, **kwargs):
-        self.events.append(('row', self.name))
-        return self
-    def operator(self, *args, **kwargs):
-        from types import SimpleNamespace
-        self.events.append(('operator', self.name))
-        return SimpleNamespace()
-    def label(self, **kwargs):
-        self.events.append(('label', self.name))
-events = []
-cls = package.workflow.MTB_PT_organize
-state.cleanup = False
-from types import SimpleNamespace
-cls.draw(SimpleNamespace(layout=LayoutProbe(events)), bpy.context)
-assert events[0] == ('box', 'root')
-assert all(name == 'panel' for action, name in events[1:]), events
-state.cleanup = False
+assert prefs.classic_panel_layout
+assert all('HIDE_HEADER' not in getattr(cls, 'bl_options', set()) for cls, _ in f._wrapped)
+assert all('HIDE_HEADER' in cls.bl_options for cls in f._smart_classes)
+assert all(cls.poll(bpy.context) for cls, _ in f._wrapped)
+assert not any(cls.poll(bpy.context) for cls in f._smart_classes)
+prefs.classic_panel_layout = False
+assert not any(cls.poll(bpy.context) for cls, _ in f._wrapped)
+assert all(cls.poll(bpy.context) for cls in f._smart_classes)
 f.toggle(state, 'vertex', True)
 assert [k for k in f.KEYS if getattr(state, k)] == ['vertex']
 f.toggle(state, 'animation', False)
@@ -115,6 +98,17 @@ f.toggle(state, 'animation', False)
 obj2.active_material_index = 1
 f.tick()
 assert not state.animation and state.cleanup
+prefs.auto_focus_panels = True
+prefs.auto_material_panels = True
+prefs.classic_panel_layout = True
+before_classic = {k: getattr(state, k) for k in f.KEYS}
+f.tick()
+assert before_classic == {k: getattr(state, k) for k in f.KEYS}
+assert prefs.auto_focus_panels and prefs.auto_material_panels
+assert all(cls.poll(bpy.context) for cls, _ in f._wrapped)
+prefs.classic_panel_layout = False
+f.tick()
+assert state.vertex and not state.cleanup
 
 # Actual RNA operator and reload cleanup; no geometry edits caused by routing.
 assert bpy.ops.tm_materials_toolbox.toggle_panel(key='settings') == {'FINISHED'}

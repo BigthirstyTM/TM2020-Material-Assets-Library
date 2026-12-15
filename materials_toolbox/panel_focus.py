@@ -16,12 +16,18 @@ PANELS = {
 }
 KEYS = tuple(row[0] for row in PANELS.values())
 _wrapped = []
+_smart_classes = []
 _signatures = {}
 
 
 def preferences(context):
     addon = context.preferences.addons.get(__package__)
     return addon.preferences if addon else None
+
+
+def classic(context):
+    prefs = preferences(context)
+    return getattr(prefs, 'classic_panel_layout', True)
 
 
 def reset(self=None, context=None):
@@ -96,7 +102,7 @@ def follow_selection(window, prefs):
 
 def tick():
     prefs = preferences(bpy.context)
-    if prefs and prefs.auto_material_panels and not bpy.app.is_job_running('RENDER'):
+    if prefs and not classic(bpy.context) and prefs.auto_material_panels and not bpy.app.is_job_running('RENDER'):
         windows = bpy.context.window_manager.windows
         live = {w.as_pointer() for w in windows}
         for key in list(_signatures):
@@ -136,19 +142,28 @@ class MTB_OT_toggle_panel(bpy.types.Operator):
 
 class MTB_PT_toolbox_settings(bpy.types.Panel):
     bl_idname = 'MTB_PT_toolbox_settings'
-    bl_label = 'Settings'
+    bl_label = ''
     bl_space_type = 'VIEW_3D'
     bl_region_type = 'UI'
     bl_category = 'TM Materials Toolbox'
     bl_order = 50
+    bl_options = {'DEFAULT_CLOSED'}
+
+    def draw_header(self, context):
+        ui.panel_header(self.layout, 'Settings', 'settings')
 
     def draw(self, context):
         prefs = preferences(context)
         if not prefs:
             ui.note(self.layout, 'Enable TM Materials Toolbox in Preferences to configure it.', context)
             return
-        self.layout.prop(prefs, 'auto_focus_panels')
-        self.layout.prop(prefs, 'auto_material_panels')
+        self.layout.prop(prefs, 'classic_panel_layout')
+        if classic(context):
+            ui.note(self.layout, 'Original Blender panels: the previous layout, headers and backgrounds. Automatic focus requires the optional smart layout; turn Original Panel Layout off to use it.', context)
+        options = self.layout.column()
+        options.enabled = not classic(context)
+        options.prop(prefs, 'auto_focus_panels')
+        options.prop(prefs, 'auto_material_panels')
         ui.note(self.layout, 'Focus: opening a section manually closes the others. Material auto-open: opens all sections relevant to the active mesh material.', context)
         ui.note(self.layout, 'With both enabled, material changes focus the whole relevant group. A manual click then focuses one section. Closing a section stays respected until the object or material changes.', context)
         self.layout.prop(prefs, 'auto_check')
@@ -156,14 +171,14 @@ class MTB_PT_toolbox_settings(bpy.types.Panel):
 
 
 def wrap_panels(modules):
-    """Wrap before registration, so HIDE_HEADER is read through public RNA."""
+    """Leave native rendering intact; expose separate optional smart panels."""
     classes = [cls for module in modules for cls in vars(module).values()
                if isinstance(cls, type) and cls.__module__ == module.__name__
                and issubclass(cls, bpy.types.Panel) and getattr(cls, 'bl_idname', '') in PANELS]
     classes.append(MTB_PT_toolbox_settings)
     for cls in classes:
         original = cls.draw
-        options = set(getattr(cls, 'bl_options', set()))
+        original_poll = cls.__dict__.get('poll')
         key, title, icon, default = PANELS[cls.bl_idname]
 
         def make_draw(draw, key, title, icon):
@@ -183,20 +198,36 @@ def wrap_panels(modules):
                 if opened:
                     draw(SimpleNamespace(layout=panel), context)
             return managed
-        cls.draw = make_draw(original, key, title, icon)
-        cls.bl_options = {'HIDE_HEADER'}
-        _wrapped.append((cls, original, options))
+        def make_poll(want_classic, previous):
+            def poll(panel_cls, context):
+                if classic(context) != want_classic:
+                    return False
+                return previous.__func__(panel_cls, context) if previous else True
+            return classmethod(poll)
+        cls.poll = make_poll(True, original_poll)
+        attrs = {name: getattr(cls, name) for name in (
+            'bl_label', 'bl_space_type', 'bl_region_type', 'bl_category', 'bl_order')}
+        attrs.update(bl_idname=cls.bl_idname+'_smart', bl_options={'HIDE_HEADER'},
+                     draw=make_draw(original, key, title, icon),
+                     poll=make_poll(False, original_poll), __module__=__name__)
+        _smart_classes.append(type(cls.__name__+'_smart', (bpy.types.Panel,), attrs))
+        _wrapped.append((cls, original_poll))
 
 
 def restore_panels():
     while _wrapped:
-        cls, draw, options = _wrapped.pop()
-        cls.draw = draw
-        cls.bl_options = options
+        cls, previous_poll = _wrapped.pop()
+        if previous_poll is None:
+            del cls.poll
+        else:
+            cls.poll = previous_poll
+    _smart_classes.clear()
 
 
 def register():
     for cls in (MTB_PanelState, MTB_OT_toggle_panel, MTB_PT_toolbox_settings):
+        bpy.utils.register_class(cls)
+    for cls in _smart_classes:
         bpy.utils.register_class(cls)
     bpy.types.Screen.mtb_panel_state = bpy.props.PointerProperty(type=MTB_PanelState, options={'SKIP_SAVE'})
     bpy.app.handlers.load_post.append(loaded)
@@ -211,5 +242,7 @@ def unregister():
         bpy.app.handlers.load_post.remove(loaded)
     reset()
     del bpy.types.Screen.mtb_panel_state
+    for cls in reversed(_smart_classes):
+        bpy.utils.unregister_class(cls)
     for cls in (MTB_PT_toolbox_settings, MTB_OT_toggle_panel, MTB_PanelState):
         bpy.utils.unregister_class(cls)
