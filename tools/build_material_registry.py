@@ -8,6 +8,7 @@ import hashlib
 import json
 from pathlib import Path
 from audit_material_sides import canonical
+from material_mapping import describe as mapping_description
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -80,11 +81,12 @@ def build(resources, metadata):
                         raster_states=states,shaders=side['shaders'],missing_refs=side['missing_refs']),
             evidence=dict(capabilities='Reviewed source audits; not blanket game-runtime verification',
                           raster='Archived native shader state',preview='Authored Blender adapter'))
+        records[mid]['mapping'] = mapping_description(records[mid], item, fields, badges)
     inputs = {str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in
         (ROOT/'data/source-materials.json', ROOT/'data/material-feature-tags.json',
          ROOT/'materials_toolbox/data/vertex-paint-materials.json',ROOT/'data/flipbook-support.json',
          ROOT/'materials_toolbox/data/material-sides.json')}
-    return dict(schema_version=1,revision='2026.12.15-material-registry-1',inputs=inputs,
+    return dict(schema_version=1,revision='2026.12.15-mapping-roles-2',inputs=inputs,
                 source_metadata_sha256=hashlib.sha256(json.dumps(metadata,sort_keys=True).encode()).hexdigest(),
                 materials=records,sidedness=sides)
 

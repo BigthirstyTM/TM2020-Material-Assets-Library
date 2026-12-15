@@ -42,12 +42,10 @@ assert np.allclose([x.color[:] for x in fresh.data.color_attributes['Authored RG
 t.write_alpha(fresh,'OBJECT',0);fresh.data.color_attributes['Color'].data[0].color=(.8,.2,.4,0)
 t.reset_original(fresh,'OBJECT');assert fresh.data.color_attributes.get('Color')
 assert np.allclose(fresh.data.color_attributes['Color'].data[0].color,(.8,.2,.4,1))
-# Refuse to restore onto different topology without touching paint data.
+# Mesh attributes carry the original through Blender's topology interpolation.
 bpy.ops.object.mode_set(mode='EDIT');bpy.ops.mesh.select_all(action='SELECT');bpy.ops.mesh.subdivide();bpy.ops.object.mode_set(mode='OBJECT')
-before=t.color_values(fresh.data).copy()
-try:t.reset_original(fresh,'OBJECT');raise AssertionError('Changed topology accepted')
-except ValueError:pass
-assert np.array_equal(before,t.color_values(fresh.data))
+before=t.color_values(fresh.data).copy();t.reset_original(fresh,'OBJECT')
+assert np.array_equal(before[:,:3],t.color_values(fresh.data)[:,:3]) and np.all(t.color_values(fresh.data)[:,3]==1)
 toolbox.unregister()
-(out/'verification.json').write_text(json.dumps(dict(original_mixed_alpha=True,material_scope=True,shared_mesh_isolated=True,rgb_preserved=True,save_reopen=True,missing_layer_restored=True,other_color_layers_preserved=True,new_rgb_retained=True,topology_guard=True),indent=2))
+(out/'verification.json').write_text(json.dumps(dict(original_mixed_alpha=True,material_scope=True,shared_mesh_isolated=True,rgb_preserved=True,save_reopen=True,missing_layer_restored=True,other_color_layers_preserved=True,new_rgb_retained=True,topology_interpolation=True),indent=2))
 print('VERTEX_ALPHA_RESET_VERIFIED')

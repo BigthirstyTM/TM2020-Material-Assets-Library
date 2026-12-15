@@ -21,9 +21,10 @@ a.reset_original(ob,'OBJECT');assert np.array_equal(a.color_values(ob.data),orig
 bpy.ops.mesh.primitive_plane_add();fresh=bpy.context.object;r.write_rgb(fresh,'OBJECT',(.4,.5,.6));a.write_alpha(fresh,'OBJECT',.2);r.reset_original(fresh,'OBJECT');assert fresh.data.color_attributes.get('Color') and np.all(a.color_values(fresh.data)[:,3]==.2)
 a.reset_original(fresh,'OBJECT');assert fresh.data.color_attributes.get('Color') is None
 r.write_rgb(fresh,'OBJECT',(.2,.4,.6));r.reset_original(fresh,'OBJECT');assert fresh.data.color_attributes.get('Color') is None
-# Live fill uses the same scope and preserves alpha.
+# Picker edits are non-destructive; explicit fills preserve alpha.
 bpy.context.scene.mtb_vertex_alpha_scope='OBJECT';a.write_alpha(fresh,'OBJECT',.7)
-bpy.context.scene.mtb_vertex_rgb_live_fill=True;bpy.context.scene.mtb_vertex_rgb_color=(.12,.34,.56);v=a.color_values(fresh.data);assert np.allclose(v,(.12,.34,.56,.7));bpy.context.scene.mtb_vertex_rgb_live_fill=False
+before=a.color_values(fresh.data).copy();bpy.context.scene.mtb_vertex_rgb_color=(.12,.34,.56);assert np.array_equal(a.color_values(fresh.data),before)
+bpy.ops.tm_materials_toolbox.vertex_rgb(action='FILL');v=a.color_values(fresh.data);assert np.allclose(v,(.12,.34,.56,.7))
 # Paint/finish retains the established mask transaction and alpha-only tools.
 bpy.context.scene.mtb_vertex_paint_channel='RGB';r.start_paint(bpy.context);brush=bpy.context.tool_settings.vertex_paint.brush
 assert brush.get(r.BRUSH_TAG) and brush.blend=='MIX' and not brush.use_alpha and not brush.use_unified_color
@@ -34,8 +35,7 @@ a.finish_paint(bpy.context);assert a.PAINT_STATE not in fresh
 bpy.context.view_layer.objects.active=ob;bpy.ops.object.select_all(action='DESELECT');ob.select_set(True)
 r.write_rgb(ob,'OBJECT',(.3,.5,.7));name=ob.name;bpy.ops.wm.save_as_mainfile(filepath=str(out/'rgb-restore.blend'));bpy.ops.wm.open_mainfile(filepath=str(out/'rgb-restore.blend'),load_ui=False);ob=bpy.data.objects[name];bpy.context.view_layer.objects.active=ob;ob.select_set(True);r.reset_original(ob,'OBJECT');assert np.array_equal(a.color_values(ob.data),original)
 bpy.ops.object.mode_set(mode='EDIT');bpy.ops.mesh.subdivide();bpy.ops.object.mode_set(mode='OBJECT')
-try:r.reset_original(ob,'OBJECT')
-except ValueError as e:assert 'topology' in str(e)
-else:raise AssertionError('RGB reset accepted changed topology')
+expected=a.original_values(ob.data,json.loads(ob.data[r.ORIGINAL]),r.ORIGINAL_ATTRIBUTE,'rgb',3).copy()
+r.reset_original(ob,'OBJECT');assert np.allclose(a.color_values(ob.data)[:,:3],expected)
 toolbox.unregister();assert not hasattr(bpy.types.Scene,'mtb_vertex_rgb_color')
-(out/'verification.json').write_text(json.dumps(dict(scoped_rgb=True,alpha_preserved=True,shared_mesh_isolated=True,independent_channel_resets=True,created_attribute_restored=True,live_fill=True,brush_channel_switch=True,save_reopen=True,topology_guard=True),indent=2));print('VERTEX_RGB_INTEGRATION_PASSED')
+(out/'verification.json').write_text(json.dumps(dict(scoped_rgb=True,alpha_preserved=True,shared_mesh_isolated=True,independent_channel_resets=True,created_attribute_restored=True,explicit_fill=True,brush_channel_switch=True,save_reopen=True,topology_interpolation=True),indent=2));print('VERTEX_RGB_INTEGRATION_PASSED')

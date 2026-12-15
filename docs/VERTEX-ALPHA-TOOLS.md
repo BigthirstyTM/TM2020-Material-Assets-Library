@@ -1,6 +1,8 @@
 # Vertex Paint tools
 
-Materials Toolbox **0.4.31**, Blender 5.3 or newer.
+Historical controls for Materials Toolbox **0.4.31**, Blender 5.3 or newer.
+For current **0.4.38** controls, selected fills, target painting and reset after
+subdivision, see [Vertex Paint usability](VERTEX-PAINT-USABILITY.md).
 
 Open **N > TM Materials Toolbox > Vertex Paint** with a mesh selected. Auto follows the active material's verified native channel; Alpha and RGB can also be selected manually. The tools edit the exportable mesh `Color` attribute. Alpha edits preserve RGB; RGB edits preserve alpha. UV maps and other colour attributes are preserved.
 

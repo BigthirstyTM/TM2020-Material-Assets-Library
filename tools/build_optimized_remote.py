@@ -18,6 +18,8 @@ p=argparse.ArgumentParser()
 for k in ('reference','output'):p.add_argument('--'+k,type=Path,required=True)
 p.add_argument('--worker',type=int,default=0);p.add_argument('--workers',type=int,default=1)
 p.add_argument('--worlds-only',action='store_true')
+p.add_argument('--metadata-only',action='store_true',help='Preserve images, previews and Worlds; edit material descriptions/tags only')
+p.add_argument('--names',type=Path,help='Only rebuild bundles containing a material from this JSON name list')
 a=p.parse_args(sys.argv[sys.argv.index('--')+1:]);a.output.mkdir(parents=True,exist_ok=True)
 root=Path(__file__).resolve().parents[1]
 inventory={r['name']:r for r in json.loads((root/'data/source-materials.json').read_text())['materials']}
@@ -25,6 +27,7 @@ original=json.loads((a.reference/'build-report.json').read_text())
 report=json.loads((a.output/'build-report.json').read_text()) if a.worlds_only else copy.deepcopy(original)
 changed=json.loads((a.output/'optimization.json').read_text()) if a.worlds_only else []
 metadata_rows=json.loads((a.output/'metadata.json').read_text()) if a.worlds_only else []
+selected_names=set(json.loads(a.names.read_text())) if a.names else None
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 
 def semantic(data):
@@ -46,14 +49,26 @@ def semantic(data):
 
 for i,bundle in enumerate(report['bundles']):
     if i%a.workers!=a.worker:continue
+    if selected_names is not None and not any(r['path']==bundle['path'] and r['name'] in selected_names for r in report['materials']):continue
     is_world=any(r['path']==bundle['path'] for r in report['worlds'])
     if a.worlds_only and not is_world:continue
     source=a.reference/'host'/bundle['path'];assert sha(source)==original['bundles'][i]['sha256']
+    if a.metadata_only and is_world:
+        dest=a.output/'host'/bundle['path'];dest.parent.mkdir(parents=True,exist_ok=True)
+        shutil.copy2(source,dest)
+        for row in report['worlds']:
+            if row['path']!=bundle['path']:continue
+            dest=a.output/row['contract_path'];dest.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(a.reference/row['contract_path'],dest)
+        (a.output/'build-report.json').write_text(json.dumps(report))
+        continue
     bpy.ops.wm.open_mainfile(filepath=str(source),load_ui=False)
     members=[r for r in report['worlds' if is_world else 'materials'] if r['path']==bundle['path']]
     blocks=[bpy.data.worlds[r['name']] if is_world else bpy.data.materials[r['name']] for r in members]
     assert blocks,('Empty bundle selection',bundle['path'])
-    merged,skipped=deduplicate(list(bpy.data.images));resized=resize_previews(blocks)
+    if a.metadata_only:
+        merged=[];resized=[]
+    else:
+        merged,skipped=deduplicate(list(bpy.data.images));resized=resize_previews(blocks)
     hashes={im.name:hashlib.sha256(im.packed_file.data).hexdigest() if im.packed_file else None for im in bpy.data.images}
     signatures={}
     for row,block in zip(members,blocks):

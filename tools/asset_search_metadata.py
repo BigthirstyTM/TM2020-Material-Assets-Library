@@ -1,6 +1,7 @@
 """User-facing asset descriptions and exact badge-search tags; no Blender dependency."""
 import json
 from pathlib import Path
+from material_mapping import describe as mapping_description
 
 ROOT = Path(__file__).resolve().parents[1]
 BADGES = json.loads((ROOT / 'data/badge-search-tags.json').read_text(encoding='utf-8'))
@@ -79,15 +80,15 @@ def metadata(name, props, inventory, kind='MATERIAL'):
             tags.add('Vertex paint Technical')
         supports.append('Vertex paint (' + channel + ')')
     for badge in badges:
-        if badge != 'vertex_paint':
+        if badge not in {'vertex_paint', 'animation'}:
             supports.append(BADGE_TAGS[badge])
     if supports:
         lines.append('Supports: ' + ', '.join(supports))
-    usage = inventory.get('usage_tags') or []
-    if 'world_projection' in badges:
-        lines.append('Mapping: World projection' + (' + BaseMaterial UV' if 'BaseMaterial UV' in usage else ''))
-    elif 'BaseMaterial UV' in usage:
-        lines.append('Mapping: BaseMaterial UV')
+    lines.append('Mapping: ' + mapping_description(resolved, inventory, features, badges))
+    if (resolved and resolved['animation']['automatic']) or effective.get('frames'):
+        lines.append('isAnimated: Yes')
+    elif 'animation' in badges:
+        lines.append('Animation: Requires setup')
     if effective.get('frames'):
         lines.append('Animation: ' + str(effective['frames']) + ' frames / ' + str(effective['period']) + ' s')
     if 'flipbook' in badges:

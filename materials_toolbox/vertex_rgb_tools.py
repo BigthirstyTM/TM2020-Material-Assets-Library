@@ -6,12 +6,16 @@ from . import vertex_alpha_tools as alpha, ui, uv
 
 BRUSH_TAG = 'mtb_vertex_rgb_brush'
 ORIGINAL = '_mtb_original_vertex_rgb_v1'
+ORIGINAL_ATTRIBUTE = '.mtb_original_rgb_edit'
 
 
 def prepare(obj, scope):
     mesh, layer, indices = alpha.prepare(obj, scope)
     if ORIGINAL not in mesh:
         mesh[ORIGINAL] = json.dumps(dict(topology=uv.topology(mesh), rgb=alpha.packed(alpha.color_values(mesh)[:, :3])))
+    saved = json.loads(mesh[ORIGINAL])
+    if saved['topology'] == uv.topology(mesh):
+        alpha.backup_attribute(mesh, ORIGINAL_ATTRIBUTE, alpha.unpacked(saved['rgb']).reshape(-1, 3))
     return mesh, layer, indices
 
 
@@ -28,9 +32,7 @@ def reset_original(obj, scope):
     saved = json.loads(obj.data.get(ORIGINAL, '{}'))
     if not saved:
         raise ValueError('No original RGB recorded; it is saved before the first Toolbox RGB edit')
-    if saved['topology'] != uv.topology(obj.data):
-        raise ValueError('Mesh topology changed; original RGB cannot be mapped safely')
-    rgb = alpha.unpacked(saved['rgb']).reshape(-1, 3)
+    rgb = alpha.original_values(obj.data, saved, ORIGINAL_ATTRIBUTE, 'rgb', 3)
     if len(rgb) != len(obj.data.loops):
         raise ValueError('Original RGB does not match this mesh')
     mesh, layer, indices = prepare(obj, scope)
@@ -40,7 +42,7 @@ def reset_original(obj, scope):
     # Remove a Toolbox-created canonical layer only after BOTH channels match
     # their initial state. A channel-specific reset must not discard other paint.
     original = json.loads(mesh.get(alpha.ORIGINAL, '{}'))
-    if original.get('created') and np.array_equal(values[:, :3], alpha.unpacked(original['rgb']).reshape(-1, 3)) and np.array_equal(values[:, 3], alpha.unpacked(original['alpha'])):
+    if original.get('created') and np.array_equal(values[:, :3], alpha.original_values(mesh, original, alpha.ORIGINAL_RGB, 'rgb', 3)) and np.array_equal(values[:, 3], alpha.original_values(mesh, original, alpha.ORIGINAL_ALPHA, 'alpha')):
         if obj.mode != 'OBJECT':
             bpy.ops.object.mode_set(mode='OBJECT')
         mesh.color_attributes.remove(layer)
@@ -66,12 +68,6 @@ def update_color(self, context):
     brush = paint.brush if paint else None
     if brush and brush.get(BRUSH_TAG):
         brush.color = brush_color(context)
-    if context.scene.mtb_vertex_rgb_live_fill:
-        try:
-            write_rgb(context.object, alpha.scope_for(context), self.mtb_vertex_rgb_color)
-            context.scene.pop('mtb_vertex_alpha_status', None)
-        except ValueError as error:
-            context.scene['mtb_vertex_alpha_status'] = str(error)
 
 
 def start_paint(context):
@@ -103,6 +99,7 @@ class MTB_OT_vertex_rgb(bpy.types.Operator):
     bl_description = 'Edit Color RGB in this face scope while preserving alpha'
     bl_options = {'REGISTER', 'UNDO'}
     action: bpy.props.EnumProperty(items=[('FILL','Fill color',''),('WHITE','White / neutral',''),('BLACK','Black',''),('RESET','Reset RGB to original',''),('PAINT','Paint RGB','')])
+    selection_only: bpy.props.BoolProperty(default=False)
 
     @classmethod
     def description(cls, context, properties):
@@ -125,19 +122,26 @@ class MTB_OT_vertex_rgb(bpy.types.Operator):
         return alpha.MTB_OT_vertex_alpha.poll(context)
 
     def execute(self, context):
+        was_edit = context.object.mode == 'EDIT'
         try:
+            scope = alpha.scope_for(context)
+            if self.selection_only:
+                scope = 'SELECTED' if context.tool_settings.mesh_select_mode[2] else 'VERTICES'
             if self.action == 'RESET':
-                reset_original(context.object, alpha.scope_for(context))
+                reset_original(context.object, scope)
             elif self.action == 'PAINT':
                 start_paint(context)
             else:
                 color = (1,1,1) if self.action=='WHITE' else (0,0,0) if self.action=='BLACK' else context.scene.mtb_vertex_rgb_color
-                write_rgb(context.object, alpha.scope_for(context), color)
+                write_rgb(context.object, scope, color)
             context.scene.pop('mtb_vertex_alpha_status', None)
             return {'FINISHED'}
         except (ValueError, RuntimeError) as error:
             self.report({'WARNING'}, str(error))
             return {'CANCELLED'}
+        finally:
+            if was_edit and self.action != 'PAINT' and context.object.mode != 'EDIT':
+                bpy.ops.object.mode_set(mode='EDIT')
 
 
 def draw(layout, context):
@@ -145,16 +149,18 @@ def draw(layout, context):
     layout.prop(context.scene, 'mtb_vertex_alpha_scope', text='Faces')
     column=layout.column();column.enabled=obj.is_editable and obj.mode in {'OBJECT','EDIT','VERTEX_PAINT'}
     column.prop(context.scene, 'mtb_vertex_rgb_color', text='RGB colour')
-    column.prop(context.scene, 'mtb_vertex_rgb_live_fill', text='Live fill in this face scope')
+    row=column.row()
+    op=row.operator(MTB_OT_vertex_rgb.bl_idname,text='Fill selection',icon='PAINT_HLT');op.action='FILL';op.selection_only=True
     row=column.row(align=True)
     row.operator(MTB_OT_vertex_rgb.bl_idname,text='Fill colour').action='FILL'
     row.operator(MTB_OT_vertex_rgb.bl_idname,text='White / neutral').action='WHITE'
     row.operator(MTB_OT_vertex_rgb.bl_idname,text='Black').action='BLACK'
     row=column.row();row.enabled=ORIGINAL in obj.data
     row.operator(MTB_OT_vertex_rgb.bl_idname,text='Reset RGB to original',icon='LOOP_BACK').action='RESET'
+    column.operator(alpha.MTB_OT_vertex_alpha.bl_idname,text='Record current as original',icon='REC').action='RECORD'
     column.operator(MTB_OT_vertex_rgb.bl_idname,text='Paint RGB',icon='BRUSH_DATA').action='PAINT'
     if obj.mode=='VERTEX_PAINT':
-        column.prop(context.space_data.overlay,'show_paint_wire',text='Show mesh edges')
+        column.prop(obj,'mtb_vertex_paint_edges',text='Show mesh edges')
         brush=context.tool_settings.vertex_paint.brush
         if brush and brush.get(BRUSH_TAG):
             column.prop(brush,'size',text='Brush radius')
@@ -169,10 +175,8 @@ def draw(layout, context):
 def register():
     bpy.utils.register_class(MTB_OT_vertex_rgb)
     bpy.types.Scene.mtb_vertex_rgb_color = bpy.props.FloatVectorProperty(name='RGB colour',subtype='COLOR',size=3,min=0,max=1,default=(1,.2,.1),update=update_color)
-    bpy.types.Scene.mtb_vertex_rgb_live_fill = bpy.props.BoolProperty(name='Live fill',default=False,description='Colour-picker changes fill the chosen faces immediately; this edits exported mesh RGB')
 
 
 def unregister():
-    del bpy.types.Scene.mtb_vertex_rgb_live_fill
     del bpy.types.Scene.mtb_vertex_rgb_color
     bpy.utils.unregister_class(MTB_OT_vertex_rgb)

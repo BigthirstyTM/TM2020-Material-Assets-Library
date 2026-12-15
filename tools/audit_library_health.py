@@ -44,7 +44,7 @@ for m in assets:
     preview=m.preview_ensure();size=tuple(preview.image_size)
     stats['thumbnail_'+str(size)]+=1
     if min(size)<=0:issues['missing_thumbnail'].append(m.name)
-    for field in ('Physics:','HasBasematerial:','HasLightMap:'):
+    for field in ('Physics:','HasBasematerial:','HasLightMap:','Mapping:'):
         if field not in m.asset_data.description:issues['missing_required_metadata'].append((m.name,field))
     try:badges=json.loads(m.get('tm_asset_effect_badges','[]'))
     except (TypeError,ValueError):badges=[];issues['invalid_badge_json'].append(m.name)

@@ -69,7 +69,7 @@ bpy.ops.mesh.primitive_plane_add();empty=bpy.context.object
 for poly in empty.data.polygons:poly.select=False
 bpy.context.scene.mtb_vertex_alpha_scope='SELECTED';assert bpy.ops.tm_materials_toolbox.vertex_alpha(action='SET',value=0)=={'CANCELLED'};assert empty.data.color_attributes.get('Color') is None
 # Edit selection is flushed before an explicit preset operation.
-bpy.context.view_layer.objects.active=fresh;fresh.select_set(True);empty.select_set(False);bpy.ops.object.mode_set(mode='EDIT');bpy.ops.mesh.select_all(action='SELECT');assert bpy.ops.tm_materials_toolbox.vertex_alpha(action='SET',value=.25)=={'FINISHED'};assert np.all(t.color_values(fresh.data)[:,3]==.25)
+bpy.context.view_layer.objects.active=fresh;fresh.select_set(True);empty.select_set(False);bpy.ops.object.mode_set(mode='EDIT');bpy.ops.mesh.select_all(action='SELECT');assert bpy.ops.tm_materials_toolbox.vertex_alpha(action='SET',value=.25)=={'FINISHED'};assert fresh.mode=='EDIT';bpy.ops.object.mode_set(mode='OBJECT');assert np.all(t.color_values(fresh.data)[:,3]==.25)
 # Confirm the operators participate in real Blender undo/redo snapshots.
 fresh_name=fresh.name
 bpy.context.preferences.edit.use_global_undo=True

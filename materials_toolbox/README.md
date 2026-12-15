@@ -1,6 +1,14 @@
 # Materials Toolbox
 
-Standalone Blender 5.3 extension, version 0.4.37.
+Standalone Blender 5.3 extension, version 0.4.38.
+
+Vertex Paint includes **Paint Alpha** toward a chosen 0–100% target, explicit
+**Fill selection** for faces/vertices in both channels, and visible mesh-wire
+overlays. Edit Mode fills respect the selection unless Whole object is chosen.
+The RGB picker never fills automatically. Original RGB/alpha backups use hidden
+non-colour mesh attributes, so Blender carries them through subdivision; older
+invalid backups need undo or an explicit **Record current as original**.
+See `docs/VERTEX-PAINT-USABILITY.md` for controls and mapping semantics.
 
 The compiled `data/material-registry.json` is the shared source for reviewed
 paint capabilities, automatic clocks, native foliage routing, flipbook routing

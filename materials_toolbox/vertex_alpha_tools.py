@@ -11,6 +11,8 @@ from . import ui, vertex_alpha, uv
 PAINT_STATE = '_mtb_vertex_alpha_paint_state'
 BRUSH_TAG = 'mtb_vertex_alpha_brush'
 ORIGINAL = '_mtb_original_vertex_alpha_v1'
+ORIGINAL_ALPHA = '.mtb_original_alpha'
+ORIGINAL_RGB = '.mtb_original_rgb'
 _mask_owner = object()
 
 
@@ -71,11 +73,32 @@ paint_support.records = None
 
 
 def selected_channel(context):
-    mode = context.scene.mtb_vertex_paint_channel
-    if mode != 'AUTO':
-        return mode
-    record = paint_support(context.object.active_material) if context.object else None
-    return 'RGB' if record and record['channel'] == 'RGB' else 'ALPHA'
+    return context.scene.mtb_vertex_paint_channel
+
+
+def available_channels(material):
+    from . import material_registry
+    record = material_registry.record(material)
+    if record:
+        supported = str((record.get('paint') or {}).get('channel') or '').upper()
+        return [channel for channel in ('ALPHA', 'RGB') if channel in supported]
+    # Authored Blender materials can expose channels through their actual graph.
+    # A known library asset with no native channel must not use this fallback.
+    return [channel for channel, socket in [('ALPHA', 'Alpha'), ('RGB', 'Color')]
+            if channel_connected(material, socket)]
+
+
+def channel_get(scene):
+    obj = bpy.context.object
+    methods = available_channels(obj.active_material) if obj and obj.type == 'MESH' else []
+    values = {'ALPHA': 1, 'RGB': 2}
+    stored = scene.get('_mtb_vertex_paint_channel', scene.get('mtb_vertex_paint_channel', 1))
+    allowed = [values[channel] for channel in methods]
+    return stored if stored in (allowed or [1, 2]) else (allowed[0] if allowed else 1)
+
+
+def channel_set(scene, value):
+    scene['_mtb_vertex_paint_channel'] = value
 
 
 def native_support(material):
@@ -94,11 +117,19 @@ def face_indices(obj, scope):
         return [p.index for p in obj.data.polygons if p.material_index == obj.active_material_index]
     if scope == 'SELECTED':
         return [p.index for p in obj.data.polygons if p.select]
+    if scope == 'VERTICES':
+        return [p.index for p in obj.data.polygons if any(obj.data.vertices[i].select for i in p.vertices)]
     return list(range(len(obj.data.polygons)))
 
 
 def corner_indices(mesh, faces):
     return np.array([i for face in faces for i in mesh.polygons[face].loop_indices], dtype=np.int32)
+
+
+def scope_indices(mesh, scope, faces):
+    if scope == 'VERTICES':
+        return np.array([l.index for l in mesh.loops if mesh.vertices[l.vertex_index].select], dtype=np.int32)
+    return corner_indices(mesh, faces)
 
 
 def color_values(mesh, layer=None):
@@ -118,7 +149,7 @@ def color_values(mesh, layer=None):
 def stats(obj, scope):
     if not obj or obj.type != 'MESH' or obj.mode == 'EDIT':
         return None
-    indices = corner_indices(obj.data, face_indices(obj, scope))
+    indices = scope_indices(obj.data, scope, face_indices(obj, scope))
     if not len(indices):
         return None
     values = color_values(obj.data)
@@ -147,6 +178,11 @@ def unpacked(value):
 
 def remember_original(mesh):
     if ORIGINAL in mesh:
+        saved = json.loads(mesh[ORIGINAL])
+        if saved['topology'] == uv.topology(mesh):
+            backup_attribute(mesh, ORIGINAL_ALPHA, unpacked(saved['alpha']))
+            if saved.get('created'):
+                backup_attribute(mesh, ORIGINAL_RGB, unpacked(saved['rgb']).reshape(-1, 3))
         return
     layer = mesh.color_attributes.get('Color')
     values = color_values(mesh, layer) if layer else None
@@ -160,6 +196,64 @@ def remember_original(mesh):
         rgb = color_values(mesh, previous)[:, :3] if previous else np.ones((len(mesh.loops), 3))
         saved['rgb'] = packed(rgb)
     mesh[ORIGINAL] = json.dumps(saved)
+    backup_attribute(mesh, ORIGINAL_ALPHA, unpacked(saved['alpha']))
+    if saved.get('created'):
+        backup_attribute(mesh, ORIGINAL_RGB, unpacked(saved['rgb']).reshape(-1, 3))
+
+
+def backup_attribute(mesh, name, values):
+    """Non-colour attributes follow Blender topology interpolation, not COLOR0 export."""
+    if name in mesh.attributes:
+        return
+    vector = np.asarray(values).ndim == 2
+    attribute = mesh.attributes.new(name, 'FLOAT_VECTOR' if vector else 'FLOAT', 'CORNER')
+    attribute.data.foreach_set('vector' if vector else 'value', np.asarray(values).ravel())
+
+
+def original_values(mesh, saved, name, key, width=1):
+    attribute = mesh.attributes.get(name)
+    if attribute and attribute.domain == 'CORNER' and len(attribute.data) == len(mesh.loops):
+        values = np.empty(len(mesh.loops) * width, dtype=np.float32)
+        attribute.data.foreach_get('value' if width == 1 else 'vector', values)
+        return values if width == 1 else values.reshape(-1, width)
+    if saved['topology'] != uv.topology(mesh):
+        raise ValueError('This older backup predates a topology change. Its original colours cannot be recovered safely; undo the geometry edit or record the current values as a new original')
+    values = unpacked(saved[key])
+    return values if width == 1 else values.reshape(-1, width)
+
+
+def record_current_original(obj):
+    editable(obj)
+    if obj.mode != 'OBJECT':
+        bpy.ops.object.mode_set(mode='OBJECT')
+    if obj.data.users > 1:
+        obj.data = obj.data.copy()
+    mesh = obj.data
+    from . import vertex_rgb_tools as rgb
+    for name in (ORIGINAL_ALPHA, ORIGINAL_RGB, rgb.ORIGINAL_ATTRIBUTE):
+        if name in mesh.attributes:
+            mesh.attributes.remove(mesh.attributes[name])
+    for name in (ORIGINAL, rgb.ORIGINAL):
+        mesh.pop(name, None)
+    remember_original(mesh)
+    if mesh.color_attributes.get('Color'):
+        rgb.prepare(obj, 'OBJECT')
+
+
+def show_edges_get(obj):
+    return obj.show_wire
+
+
+def show_edges_set(obj, enabled):
+    obj.show_wire = enabled
+    obj.show_all_edges = enabled
+    for screen in bpy.data.screens:
+        for area in screen.areas:
+            if area.type == 'VIEW_3D':
+                area.spaces.active.overlay.show_paint_wire = enabled
+                if enabled:
+                    area.spaces.active.overlay.show_overlays = True
+                area.tag_redraw()
 
 
 def redraw_alpha(obj):
@@ -178,12 +272,10 @@ def reset_original(obj, scope):
     saved = json.loads(mesh.get(ORIGINAL, '{}'))
     if not saved:
         raise ValueError('No original alpha recorded; it is saved before the first Toolbox edit')
-    if saved['topology'] != uv.topology(mesh):
-        raise ValueError('Mesh topology changed; original alpha cannot be mapped safely')
-    indices = corner_indices(mesh, face_indices(obj, scope))
+    indices = scope_indices(mesh, scope, face_indices(obj, scope))
     if not len(indices):
         raise ValueError('No faces in this scope')
-    alpha = unpacked(saved['alpha'])
+    alpha = original_values(mesh, saved, ORIGINAL_ALPHA, 'alpha')
     if len(alpha) != len(mesh.loops):
         raise ValueError('Original alpha does not match this mesh')
     mesh, layer, indices = prepare(obj, scope)
@@ -193,7 +285,7 @@ def reset_original(obj, scope):
     # A missing Color attribute is meaningful to the native preview. Remove
     # our temporary layer only when every alpha and RGB value is restored.
     if saved['created'] and np.array_equal(values[:, 3], alpha) and np.array_equal(
-            values[:, :3], unpacked(saved['rgb']).reshape(-1, 3)):
+            values[:, :3], original_values(mesh, saved, ORIGINAL_RGB, 'rgb', 3)):
         resume = obj.mode == 'VERTEX_PAINT'
         if resume:
             bpy.ops.object.mode_set(mode='OBJECT')
@@ -272,7 +364,10 @@ def prepare(obj, scope):
     vertex_alpha.sync_object(obj)
     if resume_paint:
         bpy.ops.object.mode_set(mode='VERTEX_PAINT')
-    return mesh, layer, corner_indices(mesh, faces)
+    indices = scope_indices(mesh, scope, faces)
+    if not len(indices):
+        raise ValueError('No vertices in this selection')
+    return mesh, layer, indices
 
 
 def write_alpha(obj, scope, value=None, invert=False):
@@ -284,6 +379,11 @@ def write_alpha(obj, scope, value=None, invert=False):
 
 
 def scope_for(context):
+    # Edit Mode selection is an explicit editing boundary. Whole object remains
+    # available as an intentional override; an old MATERIAL setting must not
+    # silently turn a selected-face fill into an object-wide edit.
+    if context.object and context.object.mode == 'EDIT' and context.scene.mtb_vertex_alpha_scope != 'OBJECT':
+        return 'SELECTED' if context.tool_settings.mesh_select_mode[2] else 'VERTICES'
     return context.scene.mtb_vertex_alpha_scope
 
 
@@ -310,8 +410,9 @@ class MTB_OT_vertex_alpha(bpy.types.Operator):
     bl_label = 'Set Vertex Alpha'
     bl_description = 'Edit or restore Color alpha on the chosen faces; preserve RGB and other mesh users'
     bl_options = {'REGISTER', 'UNDO'}
-    action: bpy.props.EnumProperty(items=[('PREPARE','Prepare',''),('SET','Set',''),('INVERT','Invert',''),('RESET','Reset to original','')])
+    action: bpy.props.EnumProperty(items=[('PREPARE','Prepare',''),('SET','Set',''),('FILL','Fill selection',''),('INVERT','Invert',''),('RESET','Reset to original',''),('RECORD','Record current as original','')])
     value: bpy.props.FloatProperty(default=1, min=0, max=1)
+    selection_only: bpy.props.BoolProperty(default=False)
 
     @classmethod
     def description(cls, context, properties):
@@ -320,6 +421,8 @@ class MTB_OT_vertex_alpha(bpy.types.Operator):
             'PREPARE': 'Create the exportable Color attribute if missing and make it active; preserve existing colours',
             'INVERT': 'Invert Color alpha on the chosen faces; preserve RGB',
             'RESET': 'Restore alpha recorded before the first Toolbox edit in this face scope; preserve RGB. The original is saved with the mesh',
+            'FILL': 'Fill selected faces or vertices with the chosen Alpha value; preserve RGB. Edit Mode selection limits every fill unless Whole object is explicitly chosen',
+            'RECORD': 'Replace BOTH original RGB and alpha backups with the current whole-mesh values. This establishes a new reset point; previous originals are discarded',
         }
         text = details.get(properties.action, cls.bl_description) + '. Alpha only reveals a layer when the shader supports it; DecoHill keeps projected grass outside its decoration mask'
         obj = context.object
@@ -335,30 +438,46 @@ class MTB_OT_vertex_alpha(bpy.types.Operator):
         return bool(context.object and context.object.type == 'MESH' and context.object.is_editable)
 
     def execute(self, context):
+        was_edit = context.object.mode == 'EDIT'
         try:
+            scope = scope_for(context)
+            if self.selection_only:
+                scope = 'SELECTED' if context.tool_settings.mesh_select_mode[2] else 'VERTICES'
             if self.action == 'RESET':
-                reset_original(context.object, scope_for(context))
+                reset_original(context.object, scope)
+            elif self.action == 'RECORD':
+                record_current_original(context.object)
             elif self.action == 'PREPARE':
-                prepare(context.object, scope_for(context))
+                prepare(context.object, scope)
             else:
-                write_alpha(context.object, scope_for(context), self.value, self.action == 'INVERT')
+                value = context.scene.mtb_vertex_alpha_target / 100 if self.action == 'FILL' else self.value
+                write_alpha(context.object, scope, value, self.action == 'INVERT')
+                if self.action == 'SET':
+                    context.scene.mtb_vertex_alpha_target = value * 100
             context.scene.pop('mtb_vertex_alpha_status', None)
             return {'FINISHED'}
         except ValueError as error:
             self.report({'WARNING'}, str(error))
             return {'CANCELLED'}
+        finally:
+            if was_edit and context.object.mode != 'EDIT':
+                bpy.ops.object.mode_set(mode='EDIT')
 
 
 def start_paint(context, target):
     obj = context.object
-    prepare(obj, scope_for(context))
+    scope = scope_for(context)
+    # Keep an Edit Mode selection boundary after switching to Vertex Paint.
+    if obj.mode == 'EDIT' and context.scene.mtb_vertex_alpha_scope != 'OBJECT':
+        context.scene.mtb_vertex_alpha_scope = scope
+    prepare(obj, scope)
     mesh = obj.data
     if PAINT_STATE not in obj:
         obj[PAINT_STATE] = json.dumps(dict(mask=mesh.use_paint_mask, vertex_mask=mesh.use_paint_mask_vertex,
                                           selected=[p.select for p in mesh.polygons]))
-    faces = set(face_indices(obj, scope_for(context)))
-    mesh.use_paint_mask_vertex = False
-    mesh.use_paint_mask = scope_for(context) != 'OBJECT'
+    faces = set(face_indices(obj, scope))
+    mesh.use_paint_mask_vertex = scope == 'VERTICES'
+    mesh.use_paint_mask = scope not in {'OBJECT', 'VERTICES'}
     if mesh.use_paint_mask:
         for polygon in mesh.polygons:
             polygon.select = polygon.index in faces
@@ -375,6 +494,7 @@ def start_paint(context, target):
         brush.use_unified_size = False
         brush.use_unified_strength = False
     brush.blend = 'ADD_ALPHA' if target else 'ERASE_ALPHA'
+    brush.use_alpha = True
     result = bpy.ops.brush.asset_activate(asset_library_type='LOCAL', relative_asset_identifier='Brush/' + brush.name)
     if result != {'FINISHED'}:
         raise ValueError('Blender could not activate the alpha brush')
@@ -388,8 +508,8 @@ def refresh_paint_mask(*args):
         return
     scope = scope_for(bpy.context)
     faces = set(face_indices(obj, scope))
-    obj.data.use_paint_mask_vertex = False
-    obj.data.use_paint_mask = scope != 'OBJECT'
+    obj.data.use_paint_mask_vertex = scope == 'VERTICES'
+    obj.data.use_paint_mask = scope not in {'OBJECT', 'VERTICES'}
     if obj.data.use_paint_mask:
         for polygon in obj.data.polygons:
             polygon.select = polygon.index in faces
@@ -503,7 +623,13 @@ class MTB_PT_vertex_alpha(bpy.types.Panel):
         if len(obj.material_slots) > 1:
             layout.template_list('MATERIAL_UL_matslots', 'mtb_vertex_alpha', obj, 'material_slots',
                                  obj, 'active_material_index', rows=2)
-        layout.prop(context.scene, 'mtb_vertex_paint_channel', expand=True)
+        methods = available_channels(material)
+        if not methods:
+            ui.note(layout, 'No supported vertex paint channel for this material.', context)
+            return
+        row = layout.row(align=True)
+        for method in methods:
+            row.prop_enum(context.scene, 'mtb_vertex_paint_channel', method)
         if selected_channel(context) == 'RGB':
             from . import vertex_rgb_tools
             vertex_rgb_tools.draw(layout, context)
@@ -511,9 +637,11 @@ class MTB_PT_vertex_alpha(bpy.types.Panel):
         layout.prop(context.scene, 'mtb_vertex_alpha_scope', text='Faces')
         editable_layout = layout.column()
         editable_layout.enabled = obj.is_editable and obj.mode in {'OBJECT','VERTEX_PAINT','EDIT'}
-        row = editable_layout.row()
-        row.enabled = obj.mode != 'EDIT'
-        row.prop(obj, 'mtb_vertex_alpha_percent', text='Alpha', slider=True)
+        editable_layout.prop(context.scene, 'mtb_vertex_alpha_target', text='Alpha target', slider=True)
+        row = editable_layout.row(align=True)
+        op = row.operator(MTB_OT_vertex_alpha.bl_idname, text='Fill selection', icon='PAINT_HLT')
+        op.action = 'FILL'; op.selection_only = True
+        row.operator(MTB_OT_vertex_alpha.bl_idname, text='Fill face scope').action = 'FILL'
         result = stats(obj, scope_for(context))
         if result and abs(result[2] - result[1]) > .001:
             ui.note(editable_layout, f'Mixed: {result[1]*100:.1f}% to {result[2]*100:.1f}%. Slider fills these faces.', context)
@@ -527,12 +655,11 @@ class MTB_PT_vertex_alpha(bpy.types.Panel):
         row = editable_layout.row()
         row.enabled = ORIGINAL in obj.data
         row.operator(MTB_OT_vertex_alpha.bl_idname, text='Reset to original', icon='LOOP_BACK').action = 'RESET'
+        editable_layout.operator(MTB_OT_vertex_alpha.bl_idname, text='Record current as original', icon='REC').action = 'RECORD'
         editable_layout.separator()
-        row = editable_layout.row(align=True)
-        row.operator(MTB_OT_vertex_alpha_paint.bl_idname, text='Paint to 0%', icon='BRUSH_DATA').action = 'ZERO'
-        row.operator(MTB_OT_vertex_alpha_paint.bl_idname, text='Paint to 100%', icon='BRUSH_DATA').action = 'ONE'
+        editable_layout.operator('tm_materials_toolbox.paint_alpha_target', text='Paint Alpha', icon='BRUSH_DATA')
         if obj.mode == 'VERTEX_PAINT':
-            editable_layout.prop(context.space_data.overlay, 'show_paint_wire', text='Show mesh edges')
+            editable_layout.prop(obj, 'mtb_vertex_paint_edges', text='Show mesh edges')
             paint = context.tool_settings.vertex_paint
             brush = paint.brush
             if brush and brush.get(BRUSH_TAG):
@@ -555,11 +682,18 @@ def register():
     bpy.types.Scene.mtb_vertex_alpha_scope = bpy.props.EnumProperty(name='Faces', items=[
         ('MATERIAL','Active material','Only faces using the active material slot'),
         ('SELECTED','Selected faces','Only selected faces; select them in Edit Mode first'),
-        ('OBJECT','Whole object','Every face on the active object')], default='MATERIAL', update=lambda self, context: refresh_paint_mask())
+        ('VERTICES','Selected vertices','Only corners belonging to selected vertices; select them in Edit Mode first'),
+        ('OBJECT','Whole object','Every face on the active object, including in Edit Mode')], default='SELECTED', update=lambda self, context: refresh_paint_mask())
+    bpy.types.Scene.mtb_vertex_alpha_target = bpy.props.FloatProperty(name='Alpha target', min=0, max=100, default=100,
+        subtype='PERCENTAGE', description='Target stored alpha for Paint Alpha and Fill selection. Choosing a value does not fill the mesh; brush strength and falloff control how strokes approach it')
+    bpy.types.Object.mtb_vertex_paint_edges = bpy.props.BoolProperty(name='Show mesh edges', get=show_edges_get, set=show_edges_set,
+        description='Show actual mesh wire edges in the material preview and enable viewport overlays')
     bpy.types.Scene.mtb_vertex_paint_channel = bpy.props.EnumProperty(name='Channel', items=[
-        ('AUTO', 'Auto', 'Follow the active material\'s verified native channel'),
-        ('ALPHA', 'Alpha', 'Paint alpha while preserving RGB'),
-        ('RGB', 'RGB', 'Paint colour while preserving alpha')], default='AUTO',
+        # Compatibility token for old in-process updaters restoring their scene
+        # snapshot. Never drawn as a button and never returned by channel_get.
+        ('AUTO', 'Auto (legacy)', 'Compatibility for old saved settings', 0),
+        ('ALPHA', 'Alpha', 'Paint alpha while preserving RGB', 1),
+        ('RGB', 'RGB', 'Paint colour while preserving alpha', 2)], get=channel_get, set=channel_set,
         update=lambda self, context: sync_tool_brush(context))
     bpy.types.Object.mtb_vertex_alpha_percent = bpy.props.FloatProperty(name='Vertex Alpha', min=0, max=100,
         subtype='PERCENTAGE', get=slider_get, set=slider_set, options=set(),
@@ -574,6 +708,8 @@ def unregister():
     if on_load in bpy.app.handlers.load_post:
         bpy.app.handlers.load_post.remove(on_load)
     del bpy.types.Object.mtb_vertex_alpha_percent
+    del bpy.types.Object.mtb_vertex_paint_edges
+    del bpy.types.Scene.mtb_vertex_alpha_target
     del bpy.types.Scene.mtb_vertex_alpha_scope
     del bpy.types.Scene.mtb_vertex_paint_channel
     for cls in reversed(CLASSES):
