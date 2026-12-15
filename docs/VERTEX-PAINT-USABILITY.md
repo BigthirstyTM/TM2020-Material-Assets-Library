@@ -1,6 +1,6 @@
 # Vertex Paint and material information
 
-Materials Toolbox **0.4.38**, online Materials Library **1.0.21**. Offline
+Materials Toolbox **0.4.40**, online Materials Library **1.0.21**. Offline
 packages are unchanged. Refresh the remote listing, download and append fresh
 assets to receive new saved descriptions; existing scene materials keep their
 old information.
@@ -79,9 +79,8 @@ Reset preserves the other channel, material boundaries and separate mesh users.
 The backups survive saving and reopening the blend file.
 
 An old packed-array backup cannot be reconstructed after its topology has
-already changed. Undo that geometry change, or use **Record current as
-original** to establish a new whole-mesh RGB/alpha baseline explicitly. This
-button discards both earlier original snapshots; it does not recover lost data.
+already changed. Undo that geometry change or restore an earlier blend backup.
+The Record current as original control has been removed from both panels.
 
 ## Verification scope
 

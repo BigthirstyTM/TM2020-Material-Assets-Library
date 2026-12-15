@@ -217,7 +217,7 @@ def original_values(mesh, saved, name, key, width=1):
         attribute.data.foreach_get('value' if width == 1 else 'vector', values)
         return values if width == 1 else values.reshape(-1, width)
     if saved['topology'] != uv.topology(mesh):
-        raise ValueError('This older backup predates a topology change. Its original colours cannot be recovered safely; undo the geometry edit or record the current values as a new original')
+        raise ValueError('This older backup predates a topology change. Its original colours cannot be recovered safely; undo the geometry edit or restore an earlier blend backup')
     values = unpacked(saved[key])
     return values if width == 1 else values.reshape(-1, width)
 
@@ -655,7 +655,6 @@ class MTB_PT_vertex_alpha(bpy.types.Panel):
         row = editable_layout.row()
         row.enabled = ORIGINAL in obj.data
         row.operator(MTB_OT_vertex_alpha.bl_idname, text='Reset to original', icon='LOOP_BACK').action = 'RESET'
-        editable_layout.operator(MTB_OT_vertex_alpha.bl_idname, text='Record current as original', icon='REC').action = 'RECORD'
         editable_layout.separator()
         editable_layout.operator('tm_materials_toolbox.paint_alpha_target', text='Paint Alpha', icon='BRUSH_DATA')
         if obj.mode == 'VERTEX_PAINT':

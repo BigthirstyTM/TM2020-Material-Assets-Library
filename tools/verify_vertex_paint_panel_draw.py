@@ -33,8 +33,9 @@ class TEST_PT_paint_draw(bpy.types.Panel):
     with context.temp_override(object=ob,active_object=ob):
      toolbox.vertex_alpha_tools.MTB_PT_vertex_alpha.draw(SimpleNamespace(layout=TrackedLayout(self.layout,records)),bpy.context)
     texts={r['text'] for r in records}
-    required={'Fill selection','Record current as original','Material Preview','Paint RGB','Reset RGB to original'} if key=='RGB' else {'Fill selection','Paint Alpha','Prepare Color','Invert','Reset to original','Material Preview'}
+    required={'Fill selection','Material Preview','Paint RGB','Reset RGB to original'} if key=='RGB' else {'Fill selection','Paint Alpha','Prepare Color','Invert','Reset to original','Material Preview'}
     assert required<=texts,(key,required-texts)
+    assert 'Record current as original' not in texts,key
     proof[key]=records
    (root/'ui-draw.json').write_text(json.dumps(dict(passed=True,actual_native_layout=True,channels=proof),indent=2))
   except Exception:(root/'ui-error.txt').write_text(traceback.format_exc())

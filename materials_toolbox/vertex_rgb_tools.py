@@ -157,7 +157,6 @@ def draw(layout, context):
     row.operator(MTB_OT_vertex_rgb.bl_idname,text='Black').action='BLACK'
     row=column.row();row.enabled=ORIGINAL in obj.data
     row.operator(MTB_OT_vertex_rgb.bl_idname,text='Reset RGB to original',icon='LOOP_BACK').action='RESET'
-    column.operator(alpha.MTB_OT_vertex_alpha.bl_idname,text='Record current as original',icon='REC').action='RECORD'
     column.operator(MTB_OT_vertex_rgb.bl_idname,text='Paint RGB',icon='BRUSH_DATA').action='PAINT'
     if obj.mode=='VERTEX_PAINT':
         column.prop(obj,'mtb_vertex_paint_edges',text='Show mesh edges')

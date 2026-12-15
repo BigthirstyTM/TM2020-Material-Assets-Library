@@ -1,6 +1,8 @@
 # Materials Toolbox
 
-Standalone Blender 5.3 extension, version 0.4.39.
+Standalone Blender 5.3 extension, version 0.4.40.
+
+0.4.40 removes Record current as original from both Vertex Paint panels.
 
 0.4.39 corrects the Fill selection icon in both channels. An invalid icon in
 0.4.38 interrupted panel drawing and hid the remaining paint/reset controls.
@@ -10,7 +12,7 @@ Vertex Paint includes **Paint Alpha** toward a chosen 0–100% target, explicit
 overlays. Edit Mode fills respect the selection unless Whole object is chosen.
 The RGB picker never fills automatically. Original RGB/alpha backups use hidden
 non-colour mesh attributes, so Blender carries them through subdivision; older
-invalid backups need undo or an explicit **Record current as original**.
+invalid backups need undo or an earlier blend backup.
 See `docs/VERTEX-PAINT-USABILITY.md` for controls and mapping semantics.
 
 The compiled `data/material-registry.json` is the shared source for reviewed
