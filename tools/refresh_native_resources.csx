@@ -62,5 +62,3 @@ File.WriteAllText(Path.Combine(output,"resources.json"),JsonSerializer.Serialize
 
 
 if(errors.Count>0)throw new Exception("Incomplete resource scan; inspect resources.json errors");
-
-
