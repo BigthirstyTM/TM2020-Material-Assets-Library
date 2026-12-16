@@ -1,4 +1,4 @@
-# MaterialLib Version 1.0.22, last updated on 16. December 2026
+# MaterialLib Version 1.0.23, last updated on 16. December 2026
 DLibrary(Stadium)
 
 #(-------------------- NOSTEERING -------------------------)
@@ -9557,7 +9557,7 @@ DLibrary(RedIsland)
 DLibrary(Stadium)
     DMaterial(RoadVista)
         DLinkFull(Media\Material\RoadVista)
-        DSurfaceId(Free3)
+        DSurfaceId(Tarmac)
         DGameplayId(None)
         DUvLayer(BaseMaterial, 0)
         DUvLayer(Lightmap, 1)
