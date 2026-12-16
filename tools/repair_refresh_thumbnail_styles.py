@@ -22,6 +22,8 @@ from terrain_thumbnail_inset import active_diffuse, place_inset
 p = argparse.ArgumentParser()
 for k in ('source', 'output', 'recipes', 'sprite-directory'):
     p.add_argument('--' + k, type=Path, required=True)
+p.add_argument('--targets', type=Path, help='Optional JSON list for a focused correction.')
+p.add_argument('--revision', default='2026.12.16-approved-icons-1')
 a = p.parse_args(sys.argv[sys.argv.index('--') + 1:])
 repo = Path(__file__).resolve().parents[1]
 out = a.output.resolve(); out.mkdir(parents=True, exist_ok=True)
@@ -34,7 +36,11 @@ recipes = read(a.recipes)
 names = {r['name'] for r in recipes} | {r['name'] for r in report['texture_update']}
 preserved = {n for n in names if n.startswith('TM_GreenCoast_Cliff') and n.endswith(('Cliff_asset', 'Cliff2_asset', 'Cliff3_asset', 'Cliff4_asset'))}
 names -= preserved
-assert len(names) == 25
+if a.targets:
+    selected = set(read(a.targets)); assert selected <= {r['name'] for r in report['materials']}
+    names = selected
+else:
+    assert len(names) == 25
 terrain = {r['name']: r for r in read(repo / 'data/terrain-thumbnail-sources.json')['targets'] if r.get('sprites')}
 paths = {r['path'] for r in report['materials'] if r['name'] in names}
 for r in report['materials'] + report['worlds']:
@@ -84,15 +90,18 @@ for bundle in report['bundles']:
         old=np.array(m.preview_ensure().image_pixels[:],dtype=np.int32).view(np.uint8).reshape(128,128,4)[::-1].copy()
         Image.fromarray(old).save(out/'before'/(m.name+'.png'))
         for ob in (panel,sphere,tile): ob.hide_render=True; ob.data.materials.clear()
-        style='terrain-C' if m.name in terrain else 'C' if m.name=='TM_CustomPlastic_asset' else 'soft-A' if 'DecoHill2' in m.name else 'A'
+        style='terrain-C' if m.name in terrain else 'C' if m.get('tm_asset_preview_style','').startswith('C:') else 'soft-A' if 'DecoHill2' in m.name else 'composed-A' if m.name=='TM_WarpSpotLightLogo_asset' else 'A'
         active=tile if style=='terrain-C' else sphere if style=='C' else panel
-        active.hide_render=False; ground.hide_render=style!='terrain-C'; lamps[2].hide_render=style!='terrain-C'
+        active.hide_render=False; ground.hide_render=style not in ('terrain-C','C'); lamps[2].hide_render=style!='terrain-C'
+        # Custom spheres use the original visible neutral ground at z=-15.
+        # It supplies both the cast shadow and the dark lower reflections.
+        ground.location.z=-15 if style=='C' else -17.5
         panel.scale=(1,1,1); panel.location=(0,0,0); cam.data.shift_x=cam.data.shift_y=0
         soft=style=='soft-A'; flat=style=='A'
         preview,groups,fixture=preview_copy(m, flat=flat, zoom=.055 if style=='C' else 1)
         active.data.materials.append(preview)
         scene.compositing_node_group=compositor if soft else None
-        scene.cycles.samples=16 if soft else 32 if style in ('C','terrain-C') else 8
+        scene.cycles.samples=16 if soft else 32 if style in ('C','terrain-C','composed-A') else 8
         scene.view_settings.view_transform='Standard' if flat else 'AgX'
         scene.view_settings.look='AgX - Medium High Contrast' if soft else 'None'
         scene.view_settings.exposure=-.1 if soft else .25 if flat and 'Screen' in m.name else 0
@@ -129,14 +138,15 @@ for bundle in report['bundles']:
         m.preview.image_size=(128,128);m.preview.image_pixels=np.ascontiguousarray(reduced[::-1]).view(np.int32).reshape(-1).tolist()
         Image.fromarray(reduced).save(out/'icons'/(m.name+'.png'))
         if flat:m['tm_asset_preview_style']='A: flat layered-color preview; displayed source/frame proportions preserved.'
-        m['tm_thumbnail_style_revision']='2026.12.16-approved-icons-1'
+        elif style=='composed-A':m['tm_asset_preview_style']='A: composed active material shader with native emission; displayed source proportions preserved.'
+        m['tm_thumbnail_style_revision']=a.revision
         active.data.materials.clear();bpy.data.materials.remove(preview)
         for group in reversed(groups):bpy.data.node_groups.remove(group)
         if created:
             ob,mesh,mats=created;bpy.data.objects.remove(ob,do_unlink=True);bpy.data.meshes.remove(mesh)
             for mat in mats:bpy.data.materials.remove(mat)
         changes.append(dict(name=m.name,id=m['tm_asset_id'],style=style,fixture=fixture))
-        (out/'progress.json').write_text(json.dumps(dict(done=len(changes),total=25,name=m.name)))
+        (out/'progress.json').write_text(json.dumps(dict(done=len(changes),total=len(names),name=m.name)))
         print('APPROVED_ICON',len(changes),m.name,style,flush=True)
     signatures={}
     for m in members:
@@ -160,7 +170,7 @@ for bundle in report['bundles']:
         if row['path']==path:row.update(sha256=bundle['sha256'],bytes=bundle['bytes'])
     print('ICON_BUNDLE_WRITTEN',path,flush=True)
 manifest=out/'thumbnail-build.json';manifest.write_text(json.dumps(dict(parent=report['source_sha256'],changes=changes,bundles=report['bundles']),indent=2),encoding='utf-8')
-report.update(source=str(manifest),source_sha256=sha(manifest),revision='2026.12.16-approved-icons-1',total_bytes=sum(b['bytes'] for b in report['bundles']),thumbnail_update=changes)
+report.update(source=str(manifest),source_sha256=sha(manifest),revision=a.revision,total_bytes=sum(b['bytes'] for b in report['bundles']),thumbnail_update=changes)
 (out/'build-report.json').write_text(json.dumps(report),encoding='utf-8')
-(out/'verification.json').write_text(json.dumps(dict(materials=882,worlds=20,thumbnail_only_contracts_verified=True,corrected=25,preserved_cliffs=sorted(preserved))),encoding='utf-8')
+(out/'verification.json').write_text(json.dumps(dict(materials=882,worlds=20,thumbnail_only_contracts_verified=True,corrected=len(changes),preserved_cliffs=sorted(preserved))),encoding='utf-8')
 print('APPROVED_ICONS_READY',len(changes),flush=True)

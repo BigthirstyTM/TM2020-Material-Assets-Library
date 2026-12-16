@@ -1,5 +1,41 @@
 # Material thumbnail styles
 
+## Custom studio and decal proportions — remote library 1.0.24
+
+CustomPlastic uses the complete original Custom sphere fixture: the neutral
+200 m ground plane remains visible at z=-15, with base color (0.12, 0.14,
+0.16) and roughness 0.85. The camera (29, -39, 26), orthographic scale 32,
+13 m sphere, two area lights, neutral environment, AgX/None, exposure 0,
+32 samples and 0.055 texture-coordinate scale match the existing Custom
+icons. The omitted ground in 1.0.23 changed the lower reflections and shadow.
+Use the original material roughness; do not change production shaders to
+imitate another material's highlight sharpness.
+
+For Paint decals, the connected opacity artwork determines the displayed
+proportions. The 2048x512 sponsor/logo masks require 4:1 tiles; the 2048x256
+logo masks require 8:1 tiles. Their shared 1024x1024 paint/detail textures
+must not determine the thumbnail shape. `thumbnail_aspect.decal_shape_image`
+checks that the mask node is connected to the shader's alpha input, including
+native vista opacity nodes. Packed image headers take priority over external
+file paths. All 37 Paint decal variants, including the sixteen vista variants,
+are corrected together. These changes affect thumbnail copies only.
+
+WarpSpotLightLogo is rerendered from its current complete shader, including
+the logo/light layer and native emission. Its previous restored source icon
+showed an older spotlight image instead of the active material result.
+
+Revision `2026.12.16-custom-decal-active-shader-icons-1` updates these 39 icons and
+preserves the material graphs, texture bytes, bindings, catalogs and badge
+pixels. MaterialLib remains 1.0.22, Toolbox 0.4.41 and offline packages are
+unchanged. Refresh Remote Listing and download the affected assets again.
+
+PlatformDirt_DecoHill and PlatformDirt_DecoHill2 are separate materials with
+different artwork. Fresh-render comparison confirms the current Hill2 icon.
+PlatformIce_DecoGrass loads its packed textures correctly, including repeated
+append after related materials. It is gray with no Color attribute, and RGB
+vertex paint can tint it pink. Do not remove native vertex tint support to
+hide painted mesh colors.
+
 ## December refresh correction — remote library 1.0.23
 
 The game refresh accidentally used a generic cube fixture for new ordinary

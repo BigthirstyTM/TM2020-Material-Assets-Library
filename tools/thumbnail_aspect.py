@@ -7,8 +7,12 @@ def image_dimensions(image):
     # Read encoded headers: querying Image.size decodes every candidate DDS,
     # needlessly allocating gigabytes just to obtain its width and height.
     path=Path(bpy.path.abspath(image.filepath))
-    if path.is_file():
+    if image.packed_file:
+        data=bytes(image.packed_file.data[:32])
+    elif path.is_file():
         with path.open('rb') as f:data=f.read(32)
+    else:data=b''
+    if data:
         if data[:4]==b'DDS ':
             height,width=struct.unpack_from('<II',data,12);return width,height
         if data[:8]==b'\x89PNG\r\n\x1a\n':return struct.unpack_from('>II',data,16)
@@ -16,7 +20,31 @@ def image_dimensions(image):
     return tuple(image.size)
 
 
+def decal_shape_image(material):
+    """The connected opacity artwork sets decal proportions, not paint grain."""
+    if 'Decal' not in material.name or not material.node_tree:return None
+    nodes=material.node_tree.nodes; reachable=set()
+    def visit(node):
+        if node in reachable:return
+        reachable.add(node)
+        for socket in node.inputs:
+            for link in socket.links:visit(link.from_node)
+    for node in nodes:
+        if node.type=='BSDF_PRINCIPLED':
+            for link in node.inputs['Alpha'].links:visit(link.from_node)
+    for name in ('Native TOpacity mesh mask','tex_M'):
+        node=nodes.get(name)
+        if node and node in reachable and node.type=='TEX_IMAGE' and node.image:
+            return node.image
+    return None
+
+
 def aspect_record(material):
+    shape=decal_shape_image(material)
+    if shape:
+        width,height=image_dimensions(shape)
+        if width>0 and height>0:
+            return dict(ratio=width/height,width=width,height=height,image=shape.name,reason='connected decal opacity artwork (not square paint/detail texture)')
     nodes=material.node_tree.nodes if material.node_tree else []
     candidates=[n for n in nodes if n.type=='TEX_IMAGE' and n.image]
     byname={n.name:n for n in candidates};selected=None;reason='procedural square'
