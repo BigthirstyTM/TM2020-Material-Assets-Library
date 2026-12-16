@@ -551,8 +551,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-5aaedbbd61ca2c62e6b37f11.b67e13329587ff06.webp",
-        "hash": "SHA256:b67e13329587ff060d365c894866d1b1051aa687126ce6f42ecaa3111950c0ed"
+        "url": "thumbnails/mat-5aaedbbd61ca2c62e6b37f11.a5230c24fc1172f5.webp",
+        "hash": "SHA256:a5230c24fc1172f55883b7228958baa8fc9a23f8b3756b069af445b7a8a37bb9"
       },
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
@@ -2372,8 +2372,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-7bd37bd28c0291124392fe43.bbe73a3cbcac3f7e.webp",
-        "hash": "SHA256:bbe73a3cbcac3f7e5388ea335724f0d1b8d2f1b118e15b8f1988bd75b73818f3"
+        "url": "thumbnails/mat-7bd37bd28c0291124392fe43.4c29631cfd3b5f9c.webp",
+        "hash": "SHA256:4c29631cfd3b5f9c12a06d5a43378f23aed05b8f64f7e57220b2844a279b164f"
       },
       "meta": {
         "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
@@ -3087,10 +3087,10 @@
   "files": [
     {
       "path": "materials/bundle-0053.blend",
-      "size_in_bytes": 3226307,
-      "hash": "SHA256:77b59b6f131de31f7002723d86983a12a34476630a523c06bb2db7733396b81c",
+      "size_in_bytes": 3427577,
+      "hash": "SHA256:57159aef0d8bb4ec0222d8643257163955f9d367e6d1082664d366df1d4b7622",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0053.77b59b6f131de31f.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0053.57159aef0d8bb4ec.blend"
     },
     {
       "path": "materials/bundle-0054.blend",
@@ -3115,10 +3115,10 @@
     },
     {
       "path": "materials/bundle-0057.blend",
-      "size_in_bytes": 39246087,
-      "hash": "SHA256:b8cbccf242f1d38b2afabfe3d57ecba3875d7b3f9dab5a7b3dfa0dc09d5184ab",
+      "size_in_bytes": 41124893,
+      "hash": "SHA256:feebc12d89c4776926f809e4f8cdfe16be29c81559cbac4847af1b5a9e449882",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0057.b8cbccf242f1d38b.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0057.feebc12d89c47769.blend"
     },
     {
       "path": "materials/bundle-0058.blend",
@@ -3178,10 +3178,10 @@
     },
     {
       "path": "materials/bundle-0066.blend",
-      "size_in_bytes": 40268788,
-      "hash": "SHA256:6a5046d58dcdcc79b8d618ada4292422729bf80c622409359ea4c33b849f2fb5",
+      "size_in_bytes": 40868612,
+      "hash": "SHA256:d40ec7250e2a2c997c8828a4ff97d7f2235b1eec73781087c1b697c35fbf28d1",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0066.6a5046d58dcdcc79.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0066.d40ec7250e2a2c99.blend"
     },
     {
       "path": "materials/bundle-0067.blend",

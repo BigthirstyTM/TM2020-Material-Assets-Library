@@ -1,0 +1,244 @@
+{
+  "asset_count": 9,
+  "file_count": 1,
+  "assets": [
+    {
+      "name": "TM_BlueBay_RoadVistaToDeco_asset",
+      "id_type": "MATERIAL",
+      "files": [
+        "materials/bundle-0123.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "thumbnails/mat-3ef81cbae0c23185f4b640f1.c01c8b2cd3544bc8.webp",
+        "hash": "SHA256:c01c8b2cd3544bc80bed683a4e741d2135b13d1bc9e8d9f6a428f189e8d8da3e"
+      },
+      "meta": {
+        "catalog_id": "7abc5f5b-d2e3-51fd-9019-de6265a5e206",
+        "tags": [
+          "BlueBay",
+          "Foliage",
+          "Physics: Grass",
+          "Vertex paint",
+          "Vertex paint Alpha",
+          "World projection"
+        ],
+        "description": "Physics: Grass\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Vertex paint (Alpha), Foliage, World projection\nMapping: Blend between World projection (Vertex Alpha 0%) and BaseMaterial UV (Vertex Alpha 100%); weighted by the texture mask"
+      }
+    },
+    {
+      "name": "TM_GreenCoast_CliffEndsPxz_asset",
+      "id_type": "MATERIAL",
+      "files": [
+        "materials/bundle-0123.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "thumbnails/mat-67ff8e24ce9ea363ffc1f503.cb2061de87a03984.webp",
+        "hash": "SHA256:cb2061de87a03984fd77f2109702e4e02b2d50d8e14cc70dcb843c8e5cdcf0e7"
+      },
+      "meta": {
+        "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
+        "tags": [
+          "GreenCoast",
+          "Physics: Rock",
+          "World projection"
+        ],
+        "author": "Ubisoft Nadeo (source textures)",
+        "description": "Physics: Rock\nHasBasematerial: No\nHasLightMap: Yes\nSupports: World projection\nMapping: World projection"
+      }
+    },
+    {
+      "name": "TM_GreenCoast_GrassHill_asset",
+      "id_type": "MATERIAL",
+      "files": [
+        "materials/bundle-0123.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "thumbnails/mat-42428297ae12a0190de4cdaa.f18eba4f4ae5a8d0.webp",
+        "hash": "SHA256:f18eba4f4ae5a8d0af7b3c4af2482dc069d113ed8cff6464c0eaf078dd3711f2"
+      },
+      "meta": {
+        "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
+        "tags": [
+          "GreenCoast",
+          "Physics: Rock",
+          "World projection"
+        ],
+        "author": "Ubisoft Nadeo (source textures)",
+        "description": "Physics: Rock\nHasBasematerial: No\nHasLightMap: Yes\nSupports: World projection\nMapping: World projection"
+      }
+    },
+    {
+      "name": "TM_GreenCoast_RoadVistaToDeco_asset",
+      "id_type": "MATERIAL",
+      "files": [
+        "materials/bundle-0123.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "thumbnails/mat-86e42cc5be24334b0cb5dc8a.20335fd08abc230a.webp",
+        "hash": "SHA256:20335fd08abc230a1fdf2b42f4362e35365e14f8dae686ad45b0f445f1e717a5"
+      },
+      "meta": {
+        "catalog_id": "d0364853-59a9-5b42-a346-07d6e11fd3a3",
+        "tags": [
+          "Foliage",
+          "GreenCoast",
+          "Physics: Grass",
+          "Vertex paint",
+          "Vertex paint Alpha",
+          "World projection"
+        ],
+        "description": "Physics: Grass\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Vertex paint (Alpha), Foliage, World projection\nMapping: Blend between World projection (Vertex Alpha 0%) and BaseMaterial UV (Vertex Alpha 100%); weighted by the texture mask"
+      }
+    },
+    {
+      "name": "TM_RedIsland_RoadVistaToDeco_asset",
+      "id_type": "MATERIAL",
+      "files": [
+        "materials/bundle-0123.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "thumbnails/mat-c782ba2303859b9c5d3835b0.6900fd2d12681a66.webp",
+        "hash": "SHA256:6900fd2d12681a6642b45258737ef3d81bb7d19db9b435697291afd559bbd7c6"
+      },
+      "meta": {
+        "catalog_id": "f564fd12-ae40-52c4-a3eb-af99e4b3268a",
+        "tags": [
+          "Foliage",
+          "Physics: Sand",
+          "RedIsland",
+          "Vertex paint",
+          "Vertex paint Alpha",
+          "World projection"
+        ],
+        "description": "Physics: Sand\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Vertex paint (Alpha), Foliage, World projection\nMapping: Blend between World projection (Vertex Alpha 0%) and BaseMaterial UV (Vertex Alpha 100%); weighted by the texture mask"
+      }
+    },
+    {
+      "name": "TM_RoadVista_asset",
+      "id_type": "MATERIAL",
+      "files": [
+        "materials/bundle-0123.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "thumbnails/mat-b09c639f4b3ad0809d9db767.5bc4ee7f9f50086f.webp",
+        "hash": "SHA256:5bc4ee7f9f50086fb3b8b8b1758825ef9e19f720e7fff3717965925ddfb95cbb"
+      },
+      "meta": {
+        "catalog_id": "35253e7c-8d09-4a3f-9c95-1a2cc4561be5",
+        "tags": [
+          "Game colorpicker",
+          "Physics: Tarmac",
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha",
+          "World projection"
+        ],
+        "description": "Physics: Tarmac\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Vertex paint (Alpha), World projection, Game colorpicker\nMapping: Blend between World projection (Vertex Alpha 0%) and BaseMaterial UV (Vertex Alpha 100%); weighted by the texture mask"
+      }
+    },
+    {
+      "name": "TM_RoadVistaToDeco_asset",
+      "id_type": "MATERIAL",
+      "files": [
+        "materials/bundle-0123.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "thumbnails/mat-dbad6b52ed7bce160573180a.5aeea4f4aa69fd65.webp",
+        "hash": "SHA256:5aeea4f4aa69fd65e7551144eb90c2cfd4e1ed31fdb57a853644078645ffdcca"
+      },
+      "meta": {
+        "catalog_id": "48183039-150a-43d0-81be-3f3a4f0213b3",
+        "tags": [
+          "Physics: Dirt",
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha",
+          "World projection"
+        ],
+        "description": "Physics: Dirt\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Vertex paint (Alpha), World projection\nMapping: Blend between World projection (Vertex Alpha 0%) and BaseMaterial UV (Vertex Alpha 100%); weighted by the texture mask"
+      }
+    },
+    {
+      "name": "TM_TrackWallNoSkin_asset",
+      "id_type": "MATERIAL",
+      "files": [
+        "materials/bundle-0123.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "thumbnails/mat-84c29999dcb253a68d945ead.711d14e8b7bb729a.webp",
+        "hash": "SHA256:711d14e8b7bb729a4ba6991eacaf038a628d4692bcbe997431d54cc399d4e35e"
+      },
+      "meta": {
+        "catalog_id": "35253e7c-8d09-4a3f-9c95-1a2cc4561be5",
+        "tags": [
+          "Game colorpicker",
+          "Physics: Wood",
+          "Stadium",
+          "Vertex paint",
+          "Vertex paint Alpha",
+          "World projection"
+        ],
+        "description": "Physics: Wood\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Vertex paint (Alpha), World projection, Game colorpicker\nMapping: Blend between World projection (Vertex Alpha 0%) and BaseMaterial UV (Vertex Alpha 100%); weighted by the texture mask"
+      }
+    },
+    {
+      "name": "TM_WhiteShore_RoadVistaToDeco_asset",
+      "id_type": "MATERIAL",
+      "files": [
+        "materials/bundle-0123.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "thumbnails/mat-d28fdd3d462a373bf3740239.c92636de8efa13c1.webp",
+        "hash": "SHA256:c92636de8efa13c17623e0305af69c64dd3cb0d7460a09dd9b2598ef4e767a1d"
+      },
+      "meta": {
+        "catalog_id": "88140e75-473a-545f-9237-7f51744ca682",
+        "tags": [
+          "Foliage",
+          "Physics: Snow",
+          "Vertex paint",
+          "Vertex paint Alpha",
+          "WhiteShore",
+          "World projection"
+        ],
+        "description": "Physics: Snow\nHasBasematerial: Yes\nHasLightMap: Yes\nSupports: Vertex paint (Alpha), Foliage, World projection\nMapping: Blend between World projection (Vertex Alpha 0%) and BaseMaterial UV (Vertex Alpha 100%); weighted by the texture mask"
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "materials/bundle-0123.blend",
+      "size_in_bytes": 430617453,
+      "hash": "SHA256:af322931ad5a6a64e78743bd739f8620b9bf10e370868a2ff513b866c9c41f2f",
+      "blender_version": "5.3.31",
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0123.af322931ad5a6a64.blend"
+    }
+  ]
+}
