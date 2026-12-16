@@ -7,7 +7,7 @@
   "api_versions": {
     "v1": {
       "url": "_v1/asset-index.json",
-      "hash": "SHA256:a9a3fc6d3fd10782eaea890ac64e66d9b00a1e31153dc917ed891e48bda7d499"
+      "hash": "SHA256:c1cdc9d09d89aa2cd9898f77c0c54ea2ba2a5d809467358c25d14e4ecac27048"
     }
   }
 }
