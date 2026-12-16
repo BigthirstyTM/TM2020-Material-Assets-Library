@@ -4,6 +4,7 @@ import hashlib
 import json
 import re
 from pathlib import Path
+from native_resource_inventory import current_resource_snapshot
 from native_bitmap_array import select_image
 
 p = argparse.ArgumentParser()
@@ -13,7 +14,7 @@ p.add_argument('--output', type=Path, required=True)
 a = p.parse_args()
 repo = Path(__file__).resolve().parents[1]
 resources = {}
-for f in ['downloads/strict-native-data/resources.json', 'logs/v6/native-structures/resources.json', 'logs/experimental/resources/resources.json']:
+for f in [current_resource_snapshot()]:
     for row in json.loads((a.native_workspace / f).read_text(encoding='utf-8-sig'))['rows']:
         key = row['path'].replace('\\', '/').lower()
         if key not in resources or len(json.dumps(row['details'])) > len(json.dumps(resources[key])):

@@ -1,0 +1,1911 @@
+{
+  "reviewed_utc": "2026-12-16T10:10:59.974347+00:00",
+  "toolchain": {
+    "cli": "0.3.0",
+    "gbx_net": "2.5.3",
+    "pak": "2.4.7",
+    "builders": "2.5.3",
+    "lzo": "2.1.7",
+    "zlib": "1.1.4",
+    "runtime": "11.0.1",
+    "tfm": "net11.0",
+    "source_commit": "487714b70766ffc7782559a22ebdfc79282fa384",
+    "package_url": "https://api.nuget.org/v3-flatcontainer/gbx.net.cli/0.3.0/gbx.net.cli.0.3.0.nupkg",
+    "package_sha256": "5dc514e274be9c0f698f4b2a679867a4fcdbaf3d53f129ae4e6f21c3cd8e3c3c"
+  },
+  "archives": [
+    {
+      "archive": "BlueBay.pak",
+      "archiveBytes": 554641800,
+      "lastWriteUtc": "2026-12-15T16:41:53.3157465Z",
+      "sha256": "163edd274e5f24446633ca0f93a76c0c4a185551714cd9da1258eb0822681d43",
+      "files": 6059,
+      "references": 0,
+      "materials": 31
+    },
+    {
+      "archive": "GreenCoast.pak",
+      "archiveBytes": 669500872,
+      "lastWriteUtc": "2026-12-15T16:42:00.3389959Z",
+      "sha256": "eca8c0a9dd326c3094a43b98370afeafb8dbf8e2c03b612f72a09c209767f41b",
+      "files": 6125,
+      "references": 0,
+      "materials": 36
+    },
+    {
+      "archive": "Maniaplanet.pak",
+      "archiveBytes": 177287752,
+      "lastWriteUtc": "2026-12-15T16:41:06.8885619Z",
+      "sha256": "1b74490e7ce19996b70f9b0f415d8fda23a68851874927eb186320e4077c1544",
+      "files": 2177,
+      "references": 0,
+      "materials": 354
+    },
+    {
+      "archive": "Maniaplanet_Core.pak",
+      "archiveBytes": 35308552,
+      "lastWriteUtc": "2026-12-15T16:41:07.013846Z",
+      "sha256": "e0ccd45f3c6b64ecd0fea6158fea9009d0e81a2b9ced65cdb1fd99d6d352d2b6",
+      "files": 235,
+      "references": 0,
+      "materials": 4
+    },
+    {
+      "archive": "Maniaplanet_ModelsSport.pak",
+      "archiveBytes": 129449416,
+      "lastWriteUtc": "2026-12-15T16:41:13.4764878Z",
+      "sha256": "d512135258fa8b96f4c5a184833038029440a9cbfa3f29b2f37a07b3bf06bbff",
+      "files": 687,
+      "references": 0,
+      "materials": 30
+    },
+    {
+      "archive": "RedIsland.pak",
+      "archiveBytes": 814384008,
+      "lastWriteUtc": "2026-12-15T16:42:08.1998066Z",
+      "sha256": "6e56ac7d8fd737d2e115345d94f5845a1e9627140e0d81841312820d075e6716",
+      "files": 6143,
+      "references": 0,
+      "materials": 35
+    },
+    {
+      "archive": "Resource.pak",
+      "archiveBytes": 181768,
+      "lastWriteUtc": "2026-11-04T11:13:33.9649434Z",
+      "sha256": "62b82c192e85b096fc70d001c568aad32e7c57abe447bd5f260fa1828bbd087c",
+      "files": 24,
+      "references": 0,
+      "materials": 0
+    },
+    {
+      "archive": "Skins_Stadium.pak",
+      "archiveBytes": 277110976,
+      "lastWriteUtc": "2026-11-04T11:18:09.8086672Z",
+      "sha256": "d6d22b56f4f72010314baafe9e1691edb936675321191a6765f5056772742aef",
+      "files": 928,
+      "references": 0,
+      "materials": 0
+    },
+    {
+      "archive": "Skins_StadiumPrestige.pak",
+      "archiveBytes": 1164708552,
+      "lastWriteUtc": "2026-12-15T16:41:20.2560259Z",
+      "sha256": "f3bc130deb15064fbced6fd73a942b4ab60cf5fd7ff7dc0c8063d230455ff002",
+      "files": 1263,
+      "references": 0,
+      "materials": 0
+    },
+    {
+      "archive": "Stadium.pak",
+      "archiveBytes": 1857835784,
+      "lastWriteUtc": "2026-12-15T16:41:46.6861547Z",
+      "sha256": "d1ff48c2e7cb0c533826fcfd39633f9b32d87a58d7915bb9c9ba62e616bf4f90",
+      "files": 19270,
+      "references": 0,
+      "materials": 482
+    },
+    {
+      "archive": "Titles.pak",
+      "archiveBytes": 1480904,
+      "lastWriteUtc": "2026-11-04T11:14:02.0900284Z",
+      "sha256": "0bd54b6d770584cb87725271c1af14e1269e5dfc8d7ff8434ed28462c6e83f51",
+      "files": 7,
+      "references": 0,
+      "materials": 0
+    },
+    {
+      "archive": "Trackmania.Title.Pack.gbx",
+      "archiveBytes": 814298568,
+      "lastWriteUtc": "2026-12-15T16:41:53.8690449Z",
+      "sha256": "660cbd5bd7005917db46cf558dd8a435b9dc1c7aceff8597390ec38197c8dd04",
+      "files": 25026,
+      "references": 0,
+      "materials": 0
+    },
+    {
+      "archive": "WhiteShore.pak",
+      "archiveBytes": 431002696,
+      "lastWriteUtc": "2026-12-15T16:42:12.6621546Z",
+      "sha256": "a507520595ef2b0264a814a855491f85a13e546669cc38425f3a143e133ddcbe",
+      "files": 5420,
+      "references": 0,
+      "materials": 23
+    }
+  ],
+  "archive_count": 13,
+  "archive_file_count": 73364,
+  "resource_count": 2740,
+  "native_material_paths": 994,
+  "index_errors": [],
+  "parse_errors": [],
+  "legacy_current_comparison": {
+    "before_resources": 2728,
+    "after_resources": 2740,
+    "unchanged": 2728,
+    "counts": {
+      "added": 12
+    },
+    "changes": [
+      {
+        "status": "added",
+        "archive": "GreenCoast",
+        "path": "GreenCoast/Media/Material/CliffEndsPxz.Material.Gbx",
+        "old_sha256": null,
+        "new_sha256": "cbd6dae291733571a20f169ead35da5d8a12a9e08835d0337889cf0facf11f5c",
+        "old_details": null,
+        "new_details": {
+          "kind": "material",
+          "shader": ":data:\\Projects\\Techno3\\Media\\Material\\Tech3 Block PyPxz_Ids.Material.gbx",
+          "surfaceId": "Rock",
+          "surfaceIdValue": 12,
+          "gameplayId": "None",
+          "defines": [
+            {
+              "name": "cIndexPerVertex",
+              "value": 0
+            },
+            {
+              "name": "VertexAlpha",
+              "value": 0
+            }
+          ],
+          "vertex": [],
+          "pixel": [],
+          "slots": [
+            {
+              "name": "BaseColor",
+              "file": "GreenCoast\\Media\\Texture Array\\Terrain_D.TextureArray.Gbx"
+            },
+            {
+              "name": "RoughMetal",
+              "file": "GreenCoast\\Media\\Texture Array\\Terrain_R.TextureArray.Gbx"
+            },
+            {
+              "name": "Normal",
+              "file": "GreenCoast\\Media\\Texture Array\\Terrain_N.TextureArray.Gbx"
+            },
+            {
+              "name": "PyX2",
+              "file": "GreenCoast\\Media\\Texture Array\\Terrain_X2.TextureArray.Gbx"
+            },
+            {
+              "name": "PyH2",
+              "file": "GreenCoast\\Media\\Texture Array\\Terrain_H2.TextureArray.Gbx"
+            }
+          ],
+          "chunks": [
+            {
+              "id": 151232527,
+              "fields": {
+                "U01": -1,
+                "U02": -1,
+                "U03": 0,
+                "U04": [
+                  {
+                    "U01": "cIndexPerVertex",
+                    "U02": 0
+                  },
+                  {
+                    "U01": "VertexAlpha",
+                    "U02": 0
+                  }
+                ]
+              }
+            },
+            {
+              "id": 151232532,
+              "fields": {
+                "U01": []
+              }
+            },
+            {
+              "id": 151232533,
+              "fields": {
+                "U01": 0,
+                "U02": "CliffEndsPxz",
+                "U03": "CliffEndsPxz",
+                "U04": "",
+                "U05": ""
+              }
+            }
+          ]
+        }
+      },
+      {
+        "status": "added",
+        "archive": "GreenCoast",
+        "path": "GreenCoast/Media/Material/GrassHill.Material.Gbx",
+        "old_sha256": null,
+        "new_sha256": "5f433ae1091457f1c77cd9c37ff66210b664a2e7338b979d7c35d6555560900e",
+        "old_details": null,
+        "new_details": {
+          "kind": "material",
+          "shader": ":data:\\Projects\\Techno3\\Media\\Material\\Tech3 Block PyPxz_Ids.Material.gbx",
+          "surfaceId": "Rock",
+          "surfaceIdValue": 12,
+          "gameplayId": "None",
+          "defines": [
+            {
+              "name": "cIndexPerVertex",
+              "value": 0
+            },
+            {
+              "name": "VertexAlpha",
+              "value": 0
+            }
+          ],
+          "vertex": [],
+          "pixel": [],
+          "slots": [
+            {
+              "name": "BaseColor",
+              "file": "GreenCoast\\Media\\Texture Array\\Terrain_D.TextureArray.Gbx"
+            },
+            {
+              "name": "RoughMetal",
+              "file": "GreenCoast\\Media\\Texture Array\\Terrain_R.TextureArray.Gbx"
+            },
+            {
+              "name": "Normal",
+              "file": "GreenCoast\\Media\\Texture Array\\Terrain_N.TextureArray.Gbx"
+            },
+            {
+              "name": "PyX2",
+              "file": "GreenCoast\\Media\\Texture Array\\Terrain_X2.TextureArray.Gbx"
+            },
+            {
+              "name": "PyH2",
+              "file": "GreenCoast\\Media\\Texture Array\\Terrain_H2.TextureArray.Gbx"
+            }
+          ],
+          "chunks": [
+            {
+              "id": 151232527,
+              "fields": {
+                "U01": -1,
+                "U02": -1,
+                "U03": 0,
+                "U04": [
+                  {
+                    "U01": "cIndexPerVertex",
+                    "U02": 0
+                  },
+                  {
+                    "U01": "VertexAlpha",
+                    "U02": 0
+                  }
+                ]
+              }
+            },
+            {
+              "id": 151232532,
+              "fields": {
+                "U01": []
+              }
+            },
+            {
+              "id": 151232533,
+              "fields": {
+                "U01": 0,
+                "U02": "CliffEndsPxz",
+                "U03": "GrassHill",
+                "U04": "",
+                "U05": ""
+              }
+            }
+          ]
+        }
+      },
+      {
+        "status": "added",
+        "archive": "Stadium",
+        "path": "Stadium/Media/Material/RoadVista.Material.Gbx",
+        "old_sha256": null,
+        "new_sha256": "f4952a7b965c9937a8b3e580a0b7f3b0de984109c7607ebe6a9e971ce01a0462",
+        "old_details": null,
+        "new_details": {
+          "kind": "material",
+          "shader": ":data:\\Projects\\Techno3\\Media\\Material\\Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Material.gbx",
+          "surfaceId": "Tarmac",
+          "surfaceIdValue": 79,
+          "gameplayId": "None",
+          "defines": [
+            {
+              "name": "VertexAlpha",
+              "value": 1
+            },
+            {
+              "name": "LodNormal",
+              "value": 0
+            }
+          ],
+          "vertex": [
+            {
+              "name": "BaseColorTarget_T",
+              "values": [
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ]
+            },
+            {
+              "name": "BaseColorTarget_PyPxz",
+              "values": [
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ]
+            }
+          ],
+          "pixel": [
+            {
+              "name": "BaseColorTargetId",
+              "values": [
+                [
+                  0
+                ]
+              ]
+            }
+          ],
+          "slots": [
+            {
+              "name": "ACosSmoothPy",
+              "file": "Techno3\\Media\\Texture\\ACosSmoothDefaultPyPxz.Texture.Gbx"
+            },
+            {
+              "name": "PyBaseColor",
+              "file": "Stadium\\Media\\Texture\\RoadVistaPy_D.Texture.gbx"
+            },
+            {
+              "name": "PyBaseColorHueMask",
+              "file": "Techno3\\Media\\Texture\\Rgba0000.Texture.gbx"
+            },
+            {
+              "name": "PyRoughMetal",
+              "file": "Stadium\\Media\\Texture\\RoadVistaPy_R.Texture.gbx"
+            },
+            {
+              "name": "PyNormal",
+              "file": "Stadium\\Media\\Texture\\RoadVistaPy_N.Texture.gbx"
+            },
+            {
+              "name": "PyX2",
+              "file": "Stadium\\Media\\Texture\\DirtPy_X2.Texture.gbx"
+            },
+            {
+              "name": "PxzBaseColor",
+              "file": "Stadium\\Media\\Texture\\RoadVistaPy_D.Texture.gbx"
+            },
+            {
+              "name": "PxzBaseColorHueMask",
+              "file": "Techno3\\Media\\Texture\\Rgba0000.Texture.gbx"
+            },
+            {
+              "name": "PxzRoughMetal",
+              "file": "Stadium\\Media\\Texture\\RoadVistaPy_R.Texture.gbx"
+            },
+            {
+              "name": "PxzNormal",
+              "file": "Stadium\\Media\\Texture\\RoadVistaPy_N.Texture.gbx"
+            },
+            {
+              "name": "TBaseColor",
+              "file": "Stadium\\Media\\Texture\\RoadVista_D.Texture.gbx"
+            },
+            {
+              "name": "TBaseColorHueMask",
+              "file": "Stadium\\Media\\Texture\\RoadVista_D_HueMask.Texture.gbx"
+            },
+            {
+              "name": "TRoughMetal",
+              "file": "Stadium\\Media\\Texture\\RoadVista_R.Texture.gbx"
+            },
+            {
+              "name": "TNormal",
+              "file": "Stadium\\Media\\Texture\\RoadVista_N.Texture.gbx"
+            }
+          ],
+          "chunks": [
+            {
+              "id": 151232527,
+              "fields": {
+                "U01": -1,
+                "U02": -1,
+                "U03": 0,
+                "U04": [
+                  {
+                    "U01": "VertexAlpha",
+                    "U02": 1
+                  },
+                  {
+                    "U01": "LodNormal",
+                    "U02": 0
+                  }
+                ]
+              }
+            },
+            {
+              "id": 151232532,
+              "fields": {
+                "U01": []
+              }
+            },
+            {
+              "id": 151232533,
+              "fields": {
+                "U01": 0,
+                "U02": "",
+                "U03": "",
+                "U04": "",
+                "U05": ""
+              }
+            }
+          ]
+        }
+      },
+      {
+        "status": "added",
+        "archive": "Stadium",
+        "path": "Stadium/Media/Material/RoadVistaToDeco.Material.Gbx",
+        "old_sha256": null,
+        "new_sha256": "de385ccc7e9de125068fbc5bc9e2d7f160e6b770d8aaec9538f1a0b004ca93e4",
+        "old_details": null,
+        "new_details": {
+          "kind": "material",
+          "shader": ":data:\\Projects\\Techno3\\Media\\Material\\Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Material.gbx",
+          "surfaceId": "Dirt",
+          "surfaceIdValue": 6,
+          "gameplayId": "None",
+          "defines": [
+            {
+              "name": "VertexAlpha",
+              "value": 1
+            },
+            {
+              "name": "LodNormal",
+              "value": 0
+            }
+          ],
+          "vertex": [],
+          "pixel": [],
+          "slots": [
+            {
+              "name": "ACosSmoothPy",
+              "file": "Techno3\\Media\\Texture\\ACosSmoothDefaultPyPxz.Texture.Gbx"
+            },
+            {
+              "name": "PyBaseColor",
+              "file": "Stadium\\Media\\Texture\\DecoHillPy_D.Texture.gbx"
+            },
+            {
+              "name": "PyRoughMetal",
+              "file": "Stadium\\Media\\Texture\\DecoHillPy_R.Texture.gbx"
+            },
+            {
+              "name": "PyNormal",
+              "file": "Stadium\\Media\\Texture\\DecoHillPy_N.Texture.gbx"
+            },
+            {
+              "name": "PyX2",
+              "file": "Stadium\\Media\\Texture\\DecoHillPy_X2.Texture.gbx"
+            },
+            {
+              "name": "PxzBaseColor",
+              "file": "Stadium\\Media\\Texture\\DecoHillPy_D.Texture.gbx"
+            },
+            {
+              "name": "PxzRoughMetal",
+              "file": "Stadium\\Media\\Texture\\DecoHillPy_R.Texture.gbx"
+            },
+            {
+              "name": "PxzNormal",
+              "file": "Stadium\\Media\\Texture\\DecoHillPy_N.Texture.gbx"
+            },
+            {
+              "name": "TBaseColor",
+              "file": "Stadium\\Media\\Texture\\RoadVista_D.Texture.gbx"
+            },
+            {
+              "name": "TRoughMetal",
+              "file": "Stadium\\Media\\Texture\\RoadVista_R.Texture.gbx"
+            },
+            {
+              "name": "TNormal",
+              "file": "Stadium\\Media\\Texture\\RoadVista_N.Texture.gbx"
+            }
+          ],
+          "chunks": [
+            {
+              "id": 151232527,
+              "fields": {
+                "U01": -1,
+                "U02": -1,
+                "U03": 0,
+                "U04": [
+                  {
+                    "U01": "VertexAlpha",
+                    "U02": 1
+                  },
+                  {
+                    "U01": "LodNormal",
+                    "U02": 0
+                  }
+                ]
+              }
+            },
+            {
+              "id": 151232532,
+              "fields": {
+                "U01": []
+              }
+            },
+            {
+              "id": 151232533,
+              "fields": {
+                "U01": 0,
+                "U02": "",
+                "U03": "",
+                "U04": "",
+                "U05": ""
+              }
+            }
+          ]
+        }
+      },
+      {
+        "status": "added",
+        "archive": "Stadium",
+        "path": "Stadium/Media/Material/TrackWallNoSkin.Material.Gbx",
+        "old_sha256": null,
+        "new_sha256": "bccee8f75f228e6606aa334a632eb5fa50a0604d53cc639ee3e9be936fdf89af",
+        "old_details": null,
+        "new_details": {
+          "kind": "material",
+          "shader": ":data:\\Projects\\Techno3\\Media\\Material\\Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Material.gbx",
+          "surfaceId": "Wood",
+          "surfaceIdValue": 14,
+          "gameplayId": "None",
+          "defines": [
+            {
+              "name": "LodNormal",
+              "value": 0
+            },
+            {
+              "name": "VertexAlpha",
+              "value": 1
+            }
+          ],
+          "vertex": [
+            {
+              "name": "BaseColorTarget_T",
+              "values": [
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ]
+            },
+            {
+              "name": "BaseColorTarget_PyPxz",
+              "values": [
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ]
+            }
+          ],
+          "pixel": [
+            {
+              "name": "BaseColorTargetId",
+              "values": [
+                [
+                  0
+                ]
+              ]
+            }
+          ],
+          "slots": [
+            {
+              "name": "ACosSmoothPy",
+              "file": "Techno3\\Media\\Texture\\ACosSmoothDefaultPyPxz.Texture.Gbx"
+            },
+            {
+              "name": "PyBaseColor",
+              "file": "Stadium\\Media\\Texture\\TrackWallPxz_D.Texture.gbx"
+            },
+            {
+              "name": "PyBaseColorHueMask",
+              "file": "Stadium\\Media\\Texture\\TrackWallPxz_D_HueMask.Texture.gbx"
+            },
+            {
+              "name": "PyRoughMetal",
+              "file": "Stadium\\Media\\Texture\\TrackWallPxz_R.Texture.gbx"
+            },
+            {
+              "name": "PyNormal",
+              "file": "Stadium\\Media\\Texture\\TrackWallPxz_N.Texture.gbx"
+            },
+            {
+              "name": "PyX2",
+              "file": "Stadium\\Media\\Texture\\TrackWallPy_X2.Texture.gbx"
+            },
+            {
+              "name": "PxzBaseColor",
+              "file": "Stadium\\Media\\Texture\\TrackWallPxz_D.Texture.gbx"
+            },
+            {
+              "name": "PxzBaseColorHueMask",
+              "file": "Stadium\\Media\\Texture\\TrackWallPxz_D_HueMask.Texture.gbx"
+            },
+            {
+              "name": "PxzRoughMetal",
+              "file": "Stadium\\Media\\Texture\\TrackWallPxz_R.Texture.gbx"
+            },
+            {
+              "name": "PxzNormal",
+              "file": "Stadium\\Media\\Texture\\TrackWallPxz_N.Texture.gbx"
+            },
+            {
+              "name": "TBaseColor",
+              "file": "Stadium\\Media\\Texture\\TrackWall_D.Texture.gbx"
+            },
+            {
+              "name": "TBaseColorHueMask",
+              "file": "Techno3\\Media\\Texture\\Rgba0000.Texture.gbx"
+            },
+            {
+              "name": "TRoughMetal",
+              "file": "Stadium\\Media\\Texture\\TrackWall_R.Texture.gbx"
+            },
+            {
+              "name": "TNormal",
+              "file": "Stadium\\Media\\Texture\\TrackWall_N.Texture.gbx"
+            }
+          ],
+          "chunks": [
+            {
+              "id": 151232527,
+              "fields": {
+                "U01": -1,
+                "U02": -1,
+                "U03": 0,
+                "U04": [
+                  {
+                    "U01": "LodNormal",
+                    "U02": 0
+                  },
+                  {
+                    "U01": "VertexAlpha",
+                    "U02": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": 151232532,
+              "fields": {
+                "U01": []
+              }
+            },
+            {
+              "id": 151232533,
+              "fields": {
+                "U01": 0,
+                "U02": "",
+                "U03": "",
+                "U04": "",
+                "U05": ""
+              }
+            }
+          ]
+        }
+      },
+      {
+        "status": "added",
+        "archive": "Stadium",
+        "path": "Stadium/Media/Texture/RoadVista_D.Texture.gbx",
+        "old_sha256": null,
+        "new_sha256": "aaf8df90ed217dafb6262e0760d069896778f17cc5b6f55ff4fdbb7187eb2c2a",
+        "old_details": null,
+        "new_details": {
+          "kind": "bitmap",
+          "usage": "Color",
+          "height": 1,
+          "bump": 1,
+          "bumpMip": 0.5,
+          "scale": [
+            1,
+            1
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "rotation": 0,
+          "image": "Image\\RoadVista_D.dds",
+          "array": null,
+          "arraySuffix": "",
+          "imageLayers": [],
+          "namedRefs": [
+            {
+              "name": "Image",
+              "file": "Image\\RoadVista_D.dds"
+            }
+          ]
+        }
+      },
+      {
+        "status": "added",
+        "archive": "Stadium",
+        "path": "Stadium/Media/Texture/RoadVista_D_HueMask.Texture.gbx",
+        "old_sha256": null,
+        "new_sha256": "05605c0c5d31f0ed9fa777715e5c40773c13885124db8aa257f51d05f8494d42",
+        "old_details": null,
+        "new_details": {
+          "kind": "bitmap",
+          "usage": "Color",
+          "height": 1,
+          "bump": 1,
+          "bumpMip": 0.5,
+          "scale": [
+            1,
+            1
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "rotation": 0,
+          "image": "Image\\RoadVista_D_HueMask.dds",
+          "array": null,
+          "arraySuffix": "",
+          "imageLayers": [],
+          "namedRefs": [
+            {
+              "name": "Image",
+              "file": "Image\\RoadVista_D_HueMask.dds"
+            }
+          ]
+        }
+      },
+      {
+        "status": "added",
+        "archive": "Stadium",
+        "path": "Stadium/Media/Texture/RoadVista_N.Texture.gbx",
+        "old_sha256": null,
+        "new_sha256": "f30d25c60bbb77366a2bafe9e3d84d18e2fc4f6ae0d34bb034de8260387994a4",
+        "old_details": null,
+        "new_details": {
+          "kind": "bitmap",
+          "usage": "31",
+          "height": 1,
+          "bump": 1,
+          "bumpMip": 0.5,
+          "scale": [
+            1,
+            1
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "rotation": 0,
+          "image": "Image\\RoadVista_N.dds",
+          "array": null,
+          "arraySuffix": "",
+          "imageLayers": [],
+          "namedRefs": [
+            {
+              "name": "Image",
+              "file": "Image\\RoadVista_N.dds"
+            }
+          ]
+        }
+      },
+      {
+        "status": "added",
+        "archive": "Stadium",
+        "path": "Stadium/Media/Texture/RoadVista_R.Texture.gbx",
+        "old_sha256": null,
+        "new_sha256": "ef592aa1e60e5ca39f4aff55c4e8d165f26d8c08b396d580646f87e12a6ca460",
+        "old_details": null,
+        "new_details": {
+          "kind": "bitmap",
+          "usage": "36",
+          "height": 1,
+          "bump": 1,
+          "bumpMip": 0.5,
+          "scale": [
+            1,
+            1
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "rotation": 0,
+          "image": "Image\\RoadVista_R.dds",
+          "array": null,
+          "arraySuffix": "",
+          "imageLayers": [],
+          "namedRefs": [
+            {
+              "name": "Image",
+              "file": "Image\\RoadVista_R.dds"
+            }
+          ]
+        }
+      },
+      {
+        "status": "added",
+        "archive": "Stadium",
+        "path": "Stadium/Media/Texture/RoadVistaPy_D.Texture.gbx",
+        "old_sha256": null,
+        "new_sha256": "ad066b5f81f2dc4751b95dd0a0d597659df59a651712e11ddf338381edde89b7",
+        "old_details": null,
+        "new_details": {
+          "kind": "bitmap",
+          "usage": "Color",
+          "height": 1,
+          "bump": 1,
+          "bumpMip": 0.5,
+          "scale": [
+            0.0625,
+            0.0625
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "rotation": 28.8,
+          "image": "Image\\RoadVistaPy_D.dds",
+          "array": null,
+          "arraySuffix": "",
+          "imageLayers": [],
+          "namedRefs": [
+            {
+              "name": "Image",
+              "file": "Image\\RoadVistaPy_D.dds"
+            }
+          ]
+        }
+      },
+      {
+        "status": "added",
+        "archive": "Stadium",
+        "path": "Stadium/Media/Texture/RoadVistaPy_N.Texture.gbx",
+        "old_sha256": null,
+        "new_sha256": "14742f12aea5fa3ac9c100cf4645a4349f7052bef68eb6d32216e9af33d9a7ea",
+        "old_details": null,
+        "new_details": {
+          "kind": "bitmap",
+          "usage": "31",
+          "height": 1,
+          "bump": 1,
+          "bumpMip": 0.5,
+          "scale": [
+            1,
+            1
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "rotation": 0,
+          "image": "Image\\RoadVistaPy_N.dds",
+          "array": null,
+          "arraySuffix": "",
+          "imageLayers": [],
+          "namedRefs": [
+            {
+              "name": "Image",
+              "file": "Image\\RoadVistaPy_N.dds"
+            }
+          ]
+        }
+      },
+      {
+        "status": "added",
+        "archive": "Stadium",
+        "path": "Stadium/Media/Texture/RoadVistaPy_R.Texture.gbx",
+        "old_sha256": null,
+        "new_sha256": "8e6caa59bca60156f98a39d666d503bb04e4b4601c7a86a5ddad4201ee4adb15",
+        "old_details": null,
+        "new_details": {
+          "kind": "bitmap",
+          "usage": "36",
+          "height": 1,
+          "bump": 1,
+          "bumpMip": 0.5,
+          "scale": [
+            1,
+            1
+          ],
+          "translation": [
+            0,
+            0
+          ],
+          "rotation": 0,
+          "image": "Image\\RoadVistaPy_R.dds",
+          "array": null,
+          "arraySuffix": "",
+          "imageLayers": [],
+          "namedRefs": [
+            {
+              "name": "Image",
+              "file": "Image\\RoadVistaPy_R.dds"
+            }
+          ]
+        }
+      }
+    ],
+    "raw_hash_basis": "Pak.OpenFile exactly UncompressedSize bytes",
+    "runtime_rendering_verified": false
+  },
+  "game_semantic_changes": [
+    {
+      "path": "GreenCoast/Media/Texture/Lake_D.Texture.gbx",
+      "old": {
+        "kind": "bitmap",
+        "usage": "Color",
+        "height": 1,
+        "bump": 1,
+        "bumpMip": 0.5,
+        "scale": [
+          0.03125,
+          0.03125
+        ],
+        "translation": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "image": "Image\\Lake_D.dds",
+        "array": null,
+        "arraySuffix": "",
+        "imageLayers": [],
+        "namedRefs": [
+          {
+            "name": "Image",
+            "file": "Image\\Lake_D.dds"
+          }
+        ]
+      },
+      "new": {
+        "kind": "bitmap",
+        "usage": "Color",
+        "height": 1,
+        "bump": 1,
+        "bumpMip": 0.5,
+        "scale": [
+          0.03125,
+          0.03125
+        ],
+        "translation": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "image": null,
+        "array": null,
+        "arraySuffix": "",
+        "imageLayers": [],
+        "namedRefs": [
+          {
+            "name": "BitmapArray",
+            "file": "Texture Array\\Terrain_D.TextureArray.Gbx"
+          }
+        ]
+      },
+      "refs_changed": true
+    },
+    {
+      "path": "GreenCoast/Media/Texture Array/Image Array/TerrainLayers_DNRM.ImageArray.Gbx",
+      "old": {
+        "kind": "imageArray",
+        "Folder": "GreenCoast\\Media\\Texture\\Image\\",
+        "Folder_TextureDecals": "GreenCoast\\Media\\Texture\\Decal\\",
+        "MaskScale": 1,
+        "layers": [
+          {
+            "U01": "Lake",
+            "U02": 32,
+            "U03": 32,
+            "U04": 0,
+            "U05": 0,
+            "U06": 32,
+            "U07": 32,
+            "U08": 0,
+            "U09": 0,
+            "U10": 0,
+            "U11": 40,
+            "U12": 50,
+            "U13": 40,
+            "U14": 50,
+            "U15": 50,
+            "U16": 50
+          },
+          {
+            "U01": "GrassHill",
+            "U02": 50,
+            "U03": 50,
+            "U04": 0,
+            "U05": 0,
+            "U06": 50,
+            "U07": 50,
+            "U08": 0,
+            "U09": 0,
+            "U10": 0,
+            "U11": 40,
+            "U12": 50,
+            "U13": 45,
+            "U14": 81,
+            "U15": 95,
+            "U16": 95
+          },
+          {
+            "U01": "Grass",
+            "U02": 48,
+            "U03": 48,
+            "U04": 0,
+            "U05": 0,
+            "U06": 48,
+            "U07": 48,
+            "U08": 0,
+            "U09": 0,
+            "U10": 40.32,
+            "U11": 40,
+            "U12": 50,
+            "U13": 40,
+            "U14": 60,
+            "U15": 100,
+            "U16": 100
+          },
+          {
+            "U01": "Cliff",
+            "U02": 48,
+            "U03": 48,
+            "U04": 0,
+            "U05": 0,
+            "U06": 48,
+            "U07": 48,
+            "U08": 0,
+            "U09": 0,
+            "U10": 0,
+            "U11": 40,
+            "U12": 50,
+            "U13": 40,
+            "U14": 50,
+            "U15": 121,
+            "U16": 121
+          },
+          {
+            "U01": "Cliff2",
+            "U02": 48,
+            "U03": 48,
+            "U04": 0,
+            "U05": 0,
+            "U06": 48,
+            "U07": 48,
+            "U08": 0,
+            "U09": 0,
+            "U10": 0,
+            "U11": 40,
+            "U12": 50,
+            "U13": 40,
+            "U14": 50,
+            "U15": 122,
+            "U16": 122
+          },
+          {
+            "U01": "Cliff3",
+            "U02": 48,
+            "U03": 48,
+            "U04": 0,
+            "U05": 0,
+            "U06": 48,
+            "U07": 48,
+            "U08": 0,
+            "U09": 0,
+            "U10": 0,
+            "U11": 40,
+            "U12": 50,
+            "U13": 40,
+            "U14": 50,
+            "U15": 123,
+            "U16": 123
+          },
+          {
+            "U01": "Cliff4",
+            "U02": 48,
+            "U03": 48,
+            "U04": 0,
+            "U05": 0,
+            "U06": 48,
+            "U07": 48,
+            "U08": 0,
+            "U09": 0,
+            "U10": 0,
+            "U11": 40,
+            "U12": 50,
+            "U13": 40,
+            "U14": 50,
+            "U15": 124,
+            "U16": 124
+          }
+        ]
+      },
+      "new": {
+        "kind": "imageArray",
+        "Folder": "GreenCoast\\Media\\Texture\\Image\\",
+        "Folder_TextureDecals": "GreenCoast\\Media\\Texture\\Decal\\",
+        "MaskScale": 1,
+        "layers": [
+          {
+            "U01": "Lake",
+            "U02": 32,
+            "U03": 32,
+            "U04": 0,
+            "U05": 0,
+            "U06": 32,
+            "U07": 32,
+            "U08": 0,
+            "U09": 0,
+            "U10": 0,
+            "U11": 40,
+            "U12": 50,
+            "U13": 40,
+            "U14": 50,
+            "U15": 50,
+            "U16": 50
+          },
+          {
+            "U01": "GrassHill",
+            "U02": 40,
+            "U03": 40,
+            "U04": 0,
+            "U05": 0,
+            "U06": 40,
+            "U07": 40,
+            "U08": 0,
+            "U09": 0,
+            "U10": 0,
+            "U11": 40,
+            "U12": 50,
+            "U13": 10,
+            "U14": 65,
+            "U15": 95,
+            "U16": 95
+          },
+          {
+            "U01": "Grass",
+            "U02": 48,
+            "U03": 48,
+            "U04": 0,
+            "U05": 0,
+            "U06": 48,
+            "U07": 48,
+            "U08": 0,
+            "U09": 0,
+            "U10": 40.32,
+            "U11": 40,
+            "U12": 50,
+            "U13": 40,
+            "U14": 65,
+            "U15": 200,
+            "U16": 100
+          },
+          {
+            "U01": "Cliff",
+            "U02": 48,
+            "U03": 48,
+            "U04": 0,
+            "U05": 0,
+            "U06": 48,
+            "U07": 48,
+            "U08": 0,
+            "U09": 0,
+            "U10": 0,
+            "U11": 40,
+            "U12": 50,
+            "U13": 40,
+            "U14": 50,
+            "U15": 121,
+            "U16": 121
+          },
+          {
+            "U01": "Cliff2",
+            "U02": 48,
+            "U03": 48,
+            "U04": 0,
+            "U05": 0,
+            "U06": 48,
+            "U07": 48,
+            "U08": 0,
+            "U09": 0,
+            "U10": 0,
+            "U11": 40,
+            "U12": 50,
+            "U13": 40,
+            "U14": 50,
+            "U15": 122,
+            "U16": 122
+          },
+          {
+            "U01": "Cliff3",
+            "U02": 48,
+            "U03": 48,
+            "U04": 0,
+            "U05": 0,
+            "U06": 48,
+            "U07": 48,
+            "U08": 0,
+            "U09": 0,
+            "U10": 0,
+            "U11": 40,
+            "U12": 50,
+            "U13": 40,
+            "U14": 50,
+            "U15": 123,
+            "U16": 123
+          },
+          {
+            "U01": "Cliff4",
+            "U02": 48,
+            "U03": 48,
+            "U04": 0,
+            "U05": 0,
+            "U06": 48,
+            "U07": 48,
+            "U08": 0,
+            "U09": 0,
+            "U10": 0,
+            "U11": 40,
+            "U12": 50,
+            "U13": 40,
+            "U14": 50,
+            "U15": 124,
+            "U16": 124
+          },
+          {
+            "U01": "CliffEndsPxz",
+            "U02": 40,
+            "U03": 40,
+            "U04": 0,
+            "U05": 0,
+            "U06": 40,
+            "U07": 40,
+            "U08": 0,
+            "U09": 0,
+            "U10": 0,
+            "U11": 40,
+            "U12": 50,
+            "U13": 40,
+            "U14": 60,
+            "U15": 125,
+            "U16": 125
+          }
+        ]
+      },
+      "refs_changed": false
+    },
+    {
+      "path": "GreenCoast/Media/Texture Array/Terrain_N.TextureArray.Gbx",
+      "old": {
+        "kind": "bitmap",
+        "usage": "31",
+        "height": 1,
+        "bump": 1,
+        "bumpMip": 0.5,
+        "scale": [
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "image": null,
+        "array": "Texture Array\\Image Array\\TerrainLayers_DNRM.ImageArray.Gbx",
+        "arraySuffix": "_N",
+        "imageLayers": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "namedRefs": [
+          {
+            "name": "ImageArray",
+            "file": "Texture Array\\Image Array\\TerrainLayers_DNRM.ImageArray.Gbx"
+          },
+          {
+            "name": "ImageArrayFids[0]",
+            "file": "Texture\\Image\\Lake_N.dds"
+          },
+          {
+            "name": "ImageArrayFids[1]",
+            "file": "Texture\\Image\\GrassHill_N.dds"
+          },
+          {
+            "name": "ImageArrayFids[2]",
+            "file": "Texture\\Image\\Grass_N.dds"
+          },
+          {
+            "name": "ImageArrayFids[3]",
+            "file": "Texture\\Image\\Cliff_N.dds"
+          },
+          {
+            "name": "ImageArrayFids[4]",
+            "file": "Texture\\Image\\Cliff2_N.dds"
+          },
+          {
+            "name": "ImageArrayFids[5]",
+            "file": "Texture\\Image\\Cliff3_N.dds"
+          },
+          {
+            "name": "ImageArrayFids[6]",
+            "file": "Texture\\Image\\Cliff4_N.dds"
+          }
+        ]
+      },
+      "new": {
+        "kind": "bitmap",
+        "usage": "31",
+        "height": 1,
+        "bump": 1,
+        "bumpMip": 0.5,
+        "scale": [
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "image": null,
+        "array": "Texture Array\\Image Array\\TerrainLayers_DNRM.ImageArray.Gbx",
+        "arraySuffix": "_N",
+        "imageLayers": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "namedRefs": [
+          {
+            "name": "ImageArray",
+            "file": "Texture Array\\Image Array\\TerrainLayers_DNRM.ImageArray.Gbx"
+          },
+          {
+            "name": "ImageArrayFids[0]",
+            "file": "Texture\\Image\\Lake_N.dds"
+          },
+          {
+            "name": "ImageArrayFids[1]",
+            "file": "Texture\\Image\\GrassHill_N.dds"
+          },
+          {
+            "name": "ImageArrayFids[2]",
+            "file": "Texture\\Image\\Grass_N.dds"
+          },
+          {
+            "name": "ImageArrayFids[3]",
+            "file": "Texture\\Image\\Cliff_N.dds"
+          },
+          {
+            "name": "ImageArrayFids[4]",
+            "file": "Texture\\Image\\Cliff2_N.dds"
+          },
+          {
+            "name": "ImageArrayFids[5]",
+            "file": "Texture\\Image\\Cliff3_N.dds"
+          },
+          {
+            "name": "ImageArrayFids[6]",
+            "file": "Texture\\Image\\Cliff4_N.dds"
+          },
+          {
+            "name": "ImageArrayFids[7]",
+            "file": "Texture\\Image\\CliffEndsPxz_N.dds"
+          }
+        ]
+      },
+      "refs_changed": true
+    },
+    {
+      "path": "GreenCoast/Media/Texture Array/Terrain_R.TextureArray.Gbx",
+      "old": {
+        "kind": "bitmap",
+        "usage": "37",
+        "height": 1,
+        "bump": 1,
+        "bumpMip": 0.5,
+        "scale": [
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "image": null,
+        "array": "Texture Array\\Image Array\\TerrainLayers_DNRM.ImageArray.Gbx",
+        "arraySuffix": "_R",
+        "imageLayers": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "namedRefs": [
+          {
+            "name": "ImageArray",
+            "file": "Texture Array\\Image Array\\TerrainLayers_DNRM.ImageArray.Gbx"
+          },
+          {
+            "name": "ImageArrayFids[0]",
+            "file": "Texture\\Image\\Lake_R.dds"
+          },
+          {
+            "name": "ImageArrayFids[1]",
+            "file": "Texture\\Image\\GrassHill_R.dds"
+          },
+          {
+            "name": "ImageArrayFids[2]",
+            "file": "Texture\\Image\\Grass_R.dds"
+          },
+          {
+            "name": "ImageArrayFids[3]",
+            "file": "Texture\\Image\\Cliff_R.dds"
+          },
+          {
+            "name": "ImageArrayFids[4]",
+            "file": "Texture\\Image\\Cliff2_R.dds"
+          },
+          {
+            "name": "ImageArrayFids[5]",
+            "file": "Texture\\Image\\Cliff3_R.dds"
+          },
+          {
+            "name": "ImageArrayFids[6]",
+            "file": "Texture\\Image\\Cliff4_R.dds"
+          }
+        ]
+      },
+      "new": {
+        "kind": "bitmap",
+        "usage": "37",
+        "height": 1,
+        "bump": 1,
+        "bumpMip": 0.5,
+        "scale": [
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "image": null,
+        "array": "Texture Array\\Image Array\\TerrainLayers_DNRM.ImageArray.Gbx",
+        "arraySuffix": "_R",
+        "imageLayers": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "namedRefs": [
+          {
+            "name": "ImageArray",
+            "file": "Texture Array\\Image Array\\TerrainLayers_DNRM.ImageArray.Gbx"
+          },
+          {
+            "name": "ImageArrayFids[0]",
+            "file": "Texture\\Image\\Lake_R.dds"
+          },
+          {
+            "name": "ImageArrayFids[1]",
+            "file": "Texture\\Image\\GrassHill_R.dds"
+          },
+          {
+            "name": "ImageArrayFids[2]",
+            "file": "Texture\\Image\\Grass_R.dds"
+          },
+          {
+            "name": "ImageArrayFids[3]",
+            "file": "Texture\\Image\\Cliff_R.dds"
+          },
+          {
+            "name": "ImageArrayFids[4]",
+            "file": "Texture\\Image\\Cliff2_R.dds"
+          },
+          {
+            "name": "ImageArrayFids[5]",
+            "file": "Texture\\Image\\Cliff3_R.dds"
+          },
+          {
+            "name": "ImageArrayFids[6]",
+            "file": "Texture\\Image\\Cliff4_R.dds"
+          },
+          {
+            "name": "ImageArrayFids[7]",
+            "file": "Texture\\Image\\CliffEndsPxz_R.dds"
+          }
+        ]
+      },
+      "refs_changed": true
+    },
+    {
+      "path": "GreenCoast/Media/Texture/Lake_N.Texture.gbx",
+      "old": {
+        "kind": "bitmap",
+        "usage": "31",
+        "height": 1,
+        "bump": 1,
+        "bumpMip": 0.5,
+        "scale": [
+          0.03125,
+          0.03125
+        ],
+        "translation": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "image": "Image\\Lake_N.dds",
+        "array": null,
+        "arraySuffix": "",
+        "imageLayers": [],
+        "namedRefs": [
+          {
+            "name": "Image",
+            "file": "Image\\Lake_N.dds"
+          }
+        ]
+      },
+      "new": {
+        "kind": "bitmap",
+        "usage": "31",
+        "height": 1,
+        "bump": 1,
+        "bumpMip": 0.5,
+        "scale": [
+          0.03125,
+          0.03125
+        ],
+        "translation": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "image": null,
+        "array": null,
+        "arraySuffix": "",
+        "imageLayers": [],
+        "namedRefs": [
+          {
+            "name": "BitmapArray",
+            "file": "Texture Array\\Terrain_N.TextureArray.Gbx"
+          }
+        ]
+      },
+      "refs_changed": true
+    },
+    {
+      "path": "GreenCoast/Media/Texture Array/Terrain_D.TextureArray.Gbx",
+      "old": {
+        "kind": "bitmap",
+        "usage": "Color",
+        "height": 1,
+        "bump": 1,
+        "bumpMip": 0.5,
+        "scale": [
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "image": null,
+        "array": "Texture Array\\Image Array\\TerrainLayers_DNRM.ImageArray.Gbx",
+        "arraySuffix": "_D",
+        "imageLayers": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "namedRefs": [
+          {
+            "name": "ImageArray",
+            "file": "Texture Array\\Image Array\\TerrainLayers_DNRM.ImageArray.Gbx"
+          },
+          {
+            "name": "ImageArrayFids[0]",
+            "file": "Texture\\Image\\Lake_D.dds"
+          },
+          {
+            "name": "ImageArrayFids[1]",
+            "file": "Texture\\Image\\GrassHill_D.dds"
+          },
+          {
+            "name": "ImageArrayFids[2]",
+            "file": "Texture\\Image\\Grass_D.dds"
+          },
+          {
+            "name": "ImageArrayFids[3]",
+            "file": "Texture\\Image\\Cliff_D.dds"
+          },
+          {
+            "name": "ImageArrayFids[4]",
+            "file": "Texture\\Image\\Cliff2_D.dds"
+          },
+          {
+            "name": "ImageArrayFids[5]",
+            "file": "Texture\\Image\\Cliff3_D.dds"
+          },
+          {
+            "name": "ImageArrayFids[6]",
+            "file": "Texture\\Image\\Cliff4_D.dds"
+          }
+        ]
+      },
+      "new": {
+        "kind": "bitmap",
+        "usage": "Color",
+        "height": 1,
+        "bump": 1,
+        "bumpMip": 0.5,
+        "scale": [
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "image": null,
+        "array": "Texture Array\\Image Array\\TerrainLayers_DNRM.ImageArray.Gbx",
+        "arraySuffix": "_D",
+        "imageLayers": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "namedRefs": [
+          {
+            "name": "ImageArray",
+            "file": "Texture Array\\Image Array\\TerrainLayers_DNRM.ImageArray.Gbx"
+          },
+          {
+            "name": "ImageArrayFids[0]",
+            "file": "Texture\\Image\\Lake_D.dds"
+          },
+          {
+            "name": "ImageArrayFids[1]",
+            "file": "Texture\\Image\\GrassHill_D.dds"
+          },
+          {
+            "name": "ImageArrayFids[2]",
+            "file": "Texture\\Image\\Grass_D.dds"
+          },
+          {
+            "name": "ImageArrayFids[3]",
+            "file": "Texture\\Image\\Cliff_D.dds"
+          },
+          {
+            "name": "ImageArrayFids[4]",
+            "file": "Texture\\Image\\Cliff2_D.dds"
+          },
+          {
+            "name": "ImageArrayFids[5]",
+            "file": "Texture\\Image\\Cliff3_D.dds"
+          },
+          {
+            "name": "ImageArrayFids[6]",
+            "file": "Texture\\Image\\Cliff4_D.dds"
+          },
+          {
+            "name": "ImageArrayFids[7]",
+            "file": "Texture\\Image\\CliffEndsPxz_D.dds"
+          }
+        ]
+      },
+      "refs_changed": true
+    },
+    {
+      "path": "GreenCoast/Media/Texture Array/Terrain_M.TextureArray.Gbx",
+      "old": {
+        "kind": "bitmap",
+        "usage": "38",
+        "height": 1,
+        "bump": 1,
+        "bumpMip": 0.5,
+        "scale": [
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "image": null,
+        "array": "Texture Array\\Image Array\\TerrainLayers_DNRM.ImageArray.Gbx",
+        "arraySuffix": "_M",
+        "imageLayers": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "namedRefs": [
+          {
+            "name": "ImageArray",
+            "file": "Texture Array\\Image Array\\TerrainLayers_DNRM.ImageArray.Gbx"
+          },
+          {
+            "name": "ImageArrayFids[0]",
+            "file": "Texture\\Image\\Lake_M.dds"
+          },
+          {
+            "name": "ImageArrayFids[1]",
+            "file": "Texture\\Image\\GrassHill_M.dds"
+          },
+          {
+            "name": "ImageArrayFids[2]",
+            "file": "Texture\\Image\\Grass_M.dds"
+          },
+          {
+            "name": "ImageArrayFids[3]",
+            "file": "Texture\\Image\\Cliff_M.dds"
+          },
+          {
+            "name": "ImageArrayFids[4]",
+            "file": "Texture\\Image\\Cliff2_M.dds"
+          },
+          {
+            "name": "ImageArrayFids[5]",
+            "file": "Texture\\Image\\Cliff3_M.dds"
+          },
+          {
+            "name": "ImageArrayFids[6]",
+            "file": "Texture\\Image\\Cliff4_M.dds"
+          }
+        ]
+      },
+      "new": {
+        "kind": "bitmap",
+        "usage": "38",
+        "height": 1,
+        "bump": 1,
+        "bumpMip": 0.5,
+        "scale": [
+          1,
+          1
+        ],
+        "translation": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "image": null,
+        "array": "Texture Array\\Image Array\\TerrainLayers_DNRM.ImageArray.Gbx",
+        "arraySuffix": "_M",
+        "imageLayers": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "namedRefs": [
+          {
+            "name": "ImageArray",
+            "file": "Texture Array\\Image Array\\TerrainLayers_DNRM.ImageArray.Gbx"
+          },
+          {
+            "name": "ImageArrayFids[0]",
+            "file": "Texture\\Image\\Lake_M.dds"
+          },
+          {
+            "name": "ImageArrayFids[1]",
+            "file": "Texture\\Image\\GrassHill_M.dds"
+          },
+          {
+            "name": "ImageArrayFids[2]",
+            "file": "Texture\\Image\\Grass_M.dds"
+          },
+          {
+            "name": "ImageArrayFids[3]",
+            "file": "Texture\\Image\\Cliff_M.dds"
+          },
+          {
+            "name": "ImageArrayFids[4]",
+            "file": "Texture\\Image\\Cliff2_M.dds"
+          },
+          {
+            "name": "ImageArrayFids[5]",
+            "file": "Texture\\Image\\Cliff3_M.dds"
+          },
+          {
+            "name": "ImageArrayFids[6]",
+            "file": "Texture\\Image\\Cliff4_M.dds"
+          },
+          {
+            "name": "ImageArrayFids[7]",
+            "file": "Texture\\Image\\CliffEndsPxz_M.tga"
+          }
+        ]
+      },
+      "refs_changed": true
+    }
+  ],
+  "old_hashes_comparable": false,
+  "old_hash_note": "Historical scan hashed OpenFile to EOF. Current scan reads exactly UncompressedSize bytes. Do not label those hash differences as game changes.",
+  "library_binary_rebuilt": false
+}

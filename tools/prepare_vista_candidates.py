@@ -4,6 +4,7 @@ import collections
 import hashlib
 import json
 from pathlib import Path
+from native_resource_inventory import current_resource_snapshot
 from vista_array_mapping import descriptor_transform
 
 
@@ -18,7 +19,7 @@ def main():
     a = p.parse_args()
     texture_files = [x for x in (a.library / 'Textures').rglob('*') if x.is_file()]
     ix = {}
-    for relative in ['downloads/strict-native-data/resources.json', 'logs/v6/native-structures/resources.json', 'logs/experimental/resources/resources.json']:
+    for relative in [current_resource_snapshot()]:
         for row in json.loads((a.native_workspace / relative).read_text(encoding='utf-8-sig'))['rows']:
             key = canonical(row['path'])
             if key not in ix or len(json.dumps(row.get('details', {}))) > len(json.dumps(ix[key].get('details', {}))):

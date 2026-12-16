@@ -1,59 +1,66 @@
 {
-  "reviewed_utc": "2026-11-27T08:33:31.857439+00:00",
-  "source": "Read-only current installed game PAK directory index; file existence, not runtime clearance.",
+  "reviewed_utc": "2026-12-16T10:10:59.974347+00:00",
+  "source": "Read-only installed Trackmania PAK index using GBX.NET CLI 0.3.0 / GBX.NET 2.5.3. Existence only; not a runtime rendering test.",
   "archives": [
     {
       "archive": "BlueBay.pak",
-      "archiveBytes": 555686792,
-      "lastWriteUtc": "2026-11-04T11:24:34.8589159Z",
-      "files": 5795,
+      "archiveBytes": 554641800,
+      "lastWriteUtc": "2026-12-15T16:41:53.3157465Z",
+      "sha256": "163edd274e5f24446633ca0f93a76c0c4a185551714cd9da1258eb0822681d43",
+      "files": 6059,
       "references": 0,
-      "materials": 30
+      "materials": 31
     },
     {
       "archive": "GreenCoast.pak",
-      "archiveBytes": 597146056,
-      "lastWriteUtc": "2026-11-04T11:23:22.919273Z",
-      "files": 5861,
+      "archiveBytes": 669500872,
+      "lastWriteUtc": "2026-12-15T16:42:00.3389959Z",
+      "sha256": "eca8c0a9dd326c3094a43b98370afeafb8dbf8e2c03b612f72a09c209767f41b",
+      "files": 6125,
       "references": 0,
-      "materials": 33
+      "materials": 36
+    },
+    {
+      "archive": "Maniaplanet.pak",
+      "archiveBytes": 177287752,
+      "lastWriteUtc": "2026-12-15T16:41:06.8885619Z",
+      "sha256": "1b74490e7ce19996b70f9b0f415d8fda23a68851874927eb186320e4077c1544",
+      "files": 2177,
+      "references": 0,
+      "materials": 354
     },
     {
       "archive": "Maniaplanet_Core.pak",
       "archiveBytes": 35308552,
-      "lastWriteUtc": "2026-11-04T11:14:08.2164401Z",
+      "lastWriteUtc": "2026-12-15T16:41:07.013846Z",
+      "sha256": "e0ccd45f3c6b64ecd0fea6158fea9009d0e81a2b9ced65cdb1fd99d6d352d2b6",
       "files": 235,
       "references": 0,
       "materials": 4
     },
     {
       "archive": "Maniaplanet_ModelsSport.pak",
-      "archiveBytes": 129448392,
-      "lastWriteUtc": "2026-11-04T11:14:25.4371158Z",
+      "archiveBytes": 129449416,
+      "lastWriteUtc": "2026-12-15T16:41:13.4764878Z",
+      "sha256": "d512135258fa8b96f4c5a184833038029440a9cbfa3f29b2f37a07b3bf06bbff",
       "files": 687,
       "references": 0,
       "materials": 30
     },
     {
-      "archive": "Maniaplanet.pak",
-      "archiveBytes": 177287752,
-      "lastWriteUtc": "2026-11-04T11:13:35.594641Z",
-      "files": 2176,
-      "references": 0,
-      "materials": 354
-    },
-    {
       "archive": "RedIsland.pak",
-      "archiveBytes": 813332104,
-      "lastWriteUtc": "2026-11-04T11:26:29.1482397Z",
-      "files": 5905,
+      "archiveBytes": 814384008,
+      "lastWriteUtc": "2026-12-15T16:42:08.1998066Z",
+      "sha256": "6e56ac7d8fd737d2e115345d94f5845a1e9627140e0d81841312820d075e6716",
+      "files": 6143,
       "references": 0,
-      "materials": 34
+      "materials": 35
     },
     {
       "archive": "Resource.pak",
       "archiveBytes": 181768,
       "lastWriteUtc": "2026-11-04T11:13:33.9649434Z",
+      "sha256": "62b82c192e85b096fc70d001c568aad32e7c57abe447bd5f260fa1828bbd087c",
       "files": 24,
       "references": 0,
       "materials": 0
@@ -62,49 +69,55 @@
       "archive": "Skins_Stadium.pak",
       "archiveBytes": 277110976,
       "lastWriteUtc": "2026-11-04T11:18:09.8086672Z",
+      "sha256": "d6d22b56f4f72010314baafe9e1691edb936675321191a6765f5056772742aef",
       "files": 928,
       "references": 0,
       "materials": 0
     },
     {
       "archive": "Skins_StadiumPrestige.pak",
-      "archiveBytes": 1005749704,
-      "lastWriteUtc": "2026-11-04T11:20:19.0745751Z",
-      "files": 1116,
+      "archiveBytes": 1164708552,
+      "lastWriteUtc": "2026-12-15T16:41:20.2560259Z",
+      "sha256": "f3bc130deb15064fbced6fd73a942b4ab60cf5fd7ff7dc0c8063d230455ff002",
+      "files": 1263,
       "references": 0,
       "materials": 0
     },
     {
       "archive": "Stadium.pak",
-      "archiveBytes": 1754026248,
-      "lastWriteUtc": "2026-11-04T11:17:37.3269014Z",
-      "files": 18844,
+      "archiveBytes": 1857835784,
+      "lastWriteUtc": "2026-12-15T16:41:46.6861547Z",
+      "sha256": "d1ff48c2e7cb0c533826fcfd39633f9b32d87a58d7915bb9c9ba62e616bf4f90",
+      "files": 19270,
       "references": 0,
-      "materials": 479
+      "materials": 482
     },
     {
       "archive": "Titles.pak",
       "archiveBytes": 1480904,
       "lastWriteUtc": "2026-11-04T11:14:02.0900284Z",
+      "sha256": "0bd54b6d770584cb87725271c1af14e1269e5dfc8d7ff8434ed28462c6e83f51",
       "files": 7,
       "references": 0,
       "materials": 0
     },
     {
       "archive": "Trackmania.Title.Pack.gbx",
-      "archiveBytes": 780738248,
-      "lastWriteUtc": "2026-11-04T11:22:04.5012519Z",
-      "files": 24943,
+      "archiveBytes": 814298568,
+      "lastWriteUtc": "2026-12-15T16:41:53.8690449Z",
+      "sha256": "660cbd5bd7005917db46cf558dd8a435b9dc1c7aceff8597390ec38197c8dd04",
+      "files": 25026,
       "references": 0,
       "materials": 0
     },
     {
       "archive": "WhiteShore.pak",
-      "archiveBytes": 430999560,
-      "lastWriteUtc": "2026-11-04T11:27:25.4669704Z",
-      "files": 5201,
+      "archiveBytes": 431002696,
+      "lastWriteUtc": "2026-12-15T16:42:12.6621546Z",
+      "sha256": "a507520595ef2b0264a814a855491f85a13e546669cc38425f3a143e133ddcbe",
+      "files": 5420,
       "references": 0,
-      "materials": 22
+      "materials": 23
     }
   ],
   "material_paths": [
@@ -133,6 +146,7 @@
     "bluebay/media/modifier/stadiumonterrain/deco.material.gbx",
     "bluebay/media/modifier/stadiumonterrain/decohill.material.gbx",
     "bluebay/media/modifier/stadiumonterrain/decohill2.material.gbx",
+    "bluebay/media/modifier/stadiumonterrain/roadvistatodeco.material.gbx",
     "bluebay/media/modifier/stadiumonterrain/structureinworld.material.gbx",
     "bluebay/media/modifier/stadiumonterrain/trackbordersinworld.material.gbx",
     "bluebay/media/modifier/stadiumonterrain/trackbordersoffinworld.material.gbx",
@@ -260,11 +274,13 @@
     "greencoast/media/material/cliff2.material.gbx",
     "greencoast/media/material/cliff3.material.gbx",
     "greencoast/media/material/cliff4.material.gbx",
+    "greencoast/media/material/cliffendspxz.material.gbx",
     "greencoast/media/material/clifftransition2tocliff3.material.gbx",
     "greencoast/media/material/clifftransition2tograss.material.gbx",
     "greencoast/media/material/clifftransitiontocliff2.material.gbx",
     "greencoast/media/material/clifftransitiontograss.material.gbx",
     "greencoast/media/material/grass.material.gbx",
+    "greencoast/media/material/grasshill.material.gbx",
     "greencoast/media/material/lake.material.gbx",
     "greencoast/media/material/lakerocks.material.gbx",
     "greencoast/media/material/lakeshoretograss.material.gbx",
@@ -284,6 +300,7 @@
     "greencoast/media/modifier/stadiumonterrain/deco.material.gbx",
     "greencoast/media/modifier/stadiumonterrain/decohill.material.gbx",
     "greencoast/media/modifier/stadiumonterrain/decohill2.material.gbx",
+    "greencoast/media/modifier/stadiumonterrain/roadvistatodeco.material.gbx",
     "greencoast/media/modifier/stadiumonterrain/structureinworld.material.gbx",
     "greencoast/media/modifier/stadiumonterrain/trackbordersinworld.material.gbx",
     "greencoast/media/modifier/stadiumonterrain/trackbordersoffinworld.material.gbx",
@@ -375,6 +392,7 @@
     "redisland/media/modifier/stadiumonterrain/deco.material.gbx",
     "redisland/media/modifier/stadiumonterrain/decohill.material.gbx",
     "redisland/media/modifier/stadiumonterrain/decohill2.material.gbx",
+    "redisland/media/modifier/stadiumonterrain/roadvistatodeco.material.gbx",
     "redisland/media/modifier/stadiumonterrain/structureinworld.material.gbx",
     "redisland/media/modifier/stadiumonterrain/trackbordersinworld.material.gbx",
     "redisland/media/modifier/stadiumonterrain/trackbordersoffinworld.material.gbx",
@@ -545,6 +563,8 @@
     "stadium/media/material/roadice.material.gbx",
     "stadium/media/material/roadtech.material.gbx",
     "stadium/media/material/roadtechsubice.material.gbx",
+    "stadium/media/material/roadvista.material.gbx",
+    "stadium/media/material/roadvistatodeco.material.gbx",
     "stadium/media/material/screenback.material.gbx",
     "stadium/media/material/screenpusher.material.gbx",
     "stadium/media/material/show4x1.material.gbx",
@@ -586,6 +606,7 @@
     "stadium/media/material/trackwallclips.material.gbx",
     "stadium/media/material/trackwallclipsnoskin.material.gbx",
     "stadium/media/material/trackwallclipssubice.material.gbx",
+    "stadium/media/material/trackwallnoskin.material.gbx",
     "stadium/media/material/triggerfxgategameplay.material.gbx",
     "stadium/media/material/triggerfxturbo.material.gbx",
     "stadium/media/material/underwater.material.gbx",
@@ -1088,6 +1109,7 @@
     "whiteshore/media/modifier/stadiumonterrain/deco.material.gbx",
     "whiteshore/media/modifier/stadiumonterrain/decohill.material.gbx",
     "whiteshore/media/modifier/stadiumonterrain/decohill2.material.gbx",
+    "whiteshore/media/modifier/stadiumonterrain/roadvistatodeco.material.gbx",
     "whiteshore/media/modifier/stadiumonterrain/structureinworld.material.gbx",
     "whiteshore/media/modifier/stadiumonterrain/trackbordersinworld.material.gbx",
     "whiteshore/media/modifier/stadiumonterrain/trackbordersoffinworld.material.gbx",

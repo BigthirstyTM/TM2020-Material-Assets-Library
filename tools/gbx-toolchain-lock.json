@@ -1,0 +1,13 @@
+{
+  "cli": "0.3.0",
+  "gbx_net": "2.5.3",
+  "pak": "2.4.7",
+  "builders": "2.5.3",
+  "lzo": "2.1.7",
+  "zlib": "1.1.4",
+  "runtime": "11.0.1",
+  "tfm": "net11.0",
+  "source_commit": "487714b70766ffc7782559a22ebdfc79282fa384",
+  "package_url": "https://api.nuget.org/v3-flatcontainer/gbx.net.cli/0.3.0/gbx.net.cli.0.3.0.nupkg",
+  "package_sha256": "5dc514e274be9c0f698f4b2a679867a4fcdbaf3d53f129ae4e6f21c3cd8e3c3c"
+}

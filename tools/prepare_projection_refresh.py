@@ -1,6 +1,7 @@
 """Resolve actual ancestor references, never guessed PC/LM shader names."""
 import argparse,json,hashlib
 from pathlib import Path
+from native_resource_inventory import current_resource_snapshot
 parser=argparse.ArgumentParser()
 for key in ['native_workspace','audit','snapshot','library','output']:parser.add_argument('--'+key.replace('_','-'),type=Path,required=True)
 args=parser.parse_args()
@@ -11,7 +12,7 @@ def canon(p):
  for env in ['stadium','bluebay','greencoast','redisland','whiteshore']:p=p.replace(env+'/'+env+'/',env+'/')
  return p
 ix={}
-for f in ['downloads/strict-native-data/resources.json','logs/v6/native-structures/resources.json','logs/experimental/resources/resources.json']:
+for f in [current_resource_snapshot()]:
  for r in json.loads((OLD/f).read_text(encoding='utf-8-sig'))['rows']:
   key=canon(r['path'])
   if key not in ix or len(json.dumps(r['details']))>len(json.dumps(ix[key]['details'])):ix[key]=r
