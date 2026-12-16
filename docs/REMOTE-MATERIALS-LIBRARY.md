@@ -167,3 +167,19 @@ Published revision `2026.11.27-colorpicker-badges-1` adds brush badges to86 mate
 ## Clearer red paintbrush: extension 1.0.7
 
 Remote extension **1.0.9** and both offline editions publish the red paintbrush redesign after independent installation and public-file verification. The same 86 native colorpicker materials now use a red background and a larger brush, distinct from the purple parallax marker. Shader graphs and all other thumbnail regions are unchanged. Refresh Remote Listing, then Download Assets for changed cached bundles. Existing scene materials are not rewritten.
+# Saved catalog correction — 1.0.25
+
+The nine materials added in 1.0.22 had catalog assignments in the remote
+listing, but their saved Blender assets had the empty catalog UUID. This
+made them disappear when selecting the Trackmania2020 tree in All Libraries.
+It affected the six RoadVista variants, GreenCoast CliffEndsPxz and GrassHill,
+and TrackWallNoSkin. Version 1.0.25 assigns the existing listed catalog IDs
+to the saved assets. Shader graphs, textures, thumbnails and export bindings
+are unchanged. Refresh Remote Listing and download the affected assets again.
+MaterialLib remains 1.0.22, Toolbox 0.4.41 and offline packages are unchanged.
+
+Publication now runs `tools/verify_remote_catalogs.py` before any uploads. It
+checks every material and World contract against the remote asset metadata
+and native `blender_assets.cats.txt` hierarchy, rejecting missing, empty or
+different catalog IDs. `tools/repair_remote_catalogs.py` stages catalog-only
+corrections and verifies that all other saved contract fields are preserved.
