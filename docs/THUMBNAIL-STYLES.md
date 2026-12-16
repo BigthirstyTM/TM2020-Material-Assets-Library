@@ -1,5 +1,31 @@
 # Material thumbnail styles
 
+## December refresh correction — remote library 1.0.23
+
+The game refresh accidentally used a generic cube fixture for new ordinary
+materials and several existing families. Revision
+`2026.12.16-approved-icons-1` restores 25 icons: nine new materials use flat,
+layered-color tiles; four sponsor decals and three screens preserve their
+source proportions; CustomPlastic uses its enlarged-detail sphere; the three
+updated DecoHill2 materials use the approved soft A panel described below;
+and five updated GreenCoast terrain materials use the full terrain C fixture,
+including source foliage and the separate diffuse inset. The four updated
+GreenCoast Cliff icons already use flat previews and are preserved.
+
+Projection alone is not a reason to choose a cube. Choose the established
+family fixture explicitly when adding materials. In particular, RoadVista,
+RoadVistaToDeco, GrassHill, CliffEndsPxz and TrackWallNoSkin use ordinary flat
+tiles, rather than inheriting the geometry used by a graph template.
+
+Reproduce with `tools/repair_refresh_thumbnail_styles.py` against the verified
+1.0.22 bundle export, the refresh recipe and hash-checked foliage atlas files.
+The staging check permits only icon pixels and thumbnail-style provenance to
+change in material contracts. Packed textures, shader graphs, bindings,
+catalogs and exact embedded badge pixels are preserved. Embedded and remote
+listing thumbnails are updated together at the existing 128px resolution.
+MaterialLib remains 1.0.22 and Toolbox remains 0.4.41. Offline editions are
+unchanged. Refresh Remote Listing and download the affected assets again.
+
 ## DecoHill lighting correction — remote library 1.0.12
 
 Revision `2026.12.11-decohill-soft-icons-1` restores the approved soft A studio for fourteen DecoHill/Hill2 icons after the native-mask update accidentally reused the older Deco/Ice renderer. The neutral world is RGB (0.3, 0.3, 0.3), strength 0.65; two area lights use the original positions, sizes and energies. AgX Medium High Contrast, exposure -0.1, seed 31 and 16 samples match the approved soft A recipe. The thumbnail compositor subtracts Glossy Direct × Glossy Color before denoising, removing direct studio-lamp highlights without modifying the material shader. Camera (0, -7, 43), orthographic scale 30, and a 27 m panel restore that recipe's framing.
