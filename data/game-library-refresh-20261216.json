@@ -727,5 +727,28 @@
     ],
     "alias_WarpRace155": "Stadium256/Media/Texture/Image/WarpRace155B.dds",
     "unused_preview_alias_retained": "WarpRace16x9C.dds"
+  },
+  "publication": {
+    "passed": true,
+    "library_version": "1.0.22",
+    "materiallib_header": "# MaterialLib Version 1.0.22, last updated on 16. December 2026",
+    "materiallib_sha256": "b3bc486a3123248d9a39f2bd67f4fdcdf4c1c0b9d63951ed2914eff05bcb54d3",
+    "toolbox_version": "0.4.41",
+    "public_material_appends_verified": 29,
+    "public_toolbox_update": {
+      "passed": true,
+      "public_listing_detected_new_version": true,
+      "update_button_poll": true,
+      "public_download_sha_verified": true,
+      "native_public_update_same_process": true,
+      "old_version": "0.4.40",
+      "new_version": "0.4.41",
+      "no_restart": true,
+      "first_check_with_low_system_uptime": true
+    },
+    "materials": 882,
+    "worlds": 20,
+    "public_site_verified": true,
+    "completed_utc": "2026-12-16T15:09:37Z"
   }
 }
