@@ -8,7 +8,7 @@
       "id": "trackmania_2020_materials_library",
       "name": "Trackmania 2020 - Materials Library",
       "tagline": "Trackmania materials with efficient remote downloads",
-      "version": "1.0.24",
+      "version": "1.0.25",
       "type": "asset-library",
       "maintainer": "BigthirstyTM",
       "license": [
@@ -19,9 +19,9 @@
       "permissions": {
         "scripts": "Material previews use timeline driver expressions"
       },
-      "archive_url": "./trackmania_2020_materials_library-1.0.24.zip",
+      "archive_url": "./trackmania_2020_materials_library-1.0.25.zip",
       "archive_size": 1331,
-      "archive_hash": "sha256:1b71a9d8d72a85774b6b8a7b8028dfb14707f55f5408bb280e6399571d2151a4"
+      "archive_hash": "sha256:f22ff2e597380f232e3451d39b235e948fc991e45a39ad34ba96810315339d0e"
     }
   ]
 }
