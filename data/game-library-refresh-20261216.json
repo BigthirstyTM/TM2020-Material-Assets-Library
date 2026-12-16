@@ -188,5 +188,544 @@
     "packed_texture_decode": true
   },
   "native_links": 882,
-  "game_runtime_visual_comparison": false
+  "game_runtime_visual_comparison": false,
+  "final_revision": "2026.12.16-game-library-2",
+  "total_bundle_bytes": 4073161690,
+  "reused_published_bundles": 112,
+  "texture_updates": [
+    {
+      "name": "TM_PlatformIce_DecoHill2_asset",
+      "sources": {
+        "DecoHillIce2_D.dds.001": {
+          "before": "bc2038d7e0c358160bb7d853ec1eed3f418aee01962400ff351905c6b637d343",
+          "after": "f560a2d5431f20cf4f1ef5f79f5e6be0270ecb0ae4a8874fe86ffeda7edbf4ec",
+          "native": "Stadium/Media/Texture/Image/DecoHillIce2_D.dds"
+        }
+      }
+    },
+    {
+      "name": "TM_DecoHill2_asset",
+      "sources": {
+        "DecoHill2_D.dds.001": {
+          "before": "9405adf91b527d2677fa8bb590c95ecaa1824976245a4a53a3031cade74d79e1",
+          "after": "2aad82218116844f41ec70ea173aed42f9c542b20ccf81ecc755cd3074523c3a",
+          "native": "Stadium/Media/Texture/Image/DecoHill2_D.dds"
+        }
+      }
+    },
+    {
+      "name": "TM_GreenCoast_Cliff4_asset",
+      "sources": {
+        "Cliff4_D.dds": {
+          "before": "d4dbd3c62d2e2b7c27ab351d51240ed02901b65f4168ca8eef17fcc692778d00",
+          "after": "cbecfe51cce46e5b5ad12c74144f8dcb745549708cd02c9619794cacf321ca2c",
+          "native": "GreenCoast/Media/Texture/Image/Cliff4_D.dds"
+        },
+        "Cliff4_R.dds": {
+          "before": "7952a2268070a7bb696a00bdae0104808dd77b4010a2f4bb8c07fe2a13413098",
+          "after": "cccae5b0a3bbcf78bad7639f2e8ee14865d7d2022d0a8f56c16bc3fe89fd3c85",
+          "native": "GreenCoast/Media/Texture/Image/Cliff4_R.dds"
+        },
+        "Cliff4_N.dds": {
+          "before": "5248a3ec495b9c21fcc147fbf388d70456b94425b37b861b0c05c3ca35bf0f53",
+          "after": "0af8610bf77141ca290320757c990dc9b6f71ee721d78eb6c7839fb0d1ca2e0a",
+          "native": "GreenCoast/Media/Texture/Image/Cliff4_N.dds"
+        },
+        "TM DATA Cliff4_M.dds": {
+          "before": "e0282eabde6978d647557a18de3994df8201208a60fb8fa88b1dd844c41308bb",
+          "after": "c4893f9f12f5937b0af1c70073c29e3e1c0167fc08315c36b4bd6762533c3ff0",
+          "native": "GreenCoast/Media/Texture/Image/Cliff4_M.dds"
+        }
+      }
+    },
+    {
+      "name": "TM_WarpScreen155_asset",
+      "sources": {
+        "warprace155_pz1.dds": {
+          "before": "e1eac0c37c08a8253916ac3ab0813dc4dea8bd97b2490a3ee73ad00c1ca3c91e",
+          "after": "b1d19a3a7b5e09a566705e5e6815f9fcb2b363f35501815341ddb231f132b027",
+          "native": "Stadium256/Media/Texture/Image/WarpRace155_pz1.dds"
+        },
+        "warprace155_pz2.dds": {
+          "before": "547900fba4a8a57d2939cae83e0f6687f3cd2d125aed2d67286075f0245a9325",
+          "after": "e04c05ba92307f2829e19dfff173f72b904e12b2b76be35ad664ff96dbfe706c",
+          "native": "Stadium256/Media/Texture/Image/WarpRace155_pz2.dds"
+        },
+        "warprace155_pz3.dds": {
+          "before": "fa5fe0a29b8b0b1b195a783a4e64804d740c6ca5aaeaf0cd1a14ea554c8d9a07",
+          "after": "ca0246feced1a7cdecd8f9a9d2e31fbdea2271caf07ec8fd085c8ab34fde1dc4",
+          "native": "Stadium256/Media/Texture/Image/WarpRace155_pz3.dds"
+        }
+      }
+    },
+    {
+      "name": "TM_Stadium_Ad155ScreenSmall_asset",
+      "sources": {
+        "warprace155_pz1.dds": {
+          "before": "e1eac0c37c08a8253916ac3ab0813dc4dea8bd97b2490a3ee73ad00c1ca3c91e",
+          "after": "b1d19a3a7b5e09a566705e5e6815f9fcb2b363f35501815341ddb231f132b027",
+          "native": "Stadium256/Media/Texture/Image/WarpRace155_pz1.dds"
+        },
+        "warprace155_pz2.dds": {
+          "before": "547900fba4a8a57d2939cae83e0f6687f3cd2d125aed2d67286075f0245a9325",
+          "after": "e04c05ba92307f2829e19dfff173f72b904e12b2b76be35ad664ff96dbfe706c",
+          "native": "Stadium256/Media/Texture/Image/WarpRace155_pz2.dds"
+        },
+        "warprace155_pz3.dds": {
+          "before": "fa5fe0a29b8b0b1b195a783a4e64804d740c6ca5aaeaf0cd1a14ea554c8d9a07",
+          "after": "ca0246feced1a7cdecd8f9a9d2e31fbdea2271caf07ec8fd085c8ab34fde1dc4",
+          "native": "Stadium256/Media/Texture/Image/WarpRace155_pz3.dds"
+        }
+      }
+    },
+    {
+      "name": "TM_Stadium_Ad155Screen_asset",
+      "sources": {
+        "warprace155_pz1.dds": {
+          "before": "e1eac0c37c08a8253916ac3ab0813dc4dea8bd97b2490a3ee73ad00c1ca3c91e",
+          "after": "b1d19a3a7b5e09a566705e5e6815f9fcb2b363f35501815341ddb231f132b027",
+          "native": "Stadium256/Media/Texture/Image/WarpRace155_pz1.dds"
+        },
+        "warprace155_pz2.dds": {
+          "before": "547900fba4a8a57d2939cae83e0f6687f3cd2d125aed2d67286075f0245a9325",
+          "after": "e04c05ba92307f2829e19dfff173f72b904e12b2b76be35ad664ff96dbfe706c",
+          "native": "Stadium256/Media/Texture/Image/WarpRace155_pz2.dds"
+        },
+        "warprace155_pz3.dds": {
+          "before": "fa5fe0a29b8b0b1b195a783a4e64804d740c6ca5aaeaf0cd1a14ea554c8d9a07",
+          "after": "ca0246feced1a7cdecd8f9a9d2e31fbdea2271caf07ec8fd085c8ab34fde1dc4",
+          "native": "Stadium256/Media/Texture/Image/WarpRace155_pz3.dds"
+        }
+      }
+    },
+    {
+      "name": "TM_PlatformDirt_DecoHill2_asset",
+      "sources": {
+        "DecoHillDirt2_D.dds.001": {
+          "before": "26c7c2488bb259f0930bbe8bd799bf0eeffa4a7be43f76f6dea5966a5f410865",
+          "after": "74363a98c3c90b3ad2912026f65183be914f771e46130b7b26b7ac344158d076",
+          "native": "Stadium/Media/Texture/Image/DecoHillDirt2_D.dds"
+        }
+      }
+    },
+    {
+      "name": "TM_DecalPaintSponsor4x1A_asset",
+      "sources": {
+        "TM DATA DecalSponsor4x1A_M.dds": {
+          "before": "6084aab88aedc1114e0ca0c762da7774dc7af4b4320798686ceabcb9519ef931",
+          "after": "584aabb41d1499f0f83105fdd848dd535fc6d2ccf7f00770b7c4760e5dddf871",
+          "native": "Stadium/Media/Texture/Image/DecalSponsor4x1A_M.dds"
+        }
+      }
+    },
+    {
+      "name": "TM_DecalPaint2Sponsor4x1A_asset",
+      "sources": {
+        "TM DATA DecalSponsor4x1A_M.dds": {
+          "before": "6084aab88aedc1114e0ca0c762da7774dc7af4b4320798686ceabcb9519ef931",
+          "after": "584aabb41d1499f0f83105fdd848dd535fc6d2ccf7f00770b7c4760e5dddf871",
+          "native": "Stadium/Media/Texture/Image/DecalSponsor4x1A_M.dds"
+        }
+      }
+    },
+    {
+      "name": "TM_DecalPaintSponsor4x1NoColorizeA_asset",
+      "sources": {
+        "TM DATA DecalSponsor4x1A_M.dds": {
+          "before": "6084aab88aedc1114e0ca0c762da7774dc7af4b4320798686ceabcb9519ef931",
+          "after": "584aabb41d1499f0f83105fdd848dd535fc6d2ccf7f00770b7c4760e5dddf871",
+          "native": "Stadium/Media/Texture/Image/DecalSponsor4x1A_M.dds"
+        }
+      }
+    },
+    {
+      "name": "TM_DecalPaint2Sponsor4x1NoColorizeA_asset",
+      "sources": {
+        "TM DATA DecalSponsor4x1A_M.dds": {
+          "before": "6084aab88aedc1114e0ca0c762da7774dc7af4b4320798686ceabcb9519ef931",
+          "after": "584aabb41d1499f0f83105fdd848dd535fc6d2ccf7f00770b7c4760e5dddf871",
+          "native": "Stadium/Media/Texture/Image/DecalSponsor4x1A_M.dds"
+        }
+      }
+    },
+    {
+      "name": "TM_CustomPlastic_asset",
+      "sources": {
+        "CustomPlastic_D.dds.001": {
+          "before": "53b084ae9eff2100f7c66bb1c5b48beb86eb8a021e13c2216c8bbb68b9c58ee2",
+          "after": "6b70ff4d0c0c86cc69687d7860bbec5f1615247b5634c81b3f6fe56ffa77de4b",
+          "native": "Stadium/Media/Texture_BlockCustom/Image/CustomPlastic_D.dds"
+        },
+        "CustomPlastic_R.dds.001": {
+          "before": "5209a73194cbc838af7f8fbc15bcff9bba6541d49211b87349897266cf5e3959",
+          "after": "3e5c5507ea4016be3bebcd47a8619b3f5773031a6af20184b9511e6029dd33ec",
+          "native": "Stadium/Media/Texture_BlockCustom/Image/CustomPlastic_R.dds"
+        }
+      }
+    },
+    {
+      "name": "TM_GreenCoast_Cliff2_asset",
+      "sources": {
+        "Cliff2_D.dds": {
+          "before": "2b7c422eabfaf14fade1aafc4bda392b5471019cd28e3ccf04a0a0e7c578c1a1",
+          "after": "24a2bcded1b460beba27ec015a4f81571a577407b250cf1744362efc40cac5fa",
+          "native": "GreenCoast/Media/Texture/Image/Cliff2_D.dds"
+        },
+        "Cliff2_R.dds": {
+          "before": "43a43fed763a136adf42ea4876385ea9cb108848019fd2c978386d6d2d220b62",
+          "after": "02dbd989eab2c2fdde2d2b8a1f769e5004b5c5538cc9d528f5aec4d255684f2a",
+          "native": "GreenCoast/Media/Texture/Image/Cliff2_R.dds"
+        },
+        "Cliff2_N.dds": {
+          "before": "588e1a4109115e514993efd44de8b3fa7d177dd1e22a4743de70954497b63637",
+          "after": "6daa9bc7fbc129d5d77fa0e1d065e9627b63681c0bab8db849847902a65bbc3b",
+          "native": "GreenCoast/Media/Texture/Image/Cliff2_N.dds"
+        },
+        "TM DATA Cliff2_M.dds": {
+          "before": "e46c60225c17f98ac3c372242b6072b1d8679aa16ce3fe9c1d0e5f69915737ff",
+          "after": "23d802a5ff37d696a7af4f341e27c677c0f4c5be91831a1ddb3a57d704fe0f3f",
+          "native": "GreenCoast/Media/Texture/Image/Cliff2_M.dds"
+        }
+      }
+    },
+    {
+      "name": "TM_GreenCoast_Cliff3_asset",
+      "sources": {
+        "Cliff3_D.dds": {
+          "before": "8e973f35ed3c91a0638f19c006213c22a4e045cb893ec3715bb11ec6885da07b",
+          "after": "c1fc2c0196e2bafd10ad602f6bf2d789f21090f560800d05c5704b00c885279b",
+          "native": "GreenCoast/Media/Texture/Image/Cliff3_D.dds"
+        },
+        "Cliff3_R.dds": {
+          "before": "aa9054a189a627d6edb6d86f8bc4bcdd7e4c72b935fc7bc20fc1b848693454ae",
+          "after": "4d736738d9085d2c65be432420ae258f636ebb8619cdce49f53e9e79ecfb4dd1",
+          "native": "GreenCoast/Media/Texture/Image/Cliff3_R.dds"
+        },
+        "Cliff3_N.dds": {
+          "before": "f5cb2b7ebdb81f2a1a29387160a6e5a8382e517deb4c253580ff8786531ed9f8",
+          "after": "952da6830ab14c8ab74b836e715a7920fc3d6a8b61e27bde5bc38287e578705a",
+          "native": "GreenCoast/Media/Texture/Image/Cliff3_N.dds"
+        },
+        "TM DATA Cliff3_M.dds": {
+          "before": "fc00042a5b0fa08079264d07df0a0560ad0368d09a4dab1512e4facc0df7e748",
+          "after": "c085c9939b3bf6134fd9497bbbcbfd2a35d12320fec45bb2c665e075a1ec8ff4",
+          "native": "GreenCoast/Media/Texture/Image/Cliff3_M.dds"
+        }
+      }
+    },
+    {
+      "name": "TM_GreenCoast_Cliff_asset",
+      "sources": {
+        "Cliff_D.dds": {
+          "before": "3506a7eb400e1a4086f81d6bcd31be56713ce59405581b42b22343231c59e59d",
+          "after": "da756b3b736f668dd9348159f80663c86f721a8fc1d9be70165690c43cbf9009",
+          "native": "GreenCoast/Media/Texture/Image/Cliff_D.dds"
+        },
+        "Cliff_R.dds": {
+          "before": "a09ea1183104cbb8834deeee95209b9c4e1f053a7f9c4f78622baff030086177",
+          "after": "81e57f61fc072b5613f1f524f9e7391ca365d6629692da3806e620a0b17c1df0",
+          "native": "GreenCoast/Media/Texture/Image/Cliff_R.dds"
+        },
+        "Cliff_N.dds": {
+          "before": "321f941408d35a94976652b740b6cc71fcda9c6910adf610c2b2c26d9fff073a",
+          "after": "3f1bf5a85c4398fbfa23a5fbec1af6cfac4e2409d76c3a3bda9b506dcd4fbe3b",
+          "native": "GreenCoast/Media/Texture/Image/Cliff_N.dds"
+        },
+        "TM DATA Cliff_M.dds": {
+          "before": "20fa30c1a7e518810519eeb4140fbe254cd4b6aeb29036598a64f42bca588ba2",
+          "after": "d5ceb75a12c671b4878f6c8e9776aecdf72a73e471e03942cbd7c05f6da1084e",
+          "native": "GreenCoast/Media/Texture/Image/Cliff_M.dds"
+        }
+      }
+    }
+  ],
+  "image_audit": {
+    "native_files_hashed": 1062,
+    "packed_variants_compared": 1017,
+    "exact_matches": 959,
+    "refreshed_variants": 25,
+    "retained_full_resolution_comparisons": [
+      {
+        "name": "beach_d.dds",
+        "hash": "607e63dc6fcfe42ddaf878665910cf8295036c07cbf49fae7b145963ec8f5173",
+        "native": "WhiteShore/Media/Texture/Image/Beach_D.dds",
+        "mean_difference": 0.0,
+        "max_difference": 0,
+        "changed_components": 0,
+        "components": 67108864
+      },
+      {
+        "name": "land_d.dds",
+        "hash": "9a0ecabf61d029963c693372f095d1e0a59fc87083e8c818f058ef2e5cc88033",
+        "native": "WhiteShore/Media/Texture/Image/Land_D.dds",
+        "mean_difference": 3.133714199066162e-05,
+        "max_difference": 9,
+        "changed_components": 672,
+        "components": 67108864
+      },
+      {
+        "name": "land_r.dds",
+        "hash": "46b6d451ab14938595101496549d80059fc1087249d5146df10acd6f9fb2bb6b",
+        "native": "WhiteShore/Media/Texture/Image/Land_R.dds",
+        "mean_difference": 0.0,
+        "max_difference": 0,
+        "changed_components": 0,
+        "components": 67108864
+      },
+      {
+        "name": "watershore_d.dds",
+        "hash": "f49d599cd3a5ea72851d0956e527a33393a7b51ab352f2e6b4acb3a704b1de48",
+        "native": "WhiteShore/Media/Texture/Image/WaterShore_D.dds",
+        "mean_difference": 0.0004486590623855591,
+        "max_difference": 8,
+        "changed_components": 16584,
+        "components": 67108864
+      },
+      {
+        "name": "decohillice2_d.dds",
+        "hash": "c25bf537bb67f7aa1dd2f6a5bae8901c3b626f8b7460c550666240ab98d01789",
+        "native": "Stadium/Media/Texture/Image/DecoHillIce2_D.dds",
+        "mean_difference": 0.0,
+        "max_difference": 0,
+        "changed_components": 0,
+        "components": 67108864
+      },
+      {
+        "name": "structureinworld_d.dds",
+        "hash": "a04a2ce55168f72abc48983af1c55a83bf098fc5dd9854655c36d5c191f67f4d",
+        "native": "Stadium/Media/Texture/Image/StructureInWorld_D.dds",
+        "mean_difference": 0.0,
+        "max_difference": 0,
+        "changed_components": 0,
+        "components": 16777216
+      },
+      {
+        "name": "grass_x2.dds",
+        "hash": "4225d4c7795cdc8e45313b9faa07d52ec992a01b011edad57b72dc7739a6d818",
+        "native": "GreenCoast/Media/Texture/Image/Grass_X2.dds",
+        "mean_difference": 5.766749382019043e-06,
+        "max_difference": 8,
+        "changed_components": 174,
+        "components": 67108864
+      },
+      {
+        "name": "decohill2_d.dds",
+        "hash": "f2245c1e7207c6c3f528f5cc7aba4760570bc15b38241c904da43c6a4c58ab1b",
+        "native": "Stadium/Media/Texture/Image/DecoHill2_D.dds",
+        "mean_difference": 7.525086402893066e-06,
+        "max_difference": 8,
+        "changed_components": 206,
+        "components": 67108864
+      },
+      {
+        "name": "trackwallpxzinworld_d.dds",
+        "hash": "febcf380d9a2d2fbe7fe9b1cc40afff431da67c3b7787bbcd7ec37600764e229",
+        "native": "Stadium/Media/Texture/Image/TrackWallPxzInWorld_D.dds",
+        "mean_difference": 1.9222497940063477e-06,
+        "max_difference": 9,
+        "changed_components": 46,
+        "components": 67108864
+      },
+      {
+        "name": "warprace16x9_pz3.dds",
+        "hash": "b487f8f15868d31602698a1e32274cb357b0b8a024eb8dad49aa7b96a61c128b",
+        "native": "Stadium256/Media/Texture/Image/WarpRace16x9_pz3.dds",
+        "mean_difference": 0.0,
+        "max_difference": 0,
+        "changed_components": 0,
+        "components": 2359296
+      },
+      {
+        "name": "decohilldirt2_d.dds",
+        "hash": "a22133c5116149394a0299d561ef4a02ec7c44585357be1807d46a9f72ce79d2",
+        "native": "Stadium/Media/Texture/Image/DecoHillDirt2_D.dds",
+        "mean_difference": 1.8984079360961914e-05,
+        "max_difference": 9,
+        "changed_components": 501,
+        "components": 67108864
+      },
+      {
+        "name": "rivershore_d.dds",
+        "hash": "955a101bc9e111846102eaa56da697eaa10e8ff90c8e1de08366283483ed5533",
+        "native": "RedIsland/Media/Texture/Image/RiverShore_D.dds",
+        "mean_difference": 0.0,
+        "max_difference": 0,
+        "changed_components": 0,
+        "components": 67108864
+      },
+      {
+        "name": "trackbordersinworld_d.dds",
+        "hash": "4bb22b33e805aed3278772690261ea964b3221319884350e64cd175b801ece37",
+        "native": "Stadium/Media/Texture/Image/TrackBordersInWorld_D.dds",
+        "mean_difference": 0.0,
+        "max_difference": 0,
+        "changed_components": 0,
+        "components": 16777216
+      },
+      {
+        "name": "custommetal_d.dds",
+        "hash": "052406abb1de989fc4c2a763fef7b49eee1b7d31ab08dc92c36b5e00bcbe7ac4",
+        "native": "Stadium/Media/Texture_BlockCustom/Image/CustomMetal_D.dds",
+        "mean_difference": 0.0001246929168701172,
+        "max_difference": 6,
+        "changed_components": 191,
+        "components": 4194304
+      },
+      {
+        "name": "custommetalpainted_d.dds",
+        "hash": "90da050b1f402d0eeab2228d8dddf47c2b0e7131685077051aa31ed6c09a4776",
+        "native": "Stadium/Media/Texture_BlockCustom/Image/CustomMetalPainted_D.dds",
+        "mean_difference": 9.059906005859375e-06,
+        "max_difference": 5,
+        "changed_components": 24,
+        "components": 4194304
+      },
+      {
+        "name": "customice_d.dds",
+        "hash": "0c4d92e096aaa3647b27bbc83898788fc1fb2ccc3fa6af387db40d3995b8d0f3",
+        "native": "Stadium/Media/Texture_BlockCustom/Image/CustomIce_D.dds",
+        "mean_difference": 0.00028228759765625,
+        "max_difference": 3,
+        "changed_components": 913,
+        "components": 4194304
+      },
+      {
+        "name": "customplasticshiny_d.dds",
+        "hash": "3d182ff6f57e4e8a2577d718ddde25ed0e9d559c463fc489452a3ea294cd301d",
+        "native": "Stadium/Media/Texture_BlockCustom/Image/CustomPlasticShiny_D.dds",
+        "mean_difference": 0.0,
+        "max_difference": 0,
+        "changed_components": 0,
+        "components": 4194304
+      },
+      {
+        "name": "customdirt_d.dds",
+        "hash": "a82cc4cbcc8fd8821931f3d15567717afaedf6558a5a617038df2318a066dacd",
+        "native": "Stadium/Media/Texture_BlockCustom/Image/CustomDirt_D.dds",
+        "mean_difference": 0.0004711151123046875,
+        "max_difference": 8,
+        "changed_components": 615,
+        "components": 4194304
+      },
+      {
+        "name": "customconcrete_d.dds",
+        "hash": "e61efe2e99a84b57a619ebc677306cdd885384b76e90a9bd240378f95e023ba4",
+        "native": "Stadium/Media/Texture_BlockCustom/Image/CustomConcrete_D.dds",
+        "mean_difference": 0.0,
+        "max_difference": 0,
+        "changed_components": 0,
+        "components": 4194304
+      },
+      {
+        "name": "customconcrete_x2.dds",
+        "hash": "86a13b3f3881436ea1733e5161a08b1423d822104bbfbcab1ab3ccc66501241b",
+        "native": "Stadium/Media/Texture_BlockCustom/Image/CustomConcrete_X2.dds",
+        "mean_difference": 0.0,
+        "max_difference": 0,
+        "changed_components": 0,
+        "components": 16777216
+      },
+      {
+        "name": "itemflag_d.dds",
+        "hash": "4f0ce7a29735def4c022598fbf5b7b437d24c17e572459415656cc04255d101c",
+        "native": "Stadium/Media/Texture/Image/ItemFlag_D.dds",
+        "mean_difference": 0.0,
+        "max_difference": 0,
+        "changed_components": 0,
+        "components": 655360
+      },
+      {
+        "name": "trackwallclipsinworld_d.dds",
+        "hash": "729afe0b76402a76a7d695e943d3e01ca8a14d565aa9e8c71a76404f6e3c0f92",
+        "native": "Stadium/Media/Texture/Image/TrackWallClipsInWorld_D.dds",
+        "mean_difference": 0.0,
+        "max_difference": 0,
+        "changed_components": 0,
+        "components": 67108864
+      },
+      {
+        "name": "customroughwood_d.dds",
+        "hash": "b544d3f7ba41249a0e9fc2bbe48b425b148b30fab733e54feab70d7835f81185",
+        "native": "Stadium/Media/Texture_BlockCustom/Image/CustomRoughWood_D.dds",
+        "mean_difference": 0.0,
+        "max_difference": 0,
+        "changed_components": 0,
+        "components": 4194304
+      },
+      {
+        "name": "custombricks_d.dds",
+        "hash": "f94d6f2fb949ddb4301d82976f3ab25450bdc821bdd1720de820dea2de982df9",
+        "native": "Stadium/Media/Texture_BlockCustom/Image/CustomBricks_D.dds",
+        "mean_difference": 0.0005030632019042969,
+        "max_difference": 8,
+        "changed_components": 476,
+        "components": 4194304
+      },
+      {
+        "name": "structuretruss_d.dds",
+        "hash": "81370b38ab1af353563ba685eb1965dd6bdf165415a2a5b0e36b044a7cd806b7",
+        "native": "Stadium/Media/Texture/Image/StructureTruss_D.dds",
+        "mean_difference": 0.0,
+        "max_difference": 0,
+        "changed_components": 0,
+        "components": 16777216
+      },
+      {
+        "name": "customrockpxz_d.dds",
+        "hash": "286b51ef1e14cd21aa8a139feaf0c82d152f767a3f4ca6ae23f88615e5efcf9c",
+        "native": "Stadium/Media/Texture_BlockCustom/Image/CustomRockPxz_D.dds",
+        "mean_difference": 0.0,
+        "max_difference": 0,
+        "changed_components": 0,
+        "components": 4194304
+      },
+      {
+        "name": "customrockpy_x2.dds",
+        "hash": "ef387dbaffb8273cac7536f3e5f1358b25bcd64e952b044e0ebe134cae2f026e",
+        "native": "Stadium/Media/Texture_BlockCustom/Image/CustomRockPy_X2.dds",
+        "mean_difference": 0.0,
+        "max_difference": 0,
+        "changed_components": 0,
+        "components": 16777216
+      },
+      {
+        "name": "customrock_d.dds",
+        "hash": "965d27a3af25e01890609e8455b2139168ea556e3f5ad75f2f3b03046f95e59c",
+        "native": "Stadium/Media/Texture_BlockCustom/Image/CustomRock_D.dds",
+        "mean_difference": 0.0,
+        "max_difference": 0,
+        "changed_components": 0,
+        "components": 4194304
+      },
+      {
+        "name": "customsnow_d.dds",
+        "hash": "bb749be9d39ebec2dfea2b93f792697580d4e7f820e2eba0c8a619bbf3f4097d",
+        "native": "Stadium/Media/Texture_BlockCustom/Image/CustomSnow_D.dds",
+        "mean_difference": 0.0,
+        "max_difference": 0,
+        "changed_components": 0,
+        "components": 4194304
+      },
+      {
+        "name": "customsnow_x2.dds",
+        "hash": "cc051bd93c649fb29bba84a33c52d74010806fb19f4dd44ff8a5c6d336d11d08",
+        "native": "Stadium/Media/Texture_BlockCustom/Image/CustomSnow_X2.dds",
+        "mean_difference": 0.0,
+        "max_difference": 0,
+        "changed_components": 0,
+        "components": 16777216
+      },
+      {
+        "name": "customsand_d.dds",
+        "hash": "2f208d21ad9232ab954907ab788797c7156ebea21f41fd86b5551f6b04287545",
+        "native": "Stadium/Media/Texture_BlockCustom/Image/CustomSand_D.dds",
+        "mean_difference": 0.00019741058349609375,
+        "max_difference": 4,
+        "changed_components": 582,
+        "components": 4194304
+      }
+    ],
+    "alias_WarpRace155": "Stadium256/Media/Texture/Image/WarpRace155B.dds",
+    "unused_preview_alias_retained": "WarpRace16x9C.dds"
+  }
 }
