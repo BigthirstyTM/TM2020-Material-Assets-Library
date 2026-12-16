@@ -27869,6 +27869,393 @@
       "export_link": "WhiteShore_TrackWallInWorld",
       "binding": "native",
       "model": null
+    },
+    "mat-3ef81cbae0c23185f4b640f1": {
+      "name": "TM_BlueBay_RoadVistaToDeco_asset",
+      "id": "mat-3ef81cbae0c23185f4b640f1",
+      "native_link": "BlueBay/Media/Modifier/StadiumOnTerrain/RoadVistaToDeco",
+      "export_link": "BlueBay_RoadVistaToDeco",
+      "binding": "native",
+      "model": null,
+      "two_sided": false,
+      "state": "one_sided",
+      "shaders": [
+        "Techno3/Media/Shader/Tech3 Block DefReadP1 LM1_TgtPyPxz.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 DeferredWrite PyPxzTNorm_PyX2Hx2.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 PeelDiff PyPxzTDiff_PyX2Hx2.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx"
+      ],
+      "chain": [
+        {
+          "path": "BlueBay/Media/Modifier/StadiumOnTerrain/RoadVistaToDeco.Material.Gbx",
+          "sha256": "2fc873988b611d50a578b4ece81bdfbcc67a05c22dbc501df48d64041aba4718"
+        },
+        {
+          "path": "Techno3/Media/Material/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Material.gbx",
+          "sha256": "80d26f98f560641be7c4c7999b6f3313d8d1cd52f2a5a9e8b13ae58e9c6f1ea7"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx",
+          "sha256": "fe2eb833a59cc5dca396ce359db877c3020c75927d010a45dae78c321dcac57e"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 PeelDiff PyPxzTDiff_PyX2Hx2.Shader.Gbx",
+          "sha256": "3f56b74e5fd553f96e9a40667fcbac99e84ad0e3e387bea9ab5663758be5de3b"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 DeferredWrite PyPxzTNorm_PyX2Hx2.Shader.Gbx",
+          "sha256": "58d300ab081ef0ea7abe78af402370c2994da6b17a731ba06d0236319c5a2a1f"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 Block DefReadP1 LM1_TgtPyPxz.Shader.Gbx",
+          "sha256": "c1cf3d6cd889f4d06a037bc7b3e418143b3c22649c61400ebc503a8dbb0718df"
+        }
+      ],
+      "missing_refs": []
+    },
+    "mat-67ff8e24ce9ea363ffc1f503": {
+      "name": "TM_GreenCoast_CliffEndsPxz_asset",
+      "id": "mat-67ff8e24ce9ea363ffc1f503",
+      "native_link": "GreenCoast/Media/Material/CliffEndsPxz",
+      "export_link": "GreenCoast_CliffEndsPxz",
+      "binding": "native",
+      "model": null,
+      "two_sided": false,
+      "state": "one_sided",
+      "shaders": [
+        "Techno3/Media/Shader/Tech3 Block DefReadP1 LM0_TgtPyPxz_ids.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 Block PyPxz_Ids_DefWrite.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 Block PyPxz_Ids_PeelDiff.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx"
+      ],
+      "chain": [
+        {
+          "path": "GreenCoast/Media/Material/CliffEndsPxz.Material.Gbx",
+          "sha256": "cbd6dae291733571a20f169ead35da5d8a12a9e08835d0337889cf0facf11f5c"
+        },
+        {
+          "path": "Techno3/Media/Material/Tech3 Block PyPxz_Ids.Material.gbx",
+          "sha256": "27fc964f6ef7900ae287112616fd56303e8ec7b9c5421b9b4cf135e6ac33c1e0"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx",
+          "sha256": "3e68bba8726aa1e6496a67e8e4624eade31f4137774416d8e8cc12d7d0d2ff03"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 Block PyPxz_Ids_PeelDiff.Shader.Gbx",
+          "sha256": "63dfc99488350db515c1d2c7db2e111806cd198410117cbf1ce3e9616a7a30ef"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 Block PyPxz_Ids_DefWrite.Shader.Gbx",
+          "sha256": "4c411b4410b019d16b31353babbe7e2722c229bb9c321aa2707f4878d234aa64"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 Block DefReadP1 LM0_TgtPyPxz_ids.Shader.Gbx",
+          "sha256": "8919745cb39901fe670eb95a557cf50a79e34f9d8df49aeaccb1278eccd1d916"
+        }
+      ],
+      "missing_refs": []
+    },
+    "mat-42428297ae12a0190de4cdaa": {
+      "name": "TM_GreenCoast_GrassHill_asset",
+      "id": "mat-42428297ae12a0190de4cdaa",
+      "native_link": "GreenCoast/Media/Material/GrassHill",
+      "export_link": "GreenCoast_GrassHill",
+      "binding": "native",
+      "model": null,
+      "two_sided": false,
+      "state": "one_sided",
+      "shaders": [
+        "Techno3/Media/Shader/Tech3 Block DefReadP1 LM0_TgtPyPxz_ids.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 Block PyPxz_Ids_DefWrite.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 Block PyPxz_Ids_PeelDiff.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx"
+      ],
+      "chain": [
+        {
+          "path": "GreenCoast/Media/Material/GrassHill.Material.Gbx",
+          "sha256": "5f433ae1091457f1c77cd9c37ff66210b664a2e7338b979d7c35d6555560900e"
+        },
+        {
+          "path": "Techno3/Media/Material/Tech3 Block PyPxz_Ids.Material.gbx",
+          "sha256": "27fc964f6ef7900ae287112616fd56303e8ec7b9c5421b9b4cf135e6ac33c1e0"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx",
+          "sha256": "3e68bba8726aa1e6496a67e8e4624eade31f4137774416d8e8cc12d7d0d2ff03"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 Block PyPxz_Ids_PeelDiff.Shader.Gbx",
+          "sha256": "63dfc99488350db515c1d2c7db2e111806cd198410117cbf1ce3e9616a7a30ef"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 Block PyPxz_Ids_DefWrite.Shader.Gbx",
+          "sha256": "4c411b4410b019d16b31353babbe7e2722c229bb9c321aa2707f4878d234aa64"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 Block DefReadP1 LM0_TgtPyPxz_ids.Shader.Gbx",
+          "sha256": "8919745cb39901fe670eb95a557cf50a79e34f9d8df49aeaccb1278eccd1d916"
+        }
+      ],
+      "missing_refs": []
+    },
+    "mat-86e42cc5be24334b0cb5dc8a": {
+      "name": "TM_GreenCoast_RoadVistaToDeco_asset",
+      "id": "mat-86e42cc5be24334b0cb5dc8a",
+      "native_link": "GreenCoast/Media/Modifier/StadiumOnTerrain/RoadVistaToDeco",
+      "export_link": "GreenCoast_RoadVistaToDeco",
+      "binding": "native",
+      "model": null,
+      "two_sided": false,
+      "state": "one_sided",
+      "shaders": [
+        "Techno3/Media/Shader/Tech3 Block DefReadP1 LM1_TgtPyPxz.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 DeferredWrite PyPxzTNorm_PyX2Hx2.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 PeelDiff PyPxzTDiff_PyX2Hx2.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx"
+      ],
+      "chain": [
+        {
+          "path": "GreenCoast/Media/Modifier/StadiumOnTerrain/RoadVistaToDeco.Material.Gbx",
+          "sha256": "f8427f76589abe56dc99e62d5eb047a379fe7c7ded00ca84ce21bdd8e9763344"
+        },
+        {
+          "path": "Techno3/Media/Material/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Material.gbx",
+          "sha256": "80d26f98f560641be7c4c7999b6f3313d8d1cd52f2a5a9e8b13ae58e9c6f1ea7"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx",
+          "sha256": "fe2eb833a59cc5dca396ce359db877c3020c75927d010a45dae78c321dcac57e"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 PeelDiff PyPxzTDiff_PyX2Hx2.Shader.Gbx",
+          "sha256": "3f56b74e5fd553f96e9a40667fcbac99e84ad0e3e387bea9ab5663758be5de3b"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 DeferredWrite PyPxzTNorm_PyX2Hx2.Shader.Gbx",
+          "sha256": "58d300ab081ef0ea7abe78af402370c2994da6b17a731ba06d0236319c5a2a1f"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 Block DefReadP1 LM1_TgtPyPxz.Shader.Gbx",
+          "sha256": "c1cf3d6cd889f4d06a037bc7b3e418143b3c22649c61400ebc503a8dbb0718df"
+        }
+      ],
+      "missing_refs": []
+    },
+    "mat-c782ba2303859b9c5d3835b0": {
+      "name": "TM_RedIsland_RoadVistaToDeco_asset",
+      "id": "mat-c782ba2303859b9c5d3835b0",
+      "native_link": "RedIsland/Media/Modifier/StadiumOnTerrain/RoadVistaToDeco",
+      "export_link": "RedIsland_RoadVistaToDeco",
+      "binding": "native",
+      "model": null,
+      "two_sided": false,
+      "state": "one_sided",
+      "shaders": [
+        "Techno3/Media/Shader/Tech3 Block DefReadP1 LM1_TgtPyPxz.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 DeferredWrite PyPxzTNorm_PyX2Hx2.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 PeelDiff PyPxzTDiff_PyX2Hx2.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx"
+      ],
+      "chain": [
+        {
+          "path": "RedIsland/Media/Modifier/StadiumOnTerrain/RoadVistaToDeco.Material.Gbx",
+          "sha256": "0b70ef24bc6516b55b7f19ea0a45cd89ad6dda643241dfc9f4aeca9aac1c5303"
+        },
+        {
+          "path": "Techno3/Media/Material/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Material.gbx",
+          "sha256": "80d26f98f560641be7c4c7999b6f3313d8d1cd52f2a5a9e8b13ae58e9c6f1ea7"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx",
+          "sha256": "fe2eb833a59cc5dca396ce359db877c3020c75927d010a45dae78c321dcac57e"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 PeelDiff PyPxzTDiff_PyX2Hx2.Shader.Gbx",
+          "sha256": "3f56b74e5fd553f96e9a40667fcbac99e84ad0e3e387bea9ab5663758be5de3b"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 DeferredWrite PyPxzTNorm_PyX2Hx2.Shader.Gbx",
+          "sha256": "58d300ab081ef0ea7abe78af402370c2994da6b17a731ba06d0236319c5a2a1f"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 Block DefReadP1 LM1_TgtPyPxz.Shader.Gbx",
+          "sha256": "c1cf3d6cd889f4d06a037bc7b3e418143b3c22649c61400ebc503a8dbb0718df"
+        }
+      ],
+      "missing_refs": []
+    },
+    "mat-b09c639f4b3ad0809d9db767": {
+      "name": "TM_RoadVista_asset",
+      "id": "mat-b09c639f4b3ad0809d9db767",
+      "native_link": "Stadium/Media/Material/RoadVista",
+      "export_link": "RoadVista",
+      "binding": "native",
+      "model": null,
+      "two_sided": false,
+      "state": "one_sided",
+      "shaders": [
+        "Techno3/Media/Shader/Tech3 Block DefReadP1 LM1_TgtPyPxz.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 DeferredWrite PyPxzTNorm_PyX2Hx2.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 PeelDiff PyPxzTDiff_PyX2Hx2.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx"
+      ],
+      "chain": [
+        {
+          "path": "Stadium/Media/Material/RoadVista.Material.Gbx",
+          "sha256": "f4952a7b965c9937a8b3e580a0b7f3b0de984109c7607ebe6a9e971ce01a0462"
+        },
+        {
+          "path": "Techno3/Media/Material/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Material.gbx",
+          "sha256": "80d26f98f560641be7c4c7999b6f3313d8d1cd52f2a5a9e8b13ae58e9c6f1ea7"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx",
+          "sha256": "fe2eb833a59cc5dca396ce359db877c3020c75927d010a45dae78c321dcac57e"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 PeelDiff PyPxzTDiff_PyX2Hx2.Shader.Gbx",
+          "sha256": "3f56b74e5fd553f96e9a40667fcbac99e84ad0e3e387bea9ab5663758be5de3b"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 DeferredWrite PyPxzTNorm_PyX2Hx2.Shader.Gbx",
+          "sha256": "58d300ab081ef0ea7abe78af402370c2994da6b17a731ba06d0236319c5a2a1f"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 Block DefReadP1 LM1_TgtPyPxz.Shader.Gbx",
+          "sha256": "c1cf3d6cd889f4d06a037bc7b3e418143b3c22649c61400ebc503a8dbb0718df"
+        }
+      ],
+      "missing_refs": []
+    },
+    "mat-dbad6b52ed7bce160573180a": {
+      "name": "TM_RoadVistaToDeco_asset",
+      "id": "mat-dbad6b52ed7bce160573180a",
+      "native_link": "Stadium/Media/Material/RoadVistaToDeco",
+      "export_link": "RoadVistaToDeco",
+      "binding": "native",
+      "model": null,
+      "two_sided": false,
+      "state": "one_sided",
+      "shaders": [
+        "Techno3/Media/Shader/Tech3 Block DefReadP1 LM1_TgtPyPxz.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 DeferredWrite PyPxzTNorm_PyX2Hx2.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 PeelDiff PyPxzTDiff_PyX2Hx2.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx"
+      ],
+      "chain": [
+        {
+          "path": "Stadium/Media/Material/RoadVistaToDeco.Material.Gbx",
+          "sha256": "de385ccc7e9de125068fbc5bc9e2d7f160e6b770d8aaec9538f1a0b004ca93e4"
+        },
+        {
+          "path": "Techno3/Media/Material/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Material.gbx",
+          "sha256": "80d26f98f560641be7c4c7999b6f3313d8d1cd52f2a5a9e8b13ae58e9c6f1ea7"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx",
+          "sha256": "fe2eb833a59cc5dca396ce359db877c3020c75927d010a45dae78c321dcac57e"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 PeelDiff PyPxzTDiff_PyX2Hx2.Shader.Gbx",
+          "sha256": "3f56b74e5fd553f96e9a40667fcbac99e84ad0e3e387bea9ab5663758be5de3b"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 DeferredWrite PyPxzTNorm_PyX2Hx2.Shader.Gbx",
+          "sha256": "58d300ab081ef0ea7abe78af402370c2994da6b17a731ba06d0236319c5a2a1f"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 Block DefReadP1 LM1_TgtPyPxz.Shader.Gbx",
+          "sha256": "c1cf3d6cd889f4d06a037bc7b3e418143b3c22649c61400ebc503a8dbb0718df"
+        }
+      ],
+      "missing_refs": []
+    },
+    "mat-84c29999dcb253a68d945ead": {
+      "name": "TM_TrackWallNoSkin_asset",
+      "id": "mat-84c29999dcb253a68d945ead",
+      "native_link": "Stadium/Media/Material/TrackWallNoSkin",
+      "export_link": "TrackWallNoSkin",
+      "binding": "native",
+      "model": null,
+      "two_sided": false,
+      "state": "one_sided",
+      "shaders": [
+        "Techno3/Media/Shader/Tech3 Block DefReadP1 LM1_TgtPyPxz.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 DeferredWrite PyPxzTNorm_PyX2Hx2.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 PeelDiff PyPxzTDiff_PyX2Hx2.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx"
+      ],
+      "chain": [
+        {
+          "path": "Stadium/Media/Material/TrackWallNoSkin.Material.Gbx",
+          "sha256": "bccee8f75f228e6606aa334a632eb5fa50a0604d53cc639ee3e9be936fdf89af"
+        },
+        {
+          "path": "Techno3/Media/Material/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Material.gbx",
+          "sha256": "80d26f98f560641be7c4c7999b6f3313d8d1cd52f2a5a9e8b13ae58e9c6f1ea7"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx",
+          "sha256": "fe2eb833a59cc5dca396ce359db877c3020c75927d010a45dae78c321dcac57e"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 PeelDiff PyPxzTDiff_PyX2Hx2.Shader.Gbx",
+          "sha256": "3f56b74e5fd553f96e9a40667fcbac99e84ad0e3e387bea9ab5663758be5de3b"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 DeferredWrite PyPxzTNorm_PyX2Hx2.Shader.Gbx",
+          "sha256": "58d300ab081ef0ea7abe78af402370c2994da6b17a731ba06d0236319c5a2a1f"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 Block DefReadP1 LM1_TgtPyPxz.Shader.Gbx",
+          "sha256": "c1cf3d6cd889f4d06a037bc7b3e418143b3c22649c61400ebc503a8dbb0718df"
+        }
+      ],
+      "missing_refs": []
+    },
+    "mat-d28fdd3d462a373bf3740239": {
+      "name": "TM_WhiteShore_RoadVistaToDeco_asset",
+      "id": "mat-d28fdd3d462a373bf3740239",
+      "native_link": "WhiteShore/Media/Modifier/StadiumOnTerrain/RoadVistaToDeco",
+      "export_link": "WhiteShore_RoadVistaToDeco",
+      "binding": "native",
+      "model": null,
+      "two_sided": false,
+      "state": "one_sided",
+      "shaders": [
+        "Techno3/Media/Shader/Tech3 Block DefReadP1 LM1_TgtPyPxz.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 DeferredWrite PyPxzTNorm_PyX2Hx2.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 PeelDiff PyPxzTDiff_PyX2Hx2.Shader.Gbx",
+        "Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx"
+      ],
+      "chain": [
+        {
+          "path": "WhiteShore/Media/Modifier/StadiumOnTerrain/RoadVistaToDeco.Material.Gbx",
+          "sha256": "565559cc732fe7b953f07397f935e04393f74f940377568fa3dc9336355e296c"
+        },
+        {
+          "path": "Techno3/Media/Material/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Material.gbx",
+          "sha256": "80d26f98f560641be7c4c7999b6f3313d8d1cd52f2a5a9e8b13ae58e9c6f1ea7"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx",
+          "sha256": "fe2eb833a59cc5dca396ce359db877c3020c75927d010a45dae78c321dcac57e"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 PeelDiff PyPxzTDiff_PyX2Hx2.Shader.Gbx",
+          "sha256": "3f56b74e5fd553f96e9a40667fcbac99e84ad0e3e387bea9ab5663758be5de3b"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 DeferredWrite PyPxzTNorm_PyX2Hx2.Shader.Gbx",
+          "sha256": "58d300ab081ef0ea7abe78af402370c2994da6b17a731ba06d0236319c5a2a1f"
+        },
+        {
+          "path": "Techno3/Media/Shader/Tech3 Block DefReadP1 LM1_TgtPyPxz.Shader.Gbx",
+          "sha256": "c1cf3d6cd889f4d06a037bc7b3e418143b3c22649c61400ebc503a8dbb0718df"
+        }
+      ],
+      "missing_refs": []
     }
   },
   "models": {

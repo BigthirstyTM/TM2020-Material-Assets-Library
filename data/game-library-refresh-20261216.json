@@ -1,0 +1,192 @@
+{
+  "version": "1.0.22",
+  "date": "2026-12-16",
+  "materials": 882,
+  "worlds": 20,
+  "added": [
+    {
+      "name": "TM_BlueBay_RoadVistaToDeco_asset",
+      "native": "BlueBay/Media/Modifier/StadiumOnTerrain/RoadVistaToDeco.Material.Gbx",
+      "shader": "Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx",
+      "physics": "Grass",
+      "physics_id": 2,
+      "vertex_alpha": true
+    },
+    {
+      "name": "TM_GreenCoast_CliffEndsPxz_asset",
+      "native": "GreenCoast/Media/Material/CliffEndsPxz.Material.Gbx",
+      "shader": "Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx",
+      "physics": "Rock",
+      "physics_id": 12,
+      "vertex_alpha": false
+    },
+    {
+      "name": "TM_GreenCoast_GrassHill_asset",
+      "native": "GreenCoast/Media/Material/GrassHill.Material.Gbx",
+      "shader": "Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx",
+      "physics": "Rock",
+      "physics_id": 12,
+      "vertex_alpha": false
+    },
+    {
+      "name": "TM_GreenCoast_RoadVistaToDeco_asset",
+      "native": "GreenCoast/Media/Modifier/StadiumOnTerrain/RoadVistaToDeco.Material.Gbx",
+      "shader": "Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx",
+      "physics": "Grass",
+      "physics_id": 2,
+      "vertex_alpha": true
+    },
+    {
+      "name": "TM_RedIsland_RoadVistaToDeco_asset",
+      "native": "RedIsland/Media/Modifier/StadiumOnTerrain/RoadVistaToDeco.Material.Gbx",
+      "shader": "Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx",
+      "physics": "Sand",
+      "physics_id": 5,
+      "vertex_alpha": true
+    },
+    {
+      "name": "TM_RoadVista_asset",
+      "native": "Stadium/Media/Material/RoadVista.Material.Gbx",
+      "shader": "Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx",
+      "physics": "Tarmac",
+      "physics_id": 79,
+      "vertex_alpha": true
+    },
+    {
+      "name": "TM_RoadVistaToDeco_asset",
+      "native": "Stadium/Media/Material/RoadVistaToDeco.Material.Gbx",
+      "shader": "Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx",
+      "physics": "Dirt",
+      "physics_id": 6,
+      "vertex_alpha": true
+    },
+    {
+      "name": "TM_TrackWallNoSkin_asset",
+      "native": "Stadium/Media/Material/TrackWallNoSkin.Material.Gbx",
+      "shader": "Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx",
+      "physics": "Wood",
+      "physics_id": 14,
+      "vertex_alpha": true
+    },
+    {
+      "name": "TM_WhiteShore_RoadVistaToDeco_asset",
+      "native": "WhiteShore/Media/Modifier/StadiumOnTerrain/RoadVistaToDeco.Material.Gbx",
+      "shader": "Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx",
+      "physics": "Snow",
+      "physics_id": 21,
+      "vertex_alpha": true
+    }
+  ],
+  "updated": [
+    {
+      "name": "TM_GreenCoast_Grass_asset",
+      "mean_absolute_pixel_difference": 2.495051066080729
+    },
+    {
+      "name": "TM_GreenCoast_TransitionForestToGrass_asset",
+      "mean_absolute_pixel_difference": 1.2779032389322917
+    },
+    {
+      "name": "TM_GreenCoast_CliffTransition2ToGrass_asset",
+      "mean_absolute_pixel_difference": 1.3998209635416667
+    },
+    {
+      "name": "TM_GreenCoast_LakeShoreToGrass_asset",
+      "mean_absolute_pixel_difference": 0.5289510091145834
+    },
+    {
+      "name": "TM_GreenCoast_CliffTransitionToGrass_asset",
+      "mean_absolute_pixel_difference": 1.7244313557942708
+    }
+  ],
+  "converter": [
+    {
+      "name": "BlueBay_RoadVistaToDeco",
+      "parsed": true,
+      "Link": "BlueBay\\Media\\Modifier\\StadiumOnTerrain\\RoadVistaToDeco",
+      "physics": 2,
+      "uv_sets": 2,
+      "color_values": 24,
+      "lightmap_only_input": false
+    },
+    {
+      "name": "GreenCoast_CliffEndsPxz",
+      "parsed": true,
+      "Link": "GreenCoast\\Media\\Material\\CliffEndsPxz",
+      "physics": 12,
+      "uv_sets": 0,
+      "color_values": 0,
+      "lightmap_only_input": true
+    },
+    {
+      "name": "GreenCoast_GrassHill",
+      "parsed": true,
+      "Link": "GreenCoast\\Media\\Material\\GrassHill",
+      "physics": 12,
+      "uv_sets": 0,
+      "color_values": 0,
+      "lightmap_only_input": true
+    },
+    {
+      "name": "GreenCoast_RoadVistaToDeco",
+      "parsed": true,
+      "Link": "GreenCoast\\Media\\Modifier\\StadiumOnTerrain\\RoadVistaToDeco",
+      "physics": 2,
+      "uv_sets": 2,
+      "color_values": 24,
+      "lightmap_only_input": false
+    },
+    {
+      "name": "RedIsland_RoadVistaToDeco",
+      "parsed": true,
+      "Link": "RedIsland\\Media\\Modifier\\StadiumOnTerrain\\RoadVistaToDeco",
+      "physics": 5,
+      "uv_sets": 2,
+      "color_values": 24,
+      "lightmap_only_input": false
+    },
+    {
+      "name": "RoadVista",
+      "parsed": true,
+      "Link": "Stadium\\Media\\Material\\RoadVista",
+      "physics": 79,
+      "uv_sets": 2,
+      "color_values": 24,
+      "lightmap_only_input": false
+    },
+    {
+      "name": "RoadVistaToDeco",
+      "parsed": true,
+      "Link": "Stadium\\Media\\Material\\RoadVistaToDeco",
+      "physics": 6,
+      "uv_sets": 2,
+      "color_values": 24,
+      "lightmap_only_input": false
+    },
+    {
+      "name": "TrackWallNoSkin",
+      "parsed": true,
+      "Link": "Stadium\\Media\\Material\\TrackWallNoSkin",
+      "physics": 14,
+      "uv_sets": 2,
+      "color_values": 24,
+      "lightmap_only_input": false
+    },
+    {
+      "name": "WhiteShore_RoadVistaToDeco",
+      "parsed": true,
+      "Link": "WhiteShore\\Media\\Modifier\\StadiumOnTerrain\\RoadVistaToDeco",
+      "physics": 21,
+      "uv_sets": 2,
+      "color_values": 24,
+      "lightmap_only_input": false
+    }
+  ],
+  "blender_verification": {
+    "materials": 882,
+    "all_contracts": true,
+    "packed_texture_decode": true
+  },
+  "native_links": 882,
+  "game_runtime_visual_comparison": false
+}

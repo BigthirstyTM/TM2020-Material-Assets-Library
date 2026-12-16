@@ -39557,6 +39557,503 @@
         "Native source and linked test item loaded in Trackmania; user visually confirmed the 53-material fixture. Blender lighting and projection remain preview adapters."
       ],
       "runtime_check": "53 FID preloads + 53 embedded linked item models; user visually confirmed all worked. No driving/physics verdict."
+    },
+    {
+      "id": "mat-3ef81cbae0c23185f4b640f1",
+      "name": "TM_BlueBay_RoadVistaToDeco_asset",
+      "preview_type": "Source texture",
+      "usage": [
+        "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
+        "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md.",
+        "DecoHill overlay weight = native T texture alpha times Color vertex alpha. Materials Toolbox 0.4.28 detects missing Color (native default 1); stored alpha 0 reveals projected terrain. See docs/DECOHILL-ALPHA-REVIEW.md."
+      ],
+      "usage_tags": [
+        "Projection",
+        "Animation"
+      ],
+      "native_link": "BlueBay/Media/Modifier/StadiumOnTerrain/RoadVistaToDeco",
+      "catalog": "Trackmania2020/02 BlueBay/Materials/Terrain",
+      "effective": {
+        "link": "BlueBay_RoadVistaToDeco"
+      },
+      "collision": {
+        "physics": "Grass",
+        "gameplay": "None"
+      },
+      "preview_only": false,
+      "thumbnail_style": "native-layer-panel",
+      "thumbnail_sprite_sources": [
+        {
+          "atlas_source": "BlueBay/Media/Texture/Image/Decals3D_D.dds",
+          "model": "BlueBay/Media/Decal/Grass3D.Decal.Gbx",
+          "dataset": "BlueBay/Media/Texture/Land_D.Texture.gbx",
+          "entry": {
+            "U01": "GrassMed-A",
+            "U02": "Grass",
+            "U03": "64",
+            "U04": "64",
+            "U05": "12",
+            "U06": "33",
+            "U07": "3",
+            "U08": "4",
+            "U09": "0.5",
+            "U10": "0.1",
+            "U11": "1",
+            "U12": "True"
+          }
+        },
+        {
+          "atlas_source": "BlueBay/Media/Texture/Image/Decals3D_D.dds",
+          "model": "BlueBay/Media/Decal/GrassSmall3D.Decal.Gbx",
+          "dataset": "BlueBay/Media/Texture/Land_D.Texture.gbx",
+          "entry": {
+            "U01": "GrassSmall-A",
+            "U02": "GrassSmall",
+            "U03": "64",
+            "U04": "64",
+            "U05": "0",
+            "U06": "37",
+            "U07": "1",
+            "U08": "3",
+            "U09": "0.5",
+            "U10": "0.1",
+            "U11": "1",
+            "U12": "True"
+          }
+        }
+      ],
+      "thumbnail_revision": "2026.12.11-native-decohill-alpha-1",
+      "thumbnail_geometry": "Lit 32 m panel with authored BaseMaterial UV 0..1; native T opacity and projected terrain; effect badges preserved.",
+      "preview_alpha_revision": "2026.12.11-native-decohill-alpha-1",
+      "preview_only_reason": ""
+    },
+    {
+      "id": "mat-67ff8e24ce9ea363ffc1f503",
+      "name": "TM_GreenCoast_CliffEndsPxz_asset",
+      "preview_type": "Source texture",
+      "usage": [
+        "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md.",
+        "Source-reconciled projection preview (2026.11.23-source-reconciliation-1); see SHADER-RECONCILIATION.md for reviewed transforms and remaining renderer limits."
+      ],
+      "usage_tags": [
+        "Projection",
+        "Animation"
+      ],
+      "native_link": "GreenCoast/Media/Material/CliffEndsPxz",
+      "catalog": "Trackmania2020/03 GreenCoast/Materials/Terrain",
+      "effective": {
+        "link": "GreenCoast_CliffEndsPxz"
+      },
+      "collision": {
+        "physics": "Rock",
+        "gameplay": "None"
+      },
+      "preview_only": false,
+      "thumbnail_style": "A",
+      "thumbnail_revision": "2026.11.25-thumbnail-aspect-3",
+      "thumbnail_lighting": "Flat layered color/emission without studio shadows; normal and specular response excluded from icon only.",
+      "thumbnail_aspect": {
+        "ratio": 1.0,
+        "width": 4096,
+        "height": 4096,
+        "image": "TM COLOR Cliff_D.dds",
+        "reason": "recorded source texture"
+      },
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "preview_only_reason": ""
+    },
+    {
+      "id": "mat-42428297ae12a0190de4cdaa",
+      "name": "TM_GreenCoast_GrassHill_asset",
+      "preview_type": "Source texture",
+      "usage": [
+        "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md.",
+        "Source-reconciled projection preview (2026.11.23-source-reconciliation-1); see SHADER-RECONCILIATION.md for reviewed transforms and remaining renderer limits."
+      ],
+      "usage_tags": [
+        "Projection",
+        "Animation"
+      ],
+      "native_link": "GreenCoast/Media/Material/GrassHill",
+      "catalog": "Trackmania2020/03 GreenCoast/Materials/Terrain",
+      "effective": {
+        "link": "GreenCoast_GrassHill"
+      },
+      "collision": {
+        "physics": "Rock",
+        "gameplay": "None"
+      },
+      "preview_only": false,
+      "thumbnail_style": "A",
+      "thumbnail_revision": "2026.11.25-thumbnail-aspect-3",
+      "thumbnail_lighting": "Flat layered color/emission without studio shadows; normal and specular response excluded from icon only.",
+      "thumbnail_aspect": {
+        "ratio": 1.0,
+        "width": 4096,
+        "height": 4096,
+        "image": "TM COLOR Cliff_D.dds",
+        "reason": "recorded source texture"
+      },
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "preview_only_reason": ""
+    },
+    {
+      "id": "mat-86e42cc5be24334b0cb5dc8a",
+      "name": "TM_GreenCoast_RoadVistaToDeco_asset",
+      "preview_type": "Source texture",
+      "usage": [
+        "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
+        "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md.",
+        "DecoHill overlay weight = native T texture alpha times Color vertex alpha. Materials Toolbox 0.4.28 detects missing Color (native default 1); stored alpha 0 reveals projected terrain. See docs/DECOHILL-ALPHA-REVIEW.md."
+      ],
+      "usage_tags": [
+        "Projection",
+        "Animation"
+      ],
+      "native_link": "GreenCoast/Media/Modifier/StadiumOnTerrain/RoadVistaToDeco",
+      "catalog": "Trackmania2020/03 GreenCoast/Materials/Terrain",
+      "effective": {
+        "link": "GreenCoast_RoadVistaToDeco"
+      },
+      "collision": {
+        "physics": "Grass",
+        "gameplay": "None"
+      },
+      "preview_only": false,
+      "thumbnail_style": "native-layer-panel",
+      "thumbnail_sprite_sources": [
+        {
+          "atlas_source": "GreenCoast/Media/Texture Decal/Image/Decals3D_D.dds",
+          "model": "GreenCoast/Media/Decal/Grass3D.Decal.Gbx",
+          "dataset": "GreenCoast/Media/Texture/Grass_D.Texture.gbx",
+          "entry": {
+            "U01": "GrassMed-A",
+            "U02": "Grass",
+            "U03": "64",
+            "U04": "64",
+            "U05": "12",
+            "U06": "33",
+            "U07": "3",
+            "U08": "4",
+            "U09": "0.5",
+            "U10": "0.1",
+            "U11": "1",
+            "U12": "True"
+          }
+        },
+        {
+          "atlas_source": "GreenCoast/Media/Texture Decal/Image/Decals3D_D.dds",
+          "model": "GreenCoast/Media/Decal/GrassSmall3D.Decal.Gbx",
+          "dataset": "GreenCoast/Media/Texture/Grass_D.Texture.gbx",
+          "entry": {
+            "U01": "GrassSmall-A",
+            "U02": "GrassSmall",
+            "U03": "64",
+            "U04": "64",
+            "U05": "0",
+            "U06": "37",
+            "U07": "1",
+            "U08": "3",
+            "U09": "0.5",
+            "U10": "0.1",
+            "U11": "1",
+            "U12": "True"
+          }
+        }
+      ],
+      "thumbnail_revision": "2026.12.11-native-decohill-alpha-1",
+      "thumbnail_geometry": "Lit 32 m panel with authored BaseMaterial UV 0..1; native T opacity and projected terrain; effect badges preserved.",
+      "preview_alpha_revision": "2026.12.11-native-decohill-alpha-1",
+      "preview_only_reason": ""
+    },
+    {
+      "id": "mat-c782ba2303859b9c5d3835b0",
+      "name": "TM_RedIsland_RoadVistaToDeco_asset",
+      "preview_type": "Source texture",
+      "usage": [
+        "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
+        "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md.",
+        "DecoHill overlay weight = native T texture alpha times Color vertex alpha. Materials Toolbox 0.4.28 detects missing Color (native default 1); stored alpha 0 reveals projected terrain. See docs/DECOHILL-ALPHA-REVIEW.md."
+      ],
+      "usage_tags": [
+        "Projection",
+        "Animation"
+      ],
+      "native_link": "RedIsland/Media/Modifier/StadiumOnTerrain/RoadVistaToDeco",
+      "catalog": "Trackmania2020/04 RedIsland/Materials/Terrain",
+      "effective": {
+        "link": "RedIsland_RoadVistaToDeco"
+      },
+      "collision": {
+        "physics": "Sand",
+        "gameplay": "None"
+      },
+      "preview_only": false,
+      "thumbnail_style": "native-layer-panel",
+      "thumbnail_sprite_sources": [
+        {
+          "atlas_source": "RedIsland/Media/Texture Decal/Image/Decals3D_D.dds",
+          "model": "RedIsland/Media/Decal/BushDark3D.Decal.Gbx",
+          "dataset": "RedIsland/Media/Texture/Dirt_D.Texture.gbx",
+          "entry": {
+            "U01": "BushDark_A",
+            "U02": "BushDark",
+            "U03": "32",
+            "U04": "32",
+            "U05": "16",
+            "U06": "12",
+            "U07": "4",
+            "U08": "4",
+            "U09": "0.5",
+            "U10": "0.5",
+            "U11": "1",
+            "U12": "True"
+          }
+        },
+        {
+          "atlas_source": "RedIsland/Media/Texture Decal/Image/Decals3D_D.dds",
+          "model": "RedIsland/Media/Decal/BushMed3D.Decal.Gbx",
+          "dataset": "RedIsland/Media/Texture/Dirt_D.Texture.gbx",
+          "entry": {
+            "U01": "BushMed_A",
+            "U02": "BushMed",
+            "U03": "32",
+            "U04": "32",
+            "U05": "12",
+            "U06": "16",
+            "U07": "4",
+            "U08": "4",
+            "U09": "0.5",
+            "U10": "0.5",
+            "U11": "1",
+            "U12": "True"
+          }
+        }
+      ],
+      "thumbnail_revision": "2026.12.11-native-decohill-alpha-1",
+      "thumbnail_geometry": "Lit 32 m panel with authored BaseMaterial UV 0..1; native T opacity and projected terrain; effect badges preserved.",
+      "preview_alpha_revision": "2026.12.11-native-decohill-alpha-1",
+      "preview_only_reason": ""
+    },
+    {
+      "id": "mat-b09c639f4b3ad0809d9db767",
+      "name": "TM_RoadVista_asset",
+      "preview_type": "Source texture",
+      "usage": [
+        "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
+        "Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview.",
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass.",
+        "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md.",
+        "Native decoration uses BaseMaterial UV. For Color alpha painting, enable Use painted vertex alpha in Deco native layer controls; fallback alpha 1 is the default preview. Export uses the actual vertex data.",
+        "Projected preview uses independent native bitmap transforms and packed side-normal blending in surface-tangent frames. Angular lookup interpolation remains approximate. See PROJECTED-SURFACES.md.",
+        "Native item/block color index uses the material color table; masks determine which parts change. Blender color nodes do not automatically export as a game palette."
+      ],
+      "usage_tags": [
+        "Projection",
+        "Vertex Color",
+        "Animation",
+        "Game colorpicker"
+      ],
+      "native_link": "Stadium/Media/Material/RoadVista",
+      "catalog": "Trackmania2020/01 Stadium/Materials/TECHNICS",
+      "effective": {
+        "link": "RoadVista"
+      },
+      "collision": {
+        "physics": "Tarmac",
+        "gameplay": "None"
+      },
+      "preview_only": false,
+      "thumbnail_style": "A",
+      "thumbnail_revision": "2026.11.25-thumbnail-aspect-3",
+      "thumbnail_lighting": "Flat layered color/emission without studio shadows; normal and specular response excluded from icon only.",
+      "thumbnail_aspect": {
+        "ratio": 4.0,
+        "width": 4096,
+        "height": 1024,
+        "image": "TM COLOR TrackWall_D.dds",
+        "reason": "recorded source texture"
+      },
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "game_colorpicker": {
+        "supported": true,
+        "table_paths": [
+          "Stadium\\Media\\ColorTargetTables\\TrackWall.ColorTable.gbx.json"
+        ],
+        "evidence": "Explicit native CPlugMaterialColorTargetTable reference",
+        "visual_tested": false,
+        "badge": "color_picker"
+      },
+      "preview_only_reason": ""
+    },
+    {
+      "id": "mat-dbad6b52ed7bce160573180a",
+      "name": "TM_RoadVistaToDeco_asset",
+      "preview_type": "Source texture",
+      "usage": [
+        "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
+        "Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview.",
+        "Original requested icon retained; inspect Color vertex alpha and projected layers on the mesh.",
+        "Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass.",
+        "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md.",
+        "Projected preview uses independent native bitmap transforms and packed side-normal blending in surface-tangent frames. Angular lookup interpolation remains approximate. See PROJECTED-SURFACES.md.",
+        "DecoHill overlay weight = native T texture alpha times Color vertex alpha. Materials Toolbox 0.4.28 detects missing Color (native default 1); stored alpha 0 reveals projected terrain. See docs/DECOHILL-ALPHA-REVIEW.md."
+      ],
+      "usage_tags": [
+        "Projection",
+        "Vertex Color",
+        "Animation"
+      ],
+      "native_link": "Stadium/Media/Material/RoadVistaToDeco",
+      "catalog": "Trackmania2020/01 Stadium/Materials/DECO",
+      "effective": {
+        "link": "RoadVistaToDeco"
+      },
+      "collision": {
+        "physics": "Dirt",
+        "gameplay": "None"
+      },
+      "preview_only": false,
+      "thumbnail_style": "native-layer-panel",
+      "thumbnail_revision": "2026.12.11-native-decohill-alpha-1",
+      "thumbnail_lighting": "Flat layered color/emission without studio shadows; normal and specular response excluded from icon only.",
+      "thumbnail_aspect": {
+        "ratio": 1.0,
+        "width": 4096,
+        "height": 4096,
+        "image": "TM COLOR DecoHill_D.dds",
+        "reason": "recorded source texture"
+      },
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "thumbnail_geometry": "Lit 32 m panel with authored BaseMaterial UV 0..1; native T opacity and projected terrain; effect badges preserved.",
+      "preview_alpha_revision": "2026.12.11-native-decohill-alpha-1",
+      "preview_only_reason": ""
+    },
+    {
+      "id": "mat-84c29999dcb253a68d945ead",
+      "name": "TM_TrackWallNoSkin_asset",
+      "preview_type": "Source texture",
+      "usage": [
+        "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
+        "Contains a Color attribute input; inspect its connected RGB/alpha branch. Missing attributes can change the preview.",
+        "Use the timeline or manual frame controls; race/game-state inputs are approximated in Blender.",
+        "Historical export readback is inconclusive at a shared vertex declaration parser limit; not an individual runtime pass.",
+        "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md.",
+        "Native decoration uses BaseMaterial UV. For Color alpha painting, enable Use painted vertex alpha in Deco native layer controls; fallback alpha 1 is the default preview. Export uses the actual vertex data.",
+        "Projected preview uses independent native bitmap transforms and packed side-normal blending in surface-tangent frames. Angular lookup interpolation remains approximate. See PROJECTED-SURFACES.md.",
+        "Native item/block color index uses the material color table; masks determine which parts change. Blender color nodes do not automatically export as a game palette."
+      ],
+      "usage_tags": [
+        "Projection",
+        "Vertex Color",
+        "Animation",
+        "Game colorpicker"
+      ],
+      "native_link": "Stadium/Media/Material/TrackWallNoSkin",
+      "catalog": "Trackmania2020/01 Stadium/Materials/TECHNICS",
+      "effective": {
+        "link": "TrackWallNoSkin"
+      },
+      "collision": {
+        "physics": "Wood",
+        "gameplay": "None"
+      },
+      "preview_only": false,
+      "thumbnail_style": "A",
+      "thumbnail_revision": "2026.11.25-thumbnail-aspect-3",
+      "thumbnail_lighting": "Flat layered color/emission without studio shadows; normal and specular response excluded from icon only.",
+      "thumbnail_aspect": {
+        "ratio": 4.0,
+        "width": 4096,
+        "height": 1024,
+        "image": "TM COLOR TrackWall_D.dds",
+        "reason": "recorded source texture"
+      },
+      "thumbnail_layout": "Preserve displayed source/frame proportions; square fills canvas. Clock/animation footers reserve a separate strip.",
+      "game_colorpicker": {
+        "supported": true,
+        "table_paths": [
+          "Stadium\\Media\\ColorTargetTables\\TrackWall.ColorTable.gbx.json"
+        ],
+        "evidence": "Explicit native CPlugMaterialColorTargetTable reference",
+        "visual_tested": false,
+        "badge": "color_picker"
+      },
+      "preview_only_reason": ""
+    },
+    {
+      "id": "mat-d28fdd3d462a373bf3740239",
+      "name": "TM_WhiteShore_RoadVistaToDeco_asset",
+      "preview_type": "Source texture",
+      "usage": [
+        "Position/normal-based layers may change with mesh orientation and position; UV edits do not control every layer.",
+        "Separate top/side angular transition controls informed by native ACosSmoothInRange descriptors. See docs/SURFACE-PREVIEWS.md.",
+        "DecoHill overlay weight = native T texture alpha times Color vertex alpha. Materials Toolbox 0.4.28 detects missing Color (native default 1); stored alpha 0 reveals projected terrain. See docs/DECOHILL-ALPHA-REVIEW.md."
+      ],
+      "usage_tags": [
+        "Projection",
+        "Animation"
+      ],
+      "native_link": "WhiteShore/Media/Modifier/StadiumOnTerrain/RoadVistaToDeco",
+      "catalog": "Trackmania2020/05 WhiteShore/Materials/Terrain",
+      "effective": {
+        "link": "WhiteShore_RoadVistaToDeco"
+      },
+      "collision": {
+        "physics": "Snow",
+        "gameplay": "None"
+      },
+      "preview_only": false,
+      "thumbnail_style": "native-layer-panel",
+      "thumbnail_sprite_sources": [
+        {
+          "atlas_source": "WhiteShore/Media/Texture/Image/DecalGrass_D.dds",
+          "model": "WhiteShore/Media/Decal/GrassSolo.Decal.Gbx",
+          "dataset": "WhiteShore/Media/Texture/Land_D.Texture.gbx",
+          "entry": {
+            "U01": "GrassSolo-A",
+            "U02": "GrassSolo",
+            "U03": "32",
+            "U04": "4",
+            "U05": "22",
+            "U06": "0",
+            "U07": "1",
+            "U08": "1",
+            "U09": "0.5",
+            "U10": "0.05",
+            "U11": "1",
+            "U12": "True"
+          }
+        },
+        {
+          "atlas_source": "WhiteShore/Media/Texture/Image/DecalGrass_D.dds",
+          "model": "WhiteShore/Media/Decal/GrassLight.Decal.Gbx",
+          "dataset": "WhiteShore/Media/Texture/Land_D.Texture.gbx",
+          "entry": {
+            "U01": "GrassLight-A",
+            "U02": "GrassLight",
+            "U03": "8",
+            "U04": "4",
+            "U05": "0",
+            "U06": "1",
+            "U07": "1",
+            "U08": "1",
+            "U09": "0.5",
+            "U10": "0.05",
+            "U11": "1",
+            "U12": "True"
+          }
+        }
+      ],
+      "thumbnail_revision": "2026.12.11-native-decohill-alpha-1",
+      "thumbnail_geometry": "Lit 32 m panel with authored BaseMaterial UV 0..1; native T opacity and projected terrain; effect badges preserved.",
+      "preview_alpha_revision": "2026.12.11-native-decohill-alpha-1",
+      "preview_only_reason": ""
     }
   ]
 }

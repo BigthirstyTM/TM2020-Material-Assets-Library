@@ -7837,12 +7837,14 @@
     },
     "TM_GreenCoast_GrassHill_asset": {
       "has_basematerial": false,
-      "has_lightmap": false,
-      "uv_layers": {},
+      "has_lightmap": true,
+      "uv_layers": {
+        "Lightmap": 0
+      },
       "illuminated": false,
       "two_sided": false,
       "evidence": [
-        "Preview-only asset without an export UV declaration"
+        "MaterialLib 1.0.22 and decoded native shader Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx"
       ]
     },
     "TM_GreenCoast_IconCollection_asset": {
@@ -14358,6 +14360,109 @@
       "two_sided": false,
       "evidence": [
         "MaterialLib DUvLayer declarations: WhiteShore_TrackWallInWorld"
+      ]
+    },
+    "TM_BlueBay_RoadVistaToDeco_asset": {
+      "has_basematerial": true,
+      "has_lightmap": true,
+      "uv_layers": {
+        "BaseMaterial": 0,
+        "Lightmap": 1
+      },
+      "illuminated": false,
+      "two_sided": false,
+      "evidence": [
+        "MaterialLib 1.0.22 and decoded native shader Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx"
+      ]
+    },
+    "TM_GreenCoast_CliffEndsPxz_asset": {
+      "has_basematerial": false,
+      "has_lightmap": true,
+      "uv_layers": {
+        "Lightmap": 0
+      },
+      "illuminated": false,
+      "two_sided": false,
+      "evidence": [
+        "MaterialLib 1.0.22 and decoded native shader Techno3/Media/Shader/Tech3 Block PyPxz_Ids.Shader.Gbx"
+      ]
+    },
+    "TM_GreenCoast_RoadVistaToDeco_asset": {
+      "has_basematerial": true,
+      "has_lightmap": true,
+      "uv_layers": {
+        "BaseMaterial": 0,
+        "Lightmap": 1
+      },
+      "illuminated": false,
+      "two_sided": false,
+      "evidence": [
+        "MaterialLib 1.0.22 and decoded native shader Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx"
+      ]
+    },
+    "TM_RedIsland_RoadVistaToDeco_asset": {
+      "has_basematerial": true,
+      "has_lightmap": true,
+      "uv_layers": {
+        "BaseMaterial": 0,
+        "Lightmap": 1
+      },
+      "illuminated": false,
+      "two_sided": false,
+      "evidence": [
+        "MaterialLib 1.0.22 and decoded native shader Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx"
+      ]
+    },
+    "TM_RoadVista_asset": {
+      "has_basematerial": true,
+      "has_lightmap": true,
+      "uv_layers": {
+        "BaseMaterial": 0,
+        "Lightmap": 1
+      },
+      "illuminated": false,
+      "two_sided": false,
+      "evidence": [
+        "MaterialLib 1.0.22 and decoded native shader Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx"
+      ]
+    },
+    "TM_RoadVistaToDeco_asset": {
+      "has_basematerial": true,
+      "has_lightmap": true,
+      "uv_layers": {
+        "BaseMaterial": 0,
+        "Lightmap": 1
+      },
+      "illuminated": false,
+      "two_sided": false,
+      "evidence": [
+        "MaterialLib 1.0.22 and decoded native shader Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx"
+      ]
+    },
+    "TM_TrackWallNoSkin_asset": {
+      "has_basematerial": true,
+      "has_lightmap": true,
+      "uv_layers": {
+        "BaseMaterial": 0,
+        "Lightmap": 1
+      },
+      "illuminated": false,
+      "two_sided": false,
+      "evidence": [
+        "MaterialLib 1.0.22 and decoded native shader Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx"
+      ]
+    },
+    "TM_WhiteShore_RoadVistaToDeco_asset": {
+      "has_basematerial": true,
+      "has_lightmap": true,
+      "uv_layers": {
+        "BaseMaterial": 0,
+        "Lightmap": 1
+      },
+      "illuminated": false,
+      "two_sided": false,
+      "evidence": [
+        "MaterialLib 1.0.22 and decoded native shader Techno3/Media/Shader/Tech3 Block PyPxzTDiffSpecNorm_PyX2Hx2.Shader.Gbx"
       ]
     }
   },

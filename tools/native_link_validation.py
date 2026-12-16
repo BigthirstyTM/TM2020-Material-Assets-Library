@@ -20,7 +20,14 @@ def validate(inventory,materiallib,snapshot):
    definitions[alias]=canonical(library+'/'+match[1]+'.Material.Gbx')
  active=[r for r in inventory if not r['preview_only']];checks=[]
  for row in active:
-  alias=row['effective']['link'];assert alias and alias in definitions,('Active material has no export definition',row['name'],alias)
+  effective=row['effective'];alias=effective.get('link','')
+  if not alias and effective.get('type')=='Custom':
+   model=effective.get('model');target=canonical('Techno3/Media/MaterialInstance/Static_'+str(model)+'.Material.Gbx')
+   assert model and target in paths,('Custom material static model absent',row['name'],model)
+   assert effective.get('image'),('Custom material has no reviewed image binding',row['name'])
+   checks.append(dict(name=row['name'],binding='custom_static_model',model=model,target=target))
+   continue
+  assert alias and alias in definitions,('Active material has no export definition',row['name'],alias)
   target=definitions[alias];assert target in paths,('Active material points to absent native resource',row['name'],target)
   checks.append(dict(name=row['name'],alias=alias,target=target))
  return dict(materials=len(checks),native_file_existence_verified=True,reviewed_snapshot_utc=snapshot['reviewed_utc'],runtime_tested=False,checks=checks)

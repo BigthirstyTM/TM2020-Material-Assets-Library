@@ -981813,6 +981813,34 @@
         "projection": "WORLD",
         "evidence": "native terrain grass-layer selector U04=Land"
       }
+    ],
+    "BlueBay_RoadVistaToDeco": [
+      {
+        "dataset": "BlueBay/Media/Texture/Land_D.Texture.gbx",
+        "projection": "WORLD",
+        "evidence": "texture slot PyBaseColor"
+      }
+    ],
+    "GreenCoast_RoadVistaToDeco": [
+      {
+        "dataset": "GreenCoast/Media/Texture/Grass_D.Texture.gbx",
+        "projection": "WORLD",
+        "evidence": "texture slot PyBaseColor"
+      }
+    ],
+    "RedIsland_RoadVistaToDeco": [
+      {
+        "dataset": "RedIsland/Media/Texture/Dirt_D.Texture.gbx",
+        "projection": "WORLD",
+        "evidence": "texture slot PyBaseColor"
+      }
+    ],
+    "WhiteShore_RoadVistaToDeco": [
+      {
+        "dataset": "WhiteShore/Media/Texture/Land_D.Texture.gbx",
+        "projection": "WORLD",
+        "evidence": "texture slot PyBaseColor"
+      }
     ]
   },
   "assets": {
@@ -981870,6 +981898,34 @@
         "dataset": "WhiteShore/Media/Texture/Land_D.Texture.gbx",
         "projection": "WORLD",
         "evidence": "native terrain grass-layer selector U04=Land"
+      }
+    ],
+    "TM_BlueBay_RoadVistaToDeco_asset": [
+      {
+        "dataset": "BlueBay/Media/Texture/Land_D.Texture.gbx",
+        "projection": "WORLD",
+        "evidence": "texture slot PyBaseColor"
+      }
+    ],
+    "TM_GreenCoast_RoadVistaToDeco_asset": [
+      {
+        "dataset": "GreenCoast/Media/Texture/Grass_D.Texture.gbx",
+        "projection": "WORLD",
+        "evidence": "texture slot PyBaseColor"
+      }
+    ],
+    "TM_RedIsland_RoadVistaToDeco_asset": [
+      {
+        "dataset": "RedIsland/Media/Texture/Dirt_D.Texture.gbx",
+        "projection": "WORLD",
+        "evidence": "texture slot PyBaseColor"
+      }
+    ],
+    "TM_WhiteShore_RoadVistaToDeco_asset": [
+      {
+        "dataset": "WhiteShore/Media/Texture/Land_D.Texture.gbx",
+        "projection": "WORLD",
+        "evidence": "texture slot PyBaseColor"
       }
     ]
   },

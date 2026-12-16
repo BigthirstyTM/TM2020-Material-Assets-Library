@@ -38,7 +38,7 @@ foreach(var archive in Directory.GetFiles(Args[0]).Where(p=>p.EndsWith(".pak",St
  bool selected=path.EndsWith(".Texture.Gbx",StringComparison.OrdinalIgnoreCase)||path.EndsWith(".TextureArray.Gbx",StringComparison.OrdinalIgnoreCase)||path.EndsWith(".ImageArray.Gbx",StringComparison.OrdinalIgnoreCase)||path.EndsWith(".Material.Gbx",StringComparison.OrdinalIgnoreCase)||path.EndsWith(".Shader.Gbx",StringComparison.OrdinalIgnoreCase);
  if(!selected)continue;
  try{var g=await pak.OpenGbxFileAsync(pair.Value);object details=null;
- if(g.Node is CPlugBitmap b)details=new{kind="bitmap",usage=b.Usage.ToString(),height=b.HeightInMeters,bump=b.BumpScaleFactor,bumpMip=b.BumpScaleMipLevel,scale=new[]{b.DefaultTexCoordScale.X,b.DefaultTexCoordScale.Y},translation=new[]{b.DefaultTexCoordTrans.X,b.DefaultTexCoordTrans.Y},rotation=b.DefaultTexCoordRotate,image=b.References.Image.File?.FilePath,array=b.References.ImageArray.File?.FilePath,arraySuffix=b.ImageArraySuffix,imageLayers=b.ImageArrayFids?.Select(i=>i?.ToString()).ToArray(),namedRefs=b.EnumerateReferences().Where(r=>r.Value.File!=null).Select(r=>new{name=r.Key,file=r.Value.File.FilePath}).ToArray()};
+ if(g.Node is CPlugBitmap b)details=new{kind="bitmap",usage=b.Usage.ToString(),height=b.HeightInMeters,bump=b.BumpScaleFactor,bumpMip=b.BumpScaleMipLevel,scale=new[]{b.DefaultTexCoordScale.X,b.DefaultTexCoordScale.Y},translation=new[]{b.DefaultTexCoordTrans.X,b.DefaultTexCoordTrans.Y},rotation=b.DefaultTexCoordRotate,bitmapArray=b.References.BitmapArray.File?.FilePath,bitmapSelector=b.BitmapArrayElemName,image=b.References.Image.File?.FilePath,array=b.References.ImageArray.File?.FilePath,arraySuffix=b.ImageArraySuffix,imageLayers=b.ImageArrayFids?.Select(i=>i?.ToString()).ToArray(),namedRefs=b.EnumerateReferences().Where(r=>r.Value.File!=null).Select(r=>new{name=r.Key,file=r.Value.File.FilePath}).ToArray()};
  else if(g.Node is CPlugImageArray a)details=new{kind="imageArray",a.Folder,a.Folder_TextureDecals,a.MaskScale,layers=a.Layers};
  else if(g.Node is CPlugMaterial m)details=new{kind="material",shader=m.Shading?.MaterialModelFileName,surfaceId=m.SurfaceId.ToString(),surfaceIdValue=(int)m.SurfaceId,gameplayId=m.GameplayId.ToString(),defines=m.CustomMaterial?.DefineNats?.Select(d=>new{name=d.Name,value=d.Value}).ToArray(),
  vertex=m.CustomMaterial?.GpuFxs1?.Select(f=>new{name=f.U01,values=f.U03}).ToArray(),pixel=m.CustomMaterial?.GpuFxs2?.Select(f=>new{name=f.U01,values=f.U03}).ToArray(),
@@ -62,4 +62,5 @@ File.WriteAllText(Path.Combine(output,"resources.json"),JsonSerializer.Serialize
 
 
 if(errors.Count>0)throw new Exception("Incomplete resource scan; inspect resources.json errors");
+
 
