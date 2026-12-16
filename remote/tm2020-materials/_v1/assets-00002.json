@@ -2319,8 +2319,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-5c90746ab119706aeff65982.6932438ffd19a83a.webp",
-        "hash": "SHA256:6932438ffd19a83aad1846c8b6d5ef0b5b6988f25222f9305a78b2158d16e3b6"
+        "url": "thumbnails/mat-5c90746ab119706aeff65982.2981dec3def60996.webp",
+        "hash": "SHA256:2981dec3def609969e76be101494286e663f147bc84e72699de5816598816dae"
       },
       "meta": {
         "catalog_id": "c2747340-c0e8-4238-897b-f166201bb492",
@@ -2423,8 +2423,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-ee18b4731a2af7cb86609bf6.0e497e998bc12265.webp",
-        "hash": "SHA256:0e497e998bc12265cd4b388cc8ee35d1c4ac1244041815ad4d94f432b591202a"
+        "url": "thumbnails/mat-ee18b4731a2af7cb86609bf6.a53dfb64da408e4e.webp",
+        "hash": "SHA256:a53dfb64da408e4e17a4865d263fb0848d27d140144d2cee39ef54e8bf36f09e"
       },
       "meta": {
         "catalog_id": "c2747340-c0e8-4238-897b-f166201bb492",
@@ -2599,8 +2599,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-3b709308ac89b67a1bdff6f4.f030a956f1d0e7be.webp",
-        "hash": "SHA256:f030a956f1d0e7be7745ab94557cd49dbed4dd27d661bdd68b7deb152958591f"
+        "url": "thumbnails/mat-3b709308ac89b67a1bdff6f4.3133bba5a87090ef.webp",
+        "hash": "SHA256:3133bba5a87090ef98a47af3863c59048a44698c12a43c3dce65030a7825da09"
       },
       "meta": {
         "catalog_id": "c2747340-c0e8-4238-897b-f166201bb492",
@@ -2703,8 +2703,8 @@
         "min": "5.3"
       },
       "thumbnail": {
-        "url": "thumbnails/mat-6e8a816729291d12e9b94517.383ca9589abfc900.webp",
-        "hash": "SHA256:383ca9589abfc90024054527b736a672144db453c01a0dcf89d4bae679a11a0e"
+        "url": "thumbnails/mat-6e8a816729291d12e9b94517.f1e2eeafbe09340e.webp",
+        "hash": "SHA256:f1e2eeafbe09340ebb3be34960de3e143d2930d86bde873dca4e663a4dd12096"
       },
       "meta": {
         "catalog_id": "c2747340-c0e8-4238-897b-f166201bb492",
@@ -3115,10 +3115,10 @@
   "files": [
     {
       "path": "materials/bundle-0021.blend",
-      "size_in_bytes": 375730758,
-      "hash": "SHA256:ebf47ebaf5845992d0ec460fec928e0fdcf79dd0c949b6f384deec12fce1d81e",
+      "size_in_bytes": 375735450,
+      "hash": "SHA256:f312288c564da4ddf01a74a3f083a88c0de9e2bd682ef674761a1d4e2e423003",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0021.ebf47ebaf5845992.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0021.f312288c564da4dd.blend"
     },
     {
       "path": "materials/bundle-0022.blend",
@@ -3213,10 +3213,10 @@
     },
     {
       "path": "materials/bundle-0035.blend",
-      "size_in_bytes": 1596032,
-      "hash": "SHA256:802c9185cb6572576720405da1d6b1d1905ecc5bd34749ed63b51b25ac6d43a3",
+      "size_in_bytes": 1602285,
+      "hash": "SHA256:474e50ef2cd17b9fe57c24e8c2685ea5369d4358674bc5ba1d891a17be90e7ee",
       "blender_version": "5.3.31",
-      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0035.802c9185cb657257.blend"
+      "url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-library-extension-v1.0.0/bundle-0035.474e50ef2cd17b9f.blend"
     },
     {
       "path": "materials/bundle-0036.blend",
