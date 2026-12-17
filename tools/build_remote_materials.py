@@ -6,6 +6,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 from apply_shader_fidelity import sha
 from build_remote_pilot import trees
 from remote_materials_contract import contract,fingerprint
+from remote_library_scope import public_material
 
 p=argparse.ArgumentParser()
 for k in ['source','inventory','output']:p.add_argument('--'+k,type=Path,required=True)
@@ -13,8 +14,8 @@ p.add_argument('--only',action='append',help='Bounded export for contract/reuse 
 a=p.parse_args(sys.argv[sys.argv.index('--')+1:]);source=a.source.resolve();out=a.output.resolve();host=out/'host';(host/'materials').mkdir(parents=True,exist_ok=True);(out/'contracts').mkdir(exist_ok=True)
 source_hash=sha(source);inventory={r['name']:r for r in json.loads(a.inventory.read_text())['materials']}
 bpy.ops.wm.open_mainfile(filepath=str(source),load_ui=False)
-targets=sorted((m for m in bpy.data.materials if m.asset_data and not inventory[m.name]['preview_only']),key=lambda x:x.name)
-assert len(targets)==sum(not r['preview_only'] for r in inventory.values())
+targets=sorted((m for m in bpy.data.materials if m.asset_data and public_material(inventory[m.name])),key=lambda x:x.name)
+assert len(targets)==sum(public_material(r) for r in inventory.values())
 if a.only:
  targets=[m for m in targets if m.name in a.only];assert len(targets)==len(a.only)
 for g in bpy.data.node_groups:

@@ -6,6 +6,7 @@ from native_link_validation import validate
 from vista_catalogs import validate_listing_catalogs
 from library_hygiene import filter_materiallib
 from studio_lights_site import section as studio_lights_section
+from remote_library_scope import public_material, public_catalog
 
 p=argparse.ArgumentParser()
 for k in ['export','output']:p.add_argument('--'+k,type=Path,required=True)
@@ -19,7 +20,8 @@ def sha(path):
 def write(path,data):path.write_text(json.dumps(data,indent=2)+'\n',encoding='utf-8')
 build=json.loads((root/'build-report.json').read_text());proof=json.loads((root/'verification.json').read_text());material_count=len(build['materials']);assert material_count==proof['materials'] and proof['missing_images']==0
 inventory=json.loads((Path(__file__).resolve().parents[1]/'data/source-materials.json').read_text())['materials']
-assert {r['name'] for r in build['materials']}=={r['name'] for r in inventory if not r['preview_only']},'Remote library must match the current Materials Only classification'
+assert {r['name'] for r in build['materials']}=={r['name'] for r in inventory if public_material(r)},'Remote library must match the public classification (Experimental is local DEV only)'
+assert not build.get('worlds'), 'HDRI Worlds belong to the separate lighting extension'
 materiallib=Path(__file__).resolve().parents[1]/'data/MaterialLib-online.txt'
 native_proof=validate(Path(__file__).resolve().parents[1]/'data/source-materials.json',materiallib,Path(__file__).resolve().parents[1]/'data/native-material-paths.json')
 write(out/'native-link-verification.json',native_proof)
@@ -56,6 +58,7 @@ write(out/'catalog-verification.json',validate_listing_catalogs(index,all_assets
 used={m['meta']['catalog_id'] for m in all_assets};paths={c['path'] for c in index['catalogs'] if set(c['uuids'])&used}
 index['catalogs']=[c for c in index['catalogs'] if any(path==c['path'] or path.startswith(c['path']+'/') for path in paths)]
 assert not any('Preview only' in c['path'] for c in index['catalogs'])
+assert all(public_catalog(c['path']) for c in index['catalogs']), 'Research/HDRI catalogs must not be published'
 index.update(pages=pages,asset_count=asset_count,file_count=len(rows),asset_size_bytes=sum(r['bytes'] for r in rows.values()));write(library/'_v1/asset-index.json',index)
 write(library/'_asset-library-meta.json',dict(name=name,contact=dict(name='BigthirstyTM',url='https://github.com/'+repo),api_versions=dict(v1=dict(url='_v1/asset-index.json',hash='SHA256:'+sha(library/'_v1/asset-index.json')))))
 (extension/'blender_manifest.toml').write_text(f'''schema_version = "1.0.0"
@@ -78,7 +81,7 @@ scripts = "Material previews use timeline driver expressions"
 (extension/'LICENSE.txt').write_text('Trackmania game assets remain the property of Ubisoft/Nadeo and their respective owners. This extension does not grant broader rights to those assets and is not CC0. LicenseRef-TM2020-Game-Assets records the existing rights statements.\n',encoding='utf-8')
 (extension/'README.md').write_text(f'''# {name}
 
-Asset library extension for Blender 5.3 and newer. {material_count} Materials Only entries and 20 HDRI Worlds.
+Asset library extension for Blender 5.3 and newer. {material_count} public materials.
 Enable Online Access, install this extension and enable the library under
 Preferences > Asset Libraries. Select it in the Asset Browser. Materials download
 on demand, including packed textures. No terminal or local server is needed.
@@ -101,6 +104,7 @@ for entry in media.values():
   dest=site/'badge-examples'/filename;dest.parent.mkdir(exist_ok=True);shutil.copy2(media_dir/filename,dest)
 specs=json.loads((Path(__file__).resolve().parents[1]/'data/remote-badge-examples.json').read_text(encoding='utf-8'))
 for spec in specs:
+ if not any(x['name']==spec['name'] for x in all_assets):continue
  m=next(x for x in all_assets if x['name']==spec['name']);row=materials_by_name[m['name']]
  if m['id_type']=='WORLD':
   symbol='badge-examples/world_mood.png';dest=site/symbol;dest.parent.mkdir(exist_ok=True)
@@ -137,29 +141,29 @@ shutil.copy2(Path(__file__).resolve().parents[1]/'docs/images/remote-library-soc
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BigthirstyTM">
 <meta property="og:title" content="Trackmania 2020 - Materials Library">
-<meta property="og:description" content="Materials and HDRI Worlds for Blender 5.3. Install the asset library extension, browse in Blender and download what you need.">
+<meta property="og:description" content="Trackmania materials for Blender 5.3. Install the asset library extension, browse in Blender and download what you need.">
 <meta property="og:url" content="https://bigthirstytm.github.io/TM2020-Material-Assets-Library/">
 <meta property="og:image" content="https://bigthirstytm.github.io/TM2020-Material-Assets-Library/social/materials-library.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:alt" content="Trackmania 2020 Materials Library with seven material and HDRI thumbnail examples for Blender 5.3">
-<meta name="description" content="Trackmania 2020 materials and HDRI Worlds in Blender 5.3. Browse the remote asset library and download what you need.">
+<meta name="description" content="Trackmania 2020 materials in Blender 5.3. Browse the remote asset library and download what you need.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Trackmania 2020 - Materials Library">
 <meta name="twitter:image" content="https://bigthirstytm.github.io/TM2020-Material-Assets-Library/social/materials-library.png">
 <style>*{{box-sizing:border-box}}body{{margin:0;background:#151b21;color:#e8edf2;font:17px/1.65 system-ui,sans-serif}}main{{max-width:1380px;margin:auto;padding:64px 28px}}h1{{font-size:clamp(2.2rem,5vw,3.7rem);line-height:1.12;max-width:850px;letter-spacing:-.045em}}h2{{line-height:1.25}}a{{color:#9fd4ff}}.kicker{{color:#90c4ae;font-weight:650;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}}.lede{{max-width:750px;color:#bfcbd7;font-size:1.15rem}}.button{{display:inline-block;background:#d2f29c;color:#15221c;padding:16px 25px;border-radius:9px;font-weight:750;text-decoration:none;cursor:grab;box-shadow:0 5px 24px #0003}}.button:active{{cursor:grabbing}}.meta{{color:#aebac6;font-size:.9rem}}.actions{{display:flex;gap:22px;align-items:center;flex-wrap:wrap;margin:26px 0 12px}}section{{margin-top:46px}}.gallery{{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px;margin:24px 0}}figure{{min-width:0;margin:0;padding:10px;background:#202a33;border:1px solid #35434f;border-radius:10px}}.material-example{{display:block;width:100%;aspect-ratio:1;object-fit:contain;border-radius:7px;background:#263039}}figcaption{{font-size:.75rem;line-height:1.5;color:#bdc9d4;margin-top:10px}}figcaption h3{{font-size:.82rem;color:#e8edf2;display:flex;align-items:center;gap:6px;margin:0 0 8px}}figcaption p{{margin:0 0 9px}}figcaption small{{font-size:.72rem;overflow-wrap:anywhere;color:#9facb8}}.badge-symbol{{width:22px;height:22px;flex:none}}.panel{{background:#202a33;border:1px solid #35434f;border-radius:12px;padding:22px 28px}}li{{margin-bottom:10px}}code{{overflow-wrap:anywhere;color:#c6e99d}}details{{margin:20px 0}}summary{{cursor:pointer;font-weight:650}}footer{{border-top:1px solid #34404a;padding-top:25px;margin-top:48px;font-size:.85rem;color:#9facb8}}button{{background:#304557;color:#edf6ff;border:1px solid #4b6375;border-radius:6px;padding:8px 12px;cursor:pointer}}@media(max-width:1100px){{.gallery{{grid-template-columns:repeat(4,minmax(0,1fr))}}}}@media(max-width:620px){{.gallery{{grid-template-columns:repeat(2,minmax(0,1fr))}}main{{padding:38px 20px}}}}</style></head>
-<body><main><p class="kicker">Asset library extension · Blender 5.3+</p><h1>{name}</h1><p class="lede">{material_count} Trackmania materials and 20 HDRI Worlds in Blender's Asset Browser. Browse first, download what you need, and download updated material bundles when updates arrive.</p>
+<body><main><p class="kicker">Asset library extension · Blender 5.3+</p><h1>{name}</h1><p class="lede">{material_count} Trackmania materials in Blender's Asset Browser. Browse first, download what you need, and download updated material bundles when updates arrive.</p>
 <div class="actions"><a id="install" class="button" draggable="true" href="{html.escape(drag_url)}">Drag into Blender to install ↗</a><a href="https://github.com/{repo}/releases/tag/{tag}">View extension release</a></div>
 <p class="meta">First installation is a small extension ZIP. Materials download in small bundles that share packed textures. Windows, macOS and Linux · Blender 5.3 or newer.</p>
-<section aria-labelledby="badges-heading"><h2 id="badges-heading">Recognise the thumbnail badges</h2><p class="meta">Feature markers used in this library, plus an HDRI World example. Each symbol matches a badge in the material preview. Water and the animated sign show moving Blender previews; the blue screen demonstrates parallax with a moving camera. Asset Browser thumbnails remain static.</p><div class="gallery">{''.join(samples)}</div><p class="meta">Badges identify a feature family; they do not guarantee identical Blender and game rendering. <a href="https://github.com/{repo}/blob/main/docs/BADGES.md">Read the full badge legend</a> or the <a href="https://github.com/{repo}/blob/main/docs/COLORPICKER-MATERIALS.md">full list of 86 colorpicker materials</a>.</p></section>
+<section aria-labelledby="badges-heading"><h2 id="badges-heading">Recognise the thumbnail badges</h2><p class="meta">Feature markers used in this library. HDRI lighting is supplied by the separate Studio Lights extension. Each symbol matches a badge in the material preview. Water and the animated sign show moving Blender previews; the blue screen demonstrates parallax with a moving camera. Asset Browser thumbnails remain static.</p><div class="gallery">{''.join(samples)}</div><p class="meta">Badges identify a feature family; they do not guarantee identical Blender and game rendering. <a href="https://github.com/{repo}/blob/main/docs/BADGES.md">Read the full badge legend</a> or the <a href="https://github.com/{repo}/blob/main/docs/COLORPICKER-MATERIALS.md">full list of 86 colorpicker materials</a>.</p></section>
 <section class="panel"><h2>Install in Blender</h2><ol><li>Open Blender <strong>5.3 or newer</strong> and enable <strong>Online Access</strong> in Preferences → System.</li><li>Drag the green install button from this page into Blender. If prompted, confirm adding the extension repository and installing the library. Blender may ask you to drag the button again after adding the repository.</li><li>Under Preferences → Asset Libraries, enable <strong>{name}</strong> if needed. Select it in an Asset Browser.</li></ol><p>No PowerShell, local server or full-library download is required.</p></section>
 <section><h2>Download and refresh</h2><p>Apply an asset to download its small material bundle and shared packed textures. A bundle may contain several related materials, reducing duplicate downloads. For the whole collection, clear the Asset Browser's search and catalog filters, select all assets and choose <strong>Download Assets</strong>. All material files currently total approximately <strong>{total/1e9:.2f} GB</strong>; Blender's local cache also needs space.</p><p>Use <strong>Refresh Remote Listing</strong> to discover updates, then download changed assets. Only changed bundles need downloading again; unchanged bundles remain reusable. Materials already appended to an open project keep their current version until you replace them.</p></section>
 <details><summary>Manual installation and repository URL</summary><p><a href="{base}extensions/{zip_name}">Download the extension ZIP</a>, then use Preferences → Get Extensions → Install from Disk.</p><p>To browse this extension from Get Extensions, add our repository:</p><p><code id="repo">{base}extensions/index.json</code> <button type="button" onclick="navigator.clipboard.writeText(document.getElementById('repo').textContent).then(()=>this.textContent='Copied')">Copy URL</button></p></details>
 {studio_lights_section(base)}
 <section id="materiallib"><h2>Blendermania export setup</h2><p><strong>MaterialLib 1.0.23:</strong> use with Blendermania 5.0.0-beta.1 or newer. Includes all nine new native materials and the updated Tarmac physics name for RoadVista. For older converters, use <a href="downloads/MaterialLib-legacy.txt" download="MaterialLib.txt">MaterialLib 1.0.22 (legacy converter)</a>. Select the downloaded file in Blendermania Settings and export your items again; updating Blender assets does not replace an already exported item.</p><p>The asset-library extension registers the remote library. Blendermania needs a separate MaterialLib file for export.</p><p><a class="button" href="downloads/MaterialLib.txt" download="MaterialLib.txt">Download MaterialLib.txt</a> ? <a href="downloads/MaterialLib-SHA256.txt">SHA-256 checksum</a></p><ol><li>Save the file in a permanent folder, for example <code>Documents/Trackmania/Blendermania/MaterialLib.txt</code>.</li><li>In Blendermania, open <strong>Settings ? Material Lib</strong> and select this file.</li><li>Save the Blendermania settings. Select the updated file again if you later move it.</li></ol><p>The file can be stored anywhere; the selected path is what matters. Dragging the asset-library extension into Blender does not configure Blendermania or install the add-on.</p></section>
 <section id="refresh"><h2>Updating downloaded assets</h2><p><strong>Refresh Remote Listing</strong> updates the online catalog. It does not automatically replace previously downloaded bundles. A warning triangle can mean that a cached bundle differs from the current listing, including for unchanged materials sharing that bundle.</p><p>In the Asset Browser, select an affected material, then use <strong>right-click ? Download Assets</strong> to download the current bundle. Refresh the Asset Browser afterward. Materials removed from the listing can remain visible from the old downloaded bundle until it is replaced. Existing scene copies and exported items are not rewritten.</p></section>
-<section><h2>Materials Only</h2><p>This extension contains the {material_count} native-linked material assets. The 20 HDRI World assets are included in their own catalog. Complete-only / Preview only entries are excluded. Install Blendermania separately and configure the MaterialLib download above for export.</p><p><a href="https://github.com/{repo}/blob/main/docs/BADGES.md">Thumbnail badge legend</a> · <a href="https://github.com/{repo}/releases/tag/v1.0.0-materials-only">Offline Materials Only ZIPs</a></p></section>
+<section><h2>Materials Only</h2><p>This extension contains the {material_count} native-linked material assets. HDRI lighting is available through the separate Studio Lights extension. Experimental research materials are maintained in a separate local DEV library. Complete-only / Preview only entries are excluded. Install Blendermania separately and configure the MaterialLib download above for export.</p><p><a href="https://github.com/{repo}/blob/main/docs/BADGES.md">Thumbnail badge legend</a> · <a href="https://github.com/{repo}/releases/tag/v1.0.0-materials-only">Offline Materials Only ZIPs</a></p></section>
 <footer>Trackmania resources remain the property of Ubisoft/Nadeo and their respective owners. Native links and Blender previews do not guarantee identical in-game appearance or runtime behaviour. This independent project is not affiliated with Ubisoft/Nadeo.</footer></main>
 <script>document.querySelectorAll('a[draggable="true"]').forEach(function(button){{button.addEventListener('dragstart',function(e){{const u=this.href;e.dataTransfer.setData('text/uri-list',u);e.dataTransfer.setData('text/plain',u);e.dataTransfer.effectAllowed='copy';}});}});</script></body></html>''',encoding='utf-8')
 # Preserve the shared installation hub and standalone tool pages on updates.
@@ -173,7 +177,7 @@ organize(site)
 (site/'.nojekyll').write_text('');(site/'.gitattributes').write_text('* -text\n')
 (out/'release-notes.md').write_text(f'''# {name}
 
-**Asset Library Extension for Blender 5.3 and newer** · {material_count} Materials Only assets and 20 HDRI Worlds.
+**Asset Library Extension for Blender 5.3 and newer** · {material_count} public material assets.
 
 Install page with drag-and-drop button: {base}
 

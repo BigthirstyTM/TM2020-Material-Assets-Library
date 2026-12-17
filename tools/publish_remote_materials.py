@@ -55,6 +55,10 @@ try:
  build=json.loads((Path(plan['source_export'])/'build-report.json').read_text());assert sha(Path(build['source']))==plan['source_sha256']
  from verify_remote_catalogs import verify as verify_catalogs
  catalog_proof=verify_catalogs(Path(plan['source_export']),out/'site/remote/tm2020-materials')
+ from remote_library_scope import public_catalog
+ public_index=json.loads((out/'site/remote/tm2020-materials/_v1/asset-index.json').read_text())
+ assert all(public_catalog(c['path']) for c in public_index['catalogs']), 'HDRI and Experimental are excluded from the public material library'
+ assert not plan.get('worlds') and not any(n.startswith('TM_Experimental_') for n in plan['materials'])
  (out/'catalog-verification.json').write_text(json.dumps(catalog_proof,indent=2))
  local=json.loads((out/'local-verification.json').read_text());assert local['materials']==len(plan['materials']) and local['native_drop_url_verified']
  digests={name:sha(path) for name,path in files.items()}
