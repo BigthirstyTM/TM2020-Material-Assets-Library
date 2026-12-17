@@ -1,36 +1,36 @@
 {
   "schema_version": "1.0.0",
-  "asset_size_bytes": 4151013596,
-  "asset_count": 902,
-  "file_count": 123,
+  "asset_size_bytes": 3686836508,
+  "asset_count": 494,
+  "file_count": 99,
   "pages": [
     {
       "url": "_v1/assets-00000.json",
-      "hash": "SHA256:0a1cde2ce6ec1094b6ac4090dbccb67d96f3310fcab1c9321e10e0fd0a6e882c"
+      "hash": "SHA256:9f16471808f4e5f91333709d257d7183a9857d7ec1f728584e8b72c22bfa221e"
     },
     {
       "url": "_v1/assets-00001.json",
-      "hash": "SHA256:fd3280f8c97ac5d7762e18ec0d471c97f1ea851ed6788663ebfe1d23e7257edf"
+      "hash": "SHA256:10e76f6895b0a114470c2871b6e04fd53e11df736e7d7d87ab384e73b3f562da"
     },
     {
       "url": "_v1/assets-00002.json",
-      "hash": "SHA256:f1589bf03f81432d0abba820e8069371b60a9aea5a5040d540f1fcf9c036cf13"
+      "hash": "SHA256:f104259da38aa0603c519477db1a8b62608daeb01ec883fb2c9a2d21a75f0ba0"
     },
     {
       "url": "_v1/assets-00003.json",
-      "hash": "SHA256:8428f4b5b1ccb85abb05f3796e28d05caa4bfa7b59a581ec2799741af78da0dd"
+      "hash": "SHA256:3dc845e6704916cfd727ac44848f4ce77c7b05d89a641abb1573ff1f1e929a01"
     },
     {
       "url": "_v1/assets-00004.json",
-      "hash": "SHA256:8969f5ba8b6207cb7488045287d04915133b2df1f765a8d706529ee9ad7e7590"
+      "hash": "SHA256:156daaaf455c096ac732de764cfedf18954edf5bee7b7b9e12bd1cb6fed7745e"
     },
     {
       "url": "_v1/assets-00005.json",
-      "hash": "SHA256:5653a7247e38fb97e0e4f99509ac6079e8480cd7b84d1b4de7399f11575c33f2"
+      "hash": "SHA256:dbff6b7ffff2bf16e5291eaea1a7b6dd292ba497c6fe53c0bf00349e689cc6ec"
     },
     {
       "url": "_v1/assets-00006.json",
-      "hash": "SHA256:e1069a26cf9eb691f377e8e1ec571a166e21e395e3decb5420c3d7d764193722"
+      "hash": "SHA256:a05ca21df4d2f21982d3cf4d4e9f8201e285f1b6340677b85d05eadae4dbe084"
     },
     {
       "url": "_v1/assets-00007.json",
@@ -471,300 +471,6 @@
         "88140e75-473a-545f-9237-7f51744ca682"
       ],
       "simple_name": "Trackmania2020-05 WhiteShore-Materials-Terrain"
-    },
-    {
-      "path": "Trackmania2020/06 HDRI World Moods",
-      "uuids": [
-        "d0690cb0-651d-5b33-a1d6-824ad388122c"
-      ],
-      "simple_name": "Trackmania2020-06 HDRI World Moods"
-    },
-    {
-      "path": "Trackmania2020/06 HDRI World Moods/BlueBay",
-      "uuids": [
-        "61f7672d-ab21-5ff7-b990-a184f1b1f041"
-      ],
-      "simple_name": "Trackmania2020-06 HDRI World Moods-BlueBay"
-    },
-    {
-      "path": "Trackmania2020/06 HDRI World Moods/GreenCoast",
-      "uuids": [
-        "699c720a-864f-5a09-8962-2260f877a770"
-      ],
-      "simple_name": "Trackmania2020-06 HDRI World Moods-GreenCoast"
-    },
-    {
-      "path": "Trackmania2020/06 HDRI World Moods/RedIsland",
-      "uuids": [
-        "7555c4c5-2588-59c9-9b88-9d2a12fd6485"
-      ],
-      "simple_name": "Trackmania2020-06 HDRI World Moods-RedIsland"
-    },
-    {
-      "path": "Trackmania2020/06 HDRI World Moods/Stadium",
-      "uuids": [
-        "c0ba8000-1e67-5aaf-87f3-bf998d3d67cc"
-      ],
-      "simple_name": "Trackmania2020-06 HDRI World Moods-Stadium"
-    },
-    {
-      "path": "Trackmania2020/06 HDRI World Moods/WhiteShore",
-      "uuids": [
-        "cdc8319b-cc1b-52bd-8aaa-d2ebb8163132"
-      ],
-      "simple_name": "Trackmania2020-06 HDRI World Moods-WhiteShore"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental",
-      "uuids": [
-        "7f1fad63-284b-5aed-ae0e-9261836d3fa0"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Clouds",
-      "uuids": [
-        "9e984d03-3241-5b2e-ad08-992ce3be83c8"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Clouds"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Clouds/No surface observed",
-      "uuids": [
-        "0781fbe2-5d0a-52e4-995a-8717ac445e8d"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Clouds-No surface observed"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Clouds/No surface observed/Sky and atmosphere",
-      "uuids": [
-        "175d3500-221f-5153-8c83-3028335cb559"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Clouds-No surface observed-Sky and atmosphere"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Editors",
-      "uuids": [
-        "63d36955-3834-5998-9ff7-f84c5165b9c5"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Editors"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Editors/Editor return limitation",
-      "uuids": [
-        "c2796adf-1797-540d-bc42-c5e64f1bac6c"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Editors-Editor return limitation"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Editors/Editor return limitation/Surfaces",
-      "uuids": [
-        "fa653f04-cc81-57ed-838c-73e8274dfadf"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Editors-Editor return limitation-Surfaces"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Editors/Visible in Stadium",
-      "uuids": [
-        "91ff82d7-028c-5655-942b-3a28b3fad851"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Editors-Visible in Stadium"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Editors/Visible in Stadium/Surfaces",
-      "uuids": [
-        "57341dc2-37dd-5ec7-a0dc-bafd76a414b0"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Editors-Visible in Stadium-Surfaces"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Effects",
-      "uuids": [
-        "332adb58-b4bb-5d2a-929e-e9fc63ce82cc"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Effects"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Effects/Not yet tested",
-      "uuids": [
-        "eb50242c-60ce-58e0-bde4-936f7994e1f7"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Effects-Not yet tested"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Effects/Not yet tested/Effects",
-      "uuids": [
-        "4bb60e62-bf7b-5b67-adb7-d8960481f982"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Effects-Not yet tested-Effects"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Engines",
-      "uuids": [
-        "884cf65c-e141-5d33-a89a-30d8dee4f7ac"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Engines"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Engines/Visible in Stadium",
-      "uuids": [
-        "c63f3e7e-cc0f-54dc-aa99-0626b07435e7"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Engines-Visible in Stadium"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Engines/Visible in Stadium/UI and compositing",
-      "uuids": [
-        "87c4073e-9c75-5720-b858-885e99fff2b5"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Engines-Visible in Stadium-UI and compositing"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Garage",
-      "uuids": [
-        "52e35e4b-2c83-5267-8321-c522732b5178"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Garage"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Garage/No surface observed",
-      "uuids": [
-        "dad0db11-ceae-593f-91c7-5a70d765c8be"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Garage-No surface observed"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Garage/No surface observed/UI and compositing",
-      "uuids": [
-        "348d8324-ad24-5ed7-abbb-01b24bcd0459"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Garage-No surface observed-UI and compositing"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Menu",
-      "uuids": [
-        "7efca204-c858-51a8-94dd-63a8d6cf5d67"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Menu"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Menu/No surface observed",
-      "uuids": [
-        "8f77c6f6-9630-5bd9-8ee8-19fb7ac5663c"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Menu-No surface observed"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Menu/No surface observed/UI and compositing",
-      "uuids": [
-        "64d8ee76-d81a-57ef-8d13-ec2ab35ad5ac"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Menu-No surface observed-UI and compositing"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/PainterTech",
-      "uuids": [
-        "c9453e43-a642-5177-b91d-d0dfd04b992c"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-PainterTech"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/PainterTech/Not yet tested",
-      "uuids": [
-        "1e8906f3-1d70-5fc0-b42b-688784f70332"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-PainterTech-Not yet tested"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/PainterTech/Not yet tested/UI and compositing",
-      "uuids": [
-        "530e02d5-9982-56e7-a2af-27a9d382b2d8"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-PainterTech-Not yet tested-UI and compositing"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/ShootMania",
-      "uuids": [
-        "529ca335-73af-5854-b392-ede15d1ad3c7"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-ShootMania"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/ShootMania/No surface observed",
-      "uuids": [
-        "56d27db9-ba40-5111-8d33-bb39d1cd1fca"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-ShootMania-No surface observed"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/ShootMania/No surface observed/Effects",
-      "uuids": [
-        "ecc154f6-fc08-5474-b5c8-104c5e5c5d7e"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-ShootMania-No surface observed-Effects"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Sky",
-      "uuids": [
-        "811edcde-892e-59c9-ab51-a1bb592506ad"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Sky"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Sky/No surface observed",
-      "uuids": [
-        "d0fbbd64-9109-58ee-85cc-a2105f99b848"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Sky-No surface observed"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Sky/No surface observed/Sky and atmosphere",
-      "uuids": [
-        "b3e7f747-aeac-5395-a5dd-ad16154a5b70"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Sky-No surface observed-Sky and atmosphere"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Techno3",
-      "uuids": [
-        "f2f435dc-a196-52ac-8c0d-18a0bdd4fbd9"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Techno3"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Techno3/Not yet tested",
-      "uuids": [
-        "a4588b8a-48d5-5e98-afe6-5844e7d87cc8"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Techno3-Not yet tested"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Techno3/Not yet tested/Shader templates",
-      "uuids": [
-        "db30dc3c-3db1-546c-9321-ccf0298568ac"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Techno3-Not yet tested-Shader templates"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Vehicles",
-      "uuids": [
-        "32d77405-6574-5576-bac1-ab4bfe80d7cd"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Vehicles"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Vehicles/Not yet tested",
-      "uuids": [
-        "33c604a1-4e4d-54cd-8560-579a686acc77"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Vehicles-Not yet tested"
-    },
-    {
-      "path": "Trackmania2020/07 Experimental/Vehicles/Not yet tested/Effects",
-      "uuids": [
-        "85b2bc68-dfa6-5c2a-b042-957667445f50"
-      ],
-      "simple_name": "Trackmania2020-07 Experimental-Vehicles-Not yet tested-Effects"
     }
   ]
 }
