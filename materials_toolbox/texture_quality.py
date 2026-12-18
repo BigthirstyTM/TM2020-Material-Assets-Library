@@ -258,6 +258,8 @@ def apply_files(materials, changes, files):
                 slot.material = local
             _known.add(local.as_pointer())
             editable.append(local)
+            from . import workflow
+            workflow.remove_unused_linked_duplicate(local)
         else: editable.append(material)
     materials = editable
     external = set()
@@ -506,6 +508,7 @@ def unregister():
     if loaded in bpy.app.handlers.load_post: bpy.app.handlers.load_post.remove(loaded)
     del bpy.types.Scene.mtb_texture_quality
     for cls in reversed(CLASSES): bpy.utils.unregister_class(cls)
+
 
 
 

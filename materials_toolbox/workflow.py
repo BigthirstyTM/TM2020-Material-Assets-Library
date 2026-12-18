@@ -1,4 +1,4 @@
-"""Scoped palette application and conservative material-slot consolidation."""
+﻿"""Scoped palette application and conservative material-slot consolidation."""
 import hashlib
 import json
 import re
@@ -6,6 +6,41 @@ import re
 import bpy
 from . import settings as s
 from . import ui
+
+
+def remove_unused_linked_duplicate(local):
+    """Drop the linked twin that localization leaves behind, when it is truly unused."""
+    if local is None or local.library:
+        return 0
+    removed = 0
+    for source in list(bpy.data.materials):
+        if not source.library or source == local:
+            continue
+        orphan = source.users == 0 or ((source.use_fake_user or source.asset_data) and source.users == 1)
+        if not orphan:
+            continue
+        if source.name != local.name:
+            continue
+        bpy.data.materials.remove(source)
+        removed += 1
+    # Linked material IDs pulled in through an append keep their library alive;
+    # once no local ID references them, removing the library clears the unused
+    # linked leftovers instead of storing them in the next save.
+    collections = (bpy.data.materials, bpy.data.images, bpy.data.objects,
+                   bpy.data.collections, bpy.data.worlds, bpy.data.node_groups)
+    for _ in range(8):
+        libs = list(bpy.data.libraries)
+        if not libs:
+            break
+        lib = libs[0]
+        referenced = any(any(block.library == lib for block in coll) for coll in collections)
+        if referenced:
+            break
+        try:
+            bpy.data.libraries.remove(lib)
+        except (ReferenceError, RuntimeError):
+            break
+    return removed
 
 
 def objects(context):
@@ -170,9 +205,12 @@ def apply_palette(context, choice, variant, *, targets=None, material_choices=No
                     s.preview_palette(source, source_choice, variant)
                     target = source
                 else:
+                    was_linked = bool(source.library)
                     target = candidate
                     target['_mtb_managed_palette'] = True
                     candidate = None
+                    if was_linked:
+                        remove_unused_linked_duplicate(target)
                 cache[key] = target
             if atomic:pending.append((source,slots,target,source_choice))
             else:assign(slots, target)
@@ -336,3 +374,11 @@ def unregister():
     bpy.utils.unregister_class(MTB_OT_consolidate)
     del bpy.types.Scene.mtb_palette_collection
     del bpy.types.Scene.mtb_palette_scope
+
+
+
+
+
+
+
+
