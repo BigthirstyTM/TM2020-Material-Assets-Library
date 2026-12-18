@@ -301,6 +301,9 @@ def panel_preferences_changed(self, context):
 class MTB_Preferences(bpy.types.AddonPreferences):
     bl_idname=PACKAGE
     auto_check:bpy.props.BoolProperty(name='Automatically check for Toolbox updates',default=True)
+    texture_quality_default:bpy.props.EnumProperty(name='Default Texture Quality', default='2048',
+        items=[(str(n),str(n)+' px','Native mip level; longest side, preserving aspect ratio',n+100) for n in (1,2,4,8,16,32,64,128,256,512)]+[('1024','Low - 1K','',0),('2048','Medium - 2K','',1),('ORIGINAL','Original','',2)],
+        description='Quality for newly added native preview materials; custom export textures are unchanged')
     preview_game_sides:bpy.props.BoolProperty(name='Auto Backface Culling from Shader Data', default=False,
         description='Preview audited native shader sides in Material Preview / Eevee. Unknown and linked materials stay unchanged. Restore original culling when disabled; no mesh, shader-node or export edits. Cycles and Solid mode are not affected',
         update=lambda self, context: importlib.import_module(__package__+'.sidedness').changed(self, context))
@@ -321,6 +324,7 @@ class MTB_Preferences(bpy.types.AddonPreferences):
         options.prop(self,'auto_material_panels')
         self.layout.prop(self,'preview_game_sides')
         self.layout.prop(self,'auto_check')
+        self.layout.prop(self,'texture_quality_default')
 
 
 class MTB_OT_check_update(bpy.types.Operator):

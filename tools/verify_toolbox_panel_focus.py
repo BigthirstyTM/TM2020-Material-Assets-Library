@@ -19,7 +19,7 @@ prefs = f.preferences(bpy.context)
 assert prefs and not prefs.auto_focus_panels and not prefs.auto_material_panels
 state = bpy.context.screen.mtb_panel_state
 assert state.material and state.updates and not state.vertex
-assert len(f._wrapped) == 7
+assert len(f._wrapped) == len(f.PANELS)
 assert prefs.classic_panel_layout
 assert all('HIDE_HEADER' not in getattr(cls, 'bl_options', set()) for cls, _ in f._wrapped)
 assert all('HIDE_HEADER' in cls.bl_options for cls in f._smart_classes)
@@ -122,7 +122,7 @@ assert not f._wrapped and not f._signatures
 assert f.loaded not in bpy.app.handlers.load_post
 assert not bpy.app.timers.is_registered(f.tick)
 package = addon_utils.enable('materials_toolbox', default_set=True)
-assert package is not None and len(package.panel_focus._wrapped) == 7
+assert package is not None and len(package.panel_focus._wrapped) == len(package.panel_focus.PANELS)
 addon_utils.disable('materials_toolbox', default_set=True)
 a.output.parent.mkdir(parents=True, exist_ok=True)
 a.output.write_text(json.dumps(dict(passed=True, routes=routes,

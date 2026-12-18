@@ -24,7 +24,7 @@ def atlas_span(data_dir, model):
     return _atlas_span[key]
 
 
-def mask_for_material(material, projection):
+def mask_for_material(material, projection, cutoff=0.5):
     """Use the authored T-layer opacity, never an arbitrary *_M source image.
 
     WORLD routes describe the projected terrain under the UV overlay; UV routes
@@ -70,12 +70,13 @@ def mask_for_material(material, projection):
             vertex_alpha = fallback * (1 - painted) + vertex_alpha * painted
         opacity *= vertex_alpha
         visibility = opacity if projection == 'UV' else 1.0 - opacity
-        return visibility >= 0.5
+        return visibility >= cutoff
     return sampler
 
 
-def placements(data, key):
-    if key not in _prepared:
+def placements(data, key, species='ALL'):
+    cache_key = (key, species)
+    if cache_key not in _prepared:
         s = data['datasets'][key]
         rows = []
         for group in s['sets']:
@@ -85,15 +86,17 @@ def placements(data, key):
                     atlas = data['atlases'].get(model['atlas'])
                     if model['mode'] != 'sprite' or not atlas:
                         continue
+                    if species != 'ALL' and model.get('group') != species:
+                        continue
                     entry = next((a for a in atlas['entries'] if a['U01'] == r['U02']), None)
                     if entry is None:
                         raise ValueError('Missing native atlas entry: ' + r['U02'])
                     rows.append((r, model, entry))
-        _prepared[key] = rows
-    return _prepared[key]
+        _prepared[cache_key] = rows
+    return _prepared[cache_key]
 
 
-def surface(obj, depsgraph, indices, projection):
+def surface(obj, depsgraph, indices, projection, mapping=None):
     evaluated = obj.evaluated_get(depsgraph)
     mesh = evaluated.to_mesh()
     try:
@@ -133,7 +136,13 @@ def surface(obj, depsgraph, indices, projection):
                 if (points[1] - points[0]).cross(points[2] - points[0]).length < 1e-10:
                     continue
             else:
-                points = world
+                if mapping:
+                    angle = math.radians(mapping.get('rotation', 0))
+                    c, s = math.cos(angle), math.sin(angle)
+                    sx, sy = mapping['scale']
+                    points = tuple(Vector(((p.x*c-p.y*s)*sx, (p.x*s+p.y*c)*sy, p.z)) for p in world)
+                else:
+                    points = world
             offset = len(positions)
             positions.extend(points)
             triangles.append((offset, offset + 1, offset + 2))
@@ -184,10 +193,12 @@ def hits(surface_data, x, y, projection, alpha_threshold, mask_sampler=None):
             # Advance even when the upper face is masked out.
             origin = point - Vector((0, 0, 0.0005))
             if allowed(point, index):
-                yield point, normal
+                tri = triangles[index]
+                target = barycentric_transform(point, *(positions[i] for i in tri), *world_triangles[index])
+                yield target, normals[index]
 
 
-def build(obj, scene, depsgraph, data, routes_for, material_for, max_sprites, max_candidates, data_dir=None):
+def build(obj, scene, depsgraph, data, routes_for, material_for, max_sprites, max_candidates, data_dir=None, point_sink=None, build_sprites=True):
     ATLASES.update(data['atlases'])
     routes = {}
     for index, slot in enumerate(obj.material_slots):
@@ -201,22 +212,23 @@ def build(obj, scene, depsgraph, data, routes_for, material_for, max_sprites, ma
     route_counts = {}
     for (key, projection, slot_index, mask_mode), indices in routes.items():
         s = data['datasets'][key]
-        geo = surface(obj, depsgraph, indices, projection)
+        transform = bool(getattr(scene, 'tm_foliage_source_transform', False)) and projection == 'WORLD' and mask_mode != 'authored_placements'
+        geo = surface(obj, depsgraph, indices, projection, s if transform else None)
         if geo is None:
             continue
         _, lo, hi, *_ = geo  # alphas ride along inside geo
         physical_tile = 1.0 / abs(s['scale'][0])
-        tiles = ((1.0, 1.0) if mask_mode == 'authored_placements' else
+        tiles = ((1.0, 1.0) if mask_mode == 'authored_placements' or transform else
                  (physical_tile, 1.0 / abs(s['scale'][1])))
         route_count = 0
-        mask_sampler = (lambda u, v, a: True) if mask_mode == 'authored_placements' else mask_for_material(obj.material_slots[slot_index].material, projection)
+        mask_sampler = (lambda u, v, a: True) if mask_mode == 'authored_placements' or not getattr(scene, 'tm_foliage_follow_mask', True) else mask_for_material(obj.material_slots[slot_index].material, projection, getattr(scene, 'tm_foliage_mask_cutoff', 0.5))
         for tx in range(math.floor(lo.x / tiles[0]), math.ceil(hi.x / tiles[0])):
             if capped:
                 break
             for ty in range(math.floor(lo.y / tiles[1]), math.ceil(hi.y / tiles[1])):
                 if capped:
                     break
-                for r, model, a in placements(data, key):
+                for r, model, a in placements(data, key, getattr(scene, 'tm_foliage_species', 'ALL')):
                     candidates += 1
                     if candidates > max_candidates or count >= max_sprites:
                         capped = True
@@ -237,6 +249,15 @@ def build(obj, scene, depsgraph, data, routes_for, material_for, max_sprites, ma
                         if count >= max_sprites:
                             capped = True
                             break
+                        yaw = math.atan2(float(r['U11']), float(r['U09']))
+                        if transform:
+                            yaw -= math.radians(s.get('rotation', 0))
+                        if point_sink is not None:
+                            point_sink.append((tuple(point + normal * 0.005), tuple(normal), yaw))
+                        if not build_sprites:
+                            count += 1
+                            route_count += 1
+                            continue
                         kind = model['atlas']
                         if kind not in materials:
                             materials.append(kind)
@@ -249,7 +270,6 @@ def build(obj, scene, depsgraph, data, routes_for, material_for, max_sprites, ma
                         height = float(r['U04']) * span_h
                         width = float(r['U03']) * span_w * du / dv
                         coords = [(u, v), (u + du, v), (u + du, v + dv), (u, v + dv)]
-                        yaw = math.atan2(float(r['U11']), float(r['U09']))
                         for angle in (yaw, yaw + math.pi / 2):
                             side = Vector((math.cos(angle), math.sin(angle), 0)) * width / 2
                             base = point + normal * 0.005

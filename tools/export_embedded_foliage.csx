@@ -25,7 +25,7 @@ foreach (var env in new[] { "BlueBay", "GreenCoast", "RedIsland", "WhiteShore" }
     var archive = Path.Combine(Args[0], env + ".pak");
     using (var input = File.OpenRead(archive))
     {
-        var loading = (Task<(Pak Pak, bool HasKey)>)load.Invoke(null, new object[] { input, archive });
+        var loading = (Task<(Pak Pak, bool HasKey)>)load.Invoke(null, new object[] { input, archive, System.Threading.CancellationToken.None });
         var loaded = await loading;
         using (var pak = loaded.Pak)
         {

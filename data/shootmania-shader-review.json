@@ -1,0 +1,350 @@
+{
+  "revision": "2026.12.14-shootmania-preview-review-1",
+  "scope": "Staged only; no production library changes or new game visibility claim",
+  "materials": {
+    "TM_Experimental_ShootMania_AttractorBeam_asset": {
+      "native": "ShootMania/Media/Material/AttractorBeam.Material.Gbx",
+      "native_shader": "ShootMania/Media/Shader/AttractorBeamPC3.Shader.Gbx",
+      "native_states": [
+        {
+          "path": "ShootMania/Media/Shader/AttractorBeamPC3.Shader.Gbx",
+          "kind": "shader",
+          "AlphaRef": 0,
+          "IsDoubleSided": false,
+          "IsAlphaBlended": true,
+          "IsFrameAdditive": false,
+          "BlendSrc": 1,
+          "BlendDst": 1,
+          "addresses": [],
+          "passes": [
+            {
+              "vertex": {
+                "file": "Shaders\\ShootMania\\AttractorBeam_v.hlsl",
+                "constants": []
+              },
+              "pixel": {
+                "file": "Shaders\\ShootMania\\AttractorBeam_p.hlsl",
+                "constants": []
+              }
+            }
+          ]
+        }
+      ],
+      "native_export_verified": true,
+      "prior_runtime": "Map1007 load cycle captured; visibility unconfirmed; no surface observed",
+      "preview_scope": "Unchanged runtime placeholder"
+    },
+    "TM_Experimental_ShootMania_Bonus_asset": {
+      "native": "ShootMania/Media/Material/Bonus.Material.Gbx",
+      "native_shader": "Techno3/Media/Shader/Tech3 Block TAddModCV.Shader.Gbx",
+      "native_states": [
+        {
+          "path": "Techno3/Media/Shader/Tech3 Block TAddModCV.Shader.Gbx",
+          "kind": "shader",
+          "AlphaRef": 0,
+          "IsDoubleSided": false,
+          "IsAlphaBlended": true,
+          "IsFrameAdditive": false,
+          "BlendSrc": 1,
+          "BlendDst": 1,
+          "addresses": [
+            {
+              "name": "DeferredDepth",
+              "file": "Effects\\Media\\Texture\\DeferredZ.Texture.Gbx",
+              "generate": "WorldVertex",
+              "u": "Wrap",
+              "v": "Wrap",
+              "UseBitmapTcScale": false
+            },
+            {
+              "name": "SelfIllum",
+              "file": "Techno3\\Media\\Texture\\DefaultRGB.Texture.Gbx",
+              "generate": "NoGenerate",
+              "u": "Wrap",
+              "v": "Wrap",
+              "UseBitmapTcScale": false
+            },
+            {
+              "name": "HyperZ_Peel0",
+              "file": "Effects\\Media\\Texture\\HyperZ_Peel0.Texture.Gbx",
+              "generate": "WorldVertex",
+              "u": "Wrap",
+              "v": "Wrap",
+              "UseBitmapTcScale": false
+            }
+          ],
+          "passes": [
+            {
+              "vertex": {
+                "file": "Shaders\\Tech3\\Block_TAddModCV_v.hlsl",
+                "constants": [
+                  {
+                    "name": "SoftDepth",
+                    "kind": 1,
+                    "RegistersPerElement": 1,
+                    "ElementCount": 1,
+                    "ValueIndex": 0,
+                    "values": [
+                      [
+                        0.001,
+                        0,
+                        0,
+                        1
+                      ]
+                    ]
+                  },
+                  {
+                    "name": "ColorLinearCancelDepth",
+                    "kind": 1,
+                    "RegistersPerElement": 1,
+                    "ElementCount": 1,
+                    "ValueIndex": 1,
+                    "values": [
+                      [
+                        0.001,
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  }
+                ]
+              },
+              "pixel": {
+                "file": "Shaders\\Tech3\\Block_TAddModCV_p.hlsl",
+                "constants": [
+                  {
+                    "name": "SelfIllumScale",
+                    "kind": 1,
+                    "RegistersPerElement": 1,
+                    "ElementCount": 1,
+                    "ValueIndex": 0,
+                    "values": [
+                      [
+                        1,
+                        0,
+                        0,
+                        1
+                      ]
+                    ]
+                  },
+                  {
+                    "name": "DeactivableDisplayId",
+                    "kind": 1,
+                    "RegistersPerElement": 1,
+                    "ElementCount": 1,
+                    "ValueIndex": 1,
+                    "values": [
+                      [
+                        0,
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "native_export_verified": true,
+      "prior_runtime": "Map1007 load cycle captured; visibility unconfirmed; no surface observed",
+      "preview_scope": "Staged surface-only review"
+    },
+    "TM_Experimental_ShootMania_BulletRail1Small_asset": {
+      "native": "ShootMania/Media/Material/BulletRail1Small.Material.Gbx",
+      "native_shader": "Techno3/Media/Shader/Tech3_Weapon_Laser.Shader.Gbx",
+      "native_states": [
+        {
+          "path": "Techno3/Media/Shader/Tech3_Weapon_Laser.Shader.Gbx",
+          "kind": "shader",
+          "AlphaRef": 0,
+          "IsDoubleSided": false,
+          "IsAlphaBlended": true,
+          "IsFrameAdditive": false,
+          "BlendSrc": 4,
+          "BlendDst": 1,
+          "addresses": [
+            {
+              "name": "HueIntens_sRGB",
+              "file": "Techno3\\Media\\Texture\\SmEnergyHueIntens_sRGB.Texture.Gbx",
+              "generate": "WorldVertex",
+              "u": "Wrap",
+              "v": "Wrap",
+              "UseBitmapTcScale": false
+            },
+            {
+              "name": "EnergyOp",
+              "file": "Techno3\\Media\\Texture\\DefaultEnergyOp.Texture.Gbx",
+              "generate": "NoGenerate",
+              "u": "Wrap",
+              "v": "Wrap",
+              "UseBitmapTcScale": false
+            }
+          ],
+          "passes": [
+            {
+              "vertex": {
+                "file": "Shaders\\Tech3\\Weapon_Laser_v.hlsl",
+                "constants": []
+              },
+              "pixel": {
+                "file": "Shaders\\Tech3\\Weapon_Laser_p.hlsl",
+                "constants": [
+                  {
+                    "name": "ColorIntens",
+                    "kind": 1,
+                    "RegistersPerElement": 1,
+                    "ElementCount": 1,
+                    "ValueIndex": 0,
+                    "values": [
+                      [
+                        1,
+                        0,
+                        0,
+                        1
+                      ]
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "native_export_verified": true,
+      "prior_runtime": "Map1007 load cycle captured; visibility unconfirmed; no surface observed",
+      "preview_scope": "Staged surface-only review"
+    },
+    "TM_Experimental_ShootMania_GoalDeathZone_asset": {
+      "native": "ShootMania/Media/Material/GoalDeathZone.Material.Gbx",
+      "native_shader": "Effects/Media/Shader/SmGoalOffZone_Perlin3d.Shader.Gbx",
+      "native_states": [
+        {
+          "path": "Effects/Media/Shader/SmGoalOffZone_Perlin3d.Shader.Gbx",
+          "kind": "shader",
+          "AlphaRef": 0,
+          "IsDoubleSided": true,
+          "IsAlphaBlended": true,
+          "IsFrameAdditive": false,
+          "BlendSrc": 1,
+          "BlendDst": 1,
+          "addresses": [
+            {
+              "name": "PerlinPerm2D",
+              "file": "Effects\\Media\\Texture\\PerlinPerm2D.Texture.Gbx",
+              "generate": "NoGenerate",
+              "u": "Wrap",
+              "v": "Wrap",
+              "UseBitmapTcScale": false
+            },
+            {
+              "name": "PerlinGradOfPerm1D",
+              "file": "Effects\\Media\\Texture\\PerlinGrad3OfPerm.Texture.Gbx",
+              "generate": "WorldVertex",
+              "u": "Wrap",
+              "v": "Wrap",
+              "UseBitmapTcScale": false
+            }
+          ],
+          "passes": [
+            {
+              "vertex": {
+                "file": "Shaders\\ShootMania\\GoalOffZone_Perlin3d_v.hlsl",
+                "constants": []
+              },
+              "pixel": {
+                "file": "Shaders\\ShootMania\\GoalOffZone_Perlin3d_p.hlsl",
+                "constants": []
+              }
+            }
+          ]
+        }
+      ],
+      "native_export_verified": true,
+      "prior_runtime": "Map1007 load cycle captured; visibility unconfirmed; no surface observed",
+      "preview_scope": "Unchanged runtime placeholder"
+    },
+    "TM_Experimental_ShootMania_Rope_asset": {
+      "native": "ShootMania/Media/Material/Rope.Material.Gbx",
+      "native_shader": "Techno3/Media/Shader/Tech3 BodyParticule PC3.Shader.Gbx",
+      "native_states": [
+        {
+          "path": "Techno3/Media/Shader/Tech3 BodyParticule PC3.Shader.Gbx",
+          "kind": "shader",
+          "AlphaRef": 0,
+          "IsDoubleSided": false,
+          "IsAlphaBlended": false,
+          "IsFrameAdditive": false,
+          "BlendSrc": 1,
+          "BlendDst": 0,
+          "addresses": [
+            {
+              "name": "Diffuse",
+              "file": "Techno3\\Media\\Texture\\DefaultRGB.Texture.Gbx",
+              "generate": "NoGenerate",
+              "u": "Wrap",
+              "v": "Wrap",
+              "UseBitmapTcScale": false
+            },
+            {
+              "name": "Normal",
+              "file": "Techno3\\Media\\Texture\\DefaultNormal.Texture.Gbx",
+              "generate": "NoGenerate",
+              "u": "Wrap",
+              "v": "Wrap",
+              "UseBitmapTcScale": false
+            }
+          ],
+          "passes": [
+            {
+              "vertex": {
+                "file": "Shaders\\Tech3\\BodyParticule_v.hlsl",
+                "constants": []
+              },
+              "pixel": {
+                "file": "Shaders\\Tech3\\BodyParticule_p.hlsl",
+                "constants": []
+              }
+            }
+          ]
+        }
+      ],
+      "native_export_verified": true,
+      "prior_runtime": "Map1007 load cycle captured; visibility unconfirmed; no surface observed",
+      "preview_scope": "Staged surface-only review"
+    }
+  },
+  "programs": [
+    {
+      "name": "Weapon_Laser_v.hlsl.GpuCache.Gbx.00.asm.txt",
+      "sha256": "9f76a32ab0e55061258121810d602dfc791ae4c22457afff1f487d3fd32e5512"
+    },
+    {
+      "name": "Weapon_Laser_p.hlsl.GpuCache.Gbx.00.asm.txt",
+      "sha256": "9d3664629c16a3ec7653428166c938a4e6fead2cd8b44346277eb3093398d151"
+    },
+    {
+      "name": "BodyParticule_v.hlsl.GpuCache.Gbx.00.asm.txt",
+      "sha256": "c05f2de9819c7a8192d3aca2240d42dcd7ad46d2b049b1cb4d6db99f7c657645"
+    },
+    {
+      "name": "BodyParticule_p.hlsl.GpuCache.Gbx.00.asm.txt",
+      "sha256": "feda0f3a6b4b5875cb03f103a1ed1137f527ff5796cf0bc00851eade9a0d1cbb"
+    },
+    {
+      "name": "Block_TAddModCV_p.hlsl.GpuCache.Gbx.02.asm.txt",
+      "sha256": "e937536f0b57e150e54ab1ac25889283e7f5d21948c0f9f3eadf3352d2be75ea"
+    },
+    {
+      "name": "AttractorBeam_p.hlsl.GpuCache.Gbx.00.asm.txt",
+      "sha256": "a2cc9add727218421dc49ad2a9353b9a6719eccd3eecee0f21a21d4f5e575528"
+    },
+    {
+      "name": "GoalOffZone_Perlin3d_p.hlsl.GpuCache.Gbx.00.asm.txt",
+      "sha256": "b95c4044d673e38cdf9508983b2a18eb425696c20765e7b21562bf718787c60e"
+    }
+  ]
+}

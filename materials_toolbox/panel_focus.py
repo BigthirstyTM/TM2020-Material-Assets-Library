@@ -1,4 +1,4 @@
-"""Public-RNA sidebar sections; no native Panel memory or context-toggle hacks."""
+﻿"""Public-RNA sidebar sections; no native Panel memory or context-toggle hacks."""
 from functools import wraps
 from types import SimpleNamespace
 import bpy
@@ -8,8 +8,9 @@ from . import ui
 PANELS = {
     'MTB_PT_updates': ('updates', 'Updates', 'updates', True),
     'TM_PT_foliage': ('foliage', 'Foliage Preview', 'foliage', False),
+    'MTB_PT_texture_quality': ('textures', 'Texture Quality', 'texture', False),
     'MTB_PT_animation': ('animation', 'Animation Preview', 'animation', False),
-    'MTB_PT_material_settings': ('material', 'Material Settings', 'settings', True),
+    'MTB_PT_material_settings': ('material', 'Material Settings', 'material', True),
     'MTB_PT_vertex_alpha': ('vertex', 'Vertex Paint', 'palette', False),
     'MTB_PT_organize': ('cleanup', 'Material Cleanup', 'cleanup', False),
     'MTB_PT_toolbox_settings': ('settings', 'Settings', 'settings', False),
@@ -246,3 +247,4 @@ def unregister():
         bpy.utils.unregister_class(cls)
     for cls in (MTB_PT_toolbox_settings, MTB_OT_toggle_panel, MTB_PanelState):
         bpy.utils.unregister_class(cls)
+
