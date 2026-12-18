@@ -389,7 +389,9 @@ def tick():
                 elif _pending:
                     count = apply_files(*_pending, value)
                     purge_unused_tm_images(_pending[0])
-                    STATE['message'] = f'Updated {count} textures'
+                    cleared = clear_unused_texture_cache()
+                    note = f', {cleared / 1048576:.1f} MiB cache cleared' if cleared else ''
+                    STATE['message'] = f'Updated {count} textures{note}'
             except Exception as exc: STATE['message'] = str(exc)
             STATE['busy'] = False; _pending = None
     if not STATE['busy'] and not bpy.app.is_job_running('RENDER'):
@@ -438,23 +440,29 @@ class MTB_OT_texture_cancel(bpy.types.Operator):
     def execute(self, context): _cancel.set(); return {'FINISHED'}
 
 
+def clear_unused_texture_cache():
+    """Delete known cached variants no loaded image references; verified files re-download on demand."""
+    root = cache_root().resolve()
+    keep = {Path(bpy.path.abspath(im.filepath)).resolve() for im in bpy.data.images if im.filepath}
+    for im in bpy.data.images:
+        key = im.get(SOURCE)
+        if key in manifest(): keep.add(root / descriptor(key, im.get(QUALITY, 'ORIGINAL'))['file'])
+    known = {v['file'] for t in manifest().values() for v in t['variants'].values()}
+    removed = 0
+    for path in root.iterdir():
+        if (path.name in known and re.fullmatch(r'[0-9a-f]{64}\.dds', path.name) and path.is_file() and not path.is_symlink()
+                and path.resolve().parent == root and path.resolve() not in keep):
+            removed += path.stat().st_size; path.unlink()
+    return removed
+
+
 class MTB_OT_texture_cache_clear(bpy.types.Operator):
     bl_idname = 'tm_materials_toolbox.texture_cache_clear'
     bl_label = 'Clear Unused Texture Cache'
     bl_description = 'Delete only known cached texture variants not currently used by any loaded image. Originals can be downloaded again; project data is not removed'
     def execute(self, context):
         if STATE['busy']: return {'CANCELLED'}
-        root = cache_root().resolve()
-        keep = {Path(bpy.path.abspath(im.filepath)).resolve() for im in bpy.data.images if im.filepath}
-        for im in bpy.data.images:
-            key = im.get(SOURCE)
-            if key in manifest(): keep.add(root / descriptor(key, im.get(QUALITY, 'ORIGINAL'))['file'])
-        known = {v['file'] for t in manifest().values() for v in t['variants'].values()}
-        removed = 0
-        for path in root.iterdir():
-            if (path.name in known and re.fullmatch(r'[0-9a-f]{64}\.dds', path.name) and path.is_file() and not path.is_symlink()
-                    and path.resolve().parent == root and path.resolve() not in keep):
-                removed += path.stat().st_size; path.unlink()
+        removed = clear_unused_texture_cache()
         STATE['message'] = f'Cleared {removed / 1048576:.1f} MiB of unused cache'
         return {'FINISHED'}
 
@@ -508,6 +516,8 @@ def unregister():
     if loaded in bpy.app.handlers.load_post: bpy.app.handlers.load_post.remove(loaded)
     del bpy.types.Scene.mtb_texture_quality
     for cls in reversed(CLASSES): bpy.utils.unregister_class(cls)
+
+
 
 
 
