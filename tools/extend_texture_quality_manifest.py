@@ -1,4 +1,4 @@
-"""Catalog all native DDS mip levels without rewriting existing 2K bundles."""
+﻿"""Catalog all native DDS mip levels without rewriting existing 2K bundles."""
 import argparse,gzip,hashlib,json,struct,sys
 from pathlib import Path
 import bpy
@@ -12,7 +12,7 @@ p=argparse.ArgumentParser();p.add_argument('--reference',type=Path,required=True
 a=p.parse_args(sys.argv[sys.argv.index('--')+1:])
 manifest=json.loads((a.output/'texture-quality.json').read_text());build=json.loads((a.reference/'build-report.json').read_text())
 resources=a.output/'resources';seen=set();skipped=[]
-limits=(1,2,4,8,16,32,64,128,256,512,1024,2048)
+limits=(512,1024,2048)
 def row(data,size,write=False):
     key=hashlib.sha256(data).hexdigest();path=resources/(key+'.dds')
     if write and not path.exists():path.write_bytes(data)
@@ -43,3 +43,4 @@ for i,bundle in enumerate(build['bundles']):
 (a.output/'texture-quality.json').write_text(json.dumps(manifest),encoding='utf8')
 (a.output/'mip-extension-verification.json').write_text(json.dumps(dict(textures=len(manifest['textures']),levels=list(limits),skipped=skipped,existing_2k_bundles_unchanged=True),indent=2))
 print('ALL_NATIVE_MIPS_CATALOGED',len(manifest['textures']),flush=True)
+

@@ -1,4 +1,4 @@
-"""Build 2K native previews and separately addressed original/1K DDS resources."""
+﻿"""Build 2K native previews and separately addressed original/1K DDS resources."""
 import argparse, copy, hashlib, json, os, sys
 from pathlib import Path
 import bpy
@@ -49,7 +49,7 @@ for index, bundle in enumerate(report['bundles']):
         if max(width, height) <= 1: continue
         key = digest(raw)
         try:
-            variants = {str(n): mip_variant(raw, n) for n in (1,2,4,8,16,32,64,128,256,512,1024,2048)}
+            variants = {str(n): mip_variant(raw, n) for n in (512,1024,2048)}
         except ValueError as exc:
             proof.append(dict(image=im.name, skipped=str(exc))); continue
         entry = dict(size=[width, height], variants={'ORIGINAL': dict(resource(raw), size=[width, height])})
@@ -94,3 +94,4 @@ report.update(source=str(provenance), source_sha256=digest(provenance.read_bytes
 (a.output / 'build-report.json').write_text(json.dumps(report), encoding='utf8')
 (a.output / 'quality-verification.json').write_text(json.dumps(proof, indent=2), encoding='utf8')
 print('TEXTURE_QUALITY_BUILD_PASS',len(blocks),len(manifest['textures']),report['total_bytes'],flush=True)
+

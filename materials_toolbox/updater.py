@@ -1,4 +1,4 @@
-"""Background update checks and verified native extension replacement.
+﻿"""Background update checks and verified native extension replacement.
 
 Workers use no bpy calls. Installation runs from a main-thread timer after the
 button's operator has returned, so Blender can unregister the old classes.
@@ -118,7 +118,7 @@ def request_check():
     if not allowed():
         STATE.update(phase='error',message='Enable Blender Online Access to check for updates');return False
     current=installed_version();bv=tuple(bpy.app.version[:3])
-    STATE.update(phase='checking',message='Checking for updates…');_busy=True;_last_check=time.monotonic()
+    STATE.update(phase='checking',message='Checking for updatesâ€¦');_busy=True;_last_check=time.monotonic()
     def worker():
         try:emit('check',update_entry(fetch(INDEX+'?check='+str(time.time_ns()),1024*1024),current,bv))
         except Exception as error:emit('error',str(error))
@@ -131,7 +131,7 @@ def request_download():
     if _busy or STATE.get('entry') is None:return False
     if not allowed():
         STATE.update(phase='error',message='Enable Blender Online Access to download updates');return False
-    entry=dict(STATE['entry']);STATE.update(phase='downloading',message='Downloading and verifying '+entry['version']+'…');_busy=True
+    entry=dict(STATE['entry']);STATE.update(phase='downloading',message='Downloading and verifying '+entry['version']+'â€¦');_busy=True
     def worker():
         directory=Path(tempfile.mkdtemp(prefix='materials-toolbox-update-'))
         try:
@@ -228,7 +228,7 @@ def install_verified(path,entry):
         if result!={'FINISHED'} or new is None or not addon_utils.check(PACKAGE)[1] or new.updater.installed_version()!=entry['version']:
             raise RuntimeError('Blender could not activate the updated extension')
         restore(new,saved)
-        new.updater.STATE.update(phase='current',entry=None,message='Updated to '+entry['version']+' — no restart needed')
+        new.updater.STATE.update(phase='current',entry=None,message='Updated to '+entry['version']+' â€” no restart needed')
         redraw()
         return new
     except Exception as error:
@@ -278,7 +278,7 @@ def drain():
             if not allowed():
                 shutil.rmtree(value[0].parent,ignore_errors=True);STATE.update(phase='error',message='Online Access was disabled; update cancelled')
             else:
-                STATE.update(phase='installing',message='Installing update…')
+                STATE.update(phase='installing',message='Installing updateâ€¦')
                 path,entry=value
                 bpy.app.timers.register(lambda:install_callback(path,entry),first_interval=.1,persistent=True)
         redraw()
@@ -302,7 +302,7 @@ class MTB_Preferences(bpy.types.AddonPreferences):
     bl_idname=PACKAGE
     auto_check:bpy.props.BoolProperty(name='Automatically check for Toolbox updates',default=True)
     texture_quality_default:bpy.props.EnumProperty(name='Default Texture Quality', default='2048',
-        items=[(str(n),str(n)+' px','Native mip level; longest side, preserving aspect ratio',n+100) for n in (1,2,4,8,16,32,64,128,256,512)]+[('1024','Low - 1K','',0),('2048','Medium - 2K','',1),('ORIGINAL','Original','',2)],
+        items=[(str(n),str(n)+' px','Native mip level; longest side, preserving aspect ratio',n+100) for n in (512,)]+[('1024','Low - 1K','',0),('2048','Medium - 2K','',1),('ORIGINAL','Original','',2)],
         description='Quality for newly added native preview materials; custom export textures are unchanged')
     preview_game_sides:bpy.props.BoolProperty(name='Auto Backface Culling from Shader Data', default=False,
         description='Preview audited native shader sides in Material Preview / Eevee. Unknown and linked materials stay unchanged. Restore original culling when disabled; no mesh, shader-node or export edits. Cycles and Solid mode are not affected',
@@ -337,7 +337,7 @@ class MTB_OT_check_update(bpy.types.Operator):
 class MTB_OT_install_update(bpy.types.Operator):
     bl_idname='tm_materials_toolbox.install_update'
     bl_label='Update TM Materials Toolbox'
-    bl_description='Download the verified update and reload TM Materials Toolbox using Blender’s extension installer without restarting Blender'
+    bl_description='Download the verified update and reload TM Materials Toolbox using Blenderâ€™s extension installer without restarting Blender'
     @classmethod
     def poll(cls,context):return not _busy and STATE['phase']=='ready' and allowed()
     def execute(self,context):request_download();redraw();return {'FINISHED'}
@@ -383,3 +383,4 @@ def unregister():
     _alive=False
     if bpy.app.timers.is_registered(tick):bpy.app.timers.unregister(tick)
     for cls in reversed(CLASSES):bpy.utils.unregister_class(cls)
+

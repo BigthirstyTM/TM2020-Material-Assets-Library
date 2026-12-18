@@ -1,4 +1,4 @@
-﻿"""Native preview texture tiers; file workers never access Blender data."""
+"""Native preview texture tiers; file workers never access Blender data."""
 import hashlib
 import json
 from pathlib import Path
@@ -14,9 +14,9 @@ from . import material_registry, ui
 QUALITIES = [('1024', 'Low - 1K', 'Maximum 1024 pixels; keep smaller textures unchanged', 0),
              ('2048', 'Medium - 2K', 'Maximum 2048 pixels; recommended', 1),
              ('ORIGINAL', 'Original', 'Original texture resolution; never upscale', 2)]
-QUALITIES[0:0] = [(str(n), '512 px' if n == 512 else str(n) + ' px (small mip)',
-                   'Use the existing native mip level; longest side capped at ' + str(n) + ' pixels, preserving aspect ratio', n + 100)
-                  for n in (1, 2, 4, 8, 16, 32, 64, 128, 256, 512)]
+QUALITIES[0:0] = [(str(n), '512 px' if n == 512 else str(n) + ' px',
+                   'Native mip level; longest side capped at ' + str(n) + ' pixels, preserving aspect ratio', n + 100)
+                  for n in (512,)]
 BASE_URL = 'https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/texture-quality-v1-{shard}/'
 SOURCE = 'tm_texture_source'
 QUALITY = 'tm_texture_quality'
@@ -461,4 +461,5 @@ def unregister():
     if loaded in bpy.app.handlers.load_post: bpy.app.handlers.load_post.remove(loaded)
     del bpy.types.Scene.mtb_texture_quality
     for cls in reversed(CLASSES): bpy.utils.unregister_class(cls)
+
 
