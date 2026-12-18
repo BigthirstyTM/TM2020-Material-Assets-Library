@@ -26,8 +26,8 @@
                                          "files":  "Store texture cache and stage verified updates with rollback"
                                      },
                      "archive_url":  "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-toolbox-v0.4.45/materials_toolbox-0.4.45.zip",
-                     "archive_size":  53255183,
-                     "archive_hash":  "sha256:c8f4a3996bd62a6cf97be8fc970c83eff233f3a03d0b0acbe0e318de35d699a7"
+                     "archive_size":  53255165,
+                     "archive_hash":  "sha256:db10b3e97d0cd80b3d00949b8bb22f3a0b709c0a1fb103d2702f3fe802217fde"
                  }
              ]
 }
