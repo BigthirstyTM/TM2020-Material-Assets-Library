@@ -1,4 +1,4 @@
-"""Native authoring controls with explicit export scope; no exporter monkeypatch."""
+﻿"""Native authoring controls with explicit export scope; no exporter monkeypatch."""
 import importlib
 import json
 from pathlib import Path
@@ -667,7 +667,7 @@ class MTB_PT_material_settings(bpy.types.Panel):
     bl_icon = 'MATERIAL'
 
     def draw_header(self, context):
-        ui.panel_header(self.layout, 'Material Settings', 'settings')
+        ui.panel_header(self.layout, 'Material Settings', 'material')
 
     def draw(self, context):
         layout, scene = self.layout, context.scene
@@ -789,3 +789,4 @@ def unregister():
     del bpy.types.Material.mtb_target_color
     del bpy.types.Object.mtb_active_target_color
     for cls in reversed(CLASSES): bpy.utils.unregister_class(cls)
+

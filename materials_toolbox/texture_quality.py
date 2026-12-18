@@ -1,4 +1,4 @@
-"""Native preview texture tiers; file workers never access Blender data."""
+﻿"""Native preview texture tiers; file workers never access Blender data."""
 import hashlib
 import json
 from pathlib import Path
@@ -418,7 +418,7 @@ class MTB_PT_texture_quality(bpy.types.Panel):
     bl_space_type = 'VIEW_3D'; bl_region_type = 'UI'; bl_category = 'TM Materials Toolbox'
     bl_order = 15
     bl_options = {'DEFAULT_CLOSED'}
-    def draw_header(self, context): ui.panel_header(self.layout, 'Texture Quality', 'settings')
+    def draw_header(self, context): ui.panel_header(self.layout, 'Texture Quality', 'texture')
     def draw(self, context):
         layout = self.layout
         controls = layout.column(); controls.enabled = not STATE['busy']
@@ -461,3 +461,4 @@ def unregister():
     if loaded in bpy.app.handlers.load_post: bpy.app.handlers.load_post.remove(loaded)
     del bpy.types.Scene.mtb_texture_quality
     for cls in reversed(CLASSES): bpy.utils.unregister_class(cls)
+
