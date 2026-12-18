@@ -235,8 +235,8 @@ def apply_files(materials, changes, files):
                 if hasattr(target, 'use_half_precision'): target.use_half_precision = config[5]
                 for k, v in old.items(): target[k] = v
                 target[SOURCE], target[QUALITY] = key, quality
+                target.filepath = str(files[(key, quality)])
                 target.pack()
-                target.filepath = '//TM_TextureCache/' + descriptor(key, quality)['file']
                 for pack in target.packed_files: pack.filepath = target.filepath
             replacements[config] = target
         mapping = {old: replacements[(key, quality, old.colorspace_settings.name, old.alpha_mode, old.use_view_as_render,
@@ -285,6 +285,25 @@ def apply_files(materials, changes, files):
     from . import foliage
     foliage._dirty.update(o.name for s in bpy.data.scenes for o in s.objects if o.type == 'MESH')
     return len(changes)
+
+
+def purge_unused_tm_images(active_materials):
+    """Remove TM quality images from the swapped set that no material uses anymore.
+    Only images tagged by this addon are eligible; user textures are never touched."""
+    used = images(active_materials)
+    removed = 0
+    for im in list(bpy.data.images):
+        if im in used or im.library or im.is_dirty:
+            continue
+        orphan = im.users == 0 or (im.use_fake_user and im.users == 1)
+        if not orphan:
+            continue
+        key = im.get(SOURCE)
+        if key not in manifest() or im.get(QUALITY) is None:
+            continue
+        bpy.data.images.remove(im)
+        removed += 1
+    return removed
 
 
 def start(materials, quality):
@@ -342,6 +361,7 @@ def tick():
                 elif _cancel.is_set(): STATE['message'] = 'Cancelled; project textures unchanged'
                 elif _pending:
                     count = apply_files(*_pending, value)
+                    purge_unused_tm_images(_pending[0])
                     STATE['message'] = f'Updated {count} textures'
             except Exception as exc: STATE['message'] = str(exc)
             STATE['busy'] = False; _pending = None
