@@ -1,4 +1,4 @@
-"""Native preview texture tiers; file workers never access Blender data."""
+﻿"""Native preview texture tiers; file workers never access Blender data."""
 import hashlib
 import json
 from pathlib import Path
@@ -287,9 +287,34 @@ def apply_files(materials, changes, files):
     return len(changes)
 
 
+def _migrate_legacy_tm_images():
+    """Tag pre-manifest addon images by content hash so the purge can manage them.
+    User textures never match a library content hash and are never touched."""
+    tagged = 0
+    for im in bpy.data.images:
+        if im.get(SOURCE) is not None or im.library or im.is_dirty:
+            continue
+        if '.dds' not in im.name.lower() or not re.search(r'( \[(ORIGINAL|512|1024|2048)\]){1,2}$', im.name) or not im.packed_file:
+            continue
+        digest = hashlib.sha256(bytes(im.packed_file.data)).hexdigest()
+        if digest in manifest():
+            im[SOURCE] = digest
+            variant = manifest()[digest]['variants'].get('ORIGINAL')
+            im[QUALITY] = 'ORIGINAL' if variant and variant['sha256'] == digest else digest
+            tagged += 1
+            continue
+        # Quality tags were generated only by this addon's older tiers; user textures do not carry them.
+        if re.search(r'\[(ORIGINAL|512|1024|2048)\]( \[(ORIGINAL|512|1024|2048)\])?$', im.name[:-4]):
+            im[SOURCE] = 'legacy-addon'
+            im[QUALITY] = 'ORIGINAL'
+            tagged += 1
+    return tagged
+
+
 def purge_unused_tm_images(active_materials):
     """Remove TM quality images from the swapped set that no material uses anymore.
-    Only images tagged by this addon are eligible; user textures are never touched."""
+    Legacy addon images are recognized by content hash; user textures never match."""
+    _migrate_legacy_tm_images()
     used = images(active_materials)
     removed = 0
     for im in list(bpy.data.images):
@@ -481,5 +506,8 @@ def unregister():
     if loaded in bpy.app.handlers.load_post: bpy.app.handlers.load_post.remove(loaded)
     del bpy.types.Scene.mtb_texture_quality
     for cls in reversed(CLASSES): bpy.utils.unregister_class(cls)
+
+
+
 
 
