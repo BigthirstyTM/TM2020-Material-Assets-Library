@@ -1,40 +1,40 @@
 {
   "schema_version": "1.0.0",
-  "asset_size_bytes": 3686836508,
+  "asset_size_bytes": 1194315989,
   "asset_count": 494,
   "file_count": 99,
   "pages": [
     {
       "url": "_v1/assets-00000.json",
-      "hash": "SHA256:9f16471808f4e5f91333709d257d7183a9857d7ec1f728584e8b72c22bfa221e"
+      "hash": "SHA256:eaf171d19d002340b9679a463917061f039f12b82fd3a84858d6e749aae68b07"
     },
     {
       "url": "_v1/assets-00001.json",
-      "hash": "SHA256:10e76f6895b0a114470c2871b6e04fd53e11df736e7d7d87ab384e73b3f562da"
+      "hash": "SHA256:67bbf220e5dd1c609160b88a29d1177b0e8f991e6355e5c0f9f8353410f7e9f9"
     },
     {
       "url": "_v1/assets-00002.json",
-      "hash": "SHA256:f104259da38aa0603c519477db1a8b62608daeb01ec883fb2c9a2d21a75f0ba0"
+      "hash": "SHA256:37accf099c90ce328fbe6fe6116ff29e6e6abbf7b4cbe4bbd15c83ac42097076"
     },
     {
       "url": "_v1/assets-00003.json",
-      "hash": "SHA256:3dc845e6704916cfd727ac44848f4ce77c7b05d89a641abb1573ff1f1e929a01"
+      "hash": "SHA256:ece5a1e1e5614b93708e06caa5093e0608ce75c31ad1594be584c4d4853bb769"
     },
     {
       "url": "_v1/assets-00004.json",
-      "hash": "SHA256:156daaaf455c096ac732de764cfedf18954edf5bee7b7b9e12bd1cb6fed7745e"
+      "hash": "SHA256:67aac9ab2da6767dc79572846718e825d947b9370a7480ebd752f3fb8b65900c"
     },
     {
       "url": "_v1/assets-00005.json",
-      "hash": "SHA256:dbff6b7ffff2bf16e5291eaea1a7b6dd292ba497c6fe53c0bf00349e689cc6ec"
+      "hash": "SHA256:1c632e4198aa8418ea0c9709ef87e307e4d45cf9a4e6a85ef6e4c85fb82cf9fe"
     },
     {
       "url": "_v1/assets-00006.json",
-      "hash": "SHA256:a05ca21df4d2f21982d3cf4d4e9f8201e285f1b6340677b85d05eadae4dbe084"
+      "hash": "SHA256:aa872884384ea4af1b6c6d0ba2d93d19f7a6d044be17382e0ff6e4df07c98f85"
     },
     {
       "url": "_v1/assets-00007.json",
-      "hash": "SHA256:77cd7fea61ebd420b3757f79fe5fd4ee7bc23112062ee1db7e3298e8c62fe982"
+      "hash": "SHA256:c25d8b726c13601587dd522d11872448f7abb7284f75889ead773dc3d135e7a3"
     }
   ],
   "catalogs": [
