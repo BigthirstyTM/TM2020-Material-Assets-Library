@@ -441,12 +441,22 @@ class MTB_OT_texture_cancel(bpy.types.Operator):
 
 
 def clear_unused_texture_cache():
-    """Delete known cached variants no loaded image references; verified files re-download on demand."""
+    """Delete cached variants of textures the project no longer uses at all.
+    Other quality tiers of in-use textures stay cached, so switching tiers never re-downloads."""
     root = cache_root().resolve()
-    keep = {Path(bpy.path.abspath(im.filepath)).resolve() for im in bpy.data.images if im.filepath}
+    keys = set()
+    referenced = set()
     for im in bpy.data.images:
-        key = im.get(SOURCE)
-        if key in manifest(): keep.add(root / descriptor(key, im.get(QUALITY, 'ORIGINAL'))['file'])
+        try:
+            if im.filepath: referenced.add(Path(bpy.path.abspath(im.filepath)).resolve())
+            key = im.get(SOURCE)
+            if key in manifest(): keys.add(key)
+        except (ReferenceError, RuntimeError):
+            continue
+    keep = set(referenced)
+    for key in keys:
+        for variant in manifest()[key]['variants'].values():
+            keep.add(root / variant['file'])
     known = {v['file'] for t in manifest().values() for v in t['variants'].values()}
     removed = 0
     for path in root.iterdir():
@@ -516,6 +526,8 @@ def unregister():
     if loaded in bpy.app.handlers.load_post: bpy.app.handlers.load_post.remove(loaded)
     del bpy.types.Scene.mtb_texture_quality
     for cls in reversed(CLASSES): bpy.utils.unregister_class(cls)
+
+
 
 
 
