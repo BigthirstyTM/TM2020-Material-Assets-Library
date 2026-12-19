@@ -118,7 +118,7 @@ def request_check():
     if not allowed():
         STATE.update(phase='error',message='Enable Blender Online Access to check for updates');return False
     current=installed_version();bv=tuple(bpy.app.version[:3])
-    STATE.update(phase='checking',message='Checking for updatesâ€¦');_busy=True;_last_check=time.monotonic()
+    STATE.update(phase='checking',message='Checking for updates...');_busy=True;_last_check=time.monotonic()
     def worker():
         try:emit('check',update_entry(fetch(INDEX+'?check='+str(time.time_ns()),1024*1024),current,bv))
         except Exception as error:emit('error',str(error))
