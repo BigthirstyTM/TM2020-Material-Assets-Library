@@ -1,31 +1,33 @@
-{
-  "version": "v1",
-  "blocklist": [],
-  "data": [
-    {
-      "schema_version": "1.0.0",
-      "id": "materials_toolbox",
-      "version": "0.4.45",
-      "name": "TM Materials Toolbox",
-      "tagline": "Preview foliage and edit supported Trackmania material settings",
-      "maintainer": "BigthirstyTM",
-      "type": "add-on",
-      "blender_version_min": "5.3.0",
-      "license": [
-        "SPDX:GPL-3.0-or-later",
-        "SPDX:LicenseRef-TM2020-Game-Assets"
-      ],
-      "tags": [
-        "Material",
-        "3D View"
-      ],
-      "permissions": {
-        "network": "Download verified Toolbox updates and native preview texture tiers",
-        "files": "Store texture cache and stage verified updates with rollback"
-      },
-      "archive_url": "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-toolbox-v0.4.45/materials_toolbox-0.4.45.zip",
-      "archive_size": 53253513,
-      "archive_hash": "sha256:73f4046f7bd6486e6a6f9077c9839afd905b5aa20f082aff7d483d439c1c5d9c"
-    }
-  ]
+﻿{
+    "version":  "v1",
+    "blocklist":  [
+
+                  ],
+    "data":  [
+                 {
+                     "schema_version":  "1.0.0",
+                     "id":  "materials_toolbox",
+                     "version":  "0.4.46",
+                     "name":  "TM Materials Toolbox",
+                     "tagline":  "Preview foliage and edit supported Trackmania material settings",
+                     "maintainer":  "BigthirstyTM",
+                     "type":  "add-on",
+                     "blender_version_min":  "5.3.0",
+                     "license":  [
+                                     "SPDX:GPL-3.0-or-later",
+                                     "SPDX:LicenseRef-TM2020-Game-Assets"
+                                 ],
+                     "tags":  [
+                                  "Material",
+                                  "3D View"
+                              ],
+                     "permissions":  {
+                                         "network":  "Download verified Toolbox updates and native preview texture tiers",
+                                         "files":  "Store texture cache and stage verified updates with rollback"
+                                     },
+                     "archive_url":  "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-toolbox-v0.4.46/materials_toolbox-0.4.46_safe.zip",
+                     "archive_size":  52923204,
+                     "archive_hash":  "sha256:0a4b39f0c146a1ea5b8d378deb5cb9c2150c292ae05a9ffdaea3c8b99c0406f4"
+                 }
+             ]
 }
