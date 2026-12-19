@@ -1,8 +1,6 @@
 ﻿{
     "version":  "v1",
-    "blocklist":  [
-
-                  ],
+    "blocklist":  [],
     "data":  [
                  {
                      "schema_version":  "1.0.0",
@@ -13,21 +11,15 @@
                      "maintainer":  "BigthirstyTM",
                      "type":  "add-on",
                      "blender_version_min":  "5.3.0",
-                     "license":  [
-                                     "SPDX:GPL-3.0-or-later",
-                                     "SPDX:LicenseRef-TM2020-Game-Assets"
-                                 ],
-                     "tags":  [
-                                  "Material",
-                                  "3D View"
-                              ],
+                     "license":  ["SPDX:GPL-3.0-or-later","SPDX:LicenseRef-TM2020-Game-Assets"],
+                     "tags":  ["Material","3D View"],
                      "permissions":  {
-                                         "network":  "Download verified Toolbox updates and native preview texture tiers",
-                                         "files":  "Store texture cache and stage verified updates with rollback"
-                                     },
-                     "archive_url":  "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-toolbox-v0.4.50/materials_toolbox-0.4.50.zip",
-                     "archive_size":  53133932,
-                     "archive_hash":  "sha256:4b0be052362021ed6d15f0fc615b15a134533d42ef1e0dcb3318fb688623c43f"
+                         "network":  "Download verified Toolbox updates and native preview texture tiers",
+                         "files":  "Store texture cache and stage verified updates with rollback"
+                     },
+                     "archive_url":  "https://github.com/BigthirstyTM/TM2020-Material-Assets-Library/releases/download/materials-toolbox-v0.4.50/materials_toolbox-0.4.50b.zip",
+                     "archive_size":  53136742,
+                     "archive_hash":  "sha256:f97d787dd8513819ea75e1337485468f665b70e412c042263b3bf0200cfd8776"
                  }
              ]
 }
