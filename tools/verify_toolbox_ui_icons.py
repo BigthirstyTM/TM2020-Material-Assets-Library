@@ -7,7 +7,7 @@ valid={item.identifier for item in bpy.types.UILayout.bl_rna.functions['operator
 checked=[];invalid=[]
 for path in root.rglob('*.py'):
  if '__pycache__' in path.parts:continue
- for node in ast.walk(ast.parse(path.read_text(encoding='utf-8'))):
+ for node in ast.walk(ast.parse(path.read_text(encoding='utf-8-sig'))):
   if not isinstance(node,ast.Call):continue
   for keyword in node.keywords:
    if keyword.arg=='icon' and isinstance(keyword.value,ast.Constant) and isinstance(keyword.value.value,str):

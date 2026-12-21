@@ -1,6 +1,6 @@
 schema_version = "1.0.0"
 id = "materials_toolbox"
-version = "0.4.49"
+version = "0.4.51"
 name = "TM Materials Toolbox"
 tagline = "Preview foliage and edit supported Trackmania material settings"
 maintainer = "BigthirstyTM"
@@ -10,9 +10,5 @@ license = ["SPDX:GPL-3.0-or-later", "SPDX:LicenseRef-TM2020-Game-Assets"]
 tags = ["Material", "3D View"]
 
 [permissions]
-network = "Download verified Toolbox updates and native preview texture tiers"
+network = "Download verified updates and native preview textures"
 files = "Store texture cache and stage verified updates with rollback"
-
-
-
-

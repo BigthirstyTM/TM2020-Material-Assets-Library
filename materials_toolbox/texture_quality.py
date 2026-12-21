@@ -1,4 +1,4 @@
-﻿"""Native preview texture tiers; file workers never access Blender data."""
+"""Native preview texture tiers; file workers never access Blender data."""
 import hashlib
 import json
 from pathlib import Path
@@ -163,23 +163,33 @@ def prepare_files(root, tasks, online, cancel, progress=lambda n: None):
         if cancel.is_set(): raise RuntimeError('Cancelled')
         key, quality, row = task['key'], task['quality'], task['row']
         path = root / row['file']
+        raw = task.get('packed')
+        current = task.get('current', task['original'])
+        if raw and hashlib.sha256(raw).hexdigest() == current['sha256']:
+            cached = root / current['file']
+            if not valid(cached, current):
+                cached.write_bytes(raw)
+
         if not valid(path, row):
-            raw = task.get('packed')
-            current = task.get('current', task['original'])
-            if raw and hashlib.sha256(raw).hexdigest() == current['sha256']:
-                cached = root / current['file']
-                if not valid(cached, current): cached.write_bytes(raw)
             if quality != 'ORIGINAL':
-                # A 2K material already contains its 1K mip level: no download.
-                if raw and max(current['size']) >= max(row['size']):
-                    data, _ = mip_variant(raw, int(quality))
-                    if hashlib.sha256(data).hexdigest() == row['sha256']: path.write_bytes(data)
-                if not valid(path, row):
+                # A previously used larger tier can supply the requested mip
+                # without downloading the original or accessing Blender data.
+                for source in task.get('larger_tiers', (current,)):
+                    cached = root / source['file']
+                    if max(source['size']) < max(row['size']) or not valid(cached, source):
+                        continue
+                    data, _ = mip_variant(cached.read_bytes(), int(quality))
+                    if hashlib.sha256(data).hexdigest() == row['sha256']:
+                        path.write_bytes(data)
+                        break
+                else:
                     original = fetch_resource(root, task['original'], online, cancel)
                     data, _ = mip_variant(original.read_bytes(), int(quality))
-                    if hashlib.sha256(data).hexdigest() != row['sha256']: raise ValueError('Mip resource does not match the audited original')
+                    if hashlib.sha256(data).hexdigest() != row['sha256']:
+                        raise ValueError('Mip resource does not match the audited original')
                     path.write_bytes(data)
-            else: fetch_resource(root, row, online, cancel)
+            else:
+                fetch_resource(root, row, online, cancel)
         result[(key, quality)] = path
         progress(index + 1)
     return result
@@ -197,6 +207,12 @@ def make_plan(materials, quality):
         if row['sha256'] == current['sha256']: continue
         changes[image] = (key, quality)
         task = dict(key=key, quality=quality, row=row, current=current, original=descriptor(key,'ORIGINAL'))
+        if quality != 'ORIGINAL':
+            candidates = (descriptor(key, tier) for tier, *_ in QUALITIES if tier in manifest()[key]['variants'])
+            task['larger_tiers'] = sorted(
+                (source for source in candidates if max(source['size']) > max(row['size'])),
+                key=lambda source: max(source['size']),
+            )
         # Preserve an existing full image before removing it from the project.
         if image.packed_file:
             task['packed'] = image.packed_file.data
@@ -258,8 +274,6 @@ def apply_files(materials, changes, files):
                 slot.material = local
             _known.add(local.as_pointer())
             editable.append(local)
-            from . import workflow
-            workflow.remove_unused_linked_duplicate(local)
         else: editable.append(material)
     materials = editable
     external = set()
@@ -282,7 +296,8 @@ def apply_files(materials, changes, files):
                 update(node.node_tree)
     for material in materials: update(material.node_tree)
     for old in changes:
-        if old.users == 0 and not old.library: bpy.data.images.remove(old)
+        if not old.library and old.users == 0 and not _image_still_referenced(old):
+            bpy.data.images.remove(old)
     # Geometry and material bindings remain intact; foliage will resample masks.
     from . import foliage
     foliage._dirty.update(o.name for s in bpy.data.scenes for o in s.objects if o.type == 'MESH')
@@ -313,20 +328,37 @@ def _migrate_legacy_tm_images():
     return tagged
 
 
+def _image_still_referenced(im):
+    """True when any material, world or node group node points at this image.
+    Removing a referenced datablock leaves nodes with a null image, which shows
+    up as white/untextured materials, so the purge must skip these."""
+    for block in list(bpy.data.materials) + list(bpy.data.worlds):
+        if any(n.image == im for t in trees(block.node_tree) for n in t.nodes if n.type == 'TEX_IMAGE'):
+            return True
+    for group in bpy.data.node_groups:
+        if group.bl_idname != 'ShaderNodeTree': continue
+        if any(n.image == im for t in trees(group) for n in t.nodes if n.type == 'TEX_IMAGE'):
+            return True
+    return False
+
+
 def purge_unused_tm_images(active_materials):
     """Remove TM quality images from the swapped set that no material uses anymore.
-    Legacy addon images are recognized by content hash; user textures never match."""
+    Legacy addon images are recognized by content hash; user textures never match.
+    Images still referenced by any node are never removed, even when the reference
+    arrived outside the swapped material list."""
     _migrate_legacy_tm_images()
     used = images(active_materials)
     removed = 0
     for im in list(bpy.data.images):
         if im in used or im.library or im.is_dirty:
             continue
-        orphan = im.users == 0 or (im.use_fake_user and im.users == 1)
-        if not orphan:
+        if im.users != 0:
             continue
         key = im.get(SOURCE)
         if key not in manifest() or im.get(QUALITY) is None:
+            continue
+        if _image_still_referenced(im):
             continue
         bpy.data.images.remove(im)
         removed += 1
@@ -398,6 +430,13 @@ def tick():
         current = {m.as_pointer() for m in bpy.data.materials}
         added = [m for m in bpy.data.materials if m.as_pointer() not in _known and native(m)]
         _known.intersection_update(current); _known.update(current)
+        if added:
+            from . import settings
+            for material in added:
+                node = material.node_tree.nodes.get('cus_color') if material.node_tree else None
+                if not material.library and node is not None and settings.supports_target_color(material):
+                    try: settings.connect_target_preview(material, node)
+                    except Exception: pass
         prefs = preferences()
         if added and prefs: start(added, prefs.texture_quality_default)
     if STATE['busy'] or redraw:
@@ -526,13 +565,3 @@ def unregister():
     if loaded in bpy.app.handlers.load_post: bpy.app.handlers.load_post.remove(loaded)
     del bpy.types.Scene.mtb_texture_quality
     for cls in reversed(CLASSES): bpy.utils.unregister_class(cls)
-
-
-
-
-
-
-
-
-
-

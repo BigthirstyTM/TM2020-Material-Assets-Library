@@ -1,4 +1,4 @@
-﻿"""Background update checks and verified native extension replacement.
+"""Background update checks and verified native extension replacement.
 
 Workers use no bpy calls. Installation runs from a main-thread timer after the
 button's operator has returned, so Blender can unregister the old classes.
@@ -131,7 +131,7 @@ def request_download():
     if _busy or STATE.get('entry') is None:return False
     if not allowed():
         STATE.update(phase='error',message='Enable Blender Online Access to download updates');return False
-    entry=dict(STATE['entry']);STATE.update(phase='downloading',message='Downloading and verifying '+entry['version']+'â€¦');_busy=True
+    entry=dict(STATE['entry']);STATE.update(phase='downloading',message='Downloading and verifying '+entry['version']+'...');_busy=True
     def worker():
         directory=Path(tempfile.mkdtemp(prefix='materials-toolbox-update-'))
         try:
@@ -228,7 +228,7 @@ def install_verified(path,entry):
         if result!={'FINISHED'} or new is None or not addon_utils.check(PACKAGE)[1] or new.updater.installed_version()!=entry['version']:
             raise RuntimeError('Blender could not activate the updated extension')
         restore(new,saved)
-        new.updater.STATE.update(phase='current',entry=None,message='Updated to '+entry['version']+' â€” no restart needed')
+        new.updater.STATE.update(phase='current',entry=None,message='Updated to '+entry['version']+' - no restart needed')
         redraw()
         return new
     except Exception as error:
@@ -278,7 +278,7 @@ def drain():
             if not allowed():
                 shutil.rmtree(value[0].parent,ignore_errors=True);STATE.update(phase='error',message='Online Access was disabled; update cancelled')
             else:
-                STATE.update(phase='installing',message='Installing updateâ€¦')
+                STATE.update(phase='installing',message='Installing update...')
                 path,entry=value
                 bpy.app.timers.register(lambda:install_callback(path,entry),first_interval=.1,persistent=True)
         redraw()
@@ -337,7 +337,7 @@ class MTB_OT_check_update(bpy.types.Operator):
 class MTB_OT_install_update(bpy.types.Operator):
     bl_idname='tm_materials_toolbox.install_update'
     bl_label='Update TM Materials Toolbox'
-    bl_description='Download the verified update and reload TM Materials Toolbox using Blenderâ€™s extension installer without restarting Blender'
+    bl_description='Download the verified update and reload TM Materials Toolbox using the Blender extension installer without restarting Blender'
     @classmethod
     def poll(cls,context):return not _busy and STATE['phase']=='ready' and allowed()
     def execute(self,context):request_download();redraw();return {'FINISHED'}
