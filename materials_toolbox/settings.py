@@ -1,4 +1,4 @@
-﻿"""Native authoring controls with explicit export scope; no exporter monkeypatch."""
+"""Native authoring controls with explicit export scope; no exporter monkeypatch."""
 import importlib
 import json
 from pathlib import Path
@@ -64,18 +64,31 @@ def palette_rgb(row, choice, variant='classic'):
     return tuple(linear(int(color[i:i+2], 16) / 255) for i in (0, 2, 4)) + (1.,)
 
 
-def palette_icon(color):
+def palette_icon(color, selected=False):
     global _swatches
     if _swatches is None:
         from bpy.utils import previews
         _swatches = previews.new()
-    key = repr(tuple(color))
+    key = repr((tuple(color), selected))
     if key not in _swatches:
         icon = _swatches.new(key)
-        icon.image_size = (16,16)
-        icon.image_pixels_float = list(color)*256
-        icon.icon_size = (16,16)
-        icon.icon_pixels_float = list(color)*256
+        size = 16
+        transparent = (0., 0., 0., 0.)
+        outline = (0.9, 0.9, 0.9, 1.)
+        pixels = []
+        # Five buttons share a narrow card. Keep the painted area inside each
+        # hit target even when Blender squeezes the row below the icon size.
+        for y in range(size):
+            for x in range(size):
+                if 3 <= x <= 12 and 2 <= y <= 13:
+                    edge = x in (3, 12) or y in (2, 13)
+                    pixels.extend(outline if selected and edge else color)
+                else:
+                    pixels.extend(transparent)
+        icon.image_size = (size, size)
+        icon.image_pixels_float = pixels
+        icon.icon_size = (size, size)
+        icon.icon_pixels_float = pixels
     return _swatches[key].icon_id
 
 
@@ -99,7 +112,6 @@ def editor_palette_rows(colorblind=False):
 def draw_palette_grid(layout, context, columns=3, scale=1.):
     scene=context.scene
     grid=layout.grid_flow(row_major=True,columns=columns,even_columns=True,even_rows=True,align=True)
-    material=context.object.active_material if context.object and context.object.type=='MESH' else None
     from . import workflow
     material_rows=[record(slot.material) for obj in workflow.objects(context) for slot in obj.material_slots]
     material_rows=[row for row in material_rows if row]
@@ -117,8 +129,9 @@ def draw_palette_grid(layout, context, columns=3, scale=1.):
                 try:palette_rgb(material_row,choice,variant);valid=True;break
                 except ValueError:pass
             button=swatches.row(align=True);button.enabled=valid
-            op=button.operator(MTB_OT_palette_slot.bl_idname,text='',icon_value=palette_icon(color),
-                depress=scene.mtb_palette_variant==variant and scene.mtb_palette_choice==choice)
+            selected = active and scene.mtb_palette_choice == choice
+            op = button.operator(MTB_OT_palette_slot.bl_idname, text='',
+                                 icon_value=palette_icon(color, selected), emboss=False)
             op.choice=choice;op.variant=variant
 
 
