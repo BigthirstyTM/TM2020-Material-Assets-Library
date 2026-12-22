@@ -23,14 +23,14 @@ with source references. Unknown data is not interpreted as an enabled feature.
 
 ## Native material sides (optional preview)
 
-**Settings > Auto Backface Culling from Shader Data** is off by default. It applies audited
+**Settings > Backface Culling (Native)** is off by default. It applies audited
 native shader sidedness to editable materials used on loaded meshes, including
 newly dropped materials. It works independently of the panel-layout choice.
 Only Blender's material backface-culling flag changes; shader nodes, normals,
 geometry and export properties remain intact. Disable it to restore the
 captured original flags. Unregistering the add-on restores them too.
 
-Use **Material Preview** or **Eevee**. Solid mode has a separate viewport-wide
+Use **Material Preview** or **Rendered** with Eevee. The Settings panel offers a switch to Material Preview when needed. Solid mode has a separate viewport-wide
 culling switch, and Cycles ignores this material flag. Unknown materials stay
 unchanged. Linked materials stay read-only; Make Editable Copy can prepare the
 active material slot explicitly. Hover over the Native sides status for shader

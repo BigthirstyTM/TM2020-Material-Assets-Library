@@ -304,17 +304,17 @@ class MTB_Preferences(bpy.types.AddonPreferences):
     texture_quality_default:bpy.props.EnumProperty(name='Default Texture Quality', default='2048',
         items=[(str(n),str(n)+' px','Native mip level; longest side, preserving aspect ratio',n+100) for n in (512,)]+[('1024','Low - 1K','',0),('2048','Medium - 2K','',1),('ORIGINAL','Original','',2)],
         description='Quality for newly added native preview materials; custom export textures are unchanged')
-    preview_game_sides:bpy.props.BoolProperty(name='Auto Backface Culling from Shader Data', default=False,
+    preview_game_sides:bpy.props.BoolProperty(name='Backface Culling (Native)', default=False,
         description='Preview audited native shader sides in Material Preview / Eevee. Unknown and linked materials stay unchanged. Restore original culling when disabled; no mesh, shader-node or export edits. Cycles and Solid mode are not affected',
         update=lambda self, context: importlib.import_module(__package__+'.sidedness').changed(self, context))
     classic_panel_layout:bpy.props.BoolProperty(name='Original Panel Layout', default=True,
         description='Restore the original native Blender panels exactly. Turn off for the optional smart layout with automatic panel focus',
         update=panel_preferences_changed)
     auto_focus_panels:bpy.props.BoolProperty(name='Auto-collapse / Focus', default=False,
-        description='Manually opening a Toolbox section closes the others. With Auto-open Material Tools enabled, material changes open all matching sections as a group; a manual open then focuses one section',
+        description='Smart layout only. Manually opening a Toolbox section closes the others. With Auto-open Material Tools enabled, material changes open all matching sections as a group; a manual open then focuses one section',
         update=panel_preferences_changed)
     auto_material_panels:bpy.props.BoolProperty(name='Auto-open Material Tools', default=False,
-        description='When selecting a mesh or applying a material, open all matching material tools without changing the material or activating paint mode',
+        description='Smart layout only. When selecting a mesh or applying a material, open all matching material tools without changing the material or activating paint mode',
         update=panel_preferences_changed)
     def draw(self,context):
         self.layout.prop(self,'classic_panel_layout')

@@ -159,10 +159,8 @@ def signature(obj):
             tuple(v for row in obj.matrix_world for v in row),
             bpy.context.scene.tm_foliage_embedded_preview,
             scene.tm_foliage_show_sprites, scene.tm_foliage_show_points,
-            scene.tm_foliage_marker_size, scene.tm_foliage_scatter_enabled,
-            scene.tm_foliage_scatter_object.as_pointer() if scene.tm_foliage_scatter_object else 0,
-            scene.tm_foliage_scatter_scale, scene.tm_foliage_scatter_align,
-            scene.tm_foliage_follow_mask, scene.tm_foliage_mask_cutoff,
+            scene.tm_foliage_marker_size, scene.tm_foliage_follow_mask,
+            scene.tm_foliage_mask_cutoff,
             scene.tm_foliage_species, scene.tm_foliage_source_transform,
             obj.hide_get(), obj.hide_render,
             tuple((s.material.as_pointer(), getattr(s.material, 'link', ''), s.material.name)
@@ -207,8 +205,7 @@ def refresh(scene, force=False):
             _scene = scene.as_pointer()
         enabled = scene.tm_foliage_enabled
         hosts = {o.name: o for o in scene.objects
-                 if o.type == 'MESH' and not o.get(TAG) and slots(o)
-                 and not (scene.tm_foliage_scatter_enabled and o == scene.tm_foliage_scatter_object)} if enabled else {}
+                 if o.type == 'MESH' and not o.get(TAG) and slots(o)} if enabled else {}
         previews = {}
         for preview in preview_objects(scene):
             previews.setdefault(preview.get('tm_foliage_host'), []).append(preview)
@@ -230,12 +227,9 @@ def refresh(scene, force=False):
             if built:
                 mesh, count, clipped = built
                 add_preview(scene, obj, mesh, 'sprites', count, clipped)
-                from . import scatter
                 if scene.tm_foliage_show_points:
-                    add_preview(scene, obj, scatter.markers(points, scene.tm_foliage_marker_size), 'markers', count, clipped)
-                if scene.tm_foliage_scatter_enabled and scene.tm_foliage_scatter_object:
-                    helper = add_preview(scene, obj, scatter.instances(points, scene), 'scatter', count, clipped)
-                    scatter.attach_instances(helper, scene)
+                    from .markers import wire_markers
+                    add_preview(scene, obj, wire_markers(points, scene.tm_foliage_marker_size), 'markers', count, clipped)
             _signatures[name] = sig
         _dirty.clear()
     finally:
@@ -299,8 +293,6 @@ class TM_PT_foliage(bpy.types.Panel):
 
     def draw(self, context):
         layout = self.layout
-        from . import game_rendering
-        game_rendering.draw(layout, context)
         box = layout.box()
         box.prop(context.scene, 'tm_foliage_enabled', text='Automatic foliage')
         box.prop(context.scene, 'tm_foliage_embedded_preview', text='Experimental transition placements')
@@ -309,27 +301,12 @@ class TM_PT_foliage(bpy.types.Panel):
         if context.scene.tm_foliage_follow_mask:
             box.prop(context.scene, 'tm_foliage_mask_cutoff', text='Visibility cutoff (preview)')
         box.prop(context.scene, 'tm_foliage_species', text='Species (preview)')
-        obj = context.object
-        if obj and obj.type == 'MESH':
-            from .. import vertex_alpha_tools
-            if 'ALPHA' in vertex_alpha_tools.available_channels(obj.active_material):
-                paint = layout.box()
-                paint.prop(context.scene, 'mtb_vertex_alpha_target', text='Surface alpha')
-                paint.operator('tm_materials_toolbox.paint_alpha_target', text='Paint surface alpha', icon='BRUSH_DATA')
-                op = paint.operator('tm_materials_toolbox.vertex_alpha', text='Fill selection alpha', icon='TPAINT_HLT')
-                op.action = 'FILL'
         box.operator('tm_materials_toolbox.foliage_report', text='Export native data report', icon='FILE_TEXT')
         display = box.column(align=True)
         display.prop(context.scene, 'tm_foliage_show_sprites', text='Show foliage sprites')
         display.prop(context.scene, 'tm_foliage_show_points', text='Show placement markers')
         if context.scene.tm_foliage_show_points:
             display.prop(context.scene, 'tm_foliage_marker_size', text='Marker size')
-        scatter_box = layout.box()
-        scatter_box.prop(context.scene, 'tm_foliage_scatter_enabled', text='Instance custom geometry')
-        if context.scene.tm_foliage_scatter_enabled:
-            scatter_box.prop(context.scene, 'tm_foliage_scatter_object', text='Source object')
-            scatter_box.prop(context.scene, 'tm_foliage_scatter_scale', text='Scale')
-            scatter_box.prop(context.scene, 'tm_foliage_scatter_align', text='Align to surface')
         row = box.row()
         row.scale_y = 1.2
         row.operator('tm_materials_toolbox.foliage_refresh', icon='FILE_REFRESH')
@@ -365,7 +342,7 @@ class TM_OT_foliage_report(bpy.types.Operator):
             decoded_resource_data=True, exact_native_spawn_positions_verified=False,
             export=dict(surface_vertex_alpha='Color attribute: supported material/exporter required',
                 force_generation='No proven serializable item control', species_override='Blender preview only',
-                mask_bypass='Blender preview only', custom_instances='Blender preview only; excluded from item export'),
+                mask_bypass='Blender preview only'),
             unresolved=['Native density samples and candidate key provenance', 'RandomInstances generation consumer',
                         'Runtime instance transform and cache selection', 'Exact mask rejection and spawn coverage'])
         try:
@@ -399,30 +376,15 @@ def register():
     bpy.types.Scene.tm_foliage_embedded_preview = bpy.props.BoolProperty(
         name='Experimental transition placements', default=False,
         description='Include authored placements embedded in transition textures. Combination and filtering in the game are not verified')
-    from .scatter import source_poll
     bpy.types.Scene.tm_foliage_show_sprites = bpy.props.BoolProperty(
         name='Show foliage sprites', default=True,
-        description='Show atlas sprite cards in Blender; disable to inspect only placement markers or custom instances. Does not change native game foliage')
+        description='Show atlas sprite cards in Blender; disable to inspect only placement markers. Does not change native game foliage')
     bpy.types.Scene.tm_foliage_show_points = bpy.props.BoolProperty(
         name='Show placement markers', default=False,
         description='Show wire crosses at the same accepted preview positions as foliage sprites; viewport only, not exact native game spawn positions')
     bpy.types.Scene.tm_foliage_marker_size = bpy.props.FloatProperty(
         name='Marker size', default=0.12, min=0.01, soft_max=1.0, subtype='DISTANCE',
         description='Half-length of each viewport marker axis')
-    bpy.types.Scene.tm_foliage_scatter_enabled = bpy.props.BoolProperty(
-        name='Instance custom geometry', default=False,
-        description='Instance a source object on the accepted Blender foliage preview points using Geometry Nodes. This preview is excluded from game export')
-    bpy.types.Scene.tm_foliage_scatter_object = bpy.props.PointerProperty(
-        name='Source object', type=bpy.types.Object, poll=source_poll,
-        description='Geometry to instance, using its local origin and geometry. Keep the source in this scene; it is excluded as a foliage host while scatter is enabled')
-    bpy.types.Scene.tm_foliage_scatter_scale = bpy.props.FloatProperty(
-        name='Scale', default=1.0, min=0.001, soft_max=10.0,
-        description='Uniform scale of the custom instances')
-    bpy.types.Scene.tm_foliage_scatter_align = bpy.props.BoolProperty(
-        name='Align to surface', default=False,
-        description='Align the source local Z axis to the sampled surface normal; otherwise keep instances upright. Preserve the authored preview yaw')
-    from . import game_rendering
-    game_rendering.register()
     bpy.app.handlers.depsgraph_update_post.append(changed)
     bpy.app.handlers.load_post.append(loaded)
     if not bpy.app.background:
@@ -439,14 +401,11 @@ def unregister():
     for scene in bpy.data.scenes:
         for obj in preview_objects(scene):
             remove_preview(obj)
-    from . import game_rendering
-    game_rendering.unregister()
     for cls in reversed(CLASSES):
         bpy.utils.unregister_class(cls)
     del bpy.types.Scene.tm_foliage_embedded_preview
     del bpy.types.Scene.tm_foliage_enabled
-    for name in ('show_sprites', 'show_points', 'marker_size', 'scatter_enabled',
-                 'scatter_object', 'scatter_scale', 'scatter_align', 'follow_mask',
+    for name in ('show_sprites', 'show_points', 'marker_size', 'follow_mask',
                  'mask_cutoff', 'species', 'source_transform'):
         delattr(bpy.types.Scene, 'tm_foliage_' + name)
     _signatures.clear()

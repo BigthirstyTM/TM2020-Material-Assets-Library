@@ -16,6 +16,13 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 pkg=addon_utils.enable('materials_toolbox',default_set=True);assert pkg
 s=pkg.sidedness;prefs=pkg.panel_focus.preferences(bpy.context)
 assert not prefs.preview_game_sides
+area = next(area for area in bpy.context.screen.areas if area.type == 'VIEW_3D')
+with bpy.context.temp_override(area=area):
+    area.spaces.active.shading.type = 'SOLID'
+    assert not s.viewport_uses_material_culling(bpy.context)
+    assert bpy.ops.tm_materials_toolbox.sides_material_preview() == {'FINISHED'}
+    assert area.spaces.active.shading.type == 'MATERIAL'
+    assert s.viewport_uses_material_culling(bpy.context)
 records=s.audit()['materials']
 one=next(r for r in records.values() if r['name']=='TM_RoadTech_asset')
 two=next(r for r in records.values() if r['two_sided'] is True)

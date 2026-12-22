@@ -1,7 +1,6 @@
 """Reversible Eevee/material-preview culling, driven by audited shader states."""
 import json
 import re
-from pathlib import Path
 import bpy
 from bpy.app.handlers import persistent
 
@@ -127,10 +126,32 @@ class MTB_OT_sides_info(bpy.types.Operator):
         shaders = ', '.join(rule.get('shaders', []))
         return (state + ' in the archived native shader. ' + shaders +
                 '. This does not prove runtime overrides, duplicated mesh faces or effect-specific rendering. '
-                'Preview applies to Material Preview and Eevee; Cycles and Solid mode do not use this material flag. '
+                'Look from behind a single face to check it. Use Material Preview or Rendered with Eevee. '
                 'Linked read-only materials are left unchanged')
 
     def execute(self, context):
+        return {'FINISHED'}
+
+
+def viewport_uses_material_culling(context):
+    space = context.space_data
+    if not space or space.type != 'VIEW_3D':
+        return False
+    mode = space.shading.type
+    return mode == 'MATERIAL' or (mode == 'RENDERED' and context.scene.render.engine == 'BLENDER_EEVEE')
+
+
+class MTB_OT_sides_material_preview(bpy.types.Operator):
+    bl_idname = 'tm_materials_toolbox.sides_material_preview'
+    bl_label = 'Switch to Material Preview'
+    bl_description = 'Use Blender Material Preview to see the per-material culling rule in this viewport'
+
+    @classmethod
+    def poll(cls, context):
+        return context.space_data is not None and context.space_data.type == 'VIEW_3D'
+
+    def execute(self, context):
+        context.space_data.shading.type = 'MATERIAL'
         return {'FINISHED'}
 
 
@@ -145,12 +166,16 @@ def draw(layout, context, prefs):
         if not material.is_editable:
             label += ' (linked)'
         layout.operator(MTB_OT_sides_info.bl_idname, text=label, icon='INFO', emboss=False)
-        if prefs.preview_game_sides and not material.is_editable:
-            layout.operator('tm_materials_toolbox.local_material', text='Make Editable Copy', icon='DUPLICATE')
+        if prefs.preview_game_sides and flag is not None:
+            if not material.is_editable:
+                layout.operator('tm_materials_toolbox.local_material', text='Make Editable Copy', icon='DUPLICATE')
+            if not viewport_uses_material_culling(context):
+                layout.operator(MTB_OT_sides_material_preview.bl_idname, icon='MATERIAL')
 
 
 def register():
     bpy.utils.register_class(MTB_OT_sides_info)
+    bpy.utils.register_class(MTB_OT_sides_material_preview)
     bpy.app.handlers.load_post.append(loaded)
     if not bpy.app.background:
         bpy.app.timers.register(tick, first_interval=.75, persistent=True)
@@ -162,4 +187,5 @@ def unregister():
     if loaded in bpy.app.handlers.load_post:
         bpy.app.handlers.load_post.remove(loaded)
     restore_all()
+    bpy.utils.unregister_class(MTB_OT_sides_material_preview)
     bpy.utils.unregister_class(MTB_OT_sides_info)

@@ -1,4 +1,4 @@
-﻿"""Public-RNA sidebar sections; no native Panel memory or context-toggle hacks."""
+"""Public-RNA sidebar sections; no native Panel memory or context-toggle hacks."""
 from functools import wraps
 from types import SimpleNamespace
 import bpy
@@ -167,7 +167,6 @@ class MTB_PT_toolbox_settings(bpy.types.Panel):
         options.prop(prefs, 'auto_material_panels')
         from . import sidedness
         sidedness.draw(self.layout, context, prefs)
-        self.layout.prop(prefs, 'auto_check')
         self.layout.operator('wm.save_userpref', text='Save Preferences', icon='FILE_TICK')
 
 

@@ -1,6 +1,6 @@
 # Global game rendering checkbox
 
-Materials Toolbox 0.4.43 adds **3D texture decals (game, global)** to the top of the Foliage Preview panel.
+Historical note: Materials Toolbox 0.4.43 added **3D texture decals (game, global)** to the Foliage Preview panel. The control has been removed. Change the option in Trackmania itself.
 
 This checkbox reads and writes the real Boolean `Decals_3D (TextureDecals)` in the active saved graphics profile of Trackmania's `Config/Default.json`. It uses `DisplaySafe` when `IsSafeMode` is true, otherwise `Display`. The inactive profile, 2D decal setting and all other settings retain their values and original formatting. The control is not a scene-only Blender preference, a material setting, or item-export metadata.
 
